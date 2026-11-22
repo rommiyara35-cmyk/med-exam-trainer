@@ -363,6 +363,14 @@
               "content_status": "not-authored",
               "coverage": "entire-section-including-descendants",
               "order": 5
+            },
+            {
+              "id": "biochemistry-ch-13-sec-13-5",
+              "title": "בקרה על מסלולים מטבוליים",
+              "titleEn": "Regulation of Metabolic Pathways",
+              "content_status": "not-authored",
+              "coverage": "entire-section-including-descendants",
+              "order": 6
             }
           ]
         },
@@ -658,7 +666,20 @@
               "titleEn": "Biosynthesis of Amino Acids",
               "content_status": "not-authored",
               "coverage": "entire-section-including-descendants",
-              "order": 2
+              "order": 2,
+              "excluded_figures": [
+                "22.12",
+                "22.13",
+                "22.14",
+                "22.15",
+                "22.16",
+                "22.17",
+                "22.18",
+                "22.19",
+                "22.20",
+                "22.21",
+                "22.22"
+              ]
             }
           ]
         },

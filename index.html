@@ -785,6 +785,7 @@
   <div class="toast" id="toast"></div>
 </div>
 
+<script src="js/sbs_diagrams.js"></script>
 <script>
 // ============================================================
 // DATA
@@ -796,16 +797,19 @@ let OFFICIAL_RAW = null;
 
 async function loadData() {
   try {
-    const [syl, qs, ls, raw] = await Promise.all([
+    const [syl, qs, ls, raw, sbsExtra] = await Promise.all([
       fetch('data/syllabus.json').then(r => r.json()),
       fetch('data/questions.json').then(r => r.json()).catch(() => []),
       fetch('data/lessons.json').then(r => r.json()).catch(() => []),
       fetch('data/official-syllabus.json').then(r => r.json()).catch(() => null),
+      fetch('data/sbs_lessons.json').then(r => r.json()).catch(() => null),
     ]);
     SYLLABUS = syl;
     QUESTIONS = Array.isArray(qs) ? qs : [];
     LESSONS = Array.isArray(ls) ? ls : [];
     OFFICIAL_RAW = raw;
+    if (sbsExtra && sbsExtra.lessons) Object.assign(STEP_BY_STEP_PILOTS, sbsExtra.lessons);
+    if (sbsExtra && sbsExtra.taughtQuestions) Object.assign(PILOT_TAUGHT_QUESTIONS, sbsExtra.taughtQuestions);
   } catch(e) {
     console.error('Data load error', e);
     showToast('שגיאה בטעינת נתונים');
@@ -1545,7 +1549,12 @@ const ACTIVE_LEARN_AUDIT = {
     'lesson_cell-biology-ch-10',
     'lesson_cell-biology-ch-16',
     'lesson_cell-biology-ch-18',
-    'lesson_physiology-ch-01'
+    'lesson_physiology-ch-01',
+    'lesson_physiology-ch-02',
+    'lesson_physiology-ch-04',
+    'lesson_physiology-ch-05',
+    'lesson_physiology-ch-06',
+    'lesson_physiology-ch-12'
   ],
   missingLessonChapterIds: [
     'cell-biology-ch-19' // צומתי תאים והמטריצה החוץ-תאית — אין רשומת שיעור ב-lessons.json
@@ -1571,12 +1580,7 @@ const ACTIVE_LEARN_AUDIT = {
     'lesson_cell-biology-ch-13',
     'lesson_cell-biology-ch-14',
     'lesson_cell-biology-ch-15',
-    'lesson_cell-biology-ch-17',
-    'lesson_physiology-ch-02',
-    'lesson_physiology-ch-04',
-    'lesson_physiology-ch-05',
-    'lesson_physiology-ch-06',
-    'lesson_physiology-ch-12'
+    'lesson_cell-biology-ch-17'
   ]
 };
 
@@ -2264,7 +2268,7 @@ const OFFICIAL_AREA_BOOKS = {
   'biochemistry': 'Lehninger Principles of Biochemistry, 8th ed.',
   'molecular-biology': 'Molecular Biology of the Cell (Alberts), 7th ed.',
   'cell-biology': 'Molecular Biology of the Cell (Alberts), 7th ed.',
-  'physiology': 'Berne & Levy Physiology, 7th ed.'
+  'physiology': 'Berne & Levy Physiology, 8th ed.'
 };
 
 function getLessonSourceMetadata(lesson) {
@@ -11303,6 +11307,10 @@ function getStepByStepDiagramSVG(diagramId) {
     const scaled = Math.max(6.6, +(baseFs * (maxW / estW)).toFixed(1));
     return `font-size="${scaled}" textLength="${maxW}" lengthAdjust="spacingAndGlyphs"`;
   };
+
+  if (window.WAVE_DIAGRAM_RENDERERS && typeof window.WAVE_DIAGRAM_RENDERERS[diagramId] === 'function') {
+    return window.WAVE_DIAGRAM_RENDERERS[diagramId](fitTxt);
+  }
 
   if (diagramId === 'physio_ch01_unit1_compartmentalization') {
     return `

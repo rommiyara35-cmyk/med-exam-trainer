@@ -1,14 +1,14 @@
 {
   "schema_version": "1.0.0",
   "dataset_id": "israel-four-year-medicine-knowledge-tau-2024-25",
-  "checked_on": "2026-10-06",
+  "checked_on": "2026-11-22",
   "title_he": "מבנה הסילבוס למבחן הידע לרפואה ארבע-שנתית",
   "official_syllabus": {
     "source_id": "tau-official",
-    "url": "https://med.tau.ac.il/sites/medicine.tau.ac.il/files/media_server/medicine/med2024/yeda/Syllabus%202025.pdf",
-    "edition": "2024-2025",
-    "applicability_to_2027": "unconfirmed",
-    "latest_edition_verified": false
+    "url": "https://med.tau.ac.il/sites/medicine.tau.ac.il/files/media_server/medicine/6/Syllabus%202027.pdf",
+    "edition": "2027-2028",
+    "applicability_to_2027": "verified",
+    "latest_edition_verified": true
   },
   "content_type": "scope-backbone-only",
   "content_ready": false,
@@ -40,9 +40,9 @@
   "sources": [
     {
       "id": "tau-official",
-      "url": "https://med.tau.ac.il/sites/medicine.tau.ac.il/files/media_server/medicine/med2024/yeda/Syllabus%202025.pdf",
+      "url": "https://med.tau.ac.il/sites/medicine.tau.ac.il/files/media_server/medicine/6/Syllabus%202027.pdf",
       "kind": "official-exam-syllabus",
-      "edition": "2024-2025",
+      "edition": "2027-2028",
       "used_for": "Included chapters, required introductions/subsections, 15 explicit physiology exclusions, equal weighting and full-chapter scope."
     },
     {
@@ -913,6 +913,24 @@
               "order": 5,
               "coverage": "entire-section-including-descendants",
               "content_status": "not-authored"
+            },
+            {
+              "id": "biochemistry-ch-13-sec-13-5",
+              "area": "biochemistry",
+              "chapter": 13,
+              "chapter_id": "biochemistry-ch-13",
+              "section": "13.5",
+              "title_en": "Regulation of Metabolic Pathways",
+              "title_he": "בקרה על מסלולים מטבוליים",
+              "source": "official-subsection",
+              "title_origin": "official-syllabus",
+              "source_ids": [
+                "tau-official"
+              ],
+              "excluded": false,
+              "order": 6,
+              "coverage": "entire-section-including-descendants",
+              "content_status": "not-authored"
             }
           ]
         },
@@ -1584,7 +1602,20 @@
               "excluded": false,
               "order": 2,
               "coverage": "entire-section-including-descendants",
-              "content_status": "not-authored"
+              "content_status": "not-authored",
+              "excluded_figures": [
+                "22.12",
+                "22.13",
+                "22.14",
+                "22.15",
+                "22.16",
+                "22.17",
+                "22.18",
+                "22.19",
+                "22.20",
+                "22.21",
+                "22.22"
+              ]
             }
           ]
         },
@@ -1658,7 +1689,7 @@
       ],
       "counts": {
         "chapters": 18,
-        "included_subtopics": 70,
+        "included_subtopics": 71,
         "excluded_subtopics": 0
       }
     },
@@ -3468,7 +3499,7 @@
           "scope": "full-chapter-with-exclusions",
           "official_source_id": "tau-official",
           "toc_source_id": "physiology-detailed-toc",
-          "toc_verification": "third-party-only",
+          "toc_verification": "publisher-pdf-verified",
           "includes_all_descendant_material": true,
           "subtopics": [
             {
@@ -3613,7 +3644,7 @@
           "scope": "full-chapter",
           "official_source_id": "tau-official",
           "toc_source_id": "physiology-detailed-toc",
-          "toc_verification": "third-party-only",
+          "toc_verification": "publisher-pdf-verified",
           "includes_all_descendant_material": true,
           "subtopics": [
             {
@@ -3703,7 +3734,7 @@
           "scope": "include-only",
           "official_source_id": "tau-official",
           "toc_source_id": "physiology-detailed-toc",
-          "toc_verification": "third-party-only",
+          "toc_verification": "publisher-pdf-verified",
           "includes_all_descendant_material": true,
           "subtopics": [
             {
@@ -3734,7 +3765,7 @@
           "scope": "full-chapter-with-exclusions",
           "official_source_id": "tau-official",
           "toc_source_id": "physiology-detailed-toc",
-          "toc_verification": "third-party-only",
+          "toc_verification": "publisher-pdf-verified",
           "includes_all_descendant_material": true,
           "subtopics": [
             {
@@ -3878,7 +3909,7 @@
           "scope": "full-chapter-with-exclusions",
           "official_source_id": "tau-official",
           "toc_source_id": "physiology-detailed-toc",
-          "toc_verification": "third-party-only",
+          "toc_verification": "publisher-pdf-verified",
           "includes_all_descendant_material": true,
           "subtopics": [
             {
@@ -4004,7 +4035,7 @@
           "scope": "include-only",
           "official_source_id": "tau-official",
           "toc_source_id": "physiology-detailed-toc",
-          "toc_verification": "third-party-only",
+          "toc_verification": "publisher-pdf-verified",
           "includes_all_descendant_material": true,
           "subtopics": [
             {

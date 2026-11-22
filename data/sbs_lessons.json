@@ -1,0 +1,1175 @@
+{
+  "lessons": {
+    "lesson_physiology-ch-02": {
+      "lessonId": "lesson_physiology-ch-02",
+      "chapterId": "physiology-ch-02",
+      "title": "הומאוסטזיס: נפח והרכב מדורי נוזלי הגוף",
+      "needsVerification": [
+        {
+          "id": "verify_ch02_eq27_multiplication",
+          "location": "יחידה 3 · Equation 2.7 בספר (PDF p. 100)",
+          "originalText": "Vm = ENa+ + GNa+/ΣG + EK+ + GK+/ΣG + ECl-(GCl-/ΣG).",
+          "issue": "שגיאת דפוס בספר: מודפס '+' במקום כפל בשני האיברים הראשונים; תוקן בשיעור בהתאמה לחישוב המספרי ב-Fig. 2.4 (PDF p. 99: 80% K+ ← -64.4 mV)."
+        },
+        {
+          "id": "verify_ch02_table21_ca_unit",
+          "location": "יחידה 3 · Table 2.1 בספר (PDF p. 95)",
+          "originalText": "עמודת ICF Ca++ מדפיסה '≈10−7 M (ionized) mmol/L'.",
+          "issue": "השיעור מציג את הריכוז התקני (≈ 10⁻⁷ M) ללא חזרה על שיבוש היחידה הכפולה 'M mmol/L'."
+        }
+      ],
+      "steps": [
+        {
+          "type": "concept",
+          "conceptNum": 1,
+          "totalConcepts": 5,
+          "title": "הומאוסטזיס ומאזן במצב יציב",
+          "diagramId": "physio_ch02_unit1_steady_state",
+          "diagramCaption": "איור 1: מערכת מאזן המים הפתוחה (Fig. 2.1) — כניסה מול יציאה, נקודת כוונון בהיפותלמוס (280–295 mOsm/kg H2O), ושני ערוצי הוויסות הבלעדיים (צמא ו-ADH)",
+          "sentences": [
+            "גוף האדם הוא מערכת פתוחה המקיימת **הומאוסטזיס (Homeostasis)** באמצעות **מאזן במצב יציב (Steady-state balance)**: קצב הכניסה הכולל משתווה לקצב היציאה הכולל (Positive balance: כניסה עולה על יציאה; Negative balance: יציאה עולה על כניסה).",
+            "מערכת מאזן מחייבת 4 מרכיבים: **נקודת כוונון (Set point)**, **חיישנים** המפיקים **אותות אפקטוריים**, **איברי מטרה (Effectors)**, ו**רגישות** התלויה בסף הגילוי ובזמן התגובה.",
+            "במאזן המים (Fig. 2.1), איבוד מהריאות, מזיעה ומדרכי העיכול ($100\\text{–}200\\text{ mL/day}$ עד ליטרים בשלשול) אינו ניתן לוויסות ישיר; ההיפותלמוס מנטר אוסמולליות ($280\\text{–}295\\text{ mOsm/kg H}_2\\text{O}$) ומווסת רק דרך **צמא** (קלט) ו-**ADH בכליות** (פלט)."
+          ],
+          "originalMapping": [
+            {
+              "original": "The human body is an open system... steady-state balance: positive balance (input > output), negative balance (input < output).",
+              "simplified": "גוף האדם הוא מערכת פתוחה המקיימת הומאוסטזיס (Homeostasis) באמצעות מאזן במצב יציב (Steady-state balance): קצב הכניסה הכולל משתווה לקצב היציאה הכולל (Positive balance: כניסה עולה על יציאה; Negative balance: יציאה עולה על כניסה)."
+            },
+            {
+              "original": "Set point, sensors generating effector signals, effector organs, and sensitivity.",
+              "simplified": "מערכת מאזן מחייבת 4 מרכיבים: נקודת כוונון (Set point), חיישנים המפיקים אותות אפקטוריים, איברי מטרה (Effectors), ורגישות התלויה בסף הגילוי ובזמן התגובה."
+            },
+            {
+              "original": "Only two that can be regulated are ingestion in response to thirst and urine output via ADH; hypothalamus monitors 280–295 mOsm/kg H2O.",
+              "simplified": "במאזן המים (Fig. 2.1), איבוד מהריאות, מזיעה ומדרכי העיכול ($100\\text{–}200\\text{ mL/day}$ עד ליטרים בשלשול) אינו ניתן לוויסות ישיר; ההיפותלמוס מנטר אוסמולליות ($280\\text{–}295\\text{ mOsm/kg H}_2\\text{O}$) ומווסת רק דרך צמא (קלט) ו-ADH בכליות (פלט)."
+            }
+          ]
+        },
+        {
+          "type": "concept",
+          "conceptNum": 2,
+          "totalConcepts": 5,
+          "title": "מדורי נוזלי הגוף, משוואת סטרלינג והסטות נוזלים",
+          "diagramId": "physio_ch02_unit2_compartments_shifts",
+          "diagramCaption": "איור 2: מדורי הנוזלים באדם במשקל 70 kg (42L TBW = 28L ICF + 14L ECF) והשפעת עירוי איזוטוני, היפוטוני והיפרטוני",
+          "sentences": [
+            "לפי **קלוד ברנאר**, תאי הגוף מקיימים הומאוסטזיס מול הנוזל החוץ-תאי (**Milieu intérieur**). במבוגר, **TBW** הוא כ-60% מהמשקל ($42\\text{ L}$ ב-$70\\text{ kg}$): **$2/3$ ב-ICF** ($28\\text{ L}$) ו-**$1/3$ ב-ECF** ($14\\text{ L}$: $3/4$ אינטרסטיציאלי [$10.5\\text{ L}$] ו-$1/4$ פלזמה [$3.5\\text{ L}$]; ביילודים ~75%, והשמנה מפחיתה אחוז זה).",
+            "מעבר מים בין ICF ל-ECF מתרחש באקוופורינים במפל אוסמוטי, ומעבר על פני דופן הנים נקבע לפי **כוחות סטרלינג** (Eq. 2.1: $Q_f = K_f[(P_c - P_i) - \\sigma(\\pi_c - \\pi_i)]$). אוסמולליות הפלזמה המלאה (Eq. 2.2) היא $2[\\text{Na}^+] + [\\text{glucose}]/18 + [\\text{urea}]/2.8$, כשהאומדן האפקטיבי הוא $2[\\text{Na}^+]$.",
+            "בעירוי: **0.9% NaCl** איזוטוני מגדיל **ECF בלבד**; **0.45% NaCl** או **D5W** (דקסטרוז מתפרק ל-$\\text{CO}_2$ ומים) מגדילים **ECF ו-ICF** ומורידים אוסמולליות; **3% NaCl** היפרטוני מגדיל **ECF ומכווץ ICF**; ו-**Mannitol** ($182\\text{ g/mol}$) שאינו חוצה BBB משמש להפחתת בצקת מוחית."
+          ],
+          "originalMapping": [
+            {
+              "original": "Milieu interieur; TBW 60% BW (75% in newborns, reduced by adipose); 2/3 ICF (28L) and 1/3 ECF (14L: 3/4 ISF 10.5L, 1/4 plasma 3.5L).",
+              "simplified": "לפי קלוד ברנאר, תאי הגוף מקיימים הומאוסטזיס מול הנוזל החוץ-תאי (Milieu intérieur). במבוגר, TBW הוא כ-60% מהמשקל ($42\\text{ L}$ ב-$70\\text{ kg}$): $2/3$ ב-ICF ($28\\text{ L}$) ו-$1/3$ ב-ECF ($14\\text{ L}$: $3/4$ אינטרסטיציאלי [$10.5\\text{ L}$] ו-$1/4$ פלזמה [$3.5\\text{ L}$]; ביילודים ~75%, והשמנה מפחיתה אחוז זה)."
+            },
+            {
+              "original": "Eq. 2.1 capillary Starling equation and Eq. 2.2 Serum osmolality; Na+ is the principal effective osmole.",
+              "simplified": "מעבר מים בין ICF ל-ECF מתרחש באקוופורינים במפל אוסמוטי, ומעבר על פני דופן הנים נקבע לפי כוחות סטרלינג (Eq. 2.1: $Q_f = K_f[(P_c - P_i) - \\sigma(\\pi_c - \\pi_i)]$). אוסמולליות הפלזמה המלאה (Eq. 2.2) היא $2[\\text{Na}^+] + [\\text{glucose}]/18 + [\\text{urea}]/2.8$, כשהאומדן האפקטיבי הוא $2[\\text{Na}^+]$."
+            },
+            {
+              "original": "Isotonic 0.9% expands ECF; hypotonic 0.45%/D5W expands both; hypertonic 3% expands ECF and shrinks ICF; mannitol pulls brain edema across BBB.",
+              "simplified": "בעירוי: 0.9% NaCl איזוטוני מגדיל ECF בלבד; 0.45% NaCl או D5W (דקסטרוז מתפרק ל-$\\text{CO}_2$ ומים) מגדילים ECF ו-ICF ומורידים אוסמולליות; 3% NaCl היפרטוני מגדיל ECF ומכווץ ICF; ו-Mannitol ($182\\text{ g/mol}$) שאינו חוצה BBB משמש להפחתת בצקת מוחית."
+            }
+          ]
+        },
+        {
+          "type": "mini_quiz",
+          "quizNum": 1,
+          "totalQuizzes": 3,
+          "coversSteps": "שלבים 1–2",
+          "question": "מה צפוי לקרות לנפחי המדורים ולאוסמולליות לאחר עירוי תוך-ורידי של תמיסת 0.9% NaCl איזוטונית לעומת עירוי 3% NaCl היפרטונית?",
+          "options": [
+            "0.9% NaCl מרחיבה את ה-ECF בלבד ללא שינוי ב-ICF או באוסמולליות; 3% NaCl מעלה אוסמולליות, מרחיבה את ה-ECF ומכווצת את ה-ICF.",
+            "0.9% NaCl מכווצת את ה-ICF; 3% NaCl מרחיבה הן את ה-ECF והן את ה-ICF.",
+            "שתי התמיסות מתפרקות בכבד ל-$\\text{CO}_2$ ומים כמו D5W ומורידות אוסמולליות.",
+            "שתי התמיסות מגדילות את נפח ה-ICF פי שלושה מנפח ה-ECF."
+          ],
+          "correctIndex": 0,
+          "simpleReteach": "תמיסה איזוטונית (0.9% NaCl) מוגבלת ל-ECF על ידי פעולת משאבת $\\text{Na}^+,\\text{K}^+\\text{-ATPase}$ ולכן מרחיבה רק את ה-ECF; תמיסה היפרטונית (3% NaCl) שואבת מים מתוך התאים ולכן מרחיבה ECF ומכווצת ICF תוך עליית אוסמולליות.",
+          "correctExplanation": "מדויק! בעירוי איזוטוני אין מפל אוסמוטי על ממברנת התא ולכן ה-ICF אינו משתנה, ואילו בעירוי היפרטוני מים יוצאים מהתאים ומכווצים את ה-ICF."
+        },
+        {
+          "type": "concept",
+          "conceptNum": 3,
+          "totalConcepts": 5,
+          "title": "הרכב יוני של התאים ופוטנציאל הממברנה (Eq. 2.7)",
+          "diagramId": "physio_ch02_unit3_chord_conductance",
+          "diagramCaption": "איור 3: משוואת המוליכות המשוקללת (Eq. 2.7, Fig. 2.4) והשפעת היפוקלמיה והיפרקלמיה על מתח המנוחה ותעלות הנתרן",
+          "sentences": [
+            "ב-ICF $[\\text{K}^+]$ גבוה ($120\\text{–}150\\text{ mEq/L}$) ו-$[\\text{Na}^+]$ נמוך ($10\\text{–}15\\text{ mEq/L}$), הפוך מ-ECF (Table 2.1); משאבת **$\\text{Na}^+,\\text{K}^+\\text{-ATPase}$** ממירה ATP למפלי יונים המניעים נשאי גלוקוז, חומצות אמינו, $\\text{H}^+$ ו-$3\\text{Na}^+/\\text{Ca}^{2+}$.",
+            "תרומתה האלקטרוגנית הישירה של המשאבה ($3\\text{ Na}^+ / 2\\text{ K}^+$) היא **מיליוולטים בודדים בלבד**; מתח הממברנה ($V_m$) נקבע על ידי תעלות היונים לפי **משוואת המוליכות המשוקללת (Eq. 2.7: Chord Conductance)**, ונע תמיד בין $E_{\\text{K}^+}$ ל-$E_{\\text{Na}^+}$ לכיוון היון בעל המוליכות הגבוהה ביותר (80% $\\text{K}^+$ $\\rightarrow V_m = -64.4\\text{ mV}$, Fig. 2.4).",
+            "**היפוקלמיה** ($[\\text{K}^+]_o = 2\\text{ mEq/L}$) גורמת ל**היפרפולריזציה** ($E_{\\text{K}^+} = -109.4\\text{ mV}$, קושי להגיע לסף וסיכון לאסיסטולה), ואילו **היפרקלמיה** ($7\\text{ mEq/L}$) גורמת ל**דפולריזציה מתמדת** ($E_{\\text{K}^+} = -79.9\\text{ mV}$) הנועלת את תעלות ה-$\\text{Na}^+$ ב**אינאקטיבציה** וגורמת להפרעות קצב."
+          ],
+          "originalMapping": [
+            {
+              "original": "Table 2.1 ICF/ECF ion concentrations; Na+,K+-ATPase converts ATP into ion gradients driving symporters and antiporters.",
+              "simplified": "ב-ICF $[\\text{K}^+]$ גבוה ($120\\text{–}150\\text{ mEq/L}$) ו-$[\\text{Na}^+]$ נמוך ($10\\text{–}15\\text{ mEq/L}$), הפוך מ-ECF (Table 2.1); משאבת $\\text{Na}^+,\\text{K}^+\\text{-ATPase}$ ממירה ATP למפלי יונים המניעים נשאי גלוקוז, חומצות אמינו, $\\text{H}^+$ ו-$3\\text{Na}^+/\\text{Ca}^{2+}$."
+            },
+            {
+              "original": "Direct electrogenic contribution is only a few mV; Eq. 2.7 chord conductance weighs Ei by Gi/ΣG; Vm lies between EK+ and ENa+.",
+              "simplified": "תרומתה האלקטרוגנית הישירה של המשאבה ($3\\text{ Na}^+ / 2\\text{ K}^+$) היא מיליוולטים בודדים בלבד; מתח הממברנה ($V_m$) נקבע על ידי תעלות היונים לפי משוואת המוליכות המשוקללת (Eq. 2.7: Chord Conductance), ונע תמיד בין $E_{\\text{K}^+}$ ל-$E_{\\text{Na}^+}$ לכיוון היון בעל המוליכות הגבוהה ביותר (80% $\\text{K}^+$ $\\rightarrow V_m = -64.4\\text{ mV}$, Fig. 2.4)."
+            },
+            {
+              "original": "Hypokalemia hyperpolarizes Vm (risk of asystole); hyperkalemia depolarizes Vm keeping Na+ channels inactivated (arrhythmias / loss of contraction).",
+              "simplified": "היפוקלמיה ($[\\text{K}^+]_o = 2\\text{ mEq/L}$) גורמת להיפרפולריזציה ($E_{\\text{K}^+} = -109.4\\text{ mV}$, קושי להגיע לסף וסיכון לאסיסטולה), ואילו היפרקלמיה ($7\\text{ mEq/L}$) גורמת לדפולריזציה מתמדת ($E_{\\text{K}^+} = -79.9\\text{ mV}$) הנועלת את תעלות ה-$\\text{Na}^+$ באינאקטיבציה וגורמת להפרעות קצב."
+            }
+          ]
+        },
+        {
+          "type": "concept",
+          "conceptNum": 4,
+          "totalConcepts": 5,
+          "title": "ויסות נפח התא — Gibbs-Donnan, RVD, RVI ודמיאלינציה אוסמוטית",
+          "diagramId": "physio_ch02_unit4_gibbs_donnan_rvd_rvi",
+          "diagramCaption": "איור 4: מנגנון הנגד לאפקט Gibbs-Donnan בתמיסה איזוטונית ומנגנוני RVD / RVI בהפרעות טוניסיות (Fig. 2.6–2.7)",
+          "sentences": [
+            "גם במדיום **איזוטוני** תאים זקוקים ל-ATP ול-$\\text{Na}^+,\\text{K}^+\\text{-ATPase}$ כדי למנוע התנפחות הנגרמת מ**אפקט Gibbs-Donnan**: חלבונים בלתי-חדירים בתא מושכים יונים חדירים ($\\text{Na}^+, \\text{Cl}^-$) ומים פנימה, ואילו המשאבה מוציאה $3\\text{ Na}^+$ מול $2\\text{ K}^+$ ויוצרת $V_m$ שלילי הדוחף $\\text{Cl}^-$ החוצה (Fig. 2.6).",
+            "בהתנפחות (היפוטוני), התאים מבצעים **RVD**: מוציאים $\\text{KCl}$ ואוסמוליטים אורגניים (**Sorbitol, Myo-inositol, GPC, Betaine, Taurine**); בהתכווצות (היפרטוני), התאים מבצעים **RVI**: קולטים $\\text{NaCl}$ דרך **NHE-1** ו-**NKCC-1** ואוסמוליטים מצומדי-$\\text{Na}^+$ (Fig. 2.7).",
+            "בהיפואוסמולליות כרונית תאי המוח כבר הורידו אוסמוליטים ב-RVD; תיקון **מהיר מדי** של ה-ECF גורם להתכווצות חדה של תאי גלייה ול-**Osmotic demyelination syndrome** (במיוחד ב-**Pons**), ולכן התיקון חייב להיות איטי."
+          ],
+          "originalMapping": [
+            {
+              "original": "Gibbs-Donnan effect due to impermeant intracellular proteins causes swelling when ATP is depleted or ouabain blocks Na+,K+-ATPase.",
+              "simplified": "גם במדיום איזוטוני תאים זקוקים ל-ATP ול-$\\text{Na}^+,\\text{K}^+\\text{-ATPase}$ כדי למנוע התנפחות הנגרמת מאפקט Gibbs-Donnan: חלבונים בלתי-חדירים בתא מושכים יונים חדירים ($\\text{Na}^+, \\text{Cl}^-$) ומים פנימה, ואילו המשאבה מוציאה $3\\text{ Na}^+$ מול $2\\text{ K}^+$ ויוצרת $V_m$ שלילי הדוחף $\\text{Cl}^-$ החוצה (Fig. 2.6)."
+            },
+            {
+              "original": "RVD loses KCl and organic osmolytes; RVI gains NaCl (NHE-1, NKCC-1) and Na+-coupled organic osmolytes.",
+              "simplified": "בהתנפחות (היפוטוני), התאים מבצעים RVD: מוציאים $\\text{KCl}$ ואוסמוליטים אורגניים (Sorbitol, Myo-inositol, GPC, Betaine, Taurine); בהתכווצות (היפרטוני), התאים מבצעים RVI: קולטים $\\text{NaCl}$ דרך NHE-1 ו-NKCC-1 ואוסמוליטים מצומדי-$\\text{Na}^+$ (Fig. 2.7)."
+            },
+            {
+              "original": "Rapid correction of hypotonicity after RVD damages myelin-forming glial cells causing osmotic demyelination syndrome, especially in the pons.",
+              "simplified": "בהיפואוסמולליות כרונית תאי המוח כבר הורידו אוסמוליטים ב-RVD; תיקון מהיר מדי של ה-ECF גורם להתכווצות חדה של תאי גלייה ול-Osmotic demyelination syndrome (במיוחד ב-Pons), ולכן התיקון חייב להיות איטי."
+            }
+          ]
+        },
+        {
+          "type": "mini_quiz",
+          "quizNum": 2,
+          "totalQuizzes": 3,
+          "coversSteps": "שלבים 3–4",
+          "question": "מה קורה לתאי דם אדומים בסביבה איזוטונית בהוספת אואבאין (Ouabain), ומדוע אסור לתקן במהירות היפואוסמולליות ממושכת?",
+          "options": [
+            "אואבאין מכווץ תאי דם אדומים; תיקון מהיר גורם לתאי גלייה לפלוט תעלות נתרן.",
+            "אואבאין משבית את $\\text{Na}^+,\\text{K}^+\\text{-ATPase}$ ומאפשר לאפקט **Gibbs-Donnan** לנפח את התאים; ותיקון מהיר של היפואוסמולליות מכווץ תאי גלייה שכבר ביצעו RVD וגורם ל-**Osmotic demyelination syndrome** (בעיקר ב-Pons).",
+            "אואבאין מקצר את שלד האקטין במיקרווילי; ותיקון מהיר מפעיל Claudin 16.",
+            "אין השפעה בתמיסה איזוטונית כי $\\pi_c$ מבטל את ה-RVI."
+          ],
+          "correctIndex": 1,
+          "simpleReteach": "זכור שני עקרונות קריטיים: (1) עיכוב $\\text{Na}^+,\\text{K}^+\\text{-ATPase}$ חושף את אפקט **Gibbs-Donnan** וגורם לנפיחות תאית גם במדיום איזוטוני; (2) בתיקון היפונתרמיה/היפואוסמולליות מתקנים **לאט** כדי למנוע התכווצות חדה ו-**Osmotic demyelination** בגשר (Pons).",
+          "correctExplanation": "מצוין! המשאבה חיונית לניגוד Gibbs-Donnan, ותיקון איטי מונע פגיעה דמיאלינטיבית בתאי גלייה."
+        },
+        {
+          "type": "concept",
+          "conceptNum": 5,
+          "totalConcepts": 5,
+          "title": "מבנה האפיתל, צמתים הדוקים, פולריות, הובלה פרא-סלולרית ו-Solvent drag",
+          "diagramId": "physio_ch02_unit5_epithelial_transport",
+          "diagramCaption": "איור 5: פולריות אפיתליאלית, קלאודינים (דולף מול הדוק), מיקום Na+,K+-ATPase (וחריגי Choroid plexus/RPE) ו-Solvent drag",
+          "sentences": [
+            "צמתים הדוקים (Tight junctions: **Occludins, Claudins, JAM, ZO-1/2/3**) מבצעים פונקציית גדר להובלה וקטורית וקובעים את חדירות הנתיב ה**פרא-סלולרי**: אפיתל **דולף** (אבובית מקורבת: Claudin 4, 10) מול **הדוק** (צינור מאסף; אלדוסטרון מעלה **Claudin 8** לחסימת דליפת $\\text{Na}^+$); מוטציה ב-**Claudin 16** גורמת ל-**FHHNC**.",
+            "**מיקרווילי** (1–3 µm) ו**סטראוציליה** (עד 120 µm) בנויים מאקטין ואינם תנועתיים; **ריסים** בנויים ממיקרוטובולים (9+2 עם **Dynein** תנועתיים בדרכי הנשימה, מול 9+0 ראשוניים-חושיים בכליה ובעובר); ו**Connexons** (מ-6 קונקסינים) מחברים חשמלית תאים סמוכים.",
+            "בכל האפיתלים משאבת **$\\text{Na}^+,\\text{K}^+\\text{-ATPase}$** ממוקמת בבזולטרלית **למעט מקלעת הדמים (Choroid plexus) ו-RPE** שבהם היא אפיקלית (Footnote h). כל הובלה **אקטיבית** היא טרנס-סלולרית, בעוד פרא-סלולריות היא פסיבית (V_t, מפל אוסמוטי $\\rightarrow$ **Solvent drag** באבובית המקורבת); והאפיתל מגיב לוויסות עצבי/הורמונלי/פאראקריני (כגון היסטמין בקיבה)."
+          ],
+          "originalMapping": [
+            {
+              "original": "Tight junctions (fence + paracellular pathway via claudins); leaky proximal tubule vs tight collecting duct; aldosterone induces claudin 8; claudin 16 mutation causes FHHNC.",
+              "simplified": "צמתים הדוקים (Tight junctions: Occludins, Claudins, JAM, ZO-1/2/3) מבצעים פונקציית גדר להובלה וקטורית וקובעים את חדירות הנתיב הפרא-סלולרי: אפיתל דולף (אבובית מקורבת: Claudin 4, 10) מול הדוק (צינור מאסף; אלדוסטרון מעלה Claudin 8 לחסימת דליפת $\\text{Na}^+$); מוטציה ב-Claudin 16 גורמת ל-FHHNC."
+            },
+            {
+              "original": "Microvilli & stereocilia (actin, nonmotile) vs secondary cilia (9+2, dynein, motile) vs primary cilia (9+0, nonmotile mechanoreceptor); gap junctions (connexons).",
+              "simplified": "מיקרווילי (1–3 µm) וסטראוציליה (עד 120 µm) בנויים מאקטין ואינם תנועתיים; ריסים בנויים ממיקרוטובולים (9+2 עם Dynein תנועתיים בדרכי הנשימה, מול 9+0 ראשוניים-חושיים בכליה ובעובר); וConnexons (מ-6 קונקסינים) מחברים חשמלית תאים סמוכים."
+            },
+            {
+              "original": "Na+,K+-ATPase basolateral except choroid plexus & RPE; active transport must be transcellular; paracellular is passive + solvent drag; neural/hormonal/paracrine regulation.",
+              "simplified": "בכל האפיתלים משאבת $\\text{Na}^+,\\text{K}^+\\text{-ATPase}$ ממוקמת בבזולטרלית למעט מקלעת הדמים (Choroid plexus) ו-RPE שבהם היא אפיקלית (Footnote h). כל הובלה אקטיבית היא טרנס-סלולרית, בעוד פרא-סלולריות היא פסיבית (V_t, מפל אוסמוטי $\\rightarrow$ Solvent drag באבובית המקורבת); והאפיתל מגיב לוויסות עצבי/הורמונלי/פאראקריני (כגון היסטמין בקיבה)."
+            }
+          ]
+        },
+        {
+          "type": "mini_quiz",
+          "quizNum": 3,
+          "totalQuizzes": 3,
+          "coversSteps": "שלב 5",
+          "question": "אילו משתי קבוצות האפיתל הבאות מהוות את היוצא מן הכלל שבו משאבת ה-$\\text{Na}^+,\\text{K}^+\\text{-ATPase}$ ממוקמת בממברנה **האפיקלית** (ולא הבזולטרלית), וכיצד מכונה גרירת המומסים על ידי זרם מים פרא-סלולרי באבובית המקורבת?",
+          "options": [
+            "שלפוחית השתן והמעי הגס; Regulatory Volume Decrease (RVD).",
+            "צינור איסוף בכליה ותאי אלפא בלבלב; Gibbs-Donnan effect.",
+            "Choroid plexus במוח ו-Retinal pigment epithelium (RPE) בעין; Solvent drag.",
+            "תאי אנדותל בסינוסואידים בכבד ותאי שוואן; Primary cilia 9+0."
+          ],
+          "correctIndex": 2,
+          "simpleReteach": "שני החריגים למיקום אפיקלי של $\\text{Na}^+,\\text{K}^+\\text{-ATPase}$ (Footnote h) הם ה-**Choroid plexus** ו-**Retinal pigment epithelium (RPE)**; וגרירת מומסים בזרם מים פרא-סלולרי היא **Solvent drag**.",
+          "correctExplanation": "מדויק! ב-Choroid plexus וב-RPE המשאבה אפיקלית, ובאבובית המקורבת הדולפת מעבר המים הפרא-סלולרי גורר מומסים בתהליך Solvent drag."
+        }
+      ]
+    },
+    "lesson_physiology-ch-04": {
+      "lessonId": "lesson_physiology-ch-04",
+      "chapterId": "physiology-ch-04",
+      "title": "מערכת העצבים: המרכיבים התאיים (נוירונים ותאי גלייה)",
+      "needsVerification": [],
+      "steps": [
+        {
+          "type": "concept",
+          "conceptNum": 1,
+          "totalConcepts": 4,
+          "title": "מדורי הנוירון (Soma, דנדריטים ו-Spines)",
+          "diagramId": "physio_ch04_unit1_neuron_compartments",
+          "diagramCaption": "איור 1: התמחות מדורי הנוירון (Fig. 4.1) — דנדריטים (Ligand-gated, Spines), Soma (Nissl bodies / גולג׳י) ואקסון (Voltage-gated)",
+          "sentences": [
+            "הנוירון הטיפוסי בנוי מ-**Soma (גוף התא)**, **דנדריטים** ו**אקסון** (Fig. 4.1). ה-Soma הוא המרכז הגנטי והביוסינתטי המכיל **גופיפי ניסל (Nissl bodies = Rough ER)** ו**מנגנון גולג׳י**, וקלטים אליו עשויים לגבור על קלט דנדריטי בשל קרבתו לאקסון.",
+            "**דנדריטים** מהווים מעל **90% משטח הקליטה הסינפטי** ומצוידים בתעלות **Ligand-gated** וב**קוצים דנדריטיים (Dendritic spines)** המתמחים לרוב בקלט מעורר; דנדריטים ראשוניים עשויים להכיל Nissl bodies וגולג׳י."
+          ],
+          "originalMapping": [
+            {
+              "original": "Cell body (soma/perikaryon) is genetic/metabolic center with Nissl bodies (RER) and Golgi; inputs to soma can override dendritic inputs.",
+              "simplified": "הנוירון הטיפוסי בנוי מ-Soma (גוף התא), דנדריטים ואקסון (Fig. 4.1). ה-Soma הוא המרכז הגנטי והביוסינתטי המכיל גופיפי ניסל (Nissl bodies = Rough ER) ומנגנון גולג׳י, וקלטים אליו עשויים לגבור על קלט דנדריטי בשל קרבתו לאקסון."
+            },
+            {
+              "original": "Dendrites >90% synaptic surface; spines for excitatory input; ligand-gated ion channels; primary dendrites may contain Nissl/Golgi.",
+              "simplified": "דנדריטים מהווים מעל 90% משטח הקליטה הסינפטי ומצוידים בתעלות Ligand-gated ובקוצים דנדריטיים (Dendritic spines) המתמחים לרוב בקלט מעורר; דנדריטים ראשוניים עשויים להכיל Nissl bodies וגולג׳י."
+            }
+          ]
+        },
+        {
+          "type": "concept",
+          "conceptNum": 2,
+          "totalConcepts": 4,
+          "title": "האקסון וההובלה האקסונלית",
+          "diagramId": "physio_ch04_unit2_axonal_transport",
+          "diagramCaption": "איור 2: הובלה אקסונלית על מיקרוטובולים (Fig. 4.3) — Kinesin אנטרוגרדי (עד 400 mm/day) מול Dynein רטרוגרדי מול הובלה איטית (~1 mm/day)",
+          "sentences": [
+            "**האקסון** (היוצא מ-**Axon hillock / Initial segment**, עשיר בתעלות **Voltage-gated**) **חסר Rough ER, ריבוזומים חופשיים וגולג׳י**, ולכן תלוי בשינוע מן הסומה.",
+            "**הובלה מהירה** (עד **$400\\text{ mm/day}$**, תלוית ATP ו-$\\text{Ca}^{2+}$ על מיקרוטובולים) משנעת שלפוחיות ואברונים ממברנליים עם **Kinesin** (אנטרוגרדית) ו-**Dynein** (רטרוגרדית — שבה משתמש גם רעלן הטטנוס), בעוד **הובלה איטית** ($\\approx 1\\text{ mm/day}$) משנעת חלבונים מסיסים."
+          ],
+          "originalMapping": [
+            {
+              "original": "Axon arises at axon hillock/initial segment, lacks rough ER, free ribosomes, and Golgi; depends on soma transport.",
+              "simplified": "האקסון (היוצא מ-Axon hillock / Initial segment, עשיר בתעלות Voltage-gated) חסר Rough ER, ריבוזומים חופשיים וגולג׳י, ולכן תלוי בשינוע מן הסומה."
+            },
+            {
+              "original": "Fast transport (400 mm/day): Kinesin anterograde, Dynein retrograde (used by tetanus toxin); Slow transport (~1 mm/day) carries soluble proteins.",
+              "simplified": "הובלה מהירה (עד $400\\text{ mm/day}$, תלוית ATP ו-$\\text{Ca}^{2+}$ על מיקרוטובולים) משנעת שלפוחיות ואברונים ממברנליים עם Kinesin (אנטרוגרדית) ו-Dynein (רטרוגרדית — שבה משתמש גם רעלן הטטנוס), בעוד הובלה איטית ($\\approx 1\\text{ mm/day}$) משנעת חלבונים מסיסים."
+            }
+          ]
+        },
+        {
+          "type": "mini_quiz",
+          "quizNum": 1,
+          "totalQuizzes": 2,
+          "coversSteps": "שלבים 1–2",
+          "question": "אילו אברונים חסרים באקסון ולכן מחייבים הובלה על גבי מיקרוטובולים מן הסומה, ואיזה חלבון מנוע מחזיר שלפוחיות ממוחזרות (וכן רעלן טטנוס) **רטרוגרדית** אל הסומה?",
+          "options": [
+            "חסרים אקוופורינים; חלבון Kinesin.",
+            "חסרים Rough ER, ריבוזומים חופשיים ומנגנון גולג׳י; חלבון **Dynein**.",
+            "חסרות מיטוכונדריה; חלבון Clathrin.",
+            "חסרים קולטני Fc; חלבון Claudin."
+          ],
+          "correctIndex": 1,
+          "simpleReteach": "באקסון חסרים **Rough ER, ריבוזומים חופשיים וגולג׳י**. הובלה אנטרוגרדית = **Kinesin**; הובלה **רטרוגרדית** (חזרה לסומה) = **Dynein**.",
+          "correctExplanation": "מדויק! בגלל היעדר Rough ER, ריבוזומים חופשיים וגולג׳י באקסון, השינוע תלוי ב-Kinesin (קדימה) וב-Dynein (רטרוגרדית לסומה)."
+        },
+        {
+          "type": "concept",
+          "conceptNum": 3,
+          "totalConcepts": 4,
+          "title": "תאי הגלייה ב-CNS (אסטרוציטים, מיקרוגלייה ואפנדימה)",
+          "diagramId": "physio_ch04_unit3_cns_glia",
+          "diagramCaption": "איור 3: תאי גלייה ב-CNS (Fig. 4.4) — סינציטיום אסטרוציטים (Spatial buffering מול K+-Cl- באיסכמיה), מיקרוגלייה (Synaptic pruning) ואפנדימה",
+          "sentences": [
+            "תאי גלייה ב-CNS עולים על הנוירונים פי $4\\text{–}10$ ($10^{13}$ מול $10^{12}$). **אסטרוציטים** קולטים נוירוטרנסמיטרים ו-$\\text{K}^+$: בפעילות תקינה הם פועלים כסינציטיום ב-Gap junctions (Spatial buffering), ואילו בהיפוקסיה/איסכמיה ($[\\text{K}^+]_o$ פי 20) קולטים $\\text{K}^+$ בסימפורטר **$\\text{K}^+\\text{-Cl}^-$**.",
+            "**מיקרוגלייה** (ממקור אריתרומילואידי) מבצעות פגוציטוזה בנזק ובמוח הבריא עוסקות ב**גיזום סינפסות (Synaptic pruning)**; **תאים אפנדימליים** מרפדים את החדרים (ומפרישים CSF ב-Choroid plexus); רוב גידולי המוח במבוגרים גליאליים כי הנוירונים פוסט-מיטוטיים."
+          ],
+          "originalMapping": [
+            {
+              "original": "Astrocytes regulate CNS microenvironment; gap-junction syncytium enables K+ spatial buffering vs K+-Cl- symport in widespread hypoxia.",
+              "simplified": "תאי גלייה ב-CNS עולים על הנוירונים פי $4\\text{–}10$ ($10^{13}$ מול $10^{12}$). אסטרוציטים קולטים נוירוטרנסמיטרים ו-$\\text{K}^+$: בפעילות תקינה הם פועלים כסינציטיום ב-Gap junctions (Spatial buffering), ואילו בהיפוקסיה/איסכמיה ($[\\text{K}^+]_o$ פי 20) קולטים $\\text{K}^+$ בסימפורטר $\\text{K}^+\\text{-Cl}^-$."
+            },
+            {
+              "original": "Microglia (erythromyeloid; phagocytosis + synaptic pruning); ependymal cells; adult brain tumors mostly glial since neurons are postmitotic.",
+              "simplified": "מיקרוגלייה (ממקור אריתרומילואידי) מבצעות פגוציטוזה בנזק ובמוח הבריא עוסקות בגיזום סינפסות (Synaptic pruning); תאים אפנדימליים מרפדים את החדרים (ומפרישים CSF ב-Choroid plexus); רוב גידולי המוח במבוגרים גליאליים כי הנוירונים פוסט-מיטוטיים."
+            }
+          ]
+        },
+        {
+          "type": "concept",
+          "conceptNum": 4,
+          "totalConcepts": 4,
+          "title": "מיאלין ב-CNS מול PNS ותאי לוויין",
+          "diagramId": "physio_ch04_unit4_myelin_cns_vs_pns",
+          "diagramCaption": "איור 4: השוואת אוליגודנדרוציט (CNS) מול תא שוואן ו-Remak bundle (PNS) ותאי לוויין (Fig. 4.5)",
+          "sentences": [
+            "ב-**CNS**, **אוליגודנדרוציט** בודד ממיילן **מספר אקסונים** (מופרדים ב**קשרי רנוויה**), ואילו אקסונים לא-מיאליניים הם **חשופים (Bare)**.",
+            "ב-**PNS**, כל **תא שוואן** ממיילן **אקסון יחיד בלבד**, בעוד שאקסונים לא-מיאליניים עטופים בשלוחות תא שוואן במבנה **Remak bundle**; בנוסף, **תאי לוויין (Satellite cells)** עוטפים ומווסתים נוירונים בגנגליונים היקפיים."
+          ],
+          "originalMapping": [
+            {
+              "original": "Oligodendrocyte myelinates multiple CNS axons; unmyelinated CNS axons are bare.",
+              "simplified": "ב-CNS, אוליגודנדרוציט בודד ממיילן מספר אקסונים (מופרדים בקשרי רנוויה), ואילו אקסונים לא-מיאליניים הם חשופים (Bare)."
+            },
+            {
+              "original": "Each Schwann cell myelinates one PNS axon, or wraps unmyelinated axons in a Remak bundle; satellite cells surround ganglion somas.",
+              "simplified": "ב-PNS, כל תא שוואן ממיילן אקסון יחיד בלבד, בעוד שאקסונים לא-מיאליניים עטופים בשלוחות תא שוואן במבנה Remak bundle; בנוסף, תאי לוויין (Satellite cells) עוטפים ומווסתים נוירונים בגנגליונים היקפיים."
+            }
+          ]
+        },
+        {
+          "type": "mini_quiz",
+          "quizNum": 2,
+          "totalQuizzes": 2,
+          "coversSteps": "שלבים 3–4",
+          "question": "מה מאפיין באופן ייחודי אקסונים בלתי-מיאליניים ב-**PNS** לעומת **CNS**, וכיצד מסלקים אסטרוציטים עודף $\\text{K}^+$ במצב איסכמיה נרחבת?",
+          "options": [
+            "ב-PNS הם חשופים (Bare) ואסטרוציטים מפעילים Spatial buffering בלבד.",
+            "ב-PNS תאי לוויין יוצרים סביבם 20 שכבות מיאלין; ובאיסכמיה מיקרוגלייה מזרימה $\\text{Na}^+$ החוצה.",
+            "ב-PNS הם עטופים קבוצתית ב-**Remak bundle** (שלוחות תא שוואן ללא מיאלין, בניגוד ל-CNS שבהם הם חשופים); ובאיסכמיה אסטרוציטים קולטים $\\text{K}^+$ דרך סימפורטר **$\\text{K}^+\\text{-Cl}^-$**.",
+            "ב-CNS אוליגודנדרוציט אחד ממיילן תמיד אקסון יחיד כמו תא שוואן."
+          ],
+          "correctIndex": 2,
+          "simpleReteach": "ב-**PNS** אקסונים לא-מיאליניים עטופים ב-**Remak bundle** (ב-CNS הם Bare). ובאסטרוציטים: מוקדי/תקין = Spatial buffering; איסכמיה נרחבת = סימפורטר **$\\text{K}^+\\text{-Cl}^-$**.",
+          "correctExplanation": "מצוין! Remak bundles מאפיינים את האקסונים הלא-מיאליניים ב-PNS, וקליטה דרך סימפורטר $\\text{K}^+\\text{-Cl}^-$ מסייעת באיסכמיה נרחבת."
+        }
+      ]
+    },
+    "lesson_physiology-ch-05": {
+      "lessonId": "lesson_physiology-ch-05",
+      "chapterId": "physiology-ch-05",
+      "title": "יצירה והולכה של פוטנציאלי פעולה",
+      "needsVerification": [
+        {
+          "id": "verify_ch05_na_alpha_subunits",
+          "location": "יחידה 3 · עמוד PDF 210 וכיתוב Fig. 5.5A",
+          "originalText": "'four α subunits and two β subunits. The α subunit has four repeated motifs each of six transmembrane helices.'",
+          "issue": "כפל ניסוח פנימי בספר בין '4 תת-יחידות α' לבין 'תת-יחידת α אחת עם 4 מוטיבים חוזרים' — תועד בשקיפות בלי להשמיט את ניסוח הספר."
+        },
+        {
+          "id": "verify_ch05_table51_na_footnote",
+          "location": "יחידה 4 · Table 5.1 (PDF p. 233)",
+          "originalText": "הערת השוליים מדפיסה 'N+A, Not applicable'.",
+          "issue": "תקלדת דפוס קלה בהערת השוליים של הטבלה במקום 'N/A'."
+        }
+      ],
+      "steps": [
+        {
+          "type": "concept",
+          "conceptNum": 1,
+          "totalConcepts": 5,
+          "title": "מעגל RC מקבילי, $\\tau$ ו-$\\lambda$ (הולכה פסיבית)",
+          "diagramId": "physio_ch05_unit1_passive_cable",
+          "diagramCaption": "איור 1: ממברנת הנוירון כמעגל RC מקבילי (τ = R × C, עלייה 63%) ודעיכה מרחבית (λ = √(rm/ra), 37% / 1–3 mm) לפי קוטר האקסון (Figs. 5.1–5.3)",
+          "sentences": [
+            "בגירוי תת-ספי הממברנה פועלת כ**מעגל RC מקבילי**: הדו-שכבה כקבל (I ∝ dV/dt) והתעלות כנגד ($R$); קבוע הזמן **$\\tau = R \\times C$** הוא הזמן להגעה ל-**63%** מהשינוי המלא (PDF pp. 197–201).",
+            "הולכה פסיבית (**אלקטרוטונית**) דועכת ל-$1/e$ (**37%**) במרחק קבוע המרחק **$\\lambda = √(r_m/r_a)$** (1–3 mm ביונקים). הגדלת קוטר מורידה **$r_a ∝ 1/d^2$** מהר מ-$r_m ∝ 1/d$ ולכן מעלה את $\\lambda$ (PDF pp. 202–205)."
+          ],
+          "originalMapping": [
+            {
+              "original": "Parallel RC circuit (channels=resistor, bilayer=capacitor); τ = R × C equals time to reach ~63% of voltage change.",
+              "simplified": "בגירוי תת-ספי הממברנה פועלת כמעגל RC מקבילי: הדו-שכבה כקבל (I ∝ dV/dt) והתעלות כנגד ($R$); קבוע הזמן $\\tau = R \\times C$ הוא הזמן להגעה ל-63% מהשינוי המלא (PDF pp. 197–201)."
+            },
+            {
+              "original": "Length constant λ = √(rm/ra) is distance to decay to 1/e (37%); increasing diameter drops ra ∝ 1/d² faster than rm ∝ 1/d, increasing λ.",
+              "simplified": "הולכה פסיבית (אלקטרוטונית) דועכת ל-$1/e$ (37%) במרחק קבוע המרחק $\\lambda = √(r_m/r_a)$ (1–3 mm ביונקים). הגדלת קוטר מורידה $r_a ∝ 1/d^2$ מהר מ-$r_m ∝ 1/d$ ולכן מעלה את $\\lambda$ (PDF pp. 202–205)."
+            }
+          ]
+        },
+        {
+          "type": "concept",
+          "conceptNum": 2,
+          "totalConcepts": 5,
+          "title": "התגובה המקומית מול פוטנציאל הפעולה ($g_{\\text{Na}}, g_{\\text{K}}$)",
+          "diagramId": "physio_ch05_unit2_ap_conductances",
+          "diagramCaption": "איור 2: Local Response ב-I-V מול Overshoot, רפולריזציה ו-Afterhyperpolarization בראי מוליכויות gNa ו-gK (Figs. 5.1, 5.4, 5.7)",
+          "sentences": [
+            "בדפולריזציה קרובה לסף (50% סיכוי ב-$\\approx -55\\text{ mV}$) מופיעה **תגובה מקומית** אקטיבית (עליית I-V מפתיחת חלקי $\\text{Na}^+$), אך היא עדיין מדורגת ודועכת. פוטנציאל הפעולה הוא **All-or-none**, כולל **Overshoot** מעל $0\\text{ mV}$ ומתחדש **ללא דעיכה** (PDF pp. 206–208).",
+            "השיא אינו מגיע ל-$E_{\\text{Na}}$ ($\\approx +65\\text{ mV}$) כי $g_{\\text{K}}/g_{\\text{Na}} ≠ 0$ (והוא כולל גם **זרם קיבולי**); הרפולריזציה נגרמת מירידת $g_{\\text{Na}}$ ועליית $g_{\\text{K}}$ מאוחרת הממשיכה כ-**Afterhyperpolarization** (PDF pp. 209–210, 217)."
+          ],
+          "originalMapping": [
+            {
+              "original": "Local response is active but decremental; action potential overshoots 0 mV, propagates without decrement, and is all-or-none.",
+              "simplified": "בדפולריזציה קרובה לסף (50% סיכוי ב-$\\approx -55\\text{ mV}$) מופיעה תגובה מקומית אקטיבית (עליית I-V מפתיחת חלקי $\\text{Na}^+$), אך היא עדיין מדורגת ודועכת. פוטנציאל הפעולה הוא All-or-none, כולל Overshoot מעל $0\\text{ mV}$ ומתחדש ללא דעיכה (PDF pp. 206–208)."
+            },
+            {
+              "original": "Peak does not reach ENa since gK/gNa ratio does not reach zero; capacitative current exists; delayed gK closure produces afterhyperpolarization.",
+              "simplified": "השיא אינו מגיע ל-$E_{\\text{Na}}$ ($\\approx +65\\text{ mV}$) כי $g_{\\text{K}}/g_{\\text{Na}} ≠ 0$ (והוא כולל גם זרם קיבולי); הרפולריזציה נגרמת מירידת $g_{\\text{Na}}$ ועליית $g_{\\text{K}}$ מאוחרת הממשיכה כ-Afterhyperpolarization (PDF pp. 209–210, 217)."
+            }
+          ]
+        },
+        {
+          "type": "mini_quiz",
+          "quizNum": 1,
+          "totalQuizzes": 3,
+          "coversSteps": "שלבים 1–2",
+          "question": "מה מאפיין את **ה-Local response** לעומת פוטנציאל פעולה, ומדוע הגדלת קוטר האקסון מגדילה את קבוע המרחק ($\\lambda$)?",
+          "options": [
+            "Local response מתחדשת ללא דעיכה; $r_m$ יורד פי $d^2$ ו-$r_a$ נשאר קבוע.",
+            "Local response היא אקטיבית (גיוס חלקי של $\\text{Na}^+$) אך דועכת ואינה מתחדשת; הגדלת קוטר מקטינה את $r_a$ (∝ $1/d^2$) מהר מ-$r_m$ (∝ $1/d$) ← $\\lambda = √(r_m/r_a)$ עולה.",
+            "שני התהליכים פסיביים לחלוטין ללא מעורבות תעלות יונים.",
+            "הקוטר מקטין את $\\lambda$ כי הקיבול C מתאפס."
+          ],
+          "correctIndex": 1,
+          "simpleReteach": "**Local response** = אקטיבית (סוטה למעלה ב-I-V) אך מדורגת/דועכת; **קוטר ↑ ← $r_a$ (∝ $1/d^2$) ↓↓** מול $r_m$ (∝ $1/d$) ← **$\\lambda$ עולה**.",
+          "correctExplanation": "מצוין! התגובה המקומית מערבת פתיחת $\\text{Na}^+$ אך אינה מתחדשת מעצמה, וקיצוץ $r_a$ בריבוע הקוטר מנצח בהגדלת $\\lambda$."
+        },
+        {
+          "type": "concept",
+          "conceptNum": 3,
+          "totalConcepts": 5,
+          "title": "שערי תעלות, אקומודציה, תקופות רפרקטוריות ורעלנים",
+          "diagramId": "physio_ch05_unit3_gates_refractory_toxins",
+          "diagramCaption": "איור 3: 3 מצבי Na+ (Closed / Open / Inactivated) מול K+ בעל שער יחיד, חסימות TTX/Saxitoxin מבחוץ מול TEA+ מבפנים, ותקופות רפרקטוריות",
+          "sentences": [
+            "**Selectivity filter** מתאים את דה-הידרציית היון בעזרת מתמירים שליליים. ל-$\\text{Na}^+$ יש **שער הפעלה** ו**שער אינאקטיבציה** הננעל בדפולריזציה עד לרפולריזציה (מצבי Closed / Open / Inactivated); ל-$\\text{K}^+$ שער אחד ללא אינאקטיבציה (PDF pp. 214–217).",
+            "בדפולריזציה איטית מתרחשת **אקומודציה** (אינאקטיבציה מוקדמת של $\\text{Na}^+$ + פתיחת $\\text{K}^+$). **רפרקטורית מוחלטת** = רוב $\\text{Na}^+$ ב-Inactivated; **יחסית** = חלק חזרו אך פחותים + $g_{\\text{K}}$ גבוהה (**בפגיעה מתמשכת ב-Primary periodic hyperkalemic paralysis**, $\\text{Na}^+$ ננעל באינאקטיבציה ← שיתוק). **TTX/Saxitoxin** חוסמים $\\text{Na}^+$ **מבחוץ**, ו-**$\\text{TEA}^+$** חוסם $\\text{K}^+$ **מבפנים** (PDF pp. 218–220)."
+          ],
+          "originalMapping": [
+            {
+              "original": "Selectivity filter matches hydration shell; Na+ has activation + inactivation gates (3 states: closed, open, inactivated until repolarization).",
+              "simplified": "Selectivity filter מתאים את דה-הידרציית היון בעזרת מתמירים שליליים. ל-$\\text{Na}^+$ יש שער הפעלה ושער אינאקטיבציה הננעל בדפולריזציה עד לרפולריזציה (מצבי Closed / Open / Inactivated); ל-$\\text{K}^+$ שער אחד ללא אינאקטיבציה (PDF pp. 214–217)."
+            },
+            {
+              "original": "Accommodation & refractory periods reflect Na+ inactivation + slow gK (hyperkalemic paralysis); TTX/saxitoxin act extracellularly vs TEA+ intracellularly.",
+              "simplified": "בדפולריזציה איטית מתרחשת אקומודציה (אינאקטיבציה מוקדמת של $\\text{Na}^+$ + פתיחת $\\text{K}^+$). רפרקטורית מוחלטת = רוב $\\text{Na}^+$ ב-Inactivated; יחסית = חלק חזרו אך פחותים + $g_{\\text{K}}$ גבוהה (בפגיעה מתמשכת ב-Primary periodic hyperkalemic paralysis, $\\text{Na}^+$ ננעל באינאקטיבציה ← שיתוק). TTX/Saxitoxin חוסמים $\\text{Na}^+$ מבחוץ, ו-$\\text{TEA}^+$ חוסם $\\text{K}^+$ מבפנים (PDF pp. 218–220)."
+            }
+          ]
+        },
+        {
+          "type": "concept",
+          "conceptNum": 4,
+          "totalConcepts": 5,
+          "title": "הולכה, כיווניות, מיאלין (Saltatory), פוטנציאל מורכב וטבלה 5.1",
+          "diagramId": "physio_ch05_unit4_saltatory_and_fibers",
+          "diagramCaption": "איור 4: הולכה קפיצית (Saltatory conduction) בקשרי רנוויה, דחיקת K+ לפרנודים, דמיאלינציה (קיצור λ) וסיווג סיבים (Table 5.1)",
+          "sentences": [
+            "מהמקטע ההתחלתי (צפיפות $\\text{Na}^+$ גבוהה) פוטנציאל הפעולה מתחדש דרך **זרמי מעגל מקומיים** באופן **חד-כיווני** באקסון בזכות אינאקטיבציית ה-$\\text{Na}^+$ שמאחורי הגל (אף שבנוירונים כפירמידליים ייתכן Backpropagation דנדריטי — **לא** ב-Purkinje) (PDF pp. 221–223).",
+            "באקסון לא-מיאליני המהירות פרופורציונלית ל**שורש הריבועי של הקוטר**; **מיאלין** (Schwann/Oligo) מזניק מהירות ($50\\text{ m/s}$ ב-10 µm מול $20\\text{ m/s}$ ב-500 µm דיונון) על ידי **↑ $r_m$, ↓ $C$, וריכוז $\\text{Na}^+$ בקשרי רנוויה** (**Saltatory conduction**, 20 µsec לצומת). תעלות $\\text{K}^+$ נדחקות ל**פרנודים**, ATP נחסך, בדמיאלינציה $\\lambda$ מתקצר ← **כשל הולכה**, ובטבלה 5.1 הסיב המהיר הוא Ia/Aα (80–120 m/s) (PDF pp. 224–233)."
+          ],
+          "originalMapping": [
+            {
+              "original": "Local circuits regenerate spike unidirectionally from initial segment due to trailing Na+ inactivation; dendritic backpropagation in pyramidal (not Purkinje).",
+              "simplified": "מהמקטע ההתחלתי (צפיפות $\\text{Na}^+$ גבוהה) פוטנציאל הפעולה מתחדש דרך זרמי מעגל מקומיים באופן חד-כיווני באקסון בזכות אינאקטיבציית ה-$\\text{Na}^+$ שמאחורי הגל (אף שבנוירונים כפירמידליים ייתכן Backpropagation דנדריטי — לא ב-Purkinje) (PDF pp. 221–223)."
+            },
+            {
+              "original": "Myelin increases rm, lowers C, restricts Na+ to nodes (saltatory conduction) and K+ to paranodes (energy-efficient); demyelination shortens λ causing block.",
+              "simplified": "באקסון לא-מיאליני המהירות פרופורציונלית לשורש הריבועי של הקוטר; מיאלין (Schwann/Oligo) מזניק מהירות ($50\\text{ m/s}$ ב-10 µm מול $20\\text{ m/s}$ ב-500 µm דיונון) על ידי ↑ $r_m$, ↓ $C$, וריכוז $\\text{Na}^+$ בקשרי רנוויה (Saltatory conduction, 20 µsec לצומת). תעלות $\\text{K}^+$ נדחקות לפרנודים, ATP נחסך, בדמיאלינציה $\\lambda$ מתקצר ← כשל הולכה, ובטבלה 5.1 הסיב המהיר הוא Ia/Aα (80–120 m/s) (PDF pp. 224–233)."
+            }
+          ]
+        },
+        {
+          "type": "mini_quiz",
+          "quizNum": 2,
+          "totalQuizzes": 3,
+          "coversSteps": "שלבים 3–4",
+          "question": "מה תפקידן של הממברנות המרובות במיאלין על **$r_m$** ו-**$C$** (ומקומן של תעלות **$\\text{K}^+$**), ומה ההבדל בין מנגנון החסימה של **TTX** מול **$\\text{TEA}^+$**?",
+          "options": [
+            "מיאלין משתק תאי שוואן ב-CNS; **TEA+** ו-**TTX** שניהם חוסמים רק את אתר רעלן העקרב מבחוץ.",
+            "מיאלין מוריד את $r_m$, מעלה את $C$ ומרכז $\\text{Na}^+$ ב-Internode; **TTX** חוסם $\\text{K}^+$ מבפנים.",
+            "מיאלין מעלה את $r_m$, מקטין את $C$ ומגביל $\\text{Na}^+$ לצמתים (כש-$\\text{K}^+$ בפרנודים); **TTX** חוסם $\\text{Na}^+$ מן הצד החוץ-תאי, ואילו **$\\text{TEA}^+$** חוסם $\\text{K}^+$ מן הצד הציטופלזמטי.",
+            "אין הבדל מנגנוני בין תקופה רפרקטורית מוחלטת ליחסית."
+          ],
+          "correctIndex": 2,
+          "simpleReteach": "מיאלין = **↑ $r_m$, ↓ $C$**, $\\text{Na}^+$ בצמתים, $\\text{K}^+$ בפרנודים; **TTX** = חוסם $\\text{Na}^+$ **מבחוץ**, **$\\text{TEA}^+$** = חוסם $\\text{K}^+$ **מבפנים**.",
+          "correctExplanation": "מדויק! שילוב העלייה בהתנגדות, הירידה בקיבול ומיקום התעלות בצמתים/פרנודים מקפיץ מהירות וחוסך אנרגיה; TTX פועל אקסטרצלולרית ו-TEA+ ציטופלזמתית."
+        },
+        {
+          "type": "concept",
+          "conceptNum": 5,
+          "totalConcepts": 5,
+          "title": "התמרה חושית (Sensory Transduction)",
+          "diagramId": "physio_ch05_unit5_sensory_transduction",
+          "diagramCaption": "איור 5: מנגנוני התמרה (Fig. 5.13: כימו/מכנו בדפולריזציה מול פוטורצפטור היפרפולריזטיבי בזרם חושך) והמרה בקשר רנוויה הראשון (Fig. 5.14)",
+          "sentences": [
+            "**התמרה חושית** ממירה אנרגיית גירוי מעל **סף הגירוי** לפוטנציאל קולטן מדורג: כימורצפטורים ומכנורצפטורים **פותחים** תעלות לדפולריזציה, בעוד שב**פוטורצפטורים** פוטון סופג אנרגיה וסוגר (דרך **שליח שני**) תעלה הפתוחה בחושך ← **היפרפולריזציה** (PDF pp. 233–235).",
+            "בקולטן עורי (Fig. 5.14), זרם ההתמרה בקצה יוצר דפולריזציה המגיעה ל**קשר רנוויה הראשון** לירי פוטנציאלי פעולה באותו תא; בקולטנים רב-תאיים (כגון שבלול האוזן), תא הקולטן מתמיר ומפעיל **סינפסה** על אפרנט ראשוני (PDF pp. 235–238)."
+          ],
+          "originalMapping": [
+            {
+              "original": "Sensory transduction converts stimulus to graded receptor potential; chemo/mechanoreceptors depolarize, whereas photoreceptors close dark-open channels via 2nd messenger -> hyperpolarize.",
+              "simplified": "התמרה חושית ממירה אנרגיית גירוי מעל סף הגירוי לפוטנציאל קולטן מדורג: כימורצפטורים ומכנורצפטורים פותחים תעלות לדפולריזציה, בעוד שבפוטורצפטורים פוטון סופג אנרגיה וסוגר (דרך שליח שני) תעלה הפתוחה בחושך ← היפרפולריזציה (PDF pp. 233–235)."
+            },
+            {
+              "original": "Unicellular receptor (e.g. skin mechanoreceptor) evokes spikes at first node of Ranvier; multicellular (cochlear hair cell) signals synaptically to primary afferent.",
+              "simplified": "בקולטן עורי (Fig. 5.14), זרם ההתמרה בקצה יוצר דפולריזציה המגיעה לקשר רנוויה הראשון לירי פוטנציאלי פעולה באותו תא; בקולטנים רב-תאיים (כגון שבלול האוזן), תא הקולטן מתמיר ומפעיל סינפסה על אפרנט ראשוני (PDF pp. 235–238)."
+            }
+          ]
+        },
+        {
+          "type": "mini_quiz",
+          "quizNum": 3,
+          "totalQuizzes": 3,
+          "coversSteps": "שלב 5",
+          "question": "כיצד מתרגם **מכנורצפטור עורי חד-תאי** לחץ על קצה האקסון לפוטנציאל פעולה, ומדוע פוטורצפטור מבצע **היפרפולריזציה** באור?",
+          "options": [
+            "במכנורצפטור נפתח זרם פנימה והחוצה המדפלר את **קשר רנוויה הראשון** מעל סף; בפוטורצפטור פוטון מפעיל **שליח שני הסוגר תעלה הפתוחה בחושך** ← עצירת זרם החושך יוצרת היפרפולריזציה.",
+            "במכנורצפטור התעלה נסגרת באור; בפוטורצפטור נוצר מיד פוטנציאל פעולה בדיסק הפנימי.",
+            "בשניהם ההמרה נעשית תמיד דרך תא שיער בשבלול לפני כל נוירון.",
+            "בפוטורצפטור תעלת הנתרן סגורה בחושך ונפתחת בדפולריזציה ישירה ללא מעורבות שליח שני תוך-תאי."
+          ],
+          "correctIndex": 0,
+          "simpleReteach": "עורי (Fig. 5.14) = כניסת זרם בקצה ← דפולריזציה של **קשר רנוויה הראשון**; פוטורצפטור = **שליח שני סוגר תעלת חושך** ← היפרפולריזציה.",
+          "correctExplanation": "יפה מאוד! השלמת בהצלחה את הפרק החמישי כולו במסגרת המדויקת של סילבוס 2027."
+        }
+      ]
+    },
+    "lesson_physiology-ch-06": {
+      "lessonId": "lesson_physiology-ch-06",
+      "chapterId": "physiology-ch-06",
+      "title": "העברה סינפטית",
+      "needsVerification": [
+        {
+          "id": "verify_ch06_presynaptic_rer",
+          "location": "יחידה 2 · עמוד PDF 250 מול פרק 4 עמ׳ 170",
+          "originalText": "Ch. 6 p. 250: 'mitochondria and rough endoplasmic reticulum are typically found in the presynaptic terminal.'",
+          "issue": "בפרק 4 (PDF p. 170) נכתב שבאקסון חסרים Rough ER, ריבוזומים חופשיים וגולג׳י; הסתירה בין שני הפרקים בספר דווחה בשקיפות."
+        }
+      ],
+      "steps": [
+        {
+          "type": "concept",
+          "conceptNum": 1,
+          "totalConcepts": 5,
+          "title": "סינפסות חשמליות (Gap Junctions)",
+          "diagramId": "physio_ch06_unit1_electrical_synapses",
+          "diagramCaption": "איור 1: Gap junction — מרווח 3 nm, תעלה 1–2 nm (≤1 kDa), שני Connexons (Connexin 36), דו-כיווניות ומסנן Low-pass (Fig. 6.1)",
+          "sentences": [
+            "**Gap junctions** מצמידים את הממברנות למרווח של $\\approx 3\\text{ nm}$ ויוצרים תעלות בקוטר 1–2 nm ($\\le 1\\text{ kDa}$) מ**שני Connexons הקסמריים (Connexin 36 בנוירונים)** (PDF pp. 247–249).",
+            "הם מהירים, **דו-כיווניים**, פועלים כ-**Low-pass filters** (אותות איטיים עוברים טוב מ-Spikes), מסנכרנים רשתות (Inferior olive, אינטרנוירונים בקורטקס) ומווסתים דינמית (pH, Ca++, GPCR) (PDF pp. 249–250)."
+          ],
+          "originalMapping": [
+            {
+              "original": "Gap junction narrows cleft to ~3 nm; 1–2 nm channel permeable up to ~1 kDa; 2 connexons of 6 connexins (connexin 36 in CNS neurons).",
+              "simplified": "Gap junctions מצמידים את הממברנות למרווח של $\\approx 3\\text{ nm}$ ויוצרים תעלות בקוטר 1–2 nm ($\\le 1\\text{ kDa}$) משני Connexons הקסמריים (Connexin 36 בנוירונים) (PDF pp. 247–249)."
+            },
+            {
+              "original": "Fast, bidirectional, low-pass filters; synchronize networks (inferior olive, cortical interneurons); dynamically modulated by voltage, pH, Ca++, phosphorylation.",
+              "simplified": "הם מהירים, דו-כיווניים, פועלים כ-Low-pass filters (אותות איטיים עוברים טוב מ-Spikes), מסנכרנים רשתות (Inferior olive, אינטרנוירונים בקורטקס) ומווסתים דינמית (pH, Ca++, GPCR) (PDF pp. 249–250)."
+            }
+          ]
+        },
+        {
+          "type": "concept",
+          "conceptNum": 2,
+          "totalConcepts": 5,
+          "title": "הסינפסה הכימית, Suppression Potential ושחרור קוונטי",
+          "diagramId": "physio_ch06_unit2_suppression_quantal",
+          "diagramCaption": "איור 2: חריץ 20 nm, פוטנציאל דיכוי ב-ECa וזרם זנב ברפולריזציה (Fig. 6.4), והקוונטה הבודדת ב-mEPP (Fig. 6.5)",
+          "sentences": [
+            "בחריץ סינפסי כימי (~20 nm, חד-כיווני; קלאסיים במבנים קטנים שקופים בטרמינל מול פפטידים בצפופות מהסומה — Table 6.1), פוטנציאל פעולה פותח תעלות $\\text{Ca}^{2+}$, אך בקיבוע ל-**$E_{\\text{Ca}}$ (Suppression potential)** אין כניסה עד שברפולריזציה מתפרץ **זרם זנב (Tail current)** (PDF pp. 250–259).",
+            "ב-$\\text{Ca}^{2+}$ נמוך, ה-EPP משתנה במדרגות של **mEPP (≤1 mV)** — כל מדרגה מייצגת **קוונטה = שלפוחית אחת** ($\\approx 10,000$ מולקולות ACh), שכן ACh מהול ישיר ייצר תגובות קטנות מ-mEPP (PDF pp. 259–261)."
+          ],
+          "originalMapping": [
+            {
+              "original": "20 nm cleft; peptide vs nonpeptide table; at suppression potential (ECa) no Ca++ enters despite open channels until repolarization evokes large tail current.",
+              "simplified": "בחריץ סינפסי כימי (~20 nm, חד-כיווני; קלאסיים במבנים קטנים שקופים בטרמינל מול פפטידים בצפופות מהסומה — Table 6.1), פוטנציאל פעולה פותח תעלות $\\text{Ca}^{2+}$, אך בקיבוע ל-$E_{\\text{Ca}}$ (Suppression potential) אין כניסה עד שברפולריזציה מתפרץ זרם זנב (Tail current) (PDF pp. 250–259)."
+            },
+            {
+              "original": "Low Ca++ yields quantal steps matching spontaneous mEPPs (~10,000 molecules / single vesicle); dilute ACh produces smaller responses than mEPP.",
+              "simplified": "ב-$\\text{Ca}^{2+}$ נמוך, ה-EPP משתנה במדרגות של mEPP (≤1 mV) — כל מדרגה מייצגת קוונטה = שלפוחית אחת ($\\approx 10,000$ מולקולות ACh), שכן ACh מהול ישיר ייצר תגובות קטנות מ-mEPP (PDF pp. 259–261)."
+            }
+          ]
+        },
+        {
+          "type": "mini_quiz",
+          "quizNum": 1,
+          "totalQuizzes": 3,
+          "coversSteps": "שלבים 1–2",
+          "question": "מה קורה בהקפצת המתח אל **Suppression potential ($E_{\\text{Ca}}$)** ואחריה לרפולריזציה (Fig. 6.4), ובמה נבדלת **סינפסה חשמלית** מבחינת סינון התדרים?",
+          "options": [
+            "ב-ECa נסגרים קונקסונים בטרמינל.",
+            "ב-ECa נכנסת כמות $\\text{Ca}^{2+}$ כפולה; סינפסה חשמלית מעבירה תדרים גבוהים בלבד.",
+            "ב-ECa אין כניסת $\\text{Ca}^{2+}$ ואין שחרור למרות שתעלות פתוחות, וברפולריזציה מתפרץ Tail current עם שחרור חד; סינפסה חשמלית היא **Low-pass filter** (Connexin 36).",
+            "מדרגות mEPP נגרמות מקישור מולקולת ACh יחידה בלבד."
+          ],
+          "correctIndex": 2,
+          "simpleReteach": "**Suppression potential ($E_{\\text{Ca}}$)** = אפס כוח מניע ← אפס כניסה ← ברפולריזציה **Tail current**; **Gap junction** (Connexin 36) = **Low-pass filter**.",
+          "correctExplanation": "מדויק! שתי תופעות יסוד בביופיזיקה של הסינפסה שגילו קטץ, לינאס וחוקרי ה-CNS."
+        },
+        {
+          "type": "concept",
+          "conceptNum": 3,
+          "totalConcepts": 5,
+          "title": "SNAREs, Synaptotagmin ומיחזור (Clathrin מול Kiss-and-Run)",
+          "diagramId": "physio_ch06_unit3_snare_and_recycling",
+          "diagramCaption": "איור 3: רוכסן v-SNARE (Synaptobrevin) + t-SNAREs (Syntaxin/SNAP-25) + SM, חיישן Synaptotagmin (0.2 ms), ומיחזור Clathrin מול Kiss-and-run (Fig. 6.6)",
+          "sentences": [
+            "לאחר Docking ו-Priming ב-Active zone, אינטראקציית רוכסן בין **Synaptobrevin (v-SNARE)**, **Syntaxin + SNAP-25 (t-SNAREs)** ו-**SM** (מטרת בוטולינום) ממקדת איחוי, כש**Synaptotagmin** (מתחם 2) חש את מיקרו-דומיין ה-$\\text{Ca}^{2+}$ בתוך **0.2 ms** (PDF pp. 261–262).",
+            "מיחזור השלפוחיות מתרחש ב**אנדוציטוזה תלוית-Clathrin** (קריסה מלאה) או ב-**Kiss-and-run** (נקבובית חולפת השומרת על זהות הממברנה לפעילות מהירה ב-CNS עד $\\approx 1000\\text{ Hz}$) (PDF pp. 263–265)."
+          ],
+          "originalMapping": [
+            {
+              "original": "Synaptobrevin (v-SNARE), syntaxin/SNAP-25 (t-SNAREs), and SM drive fusion (botulinum targets); synaptotagmin is the Ca++ sensor (~0.2 ms in microdomain).",
+              "simplified": "לאחר Docking ו-Priming ב-Active zone, אינטראקציית רוכסן בין Synaptobrevin (v-SNARE), Syntaxin + SNAP-25 (t-SNAREs) ו-SM (מטרת בוטולינום) ממקדת איחוי, כשSynaptotagmin (מתחם 2) חש את מיקרו-דומיין ה-$\\text{Ca}^{2+}$ בתוך 0.2 ms (PDF pp. 261–262)."
+            },
+            {
+              "original": "Clathrin-coated endocytosis collapses vesicles, whereas kiss-and-run uses a transient pore preserving identity for rapid reuse up to ~1000 Hz.",
+              "simplified": "מיחזור השלפוחיות מתרחש באנדוציטוזה תלוית-Clathrin (קריסה מלאה) או ב-Kiss-and-run (נקבובית חולפת השומרת על זהות הממברנה לפעילות מהירה ב-CNS עד $\\approx 1000\\text{ Hz}$) (PDF pp. 263–265)."
+            }
+          ]
+        },
+        {
+          "type": "concept",
+          "conceptNum": 4,
+          "totalConcepts": 5,
+          "title": "EPSP / IPSP, פוטנציאל היפוך ומקדם ביטחון",
+          "diagramId": "physio_ch06_unit4_psp_reversal_safety",
+          "diagramCaption": "איור 4: משוואה 6.1 ופוטנציאל היפוך של EPSP (~0 mV) מול IPSP (סלקטיבי Cl-/K+, שלילי מסף) ומקדם ביטחון (Fig. 6.7)",
+          "sentences": [
+            "תעלת **EPSP** פתוחה לקטיונים ($\\text{Na}^+/\\text{K}^+$ לפי $I_x = g_x(V_m - E_x)$) עם **Erev ≈ 0 mV**, ו-EPSC קצר (1–2 ms) שמסתיים בשיא ה-EPSP לפני זנב RC ממושך; היפוך מוכיח ערוץ **Ligand-gated** (PDF pp. 265–270).",
+            "תעלות **IPSP** סלקטיביות ל-**$\\text{Cl}^-$ או $\\text{K}^+$** בעלות פוטנציאל היפוך שלילי מן הסף (ולכן גם **דפולריזציה קלה** יכולה להיות IPSP אם היא מורידה הסתברות ירי); ב-**MG/LEMS** יורד **מקדם הביטחון** ב-NMJ מתחת ל-1 (PDF pp. 270–271)."
+          ],
+          "originalMapping": [
+            {
+              "original": "Nonselective cation EPSP reverses near 0 mV (Eq. 6.1), demonstrating ligand-gated nature; brief EPSC ends at EPSP peak followed by RC tail.",
+              "simplified": "תעלת EPSP פתוחה לקטיונים ($\\text{Na}^+/\\text{K}^+$ לפי $I_x = g_x(V_m - E_x)$) עם Erev ≈ 0 mV, ו-EPSC קצר (1–2 ms) שמסתיים בשיא ה-EPSP לפני זנב RC ממושך; היפוך מוכיח ערוץ Ligand-gated (PDF pp. 265–270)."
+            },
+            {
+              "original": "IPSPs select Cl- or K+ with reversal potential below spike threshold (may even slightly depolarize rest); MG/LEMS lower NMJ safety factor <1.",
+              "simplified": "תעלות IPSP סלקטיביות ל-$\\text{Cl}^-$ או $\\text{K}^+$ בעלות פוטנציאל היפוך שלילי מן הסף (ולכן גם דפולריזציה קלה יכולה להיות IPSP אם היא מורידה הסתברות ירי); ב-MG/LEMS יורד מקדם הביטחון ב-NMJ מתחת ל-1 (PDF pp. 270–271)."
+            }
+          ]
+        },
+        {
+          "type": "mini_quiz",
+          "quizNum": 2,
+          "totalQuizzes": 3,
+          "coversSteps": "שלבים 3–4",
+          "question": "מהו חלבון חיישן ה-$\\text{Ca}^{2+}$ באיחוי הווזיקולרי, ומדוע זרם פוסט-סינפטי שמעלה את $V_m$ מ-$-70\\text{ mV}$ ל-$-65\\text{ mV}$ עדיין עשוי להיקרא **IPSP**?",
+          "options": [
+            "חיישן ה-$\\text{Ca}^{2+}$ = Synaptobrevin; וכל דפולריזציה באשר היא חייבת להיות EPSP.",
+            "חיישן ה-$\\text{Ca}^{2+}$ = **Synaptotagmin** (ולא ה-SNAREs עצמם); מדובר ב-IPSP כשפוטנציאל ההיפוך של הערוץ (Cl-/K+) הוא -65 mV — **שלילי עדיין ממתח הסף (-55 mV)** — ולכן מפחית את הסיכוי לירי (וגם מבצע Shunting).",
+            "חיישן ה-$\\text{Ca}^{2+}$ = Clathrin; רק סינפסה עם היפוך ב-+55 mV היא IPSP.",
+            "מקדם הביטחון של NMJ תקין הוא 0.1."
+          ],
+          "correctIndex": 1,
+          "simpleReteach": "חיישן $\\text{Ca}^{2+}$ = **Synaptotagmin** (במתחם 2); **IPSP** מוגדר כירידה בהסתברות הירי (פוטנציאל היפוך מתחת לסף — גם אם מעל מנוחה!).",
+          "correctExplanation": "מדויק מאוד! איחוי תלוי ב-Synaptotagmin, ועיכוב נקבע לפי השפעה על הסתברות הירי מתחת לסף."
+        },
+        {
+          "type": "concept",
+          "conceptNum": 5,
+          "totalConcepts": 5,
+          "title": "אינטגרציה, PPF/PTP, עיכוב פרסינפטי ו-LTP",
+          "diagramId": "physio_ch06_unit5_integration_and_plasticity",
+          "diagramCaption": "איור 5: סיכום זמני/מרחבי ותת-ליניאריות Shunting (Fig. 6.8), PPF/PTP (Fig. 6.9), עיכוב פרסינפטי עם GABAA (Fig. 6.10) ו-LTP (NMDA/CaMKII/AMPA)",
+          "sentences": [
+            "מוקדי **אינטגרציה ב-Initial segment** (Fig. 6.8): פרוקסימלי חזק מדיסטלי; **סיכום זמני** (<10 ms), **מרחבי ליניארי** (מרוחקים 1+3), ותת-ליניארי (**Shunting בסמוכים 2+4 וב-IPSP**); ותעלות $\\text{Ca}^{2+}$ סף-נמוך יכולות לירות בריבאונד בתום IPSP (PDF pp. 271–276).",
+            "**PPF (~20 ms)** ו-**PTP (שניות–דקות)** מגבירים קוונטות פרסינפטית דרך **Residual $\\text{Ca}^{2+}$**, בעוד **Depression** נובע מדלדול שלפוחיות; **עיכוב פרסינפטי** עם **GABAA** (יציאת $\\text{Cl}^-$ ← דפולריזציה קלה) מבצע **Shunt + אינאקטיבציית $\\text{Na}^+$**; ו-**LTP** פוסט-סינפטי מגייס **NMDA $\\rightarrow$ CaMKII $\\rightarrow$ החדרת AMPA** (PDF pp. 276–282 top)."
+          ],
+          "originalMapping": [
+            {
+              "original": "Proximal>distal; temporal vs spatial summation; shunting causes sublinear summation and IPSP damping; IPSPs can de-inactivate low-threshold Ca++ channels.",
+              "simplified": "מוקדי אינטגרציה ב-Initial segment (Fig. 6.8): פרוקסימלי חזק מדיסטלי; סיכום זמני (<10 ms), מרחבי ליניארי (מרוחקים 1+3), ותת-ליניארי (Shunting בסמוכים 2+4 וב-IPSP); ותעלות $\\text{Ca}^{2+}$ סף-נמוך יכולות לירות בריבאונד בתום IPSP (PDF pp. 271–276)."
+            },
+            {
+              "original": "PPF/PTP via presynaptic residual Ca++; depression via vesicle depletion; GABAA presynaptic inhibition via Cl- efflux (shunt + Na+ inactivation); LTP via NMDA/CaMKII/AMPA insertion.",
+              "simplified": "PPF (~20 ms) ו-PTP (שניות–דקות) מגבירים קוונטות פרסינפטית דרך Residual $\\text{Ca}^{2+}$, בעוד Depression נובע מדלדול שלפוחיות; עיכוב פרסינפטי עם GABAA (יציאת $\\text{Cl}^-$ ← דפולריזציה קלה) מבצע Shunt + אינאקטיבציית $\\text{Na}^+$; ו-LTP פוסט-סינפטי מגייס NMDA $\\rightarrow$ CaMKII $\\rightarrow$ החדרת AMPA (PDF pp. 276–282 top)."
+            }
+          ]
+        },
+        {
+          "type": "mini_quiz",
+          "quizNum": 3,
+          "totalQuizzes": 3,
+          "coversSteps": "שלב 5",
+          "question": "מהו השינוי המרכזי המתרחש **בצד הפוסט-סינפטי ב-LTP**, לעומת מקורם הפרסינפטי של **PPF/PTP** והמנגנון הכפול של **עיכוב פרסינפטי ב-GABAA**?",
+          "options": [
+            "ב-**LTP**: כניסת $\\text{Ca}^{2+}$ דרך **NMDA** מפעילה **CaMKII** והחדרת קולטני **AMPA** לממברנה (+ גידול spines); ב-**PPF/PTP**: **$\\text{Ca}^{2+}$ שיורי פרסינפטי** מגדיל קוונטות; וב-**GABAA פרסינפטי**: יציאת $\\text{Cl}^-$ יוצרת **Shunt ואינאקטיבציית $\\text{Na}^+$** המפחיתים כניסת $\\text{Ca}^{2+}$ ב-Active zone.",
+            "כל השלושה נובעים אך ורק מדלדול שלפוחיות בממברנה הפוסט-סינפטית.",
+            "שני מנגנוני ה-PPF וה-PTP תלויים בהשתלה מהירה של קולטני AMPA בממברנה הפוסט-סינפטית בתיווך CaMKII.",
+            "חיזוק משותף של 2+4 הסמוכות מייצר סיכום סופר-ליניארי תמידי."
+          ],
+          "correctIndex": 0,
+          "simpleReteach": "**LTP** = פוסט-סינפטי (**NMDA $\\rightarrow$ CaMKII $\\rightarrow$ ↑AMPA**); **PPF/PTP** = פרסינפטי (**Residual $\\text{Ca}^{2+}$**); **GABAA פרסינפטי** = **Shunt + אינאקטיבציית $\\text{Na}^+$**.",
+          "correctExplanation": "כל הכבוד! שלטת בכל עקרונות ההעברה הסינפטית ואינטגרצייתה לפי הגבולות המדויקים של סילבוס 2027."
+        }
+      ]
+    },
+    "lesson_physiology-ch-12": {
+      "lessonId": "lesson_physiology-ch-12",
+      "chapterId": "physiology-ch-12",
+      "title": "פיזיולוגיה של שריר שלד",
+      "needsVerification": [
+        {
+          "id": "verify_ch12_type_iib_footnote",
+          "location": "יחידה 3 · עמוד PDF 664 מול Table 12.1 (PDF p. 667)",
+          "originalText": "p. 664: 'Type IIb myosin isoform is not present in human skeletal muscle' מול Table 12.1 fn. a: 'rarely expressed in human skeletal muscle'.",
+          "issue": "שני הניסוחים בספר צוינו בשקיפות: האיזופורם Type IIb (MYH4) אופייני למכרסמים ונדיר/נעדר בשריר שלד אנושי."
+        }
+      ],
+      "steps": [
+        {
+          "type": "concept",
+          "conceptNum": 1,
+          "totalConcepts": 6,
+          "title": "ארגון השריר, הסרקומר והעברת כוח אורכית מול רוחבית",
+          "diagramId": "physio_ch12_unit1_sarcomere_and_force",
+          "diagramCaption": "איור 1: הסרקומר (Z/I/A/H/M, 6:1 הקסגונלי, Titin, Triad ו-SERCA) מול העברת כוח אורכית (Myotendinous) ורוחבית (Costameres / DGC עם Dystrophin) (Figs. 12.3–12.6)",
+          "sentences": [
+            "סיב השריר (Endomysium → Fascicle/Perimysium → Epimysium) בנוי ממיאופיברילות המחולקות לסרקומרים (~2 µm בין קווי Z): פס I (אקטין), פס A (מיוזין + חפיפה הקסגונלית 6:1), אזור H (מיוזין) וקו M; **Titin** מעגן מיוזין ל-Z ו-**Desmin** מיישר סרקומרים (PDF pp. 635–641).",
+            "כוח עובר **אורכית** ב-**Myotendinous junction** (התקפלויות סרקולמה) ו**רוחבית** ב-**Costameres (DGC)**, שחסר של **Dystrophin (427 kDa, X-linked recessive)** בהם גורם לקריעות סרקולמה ב-**Duchenne MD** (LGMD גם מ-Dysferlin / Titin / Calpain 3); המיוזין (~480 kDa) ביפולרי וכולל שרשראות קלות חיוניות ל-ATPase ורגולטוריות (PDF pp. 641–647)."
+          ],
+          "originalMapping": [
+            {
+              "original": "Sarcomere (~2 µm): Z lines, I/A/H bands, M line, 6:1 hexagonal overlap, titin (>3000 kDa), desmin alignment; T tubule flanked by 2 SR terminal cisternae (triad).",
+              "simplified": "סיב השריר (Endomysium → Fascicle/Perimysium → Epimysium) בנוי ממיאופיברילות המחולקות לסרקומרים (~2 µm בין קווי Z): פס I (אקטין), פס A (מיוזין + חפיפה הקסגונלית 6:1), אזור H (מיוזין) וקו M; Titin מעגן מיוזין ל-Z ו-Desmin מיישר סרקומרים (PDF pp. 635–641)."
+            },
+            {
+              "original": "Longitudinal force via myotendinous junction vs lateral via costameres/DGC (dystrophin deficiency -> Duchenne MD); bipolar thick filament (~480 kDa myosin, essential/regulatory light chains).",
+              "simplified": "כוח עובר אורכית ב-Myotendinous junction (התקפלויות סרקולמה) ורוחבית ב-Costameres (DGC), שחסר של Dystrophin (427 kDa, X-linked recessive) בהם גורם לקריעות סרקולמה ב-Duchenne MD (LGMD גם מ-Dysferlin / Titin / Calpain 3); המיוזין (~480 kDa) ביפולרי וכולל שרשראות קלות חיוניות ל-ATPase ורגולטוריות (PDF pp. 641–647)."
+            }
+          ]
+        },
+        {
+          "type": "concept",
+          "conceptNum": 2,
+          "totalConcepts": 6,
+          "title": "EC-Coupling, מחזור גשר רוחבי ופתולוגיות סיב ותעלה",
+          "diagramId": "physio_ch12_unit2_ecc_and_crossbridge",
+          "diagramCaption": "איור 2: צימוד מכני CaV1.1–STAC3–RYR1 בטריאדה, SERCA (2 Ca++ ↔ 2 H+), מחזור a–d (Rigor mortis ב-c) ומחלות Ca++/CLCN1 (Figs. 12.8–12.11)",
+          "sentences": [
+            "דפולריזציה ב-T tubule משנה מכנית את **CaV1.1 (DHPR)** הפותח בקשר פיזי את **RYR1** (בסיוע **β1a, STAC3, Junctiphilin — ללא צורך בכניסת $\\text{Ca}^{2+}$ חיצונית!**); SERCA מחזירה 2 Ca++ ל-SR (Calsequestrin) לכל ATP מנגד ליציאת 2 H+ (PDF pp. 649–655, 703).",
+            "$\\text{Ca}^{2+}$ נקשר ל-**TnC** ומזיז טרופומיוזין (עד 14 אקטינים); בשלב c שחרור ADP+Pi מושך **10 nm** וב-d **קישור ATP חדש מנתק** (מחסור ATP = **Rigor mortis**). פגמי תעלה: **היפרתרמיה ממאירה (RYR1/CaV1.1 ← טיפול Dantrolene)**, Central core, **Brody (SERCA1, מחמיר בקור)**, ו-**Myotonia congenita (CLCN1, שיפור ב-Warm-up)** (PDF pp. 655–661)."
+          ],
+          "originalMapping": [
+            {
+              "original": "Electromechanical EC coupling via 5 proteins (CaV1.1, β1a, STAC3, RYR1, junctiphilin) needs no extracellular Ca++ influx; SERCA pumps 2 Ca++/ATP in exchange for 2 H+.",
+              "simplified": "דפולריזציה ב-T tubule משנה מכנית את CaV1.1 (DHPR) הפותח בקשר פיזי את RYR1 (בסיוע β1a, STAC3, Junctiphilin — ללא צורך בכניסת $\\text{Ca}^{2+}$ חיצונית!); SERCA מחזירה 2 Ca++ ל-SR (Calsequestrin) לכל ATP מנגד ליציאת 2 H+ (PDF pp. 649–655, 703)."
+            },
+            {
+              "original": "Cross-bridge cycle (ADP+Pi release = power stroke ~10 nm; new ATP binding = detachment; rigor mortis = stuck c); MH/Dantrolene, Central core (RYR1), Brody (SERCA1), Myotonia (CLCN1).",
+              "simplified": "$\\text{Ca}^{2+}$ נקשר ל-TnC ומזיז טרופומיוזין (עד 14 אקטינים); בשלב c שחרור ADP+Pi מושך 10 nm וב-d קישור ATP חדש מנתק (מחסור ATP = Rigor mortis). פגמי תעלה: היפרתרמיה ממאירה (RYR1/CaV1.1 ← טיפול Dantrolene), Central core, Brody (SERCA1, מחמיר בקור), ו-Myotonia congenita (CLCN1, שיפור ב-Warm-up) (PDF pp. 655–661)."
+            }
+          ]
+        },
+        {
+          "type": "mini_quiz",
+          "quizNum": 1,
+          "totalQuizzes": 3,
+          "coversSteps": "שלבים 1–2",
+          "question": "מה דורש צימוד ה-EC-Coupling של שריר שלד, ואיזה אירוע במחזרו של הגשר הרוחבי חסר ב-**Rigor mortis**?",
+          "options": [
+            "דורש כניסת $\\text{Ca}^{2+}$ מרובה מבחוץ; וב-Rigor חסרה SERCA1.",
+            "הצימוד הוא **מכני-קונפורמציוני ישיר (CaV1.1 + β1a + STAC3 + RYR1 + Junctiphilin) ללא צורך בכניסת $\\text{Ca}^{2+}$ חיצונית**; וב-**Rigor mortis חסר ATP חדש הנקשר למיוזין כדי לנתקו מהאקטין (State c → d)**.",
+            "קישור ATP הוא שמבצע את המשיכה והידרוליזה מנתקת; וחסר של Dystrophin מרפה את הגיד.",
+            "היפרתרמיה ממאירה נגרמת ממוטציית CLCN1 ומטופלת בהלוטאן."
+          ],
+          "correctIndex": 1,
+          "simpleReteach": "שריר שלד = **צימוד מכני ללא שטף $\\text{Ca}^{2+}$ חיצוני** (5 חלבוני מפתח); **Rigor mortis = היעדר ATP לניתוק הגשר (State c)**.",
+          "correctExplanation": "מדויק מאוד! תמיד חשוב לזכור ש-ATP אינו נדרש למשיכת ה-ADP+Pi, אלא ל**ניתוק** הראש מן האקטין (מצב d) ולדריכה המחודשת."
+        },
+        {
+          "type": "concept",
+          "conceptNum": 3,
+          "totalConcepts": 6,
+          "title": "סוגי סיבים (Type I, IIa, IIx מול IIb במכרסמים) ו-Size Principle",
+          "diagramId": "physio_ch12_unit3_fiber_types",
+          "diagramCaption": "איור 3: השוואת Type I (MYH7), IIa (MYH2), IIx (MYH1) ו-IIb במכרסמים (Tables 12.1–12.2), עקרון הגודל ורגישות Ca++",
+          "sentences": [
+            "מהירות ה-Twitch (Lateral rectus 8 ms, Gastroc 40 ms, Soleus 90 ms) מתואמת עם **Myosin ATPase**. בבני אדם מצויים **Type I (MYH7) < Type IIa (MYH2) < Type IIx (MYH1)** (IIx ↔ IIa ↔ I), ואילו **Type IIb (MYH4) כמעט נעדר באדם** ונפוץ במכרסמים (PDF pp. 662–669, Table 12.1).",
+            "לפי **עקרון הגודל (Table 12.2)**, יחידות **Type I** קטנות ועוריריות מגויסות ראשונות ליציבה; לשריר מהיר SR מפותח יותר ו-NMJ עם **מקדם ביטחון גבוה הצונח מהר יותר** ברצף, ואילו סיבים איטיים מפתחים מתח כבר ב-$[\\text{Ca}^{2+}]$ **נמוך יותר** (1 אתר אפיניות-נמוכה ב-TnC מול 2 במהיר) (PDF pp. 668–671)."
+          ],
+          "originalMapping": [
+            {
+              "original": "Human fiber types I (MYH7), IIa (MYH2), IIx (MYH1) rank by myosin ATPase speed; IIb (MYH4) is rarely expressed in humans (expressed in rodents).",
+              "simplified": "מהירות ה-Twitch (Lateral rectus 8 ms, Gastroc 40 ms, Soleus 90 ms) מתואמת עם Myosin ATPase. בבני אדם מצויים Type I (MYH7) < Type IIa (MYH2) < Type IIx (MYH1) (IIx ↔ IIa ↔ I), ואילו Type IIb (MYH4) כמעט נעדר באדם ונפוץ במכרסמים (PDF pp. 662–669, Table 12.1)."
+            },
+            {
+              "original": "Size principle recruits excitable slow Type I first; fast muscle has richer SR & higher NMJ safety factor (drops faster), while slow muscle activates at lower [Ca++].",
+              "simplified": "לפי עקרון הגודל (Table 12.2), יחידות Type I קטנות ועוריריות מגויסות ראשונות ליציבה; לשריר מהיר SR מפותח יותר ו-NMJ עם מקדם ביטחון גבוה הצונח מהר יותר ברצף, ואילו סיבים איטיים מפתחים מתח כבר ב-$[\\text{Ca}^{2+}]$ נמוך יותר (1 אתר אפיניות-נמוכה ב-TnC מול 2 במהיר) (PDF pp. 668–671)."
+            }
+          ]
+        },
+        {
+          "type": "concept",
+          "conceptNum": 4,
+          "totalConcepts": 6,
+          "title": "ויסות כוח (Recruitment, Tetany, רכיב אלסטי טורי) וטונוס שריר",
+          "diagramId": "physio_ch12_unit4_recruitment_tetany",
+          "diagramCaption": "איור 4: גיוס מרחבי (Recruitment 100–500 מול 1000–2000), סכימה זמנית (Incomplete/Complete Tetany) ותפקיד הרכיב האלסטי הטורי (Figs. 12.15–12.16)",
+          "sentences": [
+            "הגברת כוח מושגת ב**Recruitment (Spatial summation: יחידות איטיות 100–500 סיבים ← מהירות 1000–2000)** וב-**Tetany (Temporal summation)**: Twitch בודד קצר מכדי למתוח עד הסוף את **הרכיב האלסטי הטורי (Myosin, connective tissue, titin)**, בניגוד ל-$\\text{Ca}^{2+}$ הממושך בטטנוס (PDF pp. 671–674).",
+            "סיבים **איטיים נכנסים לטטנוס בתדר נמוך יותר** ממהירים (Fig. 12.16, ומתחם הסגולי ל-CSA נמוך ב-~20%). במנוחה נשמר **טונוס שריר שלד** דרך **קשתות רפלקס מכישורי השריר**, ו**חיתוך האפרנטים התחושתיים מאפס אותו ל-Flaccid** (PDF pp. 674, 676–677 top)."
+          ],
+          "originalMapping": [
+            {
+              "original": "Recruitment (spatial summation) adds larger units; tetany (temporal summation) prolongs Ca++ allowing full stretching of the series elastic component.",
+              "simplified": "הגברת כוח מושגת בRecruitment (Spatial summation: יחידות איטיות 100–500 סיבים ← מהירות 1000–2000) וב-Tetany (Temporal summation): Twitch בודד קצר מכדי למתוח עד הסוף את הרכיב האלסטי הטורי (Myosin, connective tissue, titin), בניגוד ל-$\\text{Ca}^{2+}$ הממושך בטטנוס (PDF pp. 671–674)."
+            },
+            {
+              "original": "Slow fibers tetanize at lower frequencies (~20% lower normalized tension); skeletal muscle tone depends on muscle spindle reflex arcs and is abolished by cutting sensory afferents.",
+              "simplified": "סיבים איטיים נכנסים לטטנוס בתדר נמוך יותר ממהירים (Fig. 12.16, ומתחם הסגולי ל-CSA נמוך ב-~20%). במנוחה נשמר טונוס שריר שלד דרך קשתות רפלקס מכישורי השריר, וחיתוך האפרנטים התחושתיים מאפס אותו ל-Flaccid (PDF pp. 674, 676–677 top)."
+            }
+          ]
+        },
+        {
+          "type": "mini_quiz",
+          "quizNum": 2,
+          "totalQuizzes": 3,
+          "coversSteps": "שלבים 3–4",
+          "question": "מהו האיזופורם הנדיר/חסר כמעט לחלוטין בבני אדם, ומדוע **Twitch בודד** מפיק פחות כוח מטטנוס למרות שגובה שיא ה-$\\text{Ca}^{2+}$ בשניהם דומה?",
+          "options": [
+            "האיזופורם הנעדר הוא Type I (MYH7); והכוח נמוך כי הרכיב האלסטי הטורי אינו מתכווץ אף פעם.",
+            "**Type IIa** חסר באדם; וב-Twitch הסיבים המהירים חוסמים את השריר האיטי.",
+            "**Type IIb (MYH4) נדיר/נעדר באדם** (מצוי במכרסמים, בעוד באדם I, IIa, IIx); וב-Twitch משך ה-$\\text{Ca}^{2+}$ **קצר מכדי למתוח במלואו את הרכיב האלסטי הטורי** לפני השאיבה חזרה ל-SR (בטטנוס יש די זמן).",
+            "כל האיזופורמים זהים באדם ובמכרסם, וטונוס המנוחה אינו תלוי בסיבים סנסוריים."
+          ],
+          "correctIndex": 2,
+          "simpleReteach": "באדם אין כמעט **Type IIb** (במכרסמים); Twitch חלש מ-Tetany בגלל הצורך במשך זמן מספיק למתיחת **הרכיב האלסטי הטורי**!",
+          "correctExplanation": "מצוין! השליטה בהבדלי המינים ב-MHC ובביופיזיקה של הרכיב האלסטי הטורי היא קריטית לשאלות יישום."
+        },
+        {
+          "type": "concept",
+          "conceptNum": 5,
+          "totalConcepts": 6,
+          "title": "טונוס במנוחה (Muscle Spindles & Sensory Afferents)",
+          "diagramId": "physio_ch12_unit5_muscle_tone",
+          "diagramCaption": "איור 5: קשת רפלקס כישור השריר המחזיקה את טונוס היציבה במנוחה מול שריר Flaccid בחיתוך אפרנטי תחושתי",
+          "sentences": [
+            "גם במנוחה שריר תקין בגוף שומר על מוצקות (**Skeletal muscle tone**) התומכת ביציבה בעלות אנרגטית נמוכה, בעוד שריר מבודד או חסר-עצבוב הוא רפוי (Flaccid) (PDF p. 676).",
+            "טונוס זה מונע ע\"י פעילות יחידות מוטוריות נמוכה הנגרמת מ**קשתות רפלקס של כישורי השריר**, ו**נעלם בחיתוך הסיבים האפרנטיים הסנסוריים** (בשונה מטונוס שריר חלק) (PDF pp. 676–677 top)."
+          ],
+          "originalMapping": [
+            {
+              "original": "Resting firmness (tone) supports erect posture at low energy cost, whereas isolated/denervated muscle is flaccid.",
+              "simplified": "גם במנוחה שריר תקין בגוף שומר על מוצקות (Skeletal muscle tone) התומכת ביציבה בעלות אנרגטית נמוכה, בעוד שריר מבודד או חסר-עצבוב הוא רפוי (Flaccid) (PDF p. 676)."
+            },
+            {
+              "original": "Tone is driven by muscle spindle reflex arcs and abolished by sectioning sensory afferent fibers (distinct from smooth muscle tone).",
+              "simplified": "טונוס זה מונע ע\"י פעילות יחידות מוטוריות נמוכה הנגרמת מקשתות רפלקס של כישורי השריר, ונעלם בחיתוך הסיבים האפרנטיים הסנסוריים (בשונה מטונוס שריר חלק) (PDF pp. 676–677 top)."
+            }
+          ]
+        },
+        {
+          "type": "concept",
+          "conceptNum": 6,
+          "totalConcepts": 6,
+          "title": "תכונות ביופיזיקליות — אורך-מתח וכוח-מהירות (Length-Tension & Force-Velocity)",
+          "diagramId": "physio_ch12_unit6_length_tension_force_velocity",
+          "diagramCaption": "איור 6: עקומת אורך-מתח (L0, אפס ב-3.7 µm, התנגשות מתחת ל-2 µm) ועקומת כוח-מהירות והספק (V0, מתח מרבי ב-0, מתיחה שלילית, שיא Power ב-~30%) (Figs. 12.23–12.24)",
+          "sentences": [
+            "בכיווץ **איזומטרי** (אורך קבוע, מדידת כוח) מתקבלת **עקומת אורך-מתח**: הכוח האקטיבי (Total − Passive) עולה לשיא ב-**$L_0$**, מתאפס ב-**3.7 µm** (אין חפיפה) ויורד מתחת ל-**2 µm** (התנגשות אקטינים) — תמיכה בתאוריית הסיבים המחליקים (PDF pp. 696–697).",
+            "בכיווץ **איזוטוני** (עומס קבוע): מהירות ההתקצרות המרבית באפס עומס היא **$V_0$** (לפי קצב ה-Myosin ATPase, II > I); העלאת העומס מורידה מהירות ל-0 ב**מתח האיזומטרי המרבי** (ומעבר לו מתיחה = מהירות שלילית); **שיא ההספק (Power = F × V)** הוא בכ-**30% מהמתח הטטני המרבי** (PDF pp. 697–699)."
+          ],
+          "originalMapping": [
+            {
+              "original": "Isometric length-tension curve peaks at L0, falls to zero at 3.7 µm (no overlap), and drops <2 µm (thin filament collision), supporting sliding filament theory.",
+              "simplified": "בכיווץ איזומטרי (אורך קבוע, מדידת כוח) מתקבלת עקומת אורך-מתח: הכוח האקטיבי (Total − Passive) עולה לשיא ב-$L_0$, מתאפס ב-3.7 µm (אין חפיפה) ויורד מתחת ל-2 µm (התנגשות אקטינים) — תמיכה בתאוריית הסיבים המחליקים (PDF pp. 696–697)."
+            },
+            {
+              "original": "Isotonic force-velocity gives V0 (unloaded ATPase cycling rate, Type II>I), 0 at max isometric tension, negative velocity on stretch, and peak Power (F×V) at ~30% max tetanic tension.",
+              "simplified": "בכיווץ איזוטוני (עומס קבוע): מהירות ההתקצרות המרבית באפס עומס היא $V_0$ (לפי קצב ה-Myosin ATPase, II > I); העלאת העומס מורידה מהירות ל-0 במתח האיזומטרי המרבי (ומעבר לו מתיחה = מהירות שלילית); שיא ההספק (Power = F × V) הוא בכ-30% מהמתח הטטני המרבי (PDF pp. 697–699)."
+            }
+          ]
+        },
+        {
+          "type": "mini_quiz",
+          "quizNum": 3,
+          "totalQuizzes": 3,
+          "coversSteps": "שלבים 5–6",
+          "question": "מה קורה למתח האקטיבי בסרקומר באורך **3.7 µm** לעומת מתחת ל-**2 µm**, באיזה עומס מושג **שיא ההספק (Power = F × V)**, וכיצד מתבטל **טונוס שריר השלד במנוחה**?",
+          "options": [
+            "ב-3.7 µm המתח האקטיבי **אפס** (אין חפיפה) ומתחת ל-2 µm הוא יורד מהתנגשות סיבים דקים; **שיא ה-Power** מתקבל בכ-**30% מהמתח הטטני המרבי**; והטונוס מבוטל בחיתוך **הסיבים האפרנטיים הסנסוריים** (כישור השריר).",
+            "ב-3.7 µm נמדד שיא כוח ה-$L_0$; שיא ההספק מתרחש באפס מהירות (100% עומס).",
+            "הטונוס מתעורר אוטונומית בלב השריר בלי כל רפלקס, ומקורו בעומס מתיחה שלילי.",
+            "כיווץ איזומטרי הוא שינוי אורך בעומס קבוע, וכיווץ איזוטוני הוא אורך קבוע."
+          ],
+          "correctIndex": 0,
+          "simpleReteach": "**3.7 µm = 0 חפיפה**; **מתחת ל-2 µm = התנגשות דקים**; **שיא Power = ~30% מתח מרבי**; **טונוס ← תלוי באפרנטים סנסוריים מכישור השריר**.",
+          "correctExplanation": "כל הכבוד! השלמת בהצלחה את הפרק השישי והאחרון בגל 1 של הפיזיולוגיה לפי המבנה והחרגות סילבוס 2027."
+        }
+      ]
+    }
+  },
+  "taughtQuestions": {
+    "lesson_physiology-ch-02": [
+      {
+        "qId": "q_physio_ch02_pilot_01",
+        "cardIdx": 0,
+        "kpIdx": 0
+      },
+      {
+        "qId": "q_physio_ch02_pilot_02",
+        "cardIdx": 0,
+        "kpIdx": 2
+      },
+      {
+        "qId": "q_physio_ch02_pilot_03",
+        "cardIdx": 1,
+        "kpIdx": 0
+      },
+      {
+        "qId": "q_physio_ch02_pilot_04",
+        "cardIdx": 1,
+        "kpIdx": 2
+      },
+      {
+        "qId": "q_physio_ch02_pilot_05",
+        "cardIdx": 1,
+        "kpIdx": 3
+      },
+      {
+        "qId": "q_physio_ch02_pilot_06",
+        "cardIdx": 2,
+        "kpIdx": 1
+      },
+      {
+        "qId": "q_physio_ch02_pilot_07",
+        "cardIdx": 2,
+        "kpIdx": 3
+      },
+      {
+        "qId": "q_physio_ch02_pilot_08",
+        "cardIdx": 3,
+        "kpIdx": 0
+      },
+      {
+        "qId": "q_physio_ch02_pilot_09",
+        "cardIdx": 3,
+        "kpIdx": 3
+      },
+      {
+        "qId": "q_physio_ch02_pilot_10",
+        "cardIdx": 4,
+        "kpIdx": 0
+      },
+      {
+        "qId": "q_physio_ch02_pilot_11",
+        "cardIdx": 4,
+        "kpIdx": 1
+      },
+      {
+        "qId": "q_physio_ch02_pilot_12",
+        "cardIdx": 4,
+        "kpIdx": 3
+      }
+    ],
+    "lesson_physiology-ch-04": [
+      {
+        "qId": "q_physio_ch04_pilot_01",
+        "cardIdx": 0,
+        "kpIdx": 0
+      },
+      {
+        "qId": "q_physio_ch04_pilot_02",
+        "cardIdx": 0,
+        "kpIdx": 1
+      },
+      {
+        "qId": "q_physio_ch04_pilot_03",
+        "cardIdx": 1,
+        "kpIdx": 1
+      },
+      {
+        "qId": "q_physio_ch04_pilot_04",
+        "cardIdx": 1,
+        "kpIdx": 3
+      },
+      {
+        "qId": "q_physio_ch04_pilot_05",
+        "cardIdx": 2,
+        "kpIdx": 1
+      },
+      {
+        "qId": "q_physio_ch04_pilot_06",
+        "cardIdx": 2,
+        "kpIdx": 2
+      },
+      {
+        "qId": "q_physio_ch04_pilot_07",
+        "cardIdx": 2,
+        "kpIdx": 3
+      },
+      {
+        "qId": "q_physio_ch04_pilot_08",
+        "cardIdx": 3,
+        "kpIdx": 2
+      }
+    ],
+    "lesson_physiology-ch-05": [
+      {
+        "qId": "q_physio_ch05_new_01",
+        "cardIdx": 0,
+        "kpIdx": 1
+      },
+      {
+        "qId": "q_physio_ch05_new_02",
+        "cardIdx": 0,
+        "kpIdx": 3
+      },
+      {
+        "qId": "q_physio_ch05_new_03",
+        "cardIdx": 1,
+        "kpIdx": 0
+      },
+      {
+        "qId": "q_physio_ch05_new_04",
+        "cardIdx": 1,
+        "kpIdx": 3
+      },
+      {
+        "qId": "q_physio_ch05_new_05",
+        "cardIdx": 2,
+        "kpIdx": 1
+      },
+      {
+        "qId": "q_physio_ch05_new_06",
+        "cardIdx": 2,
+        "kpIdx": 2
+      },
+      {
+        "qId": "q_physio_ch05_new_07",
+        "cardIdx": 2,
+        "kpIdx": 3
+      },
+      {
+        "qId": "q_physio_ch05_new_08",
+        "cardIdx": 3,
+        "kpIdx": 0
+      },
+      {
+        "qId": "q_physio_ch05_new_09",
+        "cardIdx": 3,
+        "kpIdx": 1
+      },
+      {
+        "qId": "q_physio_ch05_new_10",
+        "cardIdx": 3,
+        "kpIdx": 3
+      },
+      {
+        "qId": "q_physio_ch05_new_11",
+        "cardIdx": 4,
+        "kpIdx": 1
+      },
+      {
+        "qId": "q_physio_ch05_new_12",
+        "cardIdx": 4,
+        "kpIdx": 2
+      }
+    ],
+    "lesson_physiology-ch-06": [
+      {
+        "qId": "q_physio_ch06_new_01",
+        "cardIdx": 0,
+        "kpIdx": 2
+      },
+      {
+        "qId": "q_physio_ch06_new_02",
+        "cardIdx": 0,
+        "kpIdx": 3
+      },
+      {
+        "qId": "q_physio_ch06_new_03",
+        "cardIdx": 1,
+        "kpIdx": 1
+      },
+      {
+        "qId": "q_physio_ch06_new_04",
+        "cardIdx": 1,
+        "kpIdx": 2
+      },
+      {
+        "qId": "q_physio_ch06_new_05",
+        "cardIdx": 2,
+        "kpIdx": 1
+      },
+      {
+        "qId": "q_physio_ch06_new_06",
+        "cardIdx": 2,
+        "kpIdx": 3
+      },
+      {
+        "qId": "q_physio_ch06_new_07",
+        "cardIdx": 3,
+        "kpIdx": 1
+      },
+      {
+        "qId": "q_physio_ch06_new_08",
+        "cardIdx": 3,
+        "kpIdx": 2
+      },
+      {
+        "qId": "q_physio_ch06_new_09",
+        "cardIdx": 4,
+        "kpIdx": 0
+      },
+      {
+        "qId": "q_physio_ch06_new_10",
+        "cardIdx": 4,
+        "kpIdx": 0
+      },
+      {
+        "qId": "q_physio_ch06_new_11",
+        "cardIdx": 4,
+        "kpIdx": 1
+      },
+      {
+        "qId": "q_physio_ch06_new_12",
+        "cardIdx": 4,
+        "kpIdx": 2
+      }
+    ],
+    "lesson_physiology-ch-12": [
+      {
+        "qId": "q_physio_ch12_new_01",
+        "cardIdx": 0,
+        "kpIdx": 0
+      },
+      {
+        "qId": "q_physio_ch12_new_02",
+        "cardIdx": 0,
+        "kpIdx": 3
+      },
+      {
+        "qId": "q_physio_ch12_new_03",
+        "cardIdx": 1,
+        "kpIdx": 0
+      },
+      {
+        "qId": "q_physio_ch12_new_04",
+        "cardIdx": 1,
+        "kpIdx": 1
+      },
+      {
+        "qId": "q_physio_ch12_new_05",
+        "cardIdx": 1,
+        "kpIdx": 2
+      },
+      {
+        "qId": "q_physio_ch12_new_06",
+        "cardIdx": 1,
+        "kpIdx": 3
+      },
+      {
+        "qId": "q_physio_ch12_new_07",
+        "cardIdx": 2,
+        "kpIdx": 0
+      },
+      {
+        "qId": "q_physio_ch12_new_08",
+        "cardIdx": 2,
+        "kpIdx": 3
+      },
+      {
+        "qId": "q_physio_ch12_new_09",
+        "cardIdx": 3,
+        "kpIdx": 2
+      },
+      {
+        "qId": "q_physio_ch12_new_10",
+        "cardIdx": 3,
+        "kpIdx": 3
+      },
+      {
+        "qId": "q_physio_ch12_new_11",
+        "cardIdx": 4,
+        "kpIdx": 1
+      },
+      {
+        "qId": "q_physio_ch12_new_12",
+        "cardIdx": 5,
+        "kpIdx": 1
+      }
+    ]
+  }
+}
