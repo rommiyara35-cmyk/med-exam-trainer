@@ -847,20 +847,26 @@ window.WAVE_DIAGRAM_RENDERERS = {
       return entry ? expandRaw(entry.raw) : ch;
     });
     let out = s;
-    // 0. Keep inline equations with parenthesized factors (e.g. ΔG₀ = -n(0.096)ΔE′₀) intact
+    // 0. Keep key formulas intact: ΔG₀ = ..., Resolution = 0.61 λ / (n sin θ), 1 - exp(-t/τX), √N, ∝ NA⁴
     out = out.replace(/Δ[A-Za-zα-ωΑ-Ω₀-₉′']+\s*[=≈]\s*[+-]?[A-Za-z0-9α-ωΑ-ΩΔ¹²³⁰-⁹₀-₉ᵢ⁺⁻′'().,\/+\-]+/g, m => hold(m));
+    out = out.replace(/(?:[A-Za-z]+\s*=\s*)?\d+(?:\.\d+)?\s*λ\s*\/\s*\([^)\u0590-\u05FF]+\)/g, m => hold(m));
+    out = out.replace(/1\s*[\-–−]\s*exp\([^)\u0590-\u05FF]+\)/g, m => hold(m));
+    out = out.replace(/√[A-Za-z0-9α-ωΑ-ΩΔ()]+/g, m => hold(m));
+    out = out.replace(/∝\s*[A-Za-zα-ωΑ-ΩΔ0-9¹²³⁰-⁹⁻⁺/()]+/g, m => hold(m));
+    // 0b. Keep prime polarity/chemical tokens (5′→3′, 3′→5′, 5′–P, 3′–OH, 2′–O–Me, 2′–OH, 5′) & numbered chemicals (5-methyl-C→T, 11-β)
+    out = out.replace(/\d+['′’](?:(?:\s*[→↔⇌]\s*\d+['′’])|(?:[\-–][A-Za-zα-ωΑ-ΩΔ0-9]+)+)?/g, m => hold(m));
+    out = out.replace(/\d+(?:,\d+)*[\-–][A-Za-zα-ωΑ-ΩΔ][A-Za-z0-9α-ωΑ-ΩΔ¹²³⁰-⁹₀-₉⁺⁻′'’\-–→↔]*(?:→[A-Za-z0-9]+)?/g, m => hold(m));
     // 1. Standalone parenthesized pure-LTR runs (supporting 1 level of balanced inner parens)
     out = out.replace(/(?:^|(?<=[\s,:;→←↔\-–]))\((?:[^()\u0590-\u05FF\uE200-\uE2FF]|\([^()\u0590-\u05FF\uE200-\uE2FF]*\))*\)/g, m => {
       const inner = m.slice(1, -1);
-      return /[A-Za-z0-9α-ωΑ-ΩΔ¹²³⁰-⁹₀-₉ᵢ\u00BC-\u00BE\uE200-\uE2FF±+\-/%]/.test(inner) ? hold(m) : m;
+      return /[A-Za-z0-9α-ωΑ-ΩΔ\u00C5¹²³⁰-⁹₀-₉ᵢ\u00BC-\u00BE\uE200-\uE2FF±+\-−/%]/.test(inner) ? hold(m) : m;
     });
     // 2. Functional/chemical notation with attached parens: PI(4,5)P₂, Cc(−), Cc(+), Cc(D), Cc(T)
     out = out.replace(/[A-Za-z][A-Za-z0-9]*\([0-9,+−\-A-Za-z]{1,6}\)[A-Za-z0-9¹²³₀-₉⁰-⁹ᵢ⁺⁻]*/g, m => hold(m));
-    // 3. Inline signed numbers / equations / Latin runs / comma lists / pathway chains (merging saved PUA blocks cleanly without nesting <tspan>)
+    // 3. Inline signed numbers / equations / Latin runs / comma lists / pathway chains (never bridging across '←')
     out = out.replace(
-      /(?:^|(?<=[\s(\[=→←:,]))[+-]\d+(?:[.,]\d+)?(?:\.\.[+-]?\d+(?:[.,]\d+)?)?(?:\s*(?:kJ\/mol|kcal\/mol|mV|mM|µM|nM|pM|kDa|Da|nm|%|°C|°))?|(?:[~≤≥×↓↑]?\d+(?:[.,]\d+)?×?(?:\s*\/\s*|[ \t]*)(?=[A-Za-zα-ωΑ-ΩΔ]))?[~≤≥×↓↑]?[A-Za-zα-ωΑ-ΩΔ\uE200-\uE2FF][A-Za-z0-9α-ωΑ-ΩΔ¹²³⁰-⁹₀-₉ᵢ⁺⁻\u00BC-\u00BE•°′'’=≈~×↑↓\-–\/.,+\uE200-\uE2FF]*(?:(?:[ \t]*,[ \t]*(?=[A-Za-z0-9α-ωΑ-ΩΔ+\-\uE200-\uE2FF])|[ \t]*(?:[↔→←⇌⊣=≈+·\/×][ \t]*(?=[A-Za-z0-9α-ωΑ-ΩΔ+\-\uE200-\uE2FF])|[ \t]+(?=[A-Za-z0-9α-ωΑ-ΩΔ+\-\uE200-\uE2FF])))[A-Za-z0-9α-ωΑ-ΩΔ¹²³⁰-⁹₀-₉ᵢ⁺⁻\u00BC-\u00BE•°′'’=≈~×↑↓\-–\/.+\uE200-\uE2FF]+)*(?=(?:[↔→←⇌⊣]*[\s,.;:!?()'"״׳]|[\-–](?=[\u0590-\u05FF])|$))|[~≤≥×±]?\d+(?:[.,]\d+)?(?:\/\d+)*(?:[¹²³⁰-⁹⁻⁺]+)?(?:\.\.\d+(?:[.,]\d+)?)?(?:–\d+(?:[.,]\d+)?)?(?:\s*[×])?(?:\s*(?:%|nm|kDa|Da|mV|kJ\/mol|rpm|aa|ATP|H⁺|e⁻|h|min|m|s|atm|°))?/g,
+      /(?:^|(?<=[\s(\[=→←:,]))[+\-−±]\d+(?:[.,]\d+)?(?:\.\.[+\-−]?\d+(?:[.,]\d+)?)?(?:\s*(?:kJ\/mole?|kcal\/mole?|mV|kV|V|mM|µM|μM|nM|pM|kDa|Da|nm|µm|μm|mm|cm|m|Å|%|°C|°))?|(?:^|(?<=[\s(\[,]))−[A-Z][A-Za-z0-9²³⁺⁻]*|(?:[~≤≥×↓↑]?\d+(?:[.,]\d+)?×?(?:\s*\/\s*|[ \t]*)(?=[A-Za-zα-ωΑ-ΩΔ\u00C5]))?[~≤≥×↓↑]?[A-Za-zα-ωΑ-ΩΔ\u00C5\uE200-\uE2FF][A-Za-z0-9α-ωΑ-ΩΔ\u00C5¹²³⁰-⁹₀-₉ᵢ⁺⁻\u00BC-\u00BE•°′'’=≈~×↑↓\-–\/.,+%&≫≪\uE200-\uE2FF]*(?:(?:[ \t]*,[ \t]*(?=[A-Za-z0-9α-ωΑ-ΩΔ\u00C5+\-\uE200-\uE2FF])|[ \t]*(?:[↔→⇌⊣=≈+·\/×&≫≪][ \t]*(?=[A-Za-z0-9α-ωΑ-ΩΔ\u00C5+\-\uE200-\uE2FF])|[ \t]+(?=[A-Za-z0-9α-ωΑ-ΩΔ\u00C5+\-\uE200-\uE2FF])))[A-Za-z0-9α-ωΑ-ΩΔ\u00C5¹²³⁰-⁹₀-₉ᵢ⁺⁻\u00BC-\u00BE•°′'’=≈~×↑↓\-–\/.+%&≫≪\uE200-\uE2FF]+)*(?=(?:[↔→←⇌⊣]*[\s,.;:!?()'"״׳]|[\-–](?=[\u0590-\u05FF])|$))|[~≤≥×±]?\d+(?:[.,]\d+)?(?:\/\d+)*(?:[¹²³⁰-⁹⁻⁺]+)?(?:\.\.\d+(?:[.,]\d+)?)?(?:[–\-]\d+(?:[.,]\d+)?)?(?:\s*[×])?(?:\s*(?:%|nm|µm|μm|mm|cm|Å|kDa|Da|mV|kV|V|kJ\/mol|kcal\/mol|rpm|aa|bp|kb|Mb|Gb|nt|zL|fs|ns|µs|μs|ms|µL|μL|mL|L|ng|µg|μg|mg|g|kg|ATP|H⁺|e⁻\/nm²|e⁻|S|h|min|m|s|atm|°C|°))?/g,
       m => {
-        // Trim any trailing Hebrew-side connectors (arrows, hyphens, punctuation) back outside <tspan>
         const tr = m.match(/((?:\s*[↔→←⇌⊣]|(?<!•)[\-–]|[.,:;])+|(?<!\+|\))\s+\+)$/);
         let body = m;
         let tail = '';
@@ -868,7 +874,6 @@ window.WAVE_DIAGRAM_RENDERERS = {
           body = m.slice(0, -tr[1].length);
           tail = tr[1];
         }
-        // Only swallow arrows that bridge two LTR parts; if ending in an arrow+space it's trimmed above
         if (!body) return m;
         const expanded = expandRaw(body);
         const idx = saved.length;
@@ -1933,6 +1938,753 @@ window.WAVE_DIAGRAM_RENDERERS = {
         `<circle cx="165" cy="138" r="10.5" fill="var(--surface)" stroke="var(--success)" stroke-width="1.5"/>`,
         txt(fitTxt, '6×3', 165, 141, 18, 6.8, 'success', 700),
         txt(fitTxt, 'הריסת מיקרוטובולים אינה עוצרת ייצור — אך חוסמת כל החלפת כיוון לשכבה הבאה!', 165, 158, 294, 7.4, 'danger', 700),
+      ].join(''));
+    },
+  });
+})();
+// === WAVE 3 SVGS START ===
+;(function () {
+  const { svgWrap, box, txt, lineArr } = window.WAVE_SVG_HELPERS;
+
+  Object.assign(window.WAVE_DIAGRAM_RENDERERS, {
+    // ── Ch. 01: Cells, Genomes, and the Diversity of Life (5 diagrams) ──
+    molbio_ch01_unit1_universal_dna_rna_protein(fitTxt) {
+      return svgWrap(fitTxt, 'אוניברסליות תורשתית (3.5–3.8 Gya) ומעגל האוטוקטליזה', [
+        box(224, 28, 94, 70, 'tint-accent', 'accent'),
+        txt(fitTxt, 'DNA (ארכיון)', 271, 43, 84, 8.1, 'accent', 700),
+        txt(fitTxt, 'Deoxyribose + A,T,G,C', 271, 58, 84, 7.1, 'label', 600),
+        txt(fitTxt, 'גב קוולנטי א-סימטרי', 271, 72, 84, 7.0, 'label2', 500),
+        txt(fitTxt, 'קשרי מימן חלשים בזוגות', 271, 86, 84, 7.0, 'label2', 500),
+        lineArr(222, 63, 212, 63, 'accent'),
+        box(118, 28, 92, 70, 'tint-success', 'success'),
+        txt(fitTxt, 'שעתוק ← RNA', 164, 43, 82, 8.1, 'success', 700),
+        txt(fitTxt, 'Ribose + U (מול T)', 164, 58, 82, 7.2, 'label', 600),
+        txt(fitTxt, '64 קודונים (4³)', 164, 72, 82, 7.2, 'accent', 600),
+        txt(fitTxt, 'mRNA · tRNA · rRNA', 164, 86, 82, 7.0, 'label2', 500),
+        lineArr(116, 63, 106, 63, 'success'),
+        box(12, 28, 92, 70, 'tint-warning', 'warning'),
+        txt(fitTxt, 'תרגום ← חלבון', 58, 43, 82, 8.1, 'warning', 700),
+        txt(fitTxt, '20 חומצות אמינו', 58, 58, 82, 7.2, 'label', 600),
+        txt(fitTxt, 'זרזים (Enzymes)', 58, 72, 82, 7.2, 'label', 600),
+        txt(fitTxt, 'חוזרים לזרז DNA/RNA', 58, 86, 82, 7.0, 'danger', 700),
+        box(12, 108, 306, 58, 'surface', 'sep'),
+        txt(fitTxt, 'מעגל אוטוקטליטי סגור: מידע גנטי מייצר חלבונים — החלבונים משכפלים מידע', 165, 124, 294, 7.7, 'accent', 700),
+        txt(fitTxt, 'הגדרת גן: מקטע DNA שמתועתק לחלבון או למולקולת RNA פונקציונלית', 165, 140, 294, 7.5, 'label', 600),
+        txt(fitTxt, 'אותה שפה גנטית בכל היצורים (אך קצב מוטציות מתקדם מאב קדמון משותף)', 165, 155, 294, 7.2, 'label2', 500),
+      ].join(''));
+    },
+
+    molbio_ch01_unit2_energy_membrane_brownian_minimal(fitTxt) {
+      return svgWrap(fitTxt, 'תרמודינמיקה, קרום אמפיפילי, פיזיקת מיקרון וגנום מזערי', [
+        box(218, 26, 100, 74, 'tint-accent', 'accent'),
+        txt(fitTxt, 'קרום אמפיפילי', 268, 41, 90, 8.0, 'accent', 700),
+        txt(fitTxt, 'ראש הידרופילי + 2 זנבות', 268, 56, 90, 7.1, 'label', 600),
+        txt(fitTxt, 'שמן-מים: Monolayer', 268, 71, 90, 7.1, 'warning', 600),
+        txt(fitTxt, 'במים: Bilayer → וזיקולה', 268, 86, 90, 7.1, 'success', 700),
+        box(114, 26, 96, 74, 'tint-warning', 'warning'),
+        txt(fitTxt, 'פיזיקת מיקרון (~1 µm)', 162, 41, 86, 7.8, 'warning', 700),
+        txt(fitTxt, 'אין החלקה (צמיגות)', 162, 56, 86, 7.2, 'danger', 600),
+        txt(fitTxt, 'תנודה תרמית ↔ מחגר:', 162, 71, 86, 7.1, 'label', 600),
+        txt(fitTxt, 'אקטין נכנס ומונע חזרה', 162, 86, 86, 7.0, 'success', 700),
+        box(12, 26, 94, 74, 'tint-success', 'success'),
+        txt(fitTxt, 'המינימום לחיים', 59, 41, 84, 8.0, 'success', 700),
+        txt(fitTxt, 'M. genitalium', 59, 56, 84, 7.5, 'label', 700),
+        txt(fitTxt, '580,070 bp · 525 גנים', 59, 71, 84, 7.2, 'accent', 600),
+        txt(fitTxt, '482 חלבון + 43 RNA', 59, 86, 84, 7.1, 'label2', 600),
+        box(12, 110, 306, 56, 'surface', 'sep'),
+        txt(fitTxt, 'החוק השני: יצירת סדר תאי ע״י פליטת חום (שמירה מתמשכת מחוץ לשיווי משקל)', 165, 126, 294, 7.6, 'label', 700),
+        txt(fitTxt, 'אנרגיה חופשית ← ATP/NADPH · חלבוני מעבר סלקטיביים מגדירים פנים מול חוץ', 165, 142, 294, 7.3, 'label2', 500),
+        txt(fitTxt, 'גם התא הפשוט ביותר אינו שורד בלי הובלת חומרים וקטליזה גנטית בסיסית', 165, 156, 294, 7.1, 'accent', 600),
+      ].join(''));
+    },
+
+    molbio_ch01_unit3_domains_metabolism_homologs(fitTxt) {
+      return svgWrap(fitTxt, 'עץ rRNA תלת-ממלכתי, ביומסה (550 Gt C) והתגוונות גנומית', [
+        box(170, 26, 148, 68, 'tint-accent', 'accent'),
+        txt(fitTxt, '3 ממלכות לפי 16S/18S rRNA', 244, 40, 138, 7.8, 'accent', 700),
+        txt(fitTxt, 'Bacteria (4–6k גנים, המגוונת)', 244, 54, 138, 7.2, 'label', 600),
+        txt(fitTxt, 'Archaea ↔ Eukaryotes (קרוב יותר)', 244, 68, 138, 7.2, 'success', 700),
+        txt(fitTxt, '264 משפחות שמורות (תרגום: 63)', 244, 83, 138, 7.1, 'warning', 700),
+        box(12, 26, 148, 68, 'tint-success', 'success'),
+        txt(fitTxt, 'ביומסה וטיפוסי אנרגיה', 86, 40, 138, 7.9, 'success', 700),
+        txt(fitTxt, '~550 Gt C: צמחים 450 · חיידק 70', 86, 54, 138, 7.2, 'label', 600),
+        txt(fitTxt, 'חיות ~2 Gt C (0.4% בלבד!)', 86, 68, 138, 7.2, 'danger', 700),
+        txt(fitTxt, 'Organo · Photo · Litho (Riftia)', 86, 83, 138, 7.1, 'label2', 500),
+        box(170, 104, 148, 62, 'surface', 'sep'),
+        txt(fitTxt, 'Orthologs מול Paralogs', 244, 119, 138, 7.9, 'label', 700),
+        txt(fitTxt, 'Ortholog: פיצול מינים (אותו תפקיד)', 244, 135, 138, 7.2, 'accent', 600),
+        txt(fitTxt, 'Paralog: הכפלה תוך-גנום (תפקיד חדש)', 244, 151, 138, 7.2, 'warning', 600),
+        box(12, 104, 148, 62, 'tint-warning', 'warning'),
+        txt(fitTxt, '4 מנגנוני חדשנות גנטית', 86, 119, 138, 7.9, 'warning', 700),
+        txt(fitTxt, 'מוטציה תוך-גנית · הכפלת גן', 86, 135, 138, 7.2, 'label', 600),
+        txt(fitTxt, 'ערבוב דומיינים · HGT בין תאים', 86, 151, 138, 7.2, 'label2', 600),
+      ].join(''));
+    },
+
+    molbio_ch01_unit4_eukaryote_organelles_endosymbiosis_dev(fitTxt) {
+      return svgWrap(fitTxt, 'אבולוציה אאוקריוטית (נפח ×1,000–10,000) ו-DNA בקרתי', [
+        box(12, 26, 306, 68, 'tint-accent', 'accent'),
+        txt(fitTxt, 'אנדוסימביוזה: ארכאון Asgard (~20 ימים הכפלה, אקטוסימביונטים)', 165, 41, 294, 7.7, 'accent', 700),
+        txt(fitTxt, 'קפלי קרום ← גרעין/ER  +  בליעת חיידק אירובי ← מיטוכונדריון (16,569 bp, 13 חלבון)', 165, 57, 294, 7.2, 'label', 600),
+        txt(fitTxt, 'פיצול ממלכות ← בצמח בליעת ציאנובקטריה ← כלורופלסט + נדידת רוב הגנים לגרעין', 165, 73, 294, 7.2, 'success', 700),
+        txt(fitTxt, 'תוצאה: גנום אאוקריוטי היברידי + אורח חיים טורף, פרוקסיזומים, ליזוזום וריסונים', 165, 87, 294, 7.0, 'label2', 500),
+        box(170, 104, 148, 62, 'tint-success', 'success'),
+        txt(fitTxt, 'אדם (~3.1 Gb, ≥20k גנים)', 244, 119, 138, 7.8, 'success', 700),
+        txt(fitTxt, '98.5% אינו מקודד לחלבון!', 244, 135, 138, 7.4, 'danger', 700),
+        txt(fitTxt, 'DNA בקרתי + ncRNA ← התמיינות', 244, 151, 138, 7.2, 'label', 600),
+        box(12, 104, 148, 62, 'surface', 'sep'),
+        txt(fitTxt, 'פרוקריוט vs רב-תאיות', 86, 119, 138, 7.8, 'label', 700),
+        txt(fitTxt, 'E. coli: רק ~11% לא מקודד', 86, 135, 138, 7.3, 'accent', 600),
+        txt(fitTxt, 'אב טיפוס: Choanoflagellates', 86, 151, 138, 7.2, 'label2', 500),
+      ].join(''));
+    },
+
+    molbio_ch01_unit5_models_phages_sarscov2_quant(fitTxt) {
+      return svgWrap(fitTxt, '7 אורגניזמי מודל (Table 1–2), SARS-CoV-2 ומשוב כמותי', [
+        box(170, 26, 148, 72, 'tint-accent', 'accent'),
+        txt(fitTxt, 'מודלים מיקרוביאליים/חסרי חוליות', 244, 40, 138, 7.6, 'accent', 700),
+        txt(fitTxt, 'E. coli: 4.6 Mb · 18% HGT · T4/λ', 244, 54, 138, 7.1, 'label', 600),
+        txt(fitTxt, 'S. cerevisiae: 12.5 Mb · n ↔ 2n', 244, 68, 138, 7.1, 'label', 600),
+        txt(fitTxt, 'C. elegans: 959 תאים · RNAi/מוות', 244, 83, 138, 7.1, 'success', 600),
+        box(12, 26, 148, 72, 'tint-success', 'success'),
+        txt(fitTxt, 'צמחים, זבוב ובעלי חוליות', 86, 40, 138, 7.7, 'success', 700),
+        txt(fitTxt, 'Arabidopsis: 135 Mb · כלורופלסט', 86, 54, 138, 7.1, 'label', 600),
+        txt(fitTxt, 'Drosophila: 9d · Polytene', 86, 68, 138, 7.1, 'label', 600),
+        txt(fitTxt, 'Xenopus/Danio · Mouse Kit/אדם 8B', 86, 83, 138, 7.1, 'warning', 700),
+        box(170, 108, 148, 58, 'tint-danger', 'danger'),
+        txt(fitTxt, 'SARS-CoV-2 (~30 kb ssRNA)', 244, 122, 138, 7.7, 'danger', 700),
+        txt(fitTxt, '29 חלבונים: S / M / E / N', 244, 138, 138, 7.2, 'label', 600),
+        txt(fitTxt, 'Nsp1/3/4/6/7/8/12 + Accessory', 244, 153, 138, 7.1, 'label2', 500),
+        box(12, 108, 148, 58, 'surface', 'sep'),
+        txt(fitTxt, 'בקרת מתג גנטית ומשוב', 86, 122, 138, 7.8, 'label', 700),
+        txt(fitTxt, 'ספירה מול ריכוז בועית (P, D)', 86, 138, 138, 7.2, 'accent', 600),
+        txt(fitTxt, 'קפיצת שיווי-משקל (הגדרות מודל)', 86, 153, 138, 7.1, 'label2', 500),
+      ].join(''));
+    },
+
+    // ── Ch. 04: DNA, Chromosomes, and Genomes (5 diagrams) ──
+    molbio_ch04_unit1_dna_polarity_helix_nucleus(fitTxt) {
+      return svgWrap(fitTxt, 'הוכחת DNA, קוטביות 5′→3′, סליל כפול וגרעין התא', [
+        box(170, 26, 148, 70, 'tint-accent', 'accent'),
+        txt(fitTxt, 'סליל ימני (B-DNA) ואנטי-מקביל', 244, 40, 138, 7.7, 'accent', 700),
+        txt(fitTxt, 'קוטר 2 nm · סיבוב 10.4 bp', 244, 55, 138, 7.3, 'label', 600),
+        txt(fitTxt, 'פסיעה 0.34 nm/בסיס · 5′–P ← 3′–OH', 244, 70, 138, 7.1, 'label2', 600),
+        txt(fitTxt, 'פורין↔פירימידין: A=T (2) · G≡C (3)', 244, 85, 138, 7.1, 'success', 700),
+        box(12, 26, 148, 70, 'tint-success', 'success'),
+        txt(fitTxt, 'מבנה מולקולרי ותפקוד', 86, 40, 138, 7.8, 'success', 700),
+        txt(fitTxt, 'אברי/מקלאוד/מקארטי: S←R ב-DNA', 86, 55, 138, 7.2, 'label', 600),
+        txt(fitTxt, 'Major/Minor groove לזיהוי חלבונים', 86, 70, 138, 7.1, 'label2', 600),
+        txt(fitTxt, 'קשר פוספודיאסטרי ככיווניות גדיל', 86, 85, 138, 7.1, 'accent', 600),
+        box(12, 106, 306, 60, 'surface', 'sep'),
+        txt(fitTxt, 'הגרעין (~10% מנפח התא): קרום כפול (החיצוני רציף ל-ER ונושא ריבוזומים)', 165, 122, 294, 7.7, 'label', 700),
+        txt(fitTxt, 'למינה גרעינית (IF) + Nuclear pore complexes: בקרת תנועת RNA וחלבונים', 165, 138, 294, 7.4, 'accent', 600),
+        txt(fitTxt, 'קריוטיפ: זיהוי טרנסלוקציות ומספר כרומוזומים בצביעה צבעונית (M-FISH)', 165, 154, 294, 7.2, 'label2', 500),
+      ].join(''));
+    },
+
+    molbio_ch04_unit2_genome_nucleosome_remodeler(fitTxt) {
+      return svgWrap(fitTxt, 'גנום האדם (3.1 Gb), נוקלאוזום (147 bp) ורימודלרים', [
+        box(12, 26, 306, 54, 'surface', 'sep'),
+        txt(fitTxt, '3 תנאי כרומוזום: Origins · 1× Centromere · 2× Telomeres', 165, 40, 294, 7.8, 'accent', 700),
+        txt(fitTxt, 'אדם: 3.1 Gb (~1% מקודד חלבון; אקסון ממוצע 131 bp מול אינטרון 1,747 bp)', 165, 55, 294, 7.2, 'label', 600),
+        txt(fitTxt, '2 מטר DNA בגרעין (~6 µm): אריזת Interphase כרומוזום 22 פי מעל 7,000', 165, 69, 294, 7.2, 'label2', 500),
+        box(170, 90, 148, 76, 'tint-accent', 'accent'),
+        txt(fitTxt, 'אוקטמר הנוקלאוזום', 244, 104, 138, 7.9, 'accent', 700),
+        txt(fitTxt, '2×(H3–H4) + 2×(H2A–H2B)', 244, 118, 138, 7.2, 'label', 600),
+        txt(fitTxt, '147 bp · 1.7 כריכות שמאליות', 244, 132, 138, 7.2, 'success', 700),
+        txt(fitTxt, 'מחזור ~200 bp · מעל 20% Lys/Arg', 244, 146, 138, 7.0, 'label2', 500),
+        txt(fitTxt, 'AA/TT/TA פנימי + Histone H1 (1:1)', 244, 159, 138, 7.0, 'warning', 700),
+        box(12, 90, 148, 76, 'tint-warning', 'warning'),
+        txt(fitTxt, 'דינמיקה ורימודלינג', 86, 104, 138, 7.9, 'warning', 700),
+        txt(fitTxt, 'נשימה ספונטנית (פי 4/שנייה)', 86, 120, 138, 7.2, 'label', 600),
+        txt(fitTxt, 'מנוע ATP מחליק/מחליף H2A.Z', 86, 135, 138, 7.2, 'accent', 600),
+        txt(fitTxt, 'או מסיר אוקטמר · זיגזג מזנב H4', 86, 152, 138, 7.1, 'label2', 500),
+      ].join(''));
+    },
+
+    molbio_ch04_unit3_chromatin_epigenetics_pevs(fitTxt) {
+      return svgWrap(fitTxt, 'קוד ההיסטונים (80% סגור), Reader–Writer וצנטרומר', [
+        box(170, 26, 148, 66, 'tint-accent', 'accent'),
+        txt(fitTxt, 'פילוח הכרומטין באדם', 244, 40, 138, 7.9, 'accent', 700),
+        txt(fitTxt, '~20% פתוח · ~80% סגור:', 244, 54, 138, 7.3, 'label', 600),
+        txt(fitTxt, 'H3K9me3 (25%, HP1) · H3K27me3 (13%, PRC2)', 244, 68, 138, 6.9, 'danger', 600),
+        txt(fitTxt, 'תחרות זנבות: Lys-ac ↔ Lys-me', 244, 83, 138, 7.1, 'success', 600),
+        box(12, 26, 148, 66, 'tint-success', 'success'),
+        txt(fitTxt, 'התפשטות ומחסומים (PEV)', 86, 40, 138, 7.9, 'success', 700),
+        txt(fitTxt, 'מעגל Reader–Writer ממלא פערים', 86, 54, 138, 7.2, 'label', 600),
+        txt(fitTxt, 'PEV בעין דרוזופילה (White)', 86, 68, 138, 7.2, 'label2', 600),
+        txt(fitTxt, 'Barriers: HAT או נקבובית גרעין', 86, 83, 138, 7.1, 'warning', 700),
+        box(170, 102, 148, 64, 'surface', 'sep'),
+        txt(fitTxt, 'תורשה אפיגנטית ב-S', 244, 117, 138, 7.8, 'label', 700),
+        txt(fitTxt, 'חלוקה שווה של טטרמר H3–H4', 244, 133, 138, 7.2, 'accent', 600),
+        txt(fitTxt, 'השלמת שכנים ב-CENP-A/H3K9me3', 244, 149, 138, 7.1, 'label2', 500),
+        box(12, 102, 148, 64, 'tint-danger', 'danger'),
+        txt(fitTxt, 'צנטרומר ואונקו-היסטון', 86, 117, 138, 7.8, 'danger', 700),
+        txt(fitTxt, 'Neocentromeres (אפיגנטי, CENP-A)', 86, 133, 138, 7.1, 'label', 600),
+        txt(fitTxt, 'H3K27M (DIPG) ⊣ קומפלקס PRC2', 86, 149, 138, 7.2, 'danger', 700),
+      ].join(''));
+    },
+
+    molbio_ch04_unit4_global_loops_hi_c_smc(fitTxt) {
+      return svgWrap(fitTxt, 'לולאות ענק, טריטוריות גרעין, Hi-C TADs ומיטוזה', [
+        box(170, 26, 148, 66, 'tint-accent', 'accent'),
+        txt(fitTxt, 'תצפיות כרומטין פתוח', 244, 40, 138, 7.9, 'accent', 700),
+        txt(fitTxt, 'Lampbrush (ביציות דו-חיים)', 244, 54, 138, 7.2, 'label', 600),
+        txt(fitTxt, 'Polytene (~3,700 פסים 95%, Puffs)', 244, 68, 138, 7.1, 'label', 600),
+        txt(fitTxt, 'הפסקת שעתוק = קריסת לולאה', 244, 83, 138, 7.1, 'warning', 700),
+        box(12, 26, 148, 66, 'surface', 'sep'),
+        txt(fitTxt, '46 טריטוריות בגרעין', 86, 40, 138, 7.9, 'label', 700),
+        txt(fitTxt, 'הטרוכרומטין מרוכז בלמינה/גרעינון', 86, 54, 138, 7.1, 'label2', 600),
+        txt(fitTxt, 'גרעין הפוך בחיות לילה (עדשה)', 86, 68, 138, 7.2, 'accent', 600),
+        txt(fitTxt, 'מעבר זורם למפעלים ולשחבור', 86, 83, 138, 7.1, 'label2', 500),
+        box(170, 102, 148, 64, 'tint-success', 'success'),
+        txt(fitTxt, 'Hi-C: ~10,000 TADs', 244, 117, 138, 7.9, 'success', 700),
+        txt(fitTxt, 'טבעת Cohesin (ATP) שואבת לולאה', 244, 133, 138, 7.1, 'label', 600),
+        txt(fitTxt, 'עצירה בדימר CTCF הפוך', 244, 149, 138, 7.2, 'accent', 700),
+        box(12, 102, 148, 64, 'tint-warning', 'warning'),
+        txt(fitTxt, 'דחיסת מיטוזה (10,000×)', 86, 117, 138, 7.8, 'warning', 700),
+        txt(fitTxt, 'פירוק קוהזין זרועות אינטרפאזי', 86, 133, 138, 7.1, 'label', 600),
+        txt(fitTxt, 'ציר Condensin II+Topo II + Condensin I', 86, 149, 138, 7.0, 'danger', 700),
+      ].join(''));
+    },
+
+    molbio_ch04_unit5_genome_evolution_synteny_snvs(fitTxt) {
+      return svgWrap(fitTxt, 'שימור גנום (~10%), שעון מולקולרי, גלובינים ו-SNVs', [
+        box(170, 26, 148, 68, 'tint-accent', 'accent'),
+        txt(fitTxt, 'שבר גנומי וגודל דינמי', 244, 40, 138, 7.8, 'accent', 700),
+        txt(fitTxt, '~50% טרנספוזונים · ~1% אקסונים', 244, 54, 138, 7.2, 'label', 600),
+        txt(fitTxt, '~10% שמור (4.5% מיני + 5% אנושי)', 244, 68, 138, 7.1, 'success', 700),
+        txt(fitTxt, 'Fugu 0.4 Gb vs Lungfish 300× + Synteny', 244, 83, 138, 7.0, 'warning', 600),
+        box(12, 26, 148, 68, 'surface', 'sep'),
+        txt(fitTxt, 'שעון מולקולרי (חלון סלקציה)', 86, 40, 138, 7.8, 'label', 700),
+        txt(fitTxt, 'מהיר: אינטרונים, פסאודוגנים, mtDNA', 86, 54, 138, 7.1, 'label2', 600),
+        txt(fitTxt, 'איטי: rRNA, היסטונים · HAR1F במוח', 86, 68, 138, 7.1, 'accent', 600),
+        txt(fitTxt, 'גלובינים: α₂β₂ (500 Mya) ← צברים (300)', 86, 83, 138, 7.0, 'label2', 500),
+        box(12, 104, 306, 62, 'tint-success', 'success'),
+        txt(fitTxt, 'אבולוציה אנושית ומפגש פלילי/רפואי', 165, 119, 294, 7.9, 'success', 700),
+        txt(fitTxt, 'קיבוע נייטרלי: סיכוי 1/(2N) בתוך ~4N דורות · רקומבינציה אינטרונית בבניית נוגדנים', 165, 136, 294, 7.2, 'label', 600),
+        txt(fitTxt, '~2% DNA ניאנדרתלי · GWAS על SNVs נפוצים (~0.1%) · (CA)n בזיהוי פלילי', 165, 152, 294, 7.2, 'accent', 600),
+      ].join(''));
+    },
+
+    // ── Ch. 05: DNA Replication, Repair, and Recombination (5 diagrams) ──
+    molbio_ch05_unit1_replication_fork_fidelity(fitTxt) {
+      return svgWrap(fitTxt, 'נאמנות 10⁻¹⁰, חד-כיווניות 5′→3′, מזלג אאוקריוטי ו-Topo', [
+        box(12, 26, 306, 46, 'tint-accent', 'accent'),
+        txt(fitTxt, 'מדרג הנאמנות (~10⁻¹⁰): פילמור 10⁵ × הגהה 3′→5′ 10² × MMR MutS/L 10³', 165, 41, 294, 7.7, 'accent', 700),
+        txt(fitTxt, 'למה 5′→3′? מניעת קצה 5′ מת בהגהה! תחל RNA (~10 nt) "חשוד" מוחלף ונסגר ב-Ligase+ATP', 165, 58, 294, 7.1, 'label', 600),
+        box(170, 82, 148, 84, 'tint-success', 'success'),
+        txt(fitTxt, 'מזלג אאוקריוטי מול חיידק', 244, 96, 138, 7.8, 'success', 700),
+        txt(fitTxt, 'הליקאז CMG (11 ת״י, על המוביל)', 244, 111, 138, 7.2, 'label', 600),
+        txt(fitTxt, 'Pol ε מוביל · Pol α/δ+PCNA מאחר', 244, 125, 138, 7.1, 'label', 600),
+        txt(fitTxt, 'אוקזקי 100–200 nt · RPA על ssDNA', 244, 139, 138, 7.1, 'label2', 500),
+        txt(fitTxt, 'PCNA + פערים ← MMR (פגם: HNPCC)', 244, 154, 138, 7.0, 'danger', 700),
+        box(12, 82, 148, 84, 'tint-warning', 'warning'),
+        txt(fitTxt, 'DNA אינו עירום ו-Topo I/II', 86, 96, 138, 7.8, 'warning', 700),
+        txt(fitTxt, 'חיידק: מתילציית GATC ב-Dam ל-MMR', 86, 111, 138, 7.1, 'label', 600),
+        txt(fitTxt, 'הוצאת rNTPs (Aicardi–Goutières)', 86, 125, 138, 7.1, 'label2', 600),
+        txt(fitTxt, 'Topo I: נתק חד-גדילי ללא ATP', 86, 139, 138, 7.2, 'accent', 600),
+        txt(fitTxt, 'Topo II: שער דו-גדילי (ATP, קוינולון)', 86, 154, 138, 7.0, 'danger', 700),
+      ].join(''));
+    },
+
+    molbio_ch05_unit2_origins_histones_telomerase(fitTxt) {
+      return svgWrap(fitTxt, 'רישוי מוצאים (G1→S), העברת נוקלאוזומים וטלומראז', [
+        box(170, 26, 148, 70, 'tint-accent', 'accent'),
+        txt(fitTxt, 'מנעול G1→S (רישוי פעם למחזור)', 244, 40, 138, 7.7, 'accent', 700),
+        txt(fitTxt, 'G1: ORC+Cdc6+Cdt1 טוען 2×Mcm', 244, 55, 138, 7.1, 'label', 600),
+        txt(fitTxt, 'S: קינאזות ← CMG + זרחון חוסם ORC', 244, 70, 138, 7.1, 'success', 700),
+        txt(fitTxt, 'E. coli: ori יחיד (4.6 Mb), SeqA GATC×11', 244, 85, 138, 7.0, 'label2', 500),
+        box(12, 26, 148, 70, 'tint-success', 'success'),
+        txt(fitTxt, 'העברת כרומטין באוקזקי', 86, 40, 138, 7.8, 'success', 700),
+        txt(fitTxt, '50 nt/s · 30–50 אלף מוצאים באדם', 86, 55, 138, 7.2, 'label', 600),
+        txt(fitTxt, 'FACT מפריד · H3–H4 שווה (CAF1/PCNA)', 86, 70, 138, 7.0, 'label', 600),
+        txt(fitTxt, 'H2A–H2B (NAP1) · הסרת CMG ב-Ub', 86, 85, 138, 7.1, 'warning', 700),
+        box(12, 106, 306, 60, 'tint-warning', 'warning'),
+        txt(fitTxt, 'פתרון קצה לינארי: Telomerase (10 ת״י + RNA 451 nt כמטריצה ל-RT)', 165, 121, 294, 7.7, 'warning', 700),
+        txt(fitTxt, 'מאריך קצה 3′ ב-GGGTTA ← תבנית להשלמת אוקזקי ← הגנת Shelterin + t-loop', 165, 138, 294, 7.3, 'label', 600),
+        txt(fitTxt, 'חסר בסומטי ← קיצור (~60 חלוקות סנסנציה) · פעיל ב-~90% מסרטני האדם', 165, 154, 294, 7.2, 'danger', 700),
+      ].join(''));
+    },
+
+    molbio_ch05_unit3_dna_repair_pathways(fitTxt) {
+      return svgWrap(fitTxt, 'כימיית נזקי בסיס (5mC→T), נתיבי BER/NER, TLS ושברי DSB', [
+        box(170, 26, 148, 66, 'tint-danger', 'danger'),
+        txt(fitTxt, 'נזק יומי וכימיית T מול 5mC', 244, 40, 138, 7.8, 'danger', 700),
+        txt(fitTxt, '18,000 דה-פורינציות · 100 C→U/יום', 244, 54, 138, 7.1, 'label', 600),
+        txt(fitTxt, 'C→U בר-זיהוי מול 5mC→T (שליש מחלות)', 244, 68, 138, 7.0, 'danger', 700),
+        txt(fitTxt, 'היפוך ישיר חד-פעמי: O⁶-methylG', 244, 83, 138, 7.1, 'warning', 600),
+        box(12, 26, 148, 66, 'tint-accent', 'accent'),
+        txt(fitTxt, 'BER מול NER ונתיב TLS', 86, 40, 138, 7.8, 'accent', 700),
+        txt(fitTxt, 'BER: Glycosylase (Flip) + AP endo', 86, 54, 138, 7.1, 'label', 600),
+        txt(fitTxt, 'NER: עיוות גס (~30 nt, XP / TC-NER)', 86, 68, 138, 7.1, 'success', 700),
+        txt(fitTxt, 'TLS: PCNA-Ub, Pol η (ללא הגהה!)', 86, 83, 138, 7.1, 'warning', 700),
+        box(170, 102, 148, 64, 'surface', 'sep'),
+        txt(fitTxt, 'NHEJ (G1, מהיר אך מלוכלך)', 244, 117, 138, 7.7, 'label', 700),
+        txt(fitTxt, 'הטרודימר Ku חובק קצוות + עיבוד', 244, 133, 138, 7.1, 'danger', 600),
+        txt(fitTxt, 'מעל 2,000 צלקות בחיים + V(D)J', 244, 149, 138, 7.1, 'label2', 500),
+        box(12, 102, 148, 64, 'tint-success', 'success'),
+        txt(fitTxt, 'HR (S/G2) ובקרת ATM/ATR', 86, 117, 138, 7.7, 'success', 700),
+        txt(fitTxt, 'העתק כרומטידית אחות (ללא טעות)', 86, 133, 138, 7.1, 'label', 600),
+        txt(fitTxt, 'קינאזות ATM/ATR עוצרות מחזור/אפופטוזיס', 86, 149, 138, 7.1, 'accent', 600),
+      ].join(''));
+    },
+
+    molbio_ch05_unit4_hr_reca_holliday(fitTxt) {
+      return svgWrap(fitTxt, 'רקומבינציה הומולוגית: Mre11, שלשות Rad51, מזלג ומיוזה', [
+        box(12, 26, 306, 66, 'tint-accent', 'accent'),
+        txt(fitTxt, 'ציר S/G2: שבר ← כרסום Mre11 (5′→3′, בעידוד Brca1) ← קצוות 3′ חד-גדיליים', 165, 41, 294, 7.5, 'accent', 700),
+        txt(fitTxt, 'ציפוי RPA ← טעינת RecA / Rad51 (ע״י Brca2) עם ATP במתיחת שלשות בסיסים', 165, 57, 294, 7.3, 'label', 600),
+        txt(fitTxt, 'דגימה ללא הידרוליזת ATP · ייצוב של ≥15 nt זיווג ← הידרוליזת ATP לשחרור וסינתזה', 165, 73, 294, 7.2, 'success', 700),
+        box(170, 102, 148, 64, 'tint-warning', 'warning'),
+        txt(fitTxt, 'שיקום מזלג וסיכון LOH', 244, 117, 138, 7.8, 'warning', 700),
+        txt(fitTxt, 'הצלת שבר חד-צדדי + Fork reversal', 244, 133, 138, 7.1, 'label', 600),
+        txt(fitTxt, 'חליפין שגוי עם הומולוג ← LOH', 244, 149, 138, 7.1, 'danger', 700),
+        box(12, 102, 148, 64, 'tint-success', 'success'),
+        txt(fitTxt, 'מיוזה (Spo11 וצמת הולידיי)', 86, 117, 138, 7.8, 'success', 700),
+        txt(fitTxt, 'DSB יזום (Spo11) + נדידת RuvA/B', 86, 133, 138, 7.1, 'label', 600),
+        txt(fitTxt, 'DHJ: ~90% אי-הצלבה · Gene conv 3:1', 86, 149, 138, 7.0, 'accent', 600),
+      ].join(''));
+    },
+
+    molbio_ch05_unit5_transposons_virus_cre_lox(fitTxt) {
+      return svgWrap(fitTxt, '3 מחלקות טרנספוזונים, HIV מול SARS-CoV-2 ו-Cre/LoxP', [
+        box(170, 26, 148, 72, 'tint-accent', 'accent'),
+        txt(fitTxt, 'טרנספוזונים (Table 5–4)', 244, 40, 138, 7.8, 'accent', 700),
+        txt(fitTxt, '1. DNA-only: הופכיות + Direct rep.', 244, 54, 138, 7.1, 'label', 600),
+        txt(fitTxt, '   (AmpR, V(D)J RAG1/2, Helitrons)', 244, 68, 138, 7.0, 'label2', 500),
+        txt(fitTxt, '2. LTR-RT · 3. L1/Alu (מעל 30% באדם)', 244, 83, 138, 7.1, 'warning', 700),
+        box(12, 26, 148, 72, 'tint-danger', 'danger'),
+        txt(fitTxt, 'HIV vs SARS-CoV-2', 86, 40, 138, 7.8, 'danger', 700),
+        txt(fitTxt, 'HIV: רטרו-וירוס ← RT+Integrase לגרעין', 86, 54, 138, 7.0, 'label', 600),
+        txt(fitTxt, 'SARS-CoV-2: [+] ssRNA 30 kb, ממברנת ER', 86, 68, 138, 7.0, 'label', 600),
+        txt(fitTxt, 'הגהה 3′→5′: דוחה Remdesivir (vs Moln.)', 86, 83, 138, 6.9, 'accent', 700),
+        box(12, 108, 306, 58, 'tint-success', 'success'),
+        txt(fitTxt, 'שחלוף שמרני תלוי-אתר (אינו תלוי בסינתזת DNA וברצף הומולוגי ממושך)', 165, 123, 294, 7.6, 'success', 700),
+        txt(fitTxt, 'א. סלמונלה (היפוך מקטע H1/H2) · ב. אינטגרצית λ · ג. Cre/LoxP (כריתה מותנית ברקמה)', 165, 140, 294, 7.2, 'label', 600),
+        txt(fitTxt, 'L1/Alu משתמש בקצה 3′–OH חתוך במטרה כפריימר + אנדונוקלאז + RT משלו', 165, 155, 294, 7.0, 'label2', 500),
+      ].join(''));
+    },
+
+    // ── Ch. 06: From DNA to Protein (5 diagrams) ──
+    molbio_ch06_unit1_transcription_polii_ctd(fitTxt) {
+      return svgWrap(fitTxt, 'בועת שעתוק (~9 bp), פרומוטר חיידקי מול Pol II + GTFs ו-CTD', [
+        box(170, 26, 148, 70, 'tint-accent', 'accent'),
+        txt(fitTxt, 'כימיית השעתוק וחיידק', 244, 40, 138, 7.8, 'accent', 700),
+        txt(fitTxt, '5′→3′ על NTP בלי פריימר (~9 bp היבריד)', 244, 54, 138, 7.0, 'label', 600),
+        txt(fitTxt, 'טעות ~1:10⁴ · 3–5% mRNA מול ~80% rRNA', 244, 68, 138, 7.0, 'label2', 500),
+        txt(fitTxt, 'חיידק: σ (–35/–10) · Scrunching · Gyrase', 244, 83, 138, 7.0, 'success', 600),
+        box(12, 26, 148, 70, 'surface', 'sep'),
+        txt(fitTxt, 'Pol I / II / III (Table 6–2)', 86, 40, 138, 7.8, 'label', 700),
+        txt(fitTxt, 'Pol I: 5.8S / 18S / 28S rRNA', 86, 54, 138, 7.2, 'label', 600),
+        txt(fitTxt, 'Pol II: mRNA + miRNA/snoRNA/lncRNA', 86, 68, 138, 7.1, 'accent', 700),
+        txt(fitTxt, 'Pol III: tRNA, 5S rRNA, U6', 86, 83, 138, 7.2, 'warning', 600),
+        box(12, 106, 306, 60, 'tint-success', 'success'),
+        txt(fitTxt, 'הרכבת Pol II + GTFs על פרומוטר אאוקריוטי (TATA ב-–30)', 165, 121, 294, 7.7, 'success', 700),
+        txt(fitTxt, 'TFIID (TBP מכופף TATA) ← TFIIB/A/F/E ← TFIIH (הליקאז ATP + זרחון Ser5 ב-52 CTD)', 165, 137, 294, 7.1, 'label', 600),
+        txt(fitTxt, 'תרומת Mediator ורימודלרים ליצירת קומפלקס פרה-אתחול יציב ושחרור הפולימרז', 165, 153, 294, 7.1, 'label2', 500),
+      ].join(''));
+    },
+
+    molbio_ch06_unit2_capping_spliceosome_polya_nucleolus(fitTxt) {
+      return svgWrap(fitTxt, 'קוד CTD: כיפת 7mG, ריבוזים הספלייסוזום, Poly-A וגרעינון', [
+        box(218, 26, 100, 68, 'tint-accent', 'accent'),
+        txt(fitTxt, '1. כיפה (Ser5-P)', 268, 40, 90, 7.7, 'accent', 700),
+        txt(fitTxt, '7mG בקשר 5′–5′ הפוך', 268, 55, 90, 7.1, 'label', 600),
+        txt(fitTxt, 'מתילציה 2′–O · CBC', 268, 69, 90, 7.0, 'label2', 500),
+        txt(fitTxt, 'הגנה + שיוך תרגום', 268, 83, 90, 7.0, 'success', 600),
+        lineArr(216, 60, 206, 60, 'accent'),
+        box(114, 26, 90, 68, 'tint-warning', 'warning'),
+        txt(fitTxt, '2. שחבור (Ser2-P)', 159, 40, 80, 7.5, 'warning', 700),
+        txt(fitTxt, 'ריבוזים U2+U6 (2 Mg²⁺)', 159, 55, 80, 7.0, 'label', 600),
+        txt(fitTxt, 'Lariat 2′–5′ · ~8 ATP', 159, 69, 80, 7.1, 'danger', 600),
+        txt(fitTxt, 'EJC + SR/hnRNP (10%)', 159, 83, 80, 7.0, 'label2', 500),
+        lineArr(112, 60, 102, 60, 'warning'),
+        box(12, 26, 88, 68, 'tint-success', 'success'),
+        txt(fitTxt, '3. 3′ Poly-A וטורפדו', 56, 40, 78, 7.5, 'success', 700),
+        txt(fitTxt, 'CPSF (AAUAAA) + CstF', 56, 55, 78, 7.0, 'label', 600),
+        txt(fitTxt, 'PAP (~200 A) + חלבוני Poly-A', 56, 69, 78, 6.9, 'label2', 500),
+        txt(fitTxt, 'טורפדו 5′→3′ לשחרור', 56, 83, 78, 7.0, 'accent', 600),
+        box(12, 104, 306, 62, 'surface', 'sep'),
+        txt(fitTxt, 'בקרת ייצוא בגרעין: מתחת ל-40 kDa חופשי ב-NPC; mRNA דורש קולטן ייצוא + Exosome לפגום', 165, 120, 294, 7.3, 'label', 700),
+        txt(fitTxt, 'גרעינון (Nucleolus): מופרד פאזית · שעתוק 35S rRNA + עיבוד snoRNAs (מתיל/פסאודו-U)', 165, 136, 294, 7.2, 'accent', 600),
+        txt(fitTxt, 'גופיפי Cajal ואבני-עיבוד גרעיניות מסייעים בהרכבת קומפלקסי snRNP ו-snoRNP', 165, 152, 294, 7.1, 'label2', 500),
+      ].join(''));
+    },
+
+    molbio_ch06_unit3_trna_ribosome_kozak_sd(fitTxt) {
+      return svgWrap(fitTxt, 'טעינת tRNA, הגהה קינטית, ריבוזים 23S rRNA ו-Kozak vs SD', [
+        box(170, 26, 148, 68, 'tint-accent', 'accent'),
+        txt(fitTxt, 'tRNA וטעינת Aminoacyl', 244, 40, 138, 7.8, 'accent', 700),
+        txt(fitTxt, '~80 nt בצורת L · I ב-Wobble', 244, 54, 138, 7.0, 'label', 600),
+        txt(fitTxt, 'חיידק I מול U/C/A · אאוקריוט I מול U/C', 244, 68, 138, 6.9, 'label2', 500),
+        txt(fitTxt, '20 סינתטאזות + עריכת Val/Ile (1:40k)', 244, 83, 138, 7.0, 'success', 700),
+        box(12, 26, 148, 68, 'tint-success', 'success'),
+        txt(fitTxt, 'ריבוזום (E / P / A) ואנרגיה', 86, 40, 138, 7.8, 'success', 700),
+        txt(fitTxt, 'EF-Tu-GTP + 16S rRNA (הגהה קינטית)', 86, 54, 138, 7.1, 'label', 600),
+        txt(fitTxt, '23S rRNA ריבוזים (מעל 1.8 nm מחלבון)', 86, 68, 138, 7.0, 'warning', 700),
+        txt(fitTxt, 'EF-G · ≥4 פוספטים/קשר · תעלה 10×1.5 nm', 86, 83, 138, 6.9, 'label2', 500),
+        box(170, 104, 148, 62, 'surface', 'sep'),
+        txt(fitTxt, 'אתחול באאוקריוט מול חיידק', 244, 119, 138, 7.7, 'label', 700),
+        txt(fitTxt, 'Met-tRNAi מועמס ב-P · סריקת eIF4E/G', 244, 135, 138, 7.1, 'accent', 600),
+        txt(fitTxt, 'Kozak (מעגלי) vs Shine–Dalgarno (16S)', 244, 151, 138, 7.1, 'label2', 500),
+        box(12, 104, 148, 62, 'tint-warning', 'warning'),
+        txt(fitTxt, 'סיום, סלנוציסטאין והדבקה', 86, 119, 138, 7.7, 'warning', 700),
+        txt(fitTxt, 'Release factors ב-A · UGA+Selenocysteine', 86, 135, 138, 7.0, 'label', 600),
+        txt(fitTxt, 'חיתוך אינטרוני tRNA ע״י חלבון + ליגאז', 86, 151, 138, 7.0, 'label2', 500),
+      ].join(''));
+    },
+
+    molbio_ch06_unit4_antibiotics_nmd_chaperones_proteasome(fitTxt) {
+      return svgWrap(fitTxt, 'אנטיביוטיקה (Table 6–4), NMD/RQC, שפרונים ופרוטאזום 26S', [
+        box(170, 26, 148, 72, 'tint-danger', 'danger'),
+        txt(fitTxt, 'מפת תקיפה אנטיביוטית', 244, 40, 138, 7.8, 'danger', 700),
+        txt(fitTxt, 'Tetracycline (A) · Streptomycin (שגיאה)', 244, 54, 138, 7.0, 'label', 600),
+        txt(fitTxt, 'Chloramphenicol (PT חיידק + מיטוכונדריה)', 244, 68, 138, 6.9, 'warning', 600),
+        txt(fitTxt, 'Erythromycin (יציאה) · Rifamycin (RNAP)', 244, 83, 138, 6.9, 'label2', 500),
+        box(12, 26, 148, 72, 'tint-warning', 'warning'),
+        txt(fitTxt, 'איכות תרגום וקיפול', 86, 40, 138, 7.8, 'warning', 700),
+        txt(fitTxt, 'NMD: קודון Stop לפני EJC ← Upf', 86, 54, 138, 7.1, 'label', 600),
+        txt(fitTxt, 'RQC בהתנגשות ריבוזומים (אוביקוויטין)', 86, 68, 138, 7.0, 'label', 600),
+        txt(fitTxt, 'hsp70 (~5 aa) ← חבית hsp60/TRiC (~10 s)', 86, 83, 138, 7.0, 'success', 700),
+        box(12, 108, 306, 58, 'tint-accent', 'accent'),
+        txt(fitTxt, 'צומת פרוטאזום 26S: סימון Lys48–Ub על-ידי קומפלקס E2/E3 (זיהוי N-terminus שעבר אצטילציה)', 165, 123, 294, 7.3, 'accent', 700),
+        txt(fitTxt, 'כיפת 19S (טבעת AAA-ATPase מפרידה Ub ומיישרת שרשרת) ← השחלה לגליל 20S', 165, 139, 294, 7.2, 'label', 600),
+        txt(fitTxt, 'גליל 20S (4 טבעות הפטמריות) חותך לפפטידים · Puromycin חוסם חיידק וגם אאוקריוט', 165, 154, 294, 7.1, 'danger', 700),
+      ].join(''));
+    },
+
+    molbio_ch06_unit5_rna_world_evolution_dna(fitTxt) {
+      return svgWrap(fitTxt, 'עולם ה-RNA, ריבוזימים במבחנה (Table 6–5) והמעבר ל-DNA', [
+        box(170, 26, 148, 66, 'tint-accent', 'accent'),
+        txt(fitTxt, 'פרדוקס מידע-קטליזה ← RNA', 244, 40, 138, 7.8, 'accent', 700),
+        txt(fitTxt, 'שומר תבנית + מקופל כריבוזים:', 244, 54, 138, 7.2, 'label', 600),
+        txt(fitTxt, '23S rRNA (חלבון) · U2+U6 · RNase P', 244, 68, 138, 7.1, 'success', 700),
+        txt(fitTxt, 'במבחנה: קשר Amide וביקוע RNA', 244, 83, 138, 7.1, 'label2', 500),
+        box(12, 26, 148, 66, 'tint-warning', 'warning'),
+        txt(fitTxt, 'שרשרת המוצא המוקדם', 86, 40, 138, 7.8, 'warning', 700),
+        txt(fitTxt, 'HCHO ← סוכר Ribose / rNTPs', 86, 54, 138, 7.2, 'label', 600),
+        txt(fitTxt, 'החלבון קדם להופעת ה-DNA!', 86, 68, 138, 7.2, 'danger', 700),
+        txt(fitTxt, 'Ribonucleotide reductase: rNTP→dNTP', 86, 83, 138, 7.0, 'accent', 600),
+        box(12, 102, 306, 64, 'tint-success', 'success'),
+        txt(fitTxt, 'שלוש הסיבות להשתלטות ה-DNA כארכיון תורשתי קבוע:', 165, 118, 294, 7.8, 'success', 700),
+        txt(fitTxt, '1. יציבות כימית ללא קבוצת 2′–OH הריאקטיבית שב-RNA', 165, 134, 294, 7.3, 'label', 600),
+        txt(fitTxt, '2. דו-גדילי המשמר עותק גיבוי לתיקון · 3. מתילציית U→T לזיהוי דה-אמינצית C→U', 165, 150, 294, 7.1, 'accent', 600),
+      ].join(''));
+    },
+
+    // ── Ch. 07: Control of Gene Expression (5 diagrams) ──
+    molbio_ch07_unit1_gene_control_motifs_pioneer(fitTxt) {
+      return svgWrap(fitTxt, 'תחנות בקרה (Fig. 7–6), מוטיבי DNA וחלוצים מול נוקלאוזום', [
+        box(170, 26, 148, 66, 'tint-accent', 'accent'),
+        txt(fitTxt, 'זהות גנום + 7 תחנות בקרה', 244, 40, 138, 7.8, 'accent', 700),
+        txt(fitTxt, 'Gurdon ושיבוט צמח (30–60% גנים)', 244, 54, 138, 7.1, 'label', 600),
+        txt(fitTxt, 'תחנה 1: אתחול שעתוק (המרכזית)', 244, 68, 138, 7.2, 'success', 700),
+        txt(fitTxt, '~10% חלבונים קושרי DNA (5–12 bp)', 244, 83, 138, 7.0, 'label2', 500),
+        box(12, 26, 148, 66, 'surface', 'sep'),
+        txt(fitTxt, '6 מוטיבים ב-Major groove', 86, 40, 138, 7.8, 'label', 700),
+        txt(fitTxt, 'HTH (3.4 nm) · Homeodomain (וחריץ קטן)', 86, 54, 138, 6.9, 'label', 600),
+        txt(fitTxt, 'Leu zipper (Coiled-coil) · HLH דימר', 86, 68, 138, 7.1, 'accent', 600),
+        txt(fitTxt, 'Zn finger (בצברים) · β-sheet', 86, 83, 138, 7.2, 'warning', 700),
+        box(12, 102, 306, 64, 'tint-success', 'success'),
+        txt(fitTxt, 'מענה התא למחסום הנוקלאוזום ויצירת עקומת S קואופרטיבית', 165, 118, 294, 7.7, 'success', 700),
+        txt(fitTxt, 'החלשת זיקה ב-20× (קצה) ועד 200× (ליבה): גיוס הדדי לחשוף מוטיב על הנוקלאוזום', 165, 135, 294, 7.2, 'label', 600),
+        txt(fitTxt, 'חלוצי Oct4 / Sox2 (Fig. 7–13) קושרים מוטיב חשוף ופורצים כרומטין סגור לגיוס פקטורים', 165, 151, 294, 7.2, 'accent', 600),
+      ].join(''));
+    },
+
+    molbio_ch07_unit2_operons_enhancers_ctcf_repressors(fitTxt) {
+      return svgWrap(fitTxt, 'אופרון Lac/Trp, Enhancers, לולאות DNA, דכאים ו-CTCF', [
+        box(170, 26, 148, 68, 'tint-accent', 'accent'),
+        txt(fitTxt, 'חיידקים: Lac (AND) vs Trp', 244, 40, 138, 7.7, 'accent', 700),
+        txt(fitTxt, '+Allolactose מסלק Lac repressor', 244, 54, 138, 7.0, 'label', 600),
+        txt(fitTxt, '−Glucose → +cAMP-CAP (×1,000)', 244, 68, 138, 7.1, 'success', 700),
+        txt(fitTxt, 'Trp קו-רפרסור · לולאת NtrC מרחוק', 244, 83, 138, 7.0, 'label2', 500),
+        box(12, 26, 148, 68, 'tint-success', 'success'),
+        txt(fitTxt, 'אאוקריוט: Enhancers עד 100 kb', 86, 40, 138, 7.6, 'success', 700),
+        txt(fitTxt, 'Mediator (מעל 30 ת״י) + קונדנסטים', 86, 54, 138, 7.0, 'label', 600),
+        txt(fitTxt, 'IFN-β: K9ac→S10ph→K14ac→TFIID', 86, 68, 138, 7.0, 'warning', 700),
+        txt(fitTxt, 'שחרור השהיית Pol II (~50 nt) לחציה', 86, 83, 138, 7.0, 'accent', 600),
+        box(170, 104, 148, 62, 'tint-danger', 'danger'),
+        txt(fitTxt, '6 מנגנוני דיכוי (Fig. 7–27)', 244, 119, 138, 7.7, 'danger', 700),
+        txt(fitTxt, 'תחרות · חסימת הפעלה · נעילת TBP', 244, 135, 138, 7.1, 'label', 600),
+        txt(fitTxt, 'גיוס רימודלר, HDAC ו-HMTs למסכה', 244, 151, 138, 7.1, 'label2', 500),
+        box(12, 104, 148, 62, 'surface', 'sep'),
+        txt(fitTxt, 'מבודדי CTCF (Insulators)', 86, 119, 138, 7.8, 'label', 700),
+        txt(fitTxt, 'בגבול TAD: לוכד Enhancer בלולאה', 86, 135, 138, 7.1, 'accent', 600),
+        txt(fitTxt, 'חוסם גלישה ל-Promoter זר שכן', 86, 151, 138, 7.1, 'label2', 500),
+      ].join(''));
+    },
+
+    molbio_ch07_unit3_combinatorial_ips_memory_xist(fitTxt) {
+      return svgWrap(fitTxt, 'מודולים (Eve, iPS), זיכרון אפיגנטי (CG), החתמה ו-Xist', [
+        box(170, 26, 148, 68, 'tint-accent', 'accent'),
+        txt(fitTxt, 'קומבינטוריקה ו-iPS (Oct/Sox/Klf4)', 244, 40, 138, 7.5, 'accent', 700),
+        txt(fitTxt, 'Eve stripe 2: +Bicoid/Hb, −Krüppel/Gt', 244, 54, 138, 7.0, 'label', 600),
+        txt(fitTxt, 'α-globin R1–R5 · MyoD · Eyeless', 244, 68, 138, 7.1, 'label', 600),
+        txt(fitTxt, 'לולאת FFL (Fig. 7–44): קצר vs ממושך', 244, 83, 138, 7.0, 'success', 700),
+        box(12, 26, 148, 68, 'tint-warning', 'warning'),
+        txt(fitTxt, '4 ערוצי זיכרון אפיגנטי (Fig. 7–56)', 86, 40, 138, 7.5, 'warning', 700),
+        txt(fitTxt, 'מתילאז משמר על גדיל חצי-ממותל', 86, 54, 138, 7.1, 'label', 600),
+        txt(fitTxt, '~20k CG islands לא-ממותלים (60%)', 86, 68, 138, 7.0, 'accent', 600),
+        txt(fitTxt, 'Reader–Writer · משוב חיובי · פריון', 86, 83, 138, 7.1, 'label2', 500),
+        box(170, 104, 148, 62, 'surface', 'sep'),
+        txt(fitTxt, 'החתמה (Igf2 / Kcnq1)', 244, 119, 138, 7.8, 'label', 700),
+        txt(fitTxt, 'אימהי ללא מתילציה ← CTCF חוסם', 244, 135, 138, 7.1, 'accent', 600),
+        txt(fitTxt, 'אבהי ממותל ← Enhancer מגיע ל-Igf2', 244, 151, 138, 7.1, 'success', 700),
+        box(12, 104, 148, 62, 'tint-danger', 'danger'),
+        txt(fitTxt, 'השתקת X (Xist ~20 kb)', 86, 119, 138, 7.8, 'danger', 700),
+        txt(fitTxt, 'פועל ב-cis ← כרומוזום X מרוכז', 86, 135, 138, 7.1, 'label', 600),
+        txt(fitTxt, '15–20% גנים נמלטים בתוך לולאות CTCF', 86, 151, 138, 7.0, 'warning', 700),
+      ].join(''));
+    },
+
+    molbio_ch07_unit4_posttrans_radar_apob_iron(fitTxt) {
+      return svgWrap(fitTxt, 'שחבור, ADAR/ApoB, ייצוא Rev, זרחון eIF2 ומאזן ברזל', [
+        box(170, 26, 148, 70, 'tint-accent', 'accent'),
+        txt(fitTxt, 'שחבור, Poly-A ועריכת RNA', 244, 40, 138, 7.7, 'accent', 700),
+        txt(fitTxt, 'HIV Tat/TAR · CstF↑ בתא B ← מופרש', 244, 54, 138, 7.0, 'label', 600),
+        txt(fitTxt, 'Dscam (38,016) · ריבוסוויץ׳ · circRNA', 244, 68, 138, 7.0, 'label2', 500),
+        txt(fitTxt, 'ADAR (A→I=G) · ApoB (מעי UAA, כבד שלם)', 244, 83, 138, 6.9, 'success', 700),
+        box(12, 26, 148, 70, 'tint-warning', 'warning'),
+        txt(fitTxt, 'ייצוא Rev ועומס תרגום', 86, 40, 138, 7.8, 'warning', 700),
+        txt(fitTxt, 'HIV Rev/RRE + Crm1 מוציאים אינטרון', 86, 54, 138, 7.0, 'label', 600),
+        txt(fitTxt, 'זרחון eIF2 ⊣ eIF2B (תרגום 1/5)', 86, 68, 138, 7.1, 'danger', 700),
+        txt(fitTxt, 'מדליק Gcn4 (uORFs) + חילופי IRES', 86, 83, 138, 7.0, 'accent', 600),
+        box(12, 106, 306, 60, 'tint-success', 'success'),
+        txt(fitTxt, 'בקרת ברזל כפולה בידי אקוניטאז (מחסור −Fe מפעיל קשירה ל-RNA במנוגד):', 165, 121, 294, 7.5, 'success', 700),
+        txt(fitTxt, '1. קושר 5′ UTR של Ferritin וחוסם תרגום  |  2. קושר 3′ UTR של TfR ומייצב נגד פירוק', 165, 138, 294, 7.2, 'label', 600),
+        txt(fitTxt, 'פירוק גלובלי: קיצור ל-~25 A ← Decapping/3′→5′ · P-bodies מול Stress granules', 165, 154, 294, 7.1, 'label2', 500),
+      ].join(''));
+    },
+
+    molbio_ch07_unit5_ncrna_mirna_sirna_pirna_crispr(fitTxt) {
+      return svgWrap(fitTxt, 'בקרת ncRNA: miRNA/siRNA/RITS, piRNA, CRISPR ו-lncRNAs', [
+        box(170, 26, 148, 70, 'tint-accent', 'accent'),
+        txt(fitTxt, 'miRNA מול siRNA ו-RITS', 244, 40, 138, 7.8, 'accent', 700),
+        txt(fitTxt, 'Dicer (~23 nt) → Argonaute / RISC', 244, 54, 138, 7.2, 'label', 600),
+        txt(fitTxt, 'miRNA: ≥50% גנים, Seed 5′ ≥7 nt', 244, 68, 138, 7.0, 'success', 600),
+        txt(fitTxt, 'siRNA: Transthyretin · RITS (H3K9me3)', 244, 83, 138, 6.9, 'warning', 700),
+        box(12, 26, 148, 70, 'tint-warning', 'warning'),
+        txt(fitTxt, 'piRNA ו-KRAB-ZPF', 86, 40, 138, 7.8, 'warning', 700),
+        txt(fitTxt, 'מעל מיליון באשך · ללא Dicer!', 86, 54, 138, 7.2, 'danger', 700),
+        txt(fitTxt, 'חציכה חד-גדילית + קצה 3′ 2′–O–Me', 86, 68, 138, 7.0, 'label', 600),
+        txt(fitTxt, 'גיבוי KRAB-ZPF בזמן מחיקת מתילציה', 86, 83, 138, 7.0, 'label2', 500),
+        box(170, 106, 148, 60, 'tint-success', 'success'),
+        txt(fitTxt, 'CRISPR–Cas (זיכרון חיידקי)', 244, 121, 138, 7.7, 'success', 700),
+        txt(fitTxt, 'הזרקת פולש לקצה 5′ של המערך', 244, 137, 138, 7.1, 'label', 600),
+        txt(fitTxt, 'מוטיב PAM מונע תקיפה עצמית', 244, 152, 138, 7.2, 'danger', 700),
+        box(12, 106, 148, 60, 'surface', 'sep'),
+        txt(fitTxt, 'lncRNAs (מעל 200 nt)', 86, 121, 138, 7.8, 'label', 700),
+        txt(fitTxt, '~5,000 פונקציונליים vs ~75% רעש', 86, 137, 138, 7.1, 'accent', 600),
+        txt(fitTxt, 'פיגומים · אנטגוניסטים · תיווך פאזי', 86, 152, 138, 7.1, 'label2', 500),
+      ].join(''));
+    },
+
+    // ── Ch. 08: Analyzing Cells, Molecules, and Systems (5 diagrams) ──
+    molbio_ch08_unit1_culture_centrifuge_chromatography(fitTxt) {
+      return svgWrap(fitTxt, 'תרבית, היברידומה, סרכוז (S vs CsCl) ועמודות טיהור', [
+        box(170, 26, 148, 66, 'tint-accent', 'accent'),
+        txt(fitTxt, 'תרבית והיברידומה', 244, 40, 138, 7.9, 'accent', 700),
+        txt(fitTxt, 'Trypsin / Collagenase / EDTA', 244, 54, 138, 7.2, 'label', 600),
+        txt(fitTxt, '25–40 חלוקות (PtK שטוח בולט)', 244, 68, 138, 7.1, 'label2', 500),
+        txt(fitTxt, 'B-cell + תא גידול (PEG + ברירה) ← mAb', 244, 83, 138, 6.9, 'success', 700),
+        box(12, 26, 148, 66, 'tint-warning', 'warning'),
+        txt(fitTxt, 'שני סוגי אולטרה-סרכוז', 86, 40, 138, 7.8, 'warning', 700),
+        txt(fitTxt, 'מהירות S (תלוי מסה וצורה):', 86, 54, 138, 7.0, 'label', 600),
+        txt(fitTxt, 'Hb (4.3S) vs Tropomyosin (2.6S)', 86, 68, 138, 7.1, 'accent', 600),
+        txt(fitTxt, 'שיווי-משקל צפיפות: Sucrose / CsCl', 86, 83, 138, 7.1, 'label2', 500),
+        box(12, 102, 306, 64, 'tint-success', 'success'),
+        txt(fitTxt, '3 עמודות כרומטוגרפיה לטיהור חלבון (עד ≤20× לשלב, לעומת זיקה):', 165, 118, 294, 7.6, 'success', 700),
+        txt(fitTxt, '1. Ion-exchange (מטען מלח)  |  2. Gel-filtration (נקבוביות: הגדול יוצא ראשון!)', 165, 135, 294, 7.2, 'label', 600),
+        txt(fitTxt, '3. Affinity chromatography (1,000–10,000× לשלב אחד) + TAP-tag לבידוד קומפלקס שלם', 165, 151, 294, 7.1, 'accent', 700),
+      ].join(''));
+    },
+
+    molbio_ch08_unit2_sdspage_ms_fret_xray_nmr(fitTxt) {
+      return svgWrap(fitTxt, 'SDS/2D-PAGE, ספקטרומטריית מסה, FRET ופענוח X-ray/NMR', [
+        box(170, 26, 148, 68, 'tint-accent', 'accent'),
+        txt(fitTxt, 'ג׳לים ו-Western (מתחת ל-1 ng)', 244, 40, 138, 7.7, 'accent', 700),
+        txt(fitTxt, 'SDS–PAGE + β-ME: הפרדת מסה בלבד', 244, 54, 138, 7.0, 'label', 600),
+        txt(fitTxt, '2D-PAGE: pI × MW (~2,000 נקודות)', 244, 68, 138, 7.1, 'label2', 500),
+        txt(fitTxt, 'MALDI-TOF (+80 m/z בזרחון) · LC–MS/MS', 244, 83, 138, 6.9, 'success', 700),
+        box(12, 26, 148, 68, 'tint-warning', 'warning'),
+        txt(fitTxt, 'אינטראקציה אופטית בזמן אמת', 86, 40, 138, 7.7, 'warning', 700),
+        txt(fitTxt, 'Fluorescence anisotropy (אטיות סיבוב)', 86, 55, 138, 7.0, 'label', 600),
+        txt(fitTxt, 'FRET: מרחק ~1–5 nm בחלבון חי', 86, 70, 138, 7.3, 'accent', 700),
+        txt(fitTxt, 'רגיש לזרחון, קישור ליגנד ו-co-IP', 86, 84, 138, 7.0, 'label2', 500),
+        box(170, 104, 148, 62, 'tint-success', 'success'),
+        txt(fitTxt, 'קריסטלוגרפיית X-ray', 244, 119, 138, 7.9, 'success', 700),
+        txt(fitTxt, 'דורשת גביש ו-Phase (Heavy atoms)', 244, 135, 138, 7.1, 'label', 600),
+        txt(fitTxt, 'רזולוציה גבוהה: ~0.1–0.15 nm', 244, 151, 138, 7.3, 'accent', 700),
+        box(12, 104, 148, 62, 'surface', 'sep'),
+        txt(fitTxt, 'NMR בתמיסה + BLAST', 86, 119, 138, 7.8, 'label', 700),
+        txt(fitTxt, 'דינמיקה בתמיסה בלי גביש (≤~30 kDa)', 86, 135, 138, 7.1, 'accent', 600),
+        txt(fitTxt, 'חיפוש הומולוגיה ברצפי BLAST', 86, 151, 138, 7.1, 'label2', 500),
+      ].join(''));
+    },
+
+    molbio_ch08_unit3_cdna_pcr_gibson_sequencing(fitTxt) {
+      return svgWrap(fitTxt, 'הנדסת DNA (cDNA, BAC, Gibson, PCR) ו-4 דורות הריצוף', [
+        box(170, 26, 148, 68, 'tint-accent', 'accent'),
+        txt(fitTxt, 'ספריות, FISH, PCR ו-Gibson', 244, 40, 138, 7.7, 'accent', 700),
+        txt(fitTxt, 'cDNA (RT+RNase H) · BAC (1–2, ≤1 Mb)', 244, 54, 138, 7.0, 'label', 600),
+        txt(fitTxt, '30 nt (1:10¹⁸ FISH) · STRs (1:10¹⁰ PCR)', 244, 68, 138, 7.0, 'label2', 500),
+        txt(fitTxt, 'Gibson: 5′ Exo + Pol + Ligase (15–40 bp)', 244, 83, 138, 6.9, 'success', 700),
+        box(12, 26, 148, 68, 'surface', 'sep'),
+        txt(fitTxt, 'דור 1 ו-2 (Sanger ו-Illumina)', 86, 40, 138, 7.6, 'label', 700),
+        txt(fitTxt, 'Sanger: ddNTP (ללא 3′–OH) עוצר שרשרת', 86, 54, 138, 7.0, 'label', 600),
+        txt(fitTxt, 'Illumina: ~1,000 עותקים בצבר', 86, 68, 138, 7.2, 'accent', 600),
+        txt(fitTxt, 'חוסם 3′ הפיך + פלואורופור לכל בסיס', 86, 83, 138, 7.0, 'label2', 500),
+        box(170, 104, 148, 62, 'tint-success', 'success'),
+        txt(fitTxt, 'דור 3 א׳: SMRT (PacBio)', 244, 119, 138, 7.8, 'success', 700),
+        txt(fitTxt, 'מולקולה בודדת בנפח 20 zL', 244, 135, 138, 7.2, 'label', 600),
+        txt(fitTxt, 'תווית בפוספט (תבנית מעגלית, קריאה חוזרת)', 244, 151, 138, 6.9, 'label2', 500),
+        box(12, 104, 148, 62, 'tint-warning', 'warning'),
+        txt(fitTxt, 'דור 3 ב׳: Nanopore + RNA-seq', 86, 119, 138, 7.6, 'warning', 700),
+        txt(fitTxt, 'הפרעת זרם ללא סינתזה + זיהוי 5mC', 86, 135, 138, 7.1, 'danger', 700),
+        txt(fitTxt, 'RNA-seq על cDNA (6 ORFs לחיפוש)', 86, 151, 138, 7.0, 'label', 600),
+      ].join(''));
+    },
+
+    molbio_ch08_unit4_genetics_crispr_chipseq_ribo(fitTxt) {
+      return svgWrap(fitTxt, 'גנטיקה קלאסית, KO, CRISPR–Cas9, ברקוד, ChIP ו-Ribo-seq', [
+        box(170, 26, 148, 66, 'tint-accent', 'accent'),
+        txt(fitTxt, 'מבחנים קלאסיים במפה', 244, 40, 138, 7.8, 'accent', 700),
+        txt(fitTxt, 'קומפלמנטציה: תקין ← שני גנים שונים', 244, 54, 138, 7.0, 'label', 600),
+        txt(fitTxt, 'אפיסטזיס Null: ER קדם ל-Golgi', 244, 68, 138, 7.1, 'success', 700),
+        txt(fitTxt, 'מוות סינתטי (מקבילי) · SNPs vs de novo', 244, 83, 138, 6.9, 'label2', 500),
+        box(12, 26, 148, 66, 'tint-success', 'success'),
+        txt(fitTxt, 'גנטיקה הפוכה ו-CRISPR', 86, 40, 138, 7.8, 'success', 700),
+        txt(fitTxt, 'ES Knockout · Tet-OFF/Dox תלוי זמן', 86, 54, 138, 7.1, 'label', 600),
+        txt(fitTxt, 'CRISPR–Cas9 (PAM): NHEJ/HR · Cas9 מומתת', 86, 68, 138, 6.9, 'warning', 700),
+        txt(fitTxt, '6,000 שמרי ברקוד (~1,000 חיוניים) · RNAi', 86, 83, 138, 6.9, 'danger', 600),
+        box(12, 102, 306, 64, 'surface', 'sep'),
+        txt(fitTxt, 'מדידת ביטוי ואינטראקציה גנומית (Fig. 8–52 ואילך):', 165, 118, 294, 7.7, 'label', 700),
+        txt(fitTxt, 'qRT-PCR  |  scRNA-seq (44 קבוצות תאים באורגניזם)  |  מיפויים על 3–10 אלפי תאים', 165, 135, 294, 7.2, 'accent', 600),
+        txt(fitTxt, 'ChIP-seq: הצלבת פורמלדהיד (~200 nt)  |  Ribosome profiling: ~20 nt מוגנים תחת ריבוזום', 165, 151, 294, 7.2, 'success', 700),
+      ].join(''));
+    },
+
+    molbio_ch08_unit5_odes_feedback_nullclines_ffl(fitTxt) {
+      return svgWrap(fitTxt, 'משוואות קצב (τX), משוב חיובי (Nullclines) ו-FFL', [
+        box(170, 26, 148, 68, 'tint-accent', 'accent'),
+        txt(fitTxt, 'משוואות קצב (Eqs. 8–4..8–6)', 244, 40, 138, 7.7, 'accent', 700),
+        txt(fitTxt, 'הכפלת kon+koff: מהיר בלי שינוי Eq', 244, 54, 138, 7.0, 'label', 600),
+        txt(fitTxt, 'קצב פירוק [X]/τX (זמן חיים τX):', 244, 68, 138, 7.1, 'warning', 700),
+        txt(fitTxt, 'פירוק מהיר = תגובה מהירה (במחיר [Xst])', 244, 83, 138, 6.9, 'danger', 700),
+        box(12, 26, 148, 68, 'tint-success', 'success'),
+        txt(fitTxt, 'מעגל משוב שלילי (Negative)', 86, 40, 138, 7.7, 'success', 700),
+        txt(fitTxt, 'קצר: מאיץ ומגן משונות בייצור', 86, 55, 138, 7.2, 'label', 600),
+        txt(fitTxt, 'ארוך (עיכוב רב-שלבי / 5 שלבים):', 86, 70, 138, 7.1, 'label2', 500),
+        txt(fitTxt, 'יוצר תנודות (Oscillations)', 86, 84, 138, 7.3, 'danger', 700),
+        box(170, 104, 148, 62, 'tint-warning', 'warning'),
+        txt(fitTxt, 'משוב חיובי ו-Nullclines (h≫1)', 244, 119, 138, 7.6, 'warning', 700),
+        txt(fitTxt, '3 חיתוכים = 2 יציבים + 1 לא-יציב', 244, 135, 138, 7.1, 'label', 600),
+        txt(fitTxt, 'יוצר מתג דו-יציבי + Hysteresis', 244, 151, 138, 7.2, 'accent', 700),
+        box(12, 104, 148, 62, 'surface', 'sep'),
+        txt(fitTxt, 'מעגל FFL וסטוכסטיות (Elowitz)', 86, 119, 138, 7.6, 'label', 700),
+        txt(fitTxt, 'Coherent (CAP/AraC): מסנן פולסים קצרים', 86, 135, 138, 6.9, 'accent', 600),
+        txt(fitTxt, 'Incoherent (CAP/GalS): פולס + אקראיות', 86, 151, 138, 6.9, 'label2', 500),
+      ].join(''));
+    },
+
+    // ── Ch. 09: Visualizing Cells and Their Molecules (5 diagrams) ──
+    molbio_ch09_unit1_lm_resolution_contrast_noise(fitTxt) {
+      return svgWrap(fitTxt, 'נוסחת ההפרדה (0.2 µm), גילוי vs הפרדה, √N וניגודיות', [
+        box(170, 26, 148, 70, 'tint-accent', 'accent'),
+        txt(fitTxt, 'Resolution = 0.61 λ / (n sin θ)', 244, 40, 138, 7.6, 'accent', 700),
+        txt(fitTxt, 'שמן (n=1.51, NA=1.4) vs אוויר (NA≤1)', 244, 54, 138, 7.0, 'label', 600),
+        txt(fitTxt, 'גבול הפרדה באור: ~0.2 µm (200 nm)', 244, 68, 138, 7.1, 'success', 700),
+        txt(fitTxt, 'גילוי ≠ הפרדה: 25 nm נראה כ-≥0.2 µm', 244, 83, 138, 7.0, 'danger', 700),
+        box(12, 26, 148, 70, 'tint-warning', 'warning'),
+        txt(fitTxt, 'רעש פוטונים (√N) ומצלמות', 86, 40, 138, 7.7, 'warning', 700),
+        txt(fitTxt, 'N=100 ← 10% שגיאה; N=10k ← 1%', 86, 55, 138, 7.1, 'label', 600),
+        txt(fitTxt, 'חשיפת אור גובלת בפוטוטוקסיות', 86, 70, 138, 7.1, 'label2', 500),
+        txt(fitTxt, 'מצלמות CMOS רגישות + אופטיקה מתקנת', 86, 84, 138, 6.9, 'accent', 600),
+        box(12, 106, 306, 60, 'surface', 'sep'),
+        txt(fitTxt, 'ניגודיות לתא חי (הפרשי אינדקס שבירה): פאזה מול מידוד וקיבוע', 165, 121, 294, 7.5, 'label', 700),
+        txt(fitTxt, 'חי (Fig. 9–7): Dark-field · Phase-contrast (הזזת פאזה + טבעת) · DIC (צל 3D בשיפוע)', 165, 137, 294, 7.1, 'accent', 600),
+        txt(fitTxt, 'מקובע: Glutaraldehyde ← חיתוך Microtome (0.5–10 µm) + צביעת H&E', 165, 153, 294, 7.1, 'label2', 500),
+      ].join(''));
+    },
+
+    molbio_ch09_unit2_fluorescence_gfp_confocal_2p(fitTxt) {
+      return svgWrap(fitTxt, 'מראה דיכרואית (NA⁴), GFP, FRET/FRAP ו-Confocal/2-Photon', [
+        box(170, 26, 148, 68, 'tint-accent', 'accent'),
+        txt(fitTxt, 'אופטיקה פלואורסצנטית ו-GFP', 244, 40, 138, 7.6, 'accent', 700),
+        txt(fitTxt, 'מראה דיכרואית (מתחת ל-510 ↗ / מעל 510 ⬆), NA⁴', 244, 54, 138, 6.8, 'label', 600),
+        txt(fitTxt, 'BFP / CFP / GFP / YFP / RFP (חבית 11-β)', 244, 68, 138, 6.9, 'success', 700),
+        txt(fitTxt, 'כרומופור אוטוקטליטי Ser + Tyr', 244, 83, 138, 6.9, 'label2', 500),
+        box(12, 26, 148, 68, 'tint-warning', 'warning'),
+        txt(fitTxt, 'FRET (1–5 nm, 1/r⁶) ו-FRAP', 86, 40, 138, 7.7, 'warning', 700),
+        txt(fitTxt, 'חיישן Ca²⁺ (BFP/YFP): סגירה ← FRET↑', 86, 55, 138, 7.0, 'label', 600),
+        txt(fitTxt, 'cAMP: התנתקות ← ירידת FRET↓', 86, 70, 138, 7.1, 'danger', 600),
+        txt(fitTxt, 'FRAP: מדידת ניידות חלבון ממברנה', 86, 84, 138, 7.1, 'accent', 600),
+        box(12, 104, 306, 62, 'tint-success', 'success'),
+        txt(fitTxt, 'עומק אופטי ב-3D (סילוק אור מחוץ למישור המוקד):', 165, 119, 294, 7.7, 'success', 700),
+        txt(fitTxt, 'Deconvolution (PSF, ~40 µm) ← Confocal (2 נקבוביות, ~150 µm) ← Multiphoton (~0.5 mm)', 165, 136, 294, 7.1, 'label', 600),
+        txt(fitTxt, 'דו-פוטוני: שני פוטוני IR נספגים יחד (~1 fs) בלבד במוקד ← מינימום הלבנה ונזק במוח חי', 165, 152, 294, 7.1, 'accent', 600),
+      ].join(''));
+    },
+
+    molbio_ch09_unit3_superres_exm_lightsheet_tirf(fitTxt) {
+      return svgWrap(fitTxt, 'פריצת 200 nm (SIM, ExM, STED, SMLM), Light-sheet ו-TIRF', [
+        box(12, 26, 306, 68, 'tint-accent', 'accent'),
+        txt(fitTxt, 'סולם פריצת גבול העקיפה באור (~200 nm רגיל):', 165, 41, 294, 7.8, 'accent', 700),
+        txt(fitTxt, 'SIM (~100 nm מוארה) ← ExM (ג׳ל אקרילט 4–10× במים ← ~25 nm בלי חומרה)', 165, 57, 294, 7.2, 'label', 600),
+        txt(fitTxt, 'STED (~20 nm, לייזר דונאט מכבה שוליים, NPC 8)  |  SMLM PALM/STORM (~1–20 nm, 190 nm)', 165, 73, 294, 7.1, 'success', 700),
+        txt(fitTxt, 'עקרון SMLM: הדלקה דלילה בזמן + מרכוז פסגה גאוסית (190 nm טבעות אקטין באקסון)', 165, 87, 294, 6.9, 'label2', 500),
+        box(170, 104, 148, 62, 'tint-success', 'success'),
+        txt(fitTxt, 'Light-sheet (אורתוגונלי)', 244, 119, 138, 7.7, 'success', 700),
+        txt(fitTxt, 'יריעת אור (מתחת ל-1 µm) מאונכת לצילום', 244, 135, 138, 7.0, 'label', 600),
+        txt(fitTxt, 'מעקב עובר שלם בלי הלבנה מיותרת', 244, 151, 138, 7.1, 'accent', 600),
+        box(12, 104, 148, 62, 'tint-warning', 'warning'),
+        txt(fitTxt, 'TIRF (קרוב לקרום)', 86, 119, 138, 7.8, 'warning', 700),
+        txt(fitTxt, 'זווית קריטית ← גל דועך (~200 nm)', 86, 135, 138, 7.1, 'label', 600),
+        txt(fitTxt, 'אידיאלי לתנועת מנוע וקלתרין בודד', 86, 151, 138, 7.1, 'danger', 600),
+      ].join(''));
+    },
+
+    molbio_ch09_unit4_tem_sem_vitreous_negstain(fitTxt) {
+      return svgWrap(fitTxt, 'TEM vs SEM, קרח זגוגי (−180°C), Immunogold וצביעה שלילית', [
+        box(170, 26, 148, 68, 'tint-accent', 'accent'),
+        txt(fitTxt, 'מגבלת עדשות אלקטרונים (TEM)', 244, 40, 138, 7.6, 'accent', 700),
+        txt(fitTxt, '100 kV: λ=0.004 nm (גרפן 0.05 nm)', 244, 54, 138, 7.1, 'label', 600),
+        txt(fitTxt, 'אברציות ← θ זעיר ← ביולוגי ~1 nm', 244, 68, 138, 7.1, 'danger', 600),
+        txt(fitTxt, 'חיתוך דק 25–100 nm בתוך ואקום', 244, 83, 138, 7.1, 'label2', 500),
+        box(12, 26, 148, 68, 'tint-success', 'success'),
+        txt(fitTxt, 'SEM (משטח 3D, 0.5–10 nm)', 86, 40, 138, 7.7, 'success', 700),
+        txt(fitTxt, 'סריקת קרן על פני דגימה מצופה מתכת', 86, 54, 138, 7.0, 'label', 600),
+        txt(fitTxt, 'עומק שדה גדול מתצוגה שטוחה', 86, 68, 138, 7.1, 'label2', 500),
+        txt(fitTxt, 'טיפוסי ~10 nm (ובמכשירים עד 0.5–10 nm)', 86, 83, 138, 6.9, 'accent', 600),
+        box(170, 104, 148, 62, 'surface', 'sep'),
+        txt(fitTxt, 'Vitreous ice (−180°C) + Gold', 244, 119, 138, 7.6, 'label', 700),
+        txt(fitTxt, 'קירור מהיר בלי גבישי קרח הורסים', 244, 135, 138, 7.1, 'accent', 600),
+        txt(fitTxt, 'Freeze substitution · Immunogold 10 nm', 244, 151, 138, 7.0, 'warning', 700),
+        box(12, 104, 148, 62, 'tint-warning', 'warning'),
+        txt(fitTxt, 'צביעה חיובית מול שלילית', 86, 119, 138, 7.7, 'warning', 700),
+        txt(fitTxt, 'חיובית: Os, U, Pb לחיתוך כהה', 86, 135, 138, 7.1, 'label', 600),
+        txt(fitTxt, 'שלילית: Uranyl סביב בהיר (~2 nm)', 86, 151, 138, 7.1, 'success', 700),
+      ].join(''));
+    },
+
+    molbio_ch09_unit5_tomography_cryoem_clem_fibsem(fitTxt) {
+      return svgWrap(fitTxt, 'טומוגרפיה, Single-particle CryoEM (1.2 Å), CLEM ו-FIB–SEM', [
+        box(170, 26, 148, 68, 'tint-accent', 'accent'),
+        txt(fitTxt, 'Cryo-ET (טומוגרפיה ±60°)', 244, 40, 138, 7.7, 'accent', 700),
+        txt(fitTxt, 'נגד השטחת 2D בהטלת TEM רגילה', 244, 54, 138, 7.1, 'label', 600),
+        txt(fitTxt, 'Subtomogram averaging:', 244, 68, 138, 7.1, 'success', 700),
+        txt(fitTxt, 'COP1 מתחת ל-2 nm · Spike 0.35 nm', 244, 83, 138, 7.0, 'label2', 500),
+        box(12, 26, 148, 68, 'tint-success', 'success'),
+        txt(fitTxt, 'Single-particle CryoEM (300 kV)', 86, 40, 138, 7.6, 'success', 700),
+        txt(fitTxt, '−160°C + מיצוע אלפי זוויות (≥100 kDa)', 86, 54, 138, 7.0, 'label', 600),
+        txt(fitTxt, 'Apoferritin: 0.12 nm (1.2 Å אטומי!)', 86, 68, 138, 7.2, 'accent', 700),
+        txt(fitTxt, '5 יתרונות: בלי גביש, גמישות, קרומי', 86, 83, 138, 7.0, 'warning', 700),
+        box(12, 104, 306, 62, 'surface', 'sep'),
+        txt(fitTxt, 'מיפוי שלם ברזולוציית על (השוואת Trade-offs בגשר אופטיקה ← אלקטרונים):', 165, 119, 294, 7.5, 'label', 700),
+        txt(fitTxt, 'CLEM: פלואורסצנציה מוצאת אירוע נדיר (IRE1 ב-ER) ואלקטרונים מציגים אולטרה-מבנה', 165, 136, 294, 7.1, 'accent', 600),
+        txt(fitTxt, 'FIB–SEM: כרסום גליום (~10 nm) + SIM ← תא שלם ב-~5 nm  |  בחירת שיטה = פשרות', 165, 152, 294, 7.1, 'success', 700),
       ].join(''));
     },
   });

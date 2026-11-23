@@ -2329,6 +2329,1168 @@
           "correctExplanation": "מצוין! השלמת את פרק 19 במלואו (סילבוס מלא ללא החרגות — ומעתה לשיעורי השלד והמחזור פרקים 16 ו-17)!"
         }
       ]
+    },
+    "lesson_molecular-biology-ch-01": {
+      "lessonId": "lesson_molecular-biology-ch-01",
+      "chapterId": "molecular-biology-ch-01",
+      "title": "תאים, גנומים ומגוון החיים",
+      "needsVerification": [],
+      "steps": [
+        {
+          "type": "concept",
+          "conceptNum": 1,
+          "totalConcepts": 5,
+          "title": "מאפיינים אוניברסליים (א׳) — DNA דו-גדילי, RNA, חלבונים ואוטוקטליזה",
+          "diagramId": "molbio_ch01_unit1_universal_dna_rna_protein",
+          "diagramCaption": "איור 1: האוניברסליות התורשתית מן האב הקדמון (3.5–3.8 Gya): DNA דו-גדילי (שלד Deoxyribose–פוספט קוולנטי א-סימטרי וזיווג A–T/G–C בקשרי מימן חלשים) ← שעתוק ל-RNA (Ribose, U במקום T) ← תרגום ב-64 קודונים (4³) ע״י tRNA (Anticodon) וריבוזומים ל-20 חומצות אמינו, במערכת אוטוקטליטית (Figs. 1–2..1–5)",
+          "sentences": [
+            "מאב קדמון יחיד לפני **3.5–3.8 מיליארד שנה**, כל התאים מאחסנים תורשה ב-**DNA דו-גדילי** בעל שלד סוכר (Deoxyribose)–פוספט קוולנטי חזק וכיווניות א-סימטרית, וזיווג בסיסים **A–T ו-G–C** בקשרי מימן חלשים המתיר הפרדת גדילים לשכפול בפילמור תבניתי (PDF pp. 41–44).",
+            "בשעתוק נוצר **RNA** (Ribose ו-**U במקום T**), ו**גן** כולל הן קידוד לחלבון והן **RNA פעיל (Ribozymes/tRNA/rRNA)**. **64 קודונים (4³)** מתורגמים ל-**20 חומצות אמינו** ע״י **tRNA (Anticodon)** בריבוזום; החלבונים פועלים כאנזימים המניעים גם סינתזת DNA ו-RNA — מערכת **אוטוקטליטית** (PDF pp. 44–46)."
+          ],
+          "originalMapping": [
+            {
+              "original": "Common ancestor 3.5–3.8 billion years ago: double-strand DNA has strong covalent asymmetric deoxyribose-phosphate backbones and weak H-bonded A-T/G-C pairs enabling strand separation and templated polymerization.",
+              "simplified": "מאב קדמון יחיד לפני 3.5–3.8 מיליארד שנה, כל התאים מאחסנים תורשה ב-DNA דו-גדילי בעל שלד סוכר (Deoxyribose)–פוספט קוולנטי חזק וכיווניות א-סימטרית, וזיווג בסיסים A–T ו-G–C בקשרי מימן חלשים המתיר הפרדת גדילים לשכפול בפילמור תבניתי (PDF pp. 41–44)."
+            },
+            {
+              "original": "Transcription yields RNA (ribose, U replacing T); a gene encodes a protein or functional RNA (ribozymes/tRNA/rRNA). 64 codons (4³) translate into 20 amino acids via tRNA anticodons on ribosomes; protein catalysts copy DNA/RNA in an autocatalytic loop.",
+              "simplified": "בשעתוק נוצר RNA (Ribose ו-U במקום T), וגן כולל הן קידוד לחלבון והן RNA פעיל (Ribozymes/tRNA/rRNA). 64 קודונים (4³) מתורגמים ל-20 חומצות אמינו ע״י tRNA (Anticodon) בריבוזום; החלבונים פועלים כאנזימים המניעים גם סינתזת DNA ו-RNA — מערכת אוטוקטליטית (PDF pp. 44–46)."
+            }
+          ]
+        },
+        {
+          "type": "concept",
+          "conceptNum": 2,
+          "totalConcepts": 5,
+          "title": "מאפיינים אוניברסליים (ב׳) — אנרגיה, ממברנה אמפיפילית, מחגר בראוני ו-Mycoplasma",
+          "diagramId": "molbio_ch01_unit2_energy_membrane_brownian_minimal",
+          "diagramCaption": "איור 2: תרמודינמיקה תאית (התרחקות משיווי משקל ע״י ATP), פוספוליפידים אמפיפיליים (Monolayer בשמן–מים מול דו-שכבה וזיקולה במים + חלבוני מעבר), פיזיקת מיקרון (Brownian ratchet של אקטין + היעדר החלקה בצמיגות), והגנום המזערי של Mycoplasma genitalium (525 גנים = 43 RNA + 482 חלבונים, 580,070 bp) (Figs. 1–6..1–8)",
+          "sentences": [
+            "התא מתקיים **רחוק משיווי משקל כימי** בהשקעת **ATP** קבועה (בניגוד למוות עם דעיכת האנרגיה), ונעטף ב**ממברנת פוספוליפידים אמפיפילית** היוצרת בממשק שמן–מים **Monolayer**, ובמים מרכיבה את עצמה ל**דו-שכבה סגורה (Vesicles)** עם חלבוני הובלה סלקטיביים (PDF pp. 46–48).",
+            "בקנה מידה של מיקרומטר התא מנצל תנועה תרמית אקראית (Robert Brown, 1827) כ**מחגר בראוני (Brownian ratchet)** — פילמור **אקטין** נועל תנודת קרום קדימה ללא מנוע — בעוד הצמיגות מונעת החלקה (No gliding) בהפסקת מנוע. **Mycoplasma genitalium** מוכיח שתא טפיל מתפקד גם עם **525 גנים (43 RNA + 482 חלבונים, 580,070 bp)** (PDF pp. 48–49)."
+          ],
+          "originalMapping": [
+            {
+              "original": "Living cells stay far from chemical equilibrium via continual free energy (ATP) and an amphiphilic phospholipid plasma membrane forming a monolayer at oil-water interfaces or self-assembling sealed bilayer vesicles in water with selective transport proteins.",
+              "simplified": "התא מתקיים רחוק משיווי משקל כימי בהשקעת ATP קבועה (בניגוד למוות עם דעיכת האנרגיה), ונעטף בממברנת פוספוליפידים אמפיפילית היוצרת בממשק שמן–מים Monolayer, ובמים מרכיבה את עצמה לדו-שכבה סגורה (Vesicles) עם חלבוני הובלה סלקטיביים (PDF pp. 46–48)."
+            },
+            {
+              "original": "Cells harness thermal/Brownian motion via actin polymerization as a Brownian ratchet; high viscous drag stops motor movement immediately (no gliding). Parasitic Mycoplasma genitalium survives with 525 genes (43 RNA, 482 protein) in 580,070 nt pairs.",
+              "simplified": "בקנה מידה של מיקרומטר התא מנצל תנועה תרמית אקראית (Robert Brown, 1827) כמחגר בראוני (Brownian ratchet) — פילמור אקטין נועל תנודת קרום קדימה ללא מנוע — בעוד הצמיגות מונעת החלקה (No gliding) בהפסקת מנוע. Mycoplasma genitalium מוכיח שתא טפיל מתפקד גם עם 525 גנים (43 RNA + 482 חלבונים, 580,070 bp) (PDF pp. 48–49)."
+            }
+          ]
+        },
+        {
+          "type": "mini_quiz",
+          "quizNum": 1,
+          "totalQuizzes": 3,
+          "coversSteps": "שלבים 1–2",
+          "question": "אילו מאפיינים מבדילים במדויק בין מאפייני התורשה, הממברנה והביומכניקה המיקרוסקופית של כל תא חי?",
+          "options": [
+            "ה-DNA מוחזק כחד-גדיל של ריבוז ללא פולריות; ממברנת שמן–מים יוצרת תמיד תלת-שכבה, ומנועי התא מחליקים בחופשיות לאחר ניתוקם בגלל היעדר צמיגות.",
+            "שלד DNA קוולנטי (A–T/G–C במימן חלש); לופ אוטוקטליטי (64 קודונים ← 20 aa); ממברנה אמפיפילית (Vesicle במים); מחגר אקטין ו-No gliding; ו-Mycoplasma עם 525 גנים.",
+            "כמחצית הגנום המזערי של Mycoplasma (~20,000 גנים) מוקדש לכלורופלסטים המייצרים ATP בלי תנועה תרמית או קשרי מימן בין הבסיסים המשלימים.",
+            "קרום אמפיפילי אינו מתארגן לבד במים ומחייב תמיד פליטת אנזימים אנטיביוטיים, ואילו הגדרה של גן חלה רק על מקטעי פרוטאין ולא על tRNA או ריבוזימים."
+          ],
+          "correctIndex": 1,
+          "simpleReteach": "**מערכת אוטוקטליטית (DNA ↔ RNA ↔ חלבון, 64 קודונים ← 20 aa)**, **ממברנה אמפיפילית**, **מחגר בראוני + No gliding בצמיגות**, ו-**Mycoplasma (525 גנים = 43 RNA + 482 חלבונים)**.",
+          "correctExplanation": "מדויק מאוד! חיבור שלם של תורשה, אנרגטיקה תרמית והמערכת המינימלית."
+        },
+        {
+          "type": "concept",
+          "conceptNum": 3,
+          "totalConcepts": 5,
+          "title": "שלוש הממלכות (Bacteria, Archaea, Eukaryotes), ביומסה והתגוונות גנומית",
+          "diagramId": "molbio_ch01_unit3_domains_metabolism_homologs",
+          "diagramCaption": "איור 3: עץ rRNA תלת-ממלכתי (קירבה גנומית מפתיעה בין Archaea לאאוקריוטים), מאזן הביומסה העולמי (~550 Gt C: צמחים 450 vs חיידקים 70 vs חיות 2 = 0.4%), שלוש אסטרטגיות האנרגיה (Organo/Photo/Lithotrophs, Riftia), וארבעת דרכי החדשנות כולל Orthologs מול Paralogs מתוך 264 משפחות שמורות (Table 1–1) (Figs. 1–9..1–20)",
+          "sentences": [
+            "השוואת **rRNA (~1500–1900 nt)** מציבה **3 ממלכות** (Bacteria, Archaea, Eukaryotes) וחושפת כי גנומי **Archaea קרובים בהרבה לאאוקריוטים מאשר לחיידקים** (Gram−/Gram+, Anabaena, Epulopiscium 600 µm). מבין **~550 Gt C** ביומסה עולמית, צמחים הם **~80% (450)** וחיות **0.4% (2)** — ומעבר ל-Organo/Phototrophs, **ליתוטרופים** מפיקים אנרגיה אנאורגנית (H₂S) ומכלכלים את Riftia בארובות הים (PDF pp. 50–57).",
+            "גנים חדשים נבנים מישנים ב-**4 דרכים**: **מוטציה תוך-גנית**, **הכפלת גנים (Duplication)**, **ערבוב מקטעים (Shuffling)** ו**העברה אופקית (Horizontal transfer)**. **Orthologs** נובעים מהתפצלות מינים (Speciation) לעומת **Paralogs** הנוצרים מהכפלה באותו גנום (והשם הכולל **Homologs**). כ-**264 משפחות גנים שמורות** (Translation שיאנית עם 63) משותפות לכל שלוש הממלכות (PDF pp. 58–61)."
+          ],
+          "originalMapping": [
+            {
+              "original": "rRNA phylogeny splits three domains and shows Archaea genomes are closer to Eukaryotes than Bacteria. Global biomass (~550 Gt C) is ~80% plants vs 0.4% animals; besides organo/phototrophs, lithotrophs oxidize inorganic substrates (H2S) feeding Riftia at hydrothermal vents.",
+              "simplified": "השוואת rRNA (~1500–1900 nt) מציבה 3 ממלכות (Bacteria, Archaea, Eukaryotes) וחושפת כי גנומי Archaea קרובים בהרבה לאאוקריוטים מאשר לחיידקים (Gram−/Gram+, Anabaena, Epulopiscium 600 µm). מבין ~550 Gt C ביומסה עולמית, צמחים הם ~80% (450) וחיות 0.4% (2) — ומעבר ל-Organo/Phototrophs, ליתוטרופים מפיקים אנרגיה אנאורגנית (H₂S) ומכלכלים את Riftia בארובות הים (PDF pp. 50–57)."
+            },
+            {
+              "original": "Four genomic innovation modes: intragenic mutation, gene duplication, DNA segment shuffling, and horizontal DNA transfer. Orthologs arise by speciation vs paralogs by intragenome duplication (collectively homologs); 264 conserved families cross all 3 domains led by Translation (63).",
+              "simplified": "גנים חדשים נבנים מישנים ב-4 דרכים: מוטציה תוך-גנית, הכפלת גנים (Duplication), ערבוב מקטעים (Shuffling) והעברה אופקית (Horizontal transfer). Orthologs נובעים מהתפצלות מינים (Speciation) לעומת Paralogs הנוצרים מהכפלה באותו גנום (והשם הכולל Homologs). כ-264 משפחות גנים שמורות (Translation שיאנית עם 63) משותפות לכל שלוש הממלכות (PDF pp. 58–61)."
+            }
+          ]
+        },
+        {
+          "type": "concept",
+          "conceptNum": 4,
+          "totalConcepts": 5,
+          "title": "התא האאוקריוטי — Asgard, אנדוסימביוזה, גנום היברידי והתמחות בקרתית",
+          "diagramId": "molbio_ch01_unit4_eukaryote_organelles_endosymbiosis_dev",
+          "diagramCaption": "איור 4: התפתחות התא האאוקריוטי הגדול פי 1,000–10,000 בנפח — איחוי ארכאון Asgard (~20 יום הכפלה) עם חיידק אירובי (מיטוכונדריה 16,569 bp / 13 חלבונים) ← רכישת כלורופלסט והעברת גנים לגרעין (גנום היברידי), ועדיפות בקרתית בגנום האנושי (~98.5% לא מקודד חלבונים מול 11% בחיידק) ליצירת סוגי תאים מגנום זהה (Figs. 1–21..1–35)",
+          "sentences": [
+            "תאי אאוקריוט (10–30× בקוטר, 1,000–10,000× בנפח) מכילים גרעין עם נקבוביות, שלד לפגוציטוזה, תעבורה וזיקולרית (ER, גולג׳י, ליזוזומים, אנדוזומים — אנדו/אקסוציטוזה) וקונדנסט **גרעינון (Nucleolus)**. הם צמחו לפני **~2 מיליארד שנה** כש**ארכאון אנאירובי (Asgard עם שלוחות ואקטוסימביונטים)** קלט חיידק אירובי שהפך ל**מיטוכונדריה (16,569 bp, 13 חלבונים + 24 RNA באדם)**, ובהמשך אבות הצמחים קלטו כלורופלסט תוך העברת גנים לגרעין (**גנום היברידי**) (PDF pp. 61–67).",
+            "גנום האדם ארוך פי **~700 מ-E. coli** אך מונה רק פי **4.5 יותר גנים לחלבונים** (~98.5% לא מקודד חלבון מול 11% בחיידק), והוא עשיר ב-**Regulatory DNA ו-ncRNAs** הבונים \"תוכנת\" בקרה: כל התאים (נוירון מול נויטרופיל) מחזיקים בגנום זהה ומתמיינים בשימוש בררני לפי אותות (Antirrhinum); חד-תאיים (Didinium) מגוונים יותר, ורב-תאיות צמחה **בנפרד מספר פעמים** (PDF pp. 67–70)."
+          ],
+          "originalMapping": [
+            {
+              "original": "Eukaryotes (1000–10,000x volume) house nucleus, cytoskeleton, vesicular organelles, and condensates (nucleolus). They arose ~2 Gya when an anaerobic Asgard archaeon acquired an aerobic bacterium (mitochondria: 16,569 bp, 13 proteins, 24 RNAs in humans); plants later engulfed photosynthetic cyanobacteria yielding hybrid nuclear+organellar genomes.",
+              "simplified": "תאי אאוקריוט (10–30× בקוטר, 1,000–10,000× בנפח) מכילים גרעין עם נקבוביות, שלד לפגוציטוזה, תעבורה וזיקולרית (ER, גולג׳י, ליזוזומים, אנדוזומים — אנדו/אקסוציטוזה) וקונדנסט גרעינון (Nucleolus). הם צמחו לפני ~2 מיליארד שנה כשארכאון אנאירובי (Asgard עם שלוחות ואקטוסימביונטים) קלט חיידק אירובי שהפך למיטוכונדריה (16,569 bp, 13 חלבונים + 24 RNA באדם), ובהמשך אבות הצמחים קלטו כלורופלסט תוך העברת גנים לגרעין (גנום היברידי) (PDF pp. 61–67)."
+            },
+            {
+              "original": "Human genome has ~700x E. coli DNA but only ~4.5x protein-coding genes (~98.5% nonprotein-coding vs 11%), rich in regulatory DNA and ncRNAs directing identical genomes into specialized cell fates; unicellular eukaryotes hold far broader diversity and multicellularity evolved repeatedly.",
+              "simplified": "גנום האדם ארוך פי **~700 מ-E. coli אך מונה רק פי 4.5 יותר גנים לחלבונים (~98.5% לא מקודד חלבון מול 11% בחיידק), והוא עשיר ב-Regulatory DNA ו-ncRNAs הבונים \"תוכנת\" בקרה: כל התאים (נוירון מול נויטרופיל) מחזיקים בגנום זהה ומתמיינים בשימוש בררני לפי אותות (Antirrhinum); חד-תאיים (Didinium) מגוונים יותר, ורב-תאיות צמחה בנפרד מספר פעמים** (PDF pp. 67–70)."
+            }
+          ]
+        },
+        {
+          "type": "mini_quiz",
+          "quizNum": 2,
+          "totalQuizzes": 3,
+          "coversSteps": "שלבים 3–4",
+          "question": "אילו שילובים בין **האנטומיה האבולוציונית, המשפחות ההומולוגיות והגנום ההיברידי האאוקריוטי** נכונים לחלוטין לפי הטקסט?",
+          "options": [
+            "מבין כל הממלכות, רק לצמחים יש מיטוכונדריה וגנים המגיעים מ-rRNA, ורוב הביומסה על פני האדמה מצויה בבעלי חיים וארבע אצוות פחמן של נגיפי ים.",
+            "תאים נורמליים משנים את רצף הנוקלאוטידים שבכרומוזומים של כל תא גוף כדי להתמיין לעצב או לדם, וכך נעלם ה-DNA הלא-מקודד מן המטבוליזם של האאוקריוטים.",
+            "אורתולוגים נפרדים עקב הכפלה בתוך גנום בודד ונעדרים מכל מין שכן, בעוד פראלוגים הם הומולוגים שנוצרו רק בעקבות בידוד חיידקי Anabaena מעל 350°C.",
+            "Archaea קרובים לאאוקריוטים; אנדוסימביוזת Asgard יצרה מיטוכונדריה (16,569 bp); Orthologs בין מינים מול Paralogs בהכפלה; ו-~98.5% מהאדם לא מקודד."
+          ],
+          "correctIndex": 3,
+          "simpleReteach": "**Archaea ↔ Eukaryotes (אנדוסימביוזת Asgard ← מיטוכונדריון 16,569 bp)**; **Orthologs (מינים נפרדים) vs Paralogs (הכפלה תוך-גנומית)**; **~98.5% אינו מקודד חלבון בגנום זהה בכל תאי האדם**.",
+          "correctExplanation": "מצוין! סינתזה מושלמת בין מוצא אאוקריוטים, ארגון הומולוגים ובקרה תאית."
+        },
+        {
+          "type": "concept",
+          "conceptNum": 5,
+          "totalConcepts": 5,
+          "title": "אורגניזמי מודל (E. coli עד אדם), נגיפים (SARS-CoV-2) וביולוגיה כמותית",
+          "diagramId": "molbio_ch01_unit5_models_phages_sarscov2_quant",
+          "diagramCaption": "איור 5: מפת 7 המודלים (Table 1–2) מ-E. coli (4.6 Mb, 18% HGT, פאג׳י T4/λ) דרך שמרים (12.5 Mb, הפלואידי/דיפלואידי), Arabidopsis (135 Mb), תולעת C. elegans (959 תאי גוף, RNAi/אפופטוזיס), זבוב Drosophila (9d, Polytene), Xenopus (ביציות) ו-Danio (שקוף), ועד עכבר ואדם (Kit, 8B מתועדים) + מבנה SARS-CoV-2 (30 kb ssRNA, 29 חלבונים) (Figs. 1–36..1–50)",
+          "sentences": [
+            "שילוב ביוכימיה וגנטיקה נשען על **7 מודלים (Table 1–2)**: **E. coli K-12** (4.6 Mb, 4,300 חלבונים, ≥18% HGT) ופאג׳י T4/λ (~10³⁰ נגיפי ים קוטלים 20%/יום); **S. cerevisiae** (12.5 Mb, 6,600 גנים, n↔2n, קרוב לחיות); **Arabidopsis**; **C. elegans** (959 תאים, אפופטוזיס/RNAi); **Drosophila** (9 ימים, כרומוזומי Polytene); **Xenopus** (תמציות in vitro) מול **Danio rerio** (שקוף שבועיים); ו**עכבר/אדם** (~20,000 חלבונים, מוטציית Kit, מעל 80% זהות ביונקים מול ~70% בציפור, ו-~4 מיליון הבדלים בין שניים) (PDF pp. 71–83).",
+            "נגיף הקורונה **SARS-CoV-2** (~30,000 nt ssRNA במעטפת ליפידית עם קוצי Spike) מקודד ל-**29 חלבונים**: **S, M, E, N מבניים**, **Nsp1** החוסם ריבוזומי מאכסן, **Nsp3/4/6** שבונים אברון שכפול דו-קרומי, **Nsp7/8/12** כ-**RdRp**, ו-**Accessory** החוסמים הגנת מאכסן. ולבסוף, הבנת מעגלי משוב תלויי-ריכוז וזמן מחייבת **כלים מתמטיים, מחשבים ותיאור כמותי** לצד תרשימים איכותיים (PDF pp. 81–84)."
+          ],
+          "originalMapping": [
+            {
+              "original": "Model organisms combine biochemistry & genetics (Table 1-2): E. coli K-12 (4.6 Mb, ≥18% HGT) + T4/lambda phages; budding yeast (12.5 Mb, n/2n, animal-related); Arabidopsis (135 Mb); C. elegans (959 cells, apoptosis/RNAi); Drosophila (polytene); Xenopus egg extracts vs transparent Danio; mouse & self-reporting 8B humans (Kit, ≥80% mammalian aa identity).",
+              "simplified": "שילוב ביוכימיה וגנטיקה נשען על 7 מודלים (Table 1–2): E. coli K-12 (4.6 Mb, 4,300 חלבונים, ≥18% HGT) ופאג׳י T4/λ (~10³⁰ נגיפי ים קוטלים 20%/יום); S. cerevisiae (12.5 Mb, 6,600 גנים, n↔2n, קרוב לחיות); Arabidopsis; C. elegans (959 תאים, אפופטוזיס/RNAi); Drosophila (9 ימים, כרומוזומי Polytene); Xenopus (תמציות in vitro) מול Danio rerio (שקוף שבועיים); ועכבר/אדם (~20,000 חלבונים, מוטציית Kit, מעל 80% זהות ביונקים מול ~70% בציפור, ו-~4 מיליון הבדלים בין שניים) (PDF pp. 71–83)."
+            },
+            {
+              "original": "SARS-CoV-2 (~30,000-nt enveloped ssRNA) produces 29 proteins: structural (S, M, E, N), host-translation-blocking Nsp1, replication-organelle Nsp3/4/6, RdRp (Nsp7/8/12), and immune-evading accessory proteins. Predicting feedback systems requires quantitative math and modeling beyond qualitative diagrams.",
+              "simplified": "נגיף הקורונה SARS-CoV-2 (~30,000 nt ssRNA במעטפת ליפידית עם קוצי Spike) מקודד ל-29 חלבונים: S, M, E, N מבניים, Nsp1 החוסם ריבוזומי מאכסן, Nsp3/4/6 שבונים אברון שכפול דו-קרומי, Nsp7/8/12 כ-RdRp, ו-Accessory החוסמים הגנת מאכסן. ולבסוף, הבנת מעגלי משוב תלויי-ריכוז וזמן מחייבת כלים מתמטיים, מחשבים ותיאור כמותי לצד תרשימים איכותיים (PDF pp. 81–84)."
+            }
+          ]
+        },
+        {
+          "type": "mini_quiz",
+          "quizNum": 3,
+          "totalQuizzes": 3,
+          "coversSteps": "שלב 5",
+          "question": "מהי החלוקה המדויקת של אורגניזמי המודל וחלבוני **SARS-CoV-2** במחקר המולקולרי?",
+          "options": [
+            "E. coli (≥18% HGT); שמרי n/2n (קרוב לחיות); C. elegans (959 תאים, RNAi/אפופטוזיס); Danio (שקוף); ו-SARS-CoV-2 (29 חלבונים, Nsp7/8/12 = RdRp).",
+            "פאג׳י הים אינם פוגעים בחיידקים לעולם, והצמח Arabidopsis thaliana שימש לתגלית ה-Polytene בכרומוזומי הרוק בגלל מחזור חיים בן 20 דקות.",
+            "נגיף SARS-CoV-2 מורכב מ-DNA דו-גדילי בגודל 3.1 מיליארד זוגות בסיסים ללא מעטפת, ומעמיד 959 תאי גוף שווים בגודלם בכל עכבר ואדם.",
+            "שמרי S. cerevisiae מתקיימים כחיידקי גופרית ליטוטרופיים בלתי מתחלקים, ואילו Xenopus laevis נבחרה בעיקר בשל הגנום הדיפלואידי הקצר והגנטיקה המהירה שלה."
+          ],
+          "correctIndex": 0,
+          "simpleReteach": "**מודלים (Table 1–2)**: E. coli (18% HGT), **שמר (n/2n)**, **C. elegans (959 תאים ← RNAi/אפופטוזיס)**, **Danio (שקוף)**, **Drosophila (Polytene)**, **Kit עכבר/אדם**; **SARS-CoV-2 = 30 kb ssRNA, 29 חלבונים (Nsp1 לריבוזומים, Nsp3/4/6 אברון, Nsp7/8/12 = RdRp)**!",
+          "correctExplanation": "מעולה! השלמת בהצלחה את פרק 1 במלואו (סילבוס מלא ללא החרגות) — וכעת לפרק 4 על ארגון הגנום והכרומוזומים!"
+        }
+      ]
+    },
+    "lesson_molecular-biology-ch-04": {
+      "lessonId": "lesson_molecular-biology-ch-04",
+      "chapterId": "molecular-biology-ch-04",
+      "title": "DNA, כרומוזומים וגנומים",
+      "needsVerification": [],
+      "steps": [
+        {
+          "type": "concept",
+          "conceptNum": 1,
+          "totalConcepts": 5,
+          "title": "כימיית הסליל הכפול (5′→3′, 2 nm) וניסויי DNA",
+          "diagramId": "molbio_ch04_unit1_dna_polarity_helix_nucleus",
+          "diagramCaption": "איור 1: ניסוי הפנאומוקוק (R→S רק עם DNA), קוטביות גדיל 5′→3′ (קשר פוספודיאסטרי 3′–OH ← 5′–P), גיאומטריית הסליל האנטי-מקביל הימני (2 nm, 10.4 bp/סיבוב, 0.34 nm, זיווג פורין–פירימידין A=T מול G≡C) ומבנה הגרעין (10% מנפח התא, קרום כפול רציף ל-ER, למינה IF) (Figs. 4–1..4–10)",
+          "sentences": [
+            "ניסויי הטרנספורמציה ב-S. pneumoniae (Avery, 1944) הוכיחו ש-**DNA** לבדו נושא תורשה. בכל גדיל מחובר ה-**3′–OH** של סוכר הדאוקסיריבוז בקשר **פוספודיאסטרי** אל ה-**5′–P** של הסוכר הבא ויוצר קוטביות **5′→3′**, וכך שני גדילים **אנטי-מקבילים** משלבים **פורין (A/G) מול פירימידין (T/C)** לשמירת קוטר קבוע **2 nm** בסליל ימני (10.4 bp/סיבוב, 0.34 nm) (PDF pp. 223–226).",
+            "הבדלי A–T (2 קשרי מימן) ו-G–C (3 קשרי מימן) יוצרים חריץ רחב (Major groove) וצר (Minor groove) לזיהוי חלבונים. בשיטות אאוקריוטיות ממודר ה-DNA ב**גרעין (~10% מהתא)** בתוך מעטפת כפולה שהחיצונית שלה רציפה ל-ER, מנוקבת בנקבוביות ומחוזקת ב**למינה** פנימית (PDF pp. 226–228)."
+          ],
+          "originalMapping": [
+            {
+              "original": "Transformation proved DNA carries heredity. Phosphodiester bonds link 3'-OH to 5'-P giving 5'→3' polarity; antiparallel purine-pyrimidine pairs (2-H A-T, 3-H G-C) maintain uniform 2 nm diameter along a right-handed helix (10.4 bp/turn, 0.34 nm spacing).",
+              "simplified": "ניסויי הטרנספורמציה ב-S. pneumoniae (Avery, 1944) הוכיחו ש-DNA לבדו נושא תורשה. בכל גדיל מחובר ה-3′–OH של סוכר הדאוקסיריבוז בקשר פוספודיאסטרי אל ה-5′–P של הסוכר הבא ויוצר קוטביות 5′→3′, וכך שני גדילים אנטי-מקבילים משלבים פורין (A/G) מול פירימידין (T/C) לשמירת קוטר קבוע 2 nm בסליל ימני (10.4 bp/סיבוב, 0.34 nm) (PDF pp. 223–226)."
+            },
+            {
+              "original": "Double-helix coiling yields major and minor grooves. Eukaryotic nuclear DNA (~10% cell volume) sits inside a double membrane continuous with ER, perforated by nuclear pores and supported internally by the intermediate-filament nuclear lamina.",
+              "simplified": "הבדלי A–T (2 קשרי מימן) ו-G–C (3 קשרי מימן) יוצרים חריץ רחב (Major groove) וצר (Minor groove) לזיהוי חלבונים. בשיטות אאוקריוטיות ממודר ה-DNA בגרעין (~10% מהתא) בתוך מעטפת כפולה שהחיצונית שלה רציפה ל-ER, מנוקבת בנקבוביות ומחוזקת בלמינה פנימית (PDF pp. 226–228)."
+            }
+          ]
+        },
+        {
+          "type": "concept",
+          "conceptNum": 2,
+          "totalConcepts": 5,
+          "title": "הגנום האנושי, נוקלאוזומים (147 bp), דינמיקה ו-H1",
+          "diagramId": "molbio_ch04_unit2_genome_nucleosome_remodeler",
+          "diagramCaption": "איור 2: מרכיבי כרומוזום חובה (Origins, 1× Centromere, 2× Telomeres) ומדדי גנום האדם (3.1 Gb, רק ~1% אקסונים לחלבונים, אקסון 131 bp מול אינטרון 1,747 bp), אריזת 2 מטר DNA בנוקלאוזומים (אוקטמר 2× H2A/H2B/H3/H4 עשיר Lys/Arg, 147 bp ב-1.7 כריכות שמאליות, מחזור ~200 bp, דינוקלאוטידי AA/TT/TA), דינמיקת פרימה + רימודלרים מונעי-ATP ו-Histone H1 לזיגזג (Figs. 4–11..4–30, Table 4–1)",
+          "sentences": [
+            "**~2 מטרים של DNA** (3.1 Gb הפלואידי ב-22 זוגות אוטוזומים + 2 מין; **רק ~1% באקסונים לחלבון**, 131 bp מול אינטרון 1,747 bp; פי מעל 7,000 קיצור ב-Chr 22) נדחסים לגרעין ~6 µm ונדרשים ל**מוצאי שכפול מרובים, צנטרומר אחד ושני טלומרים**. יחידת הבסיס — **הנוקלאוזום** — כורכת **147 bp ב-1.7 ליפופים שמאליים** על **אוקטמר 2×(H2A, H2B, H3, H4)** עשיר ב-Lys/Arg (מחזור **~200 bp**, ~30M בתא), עם העדפת **AA/TT/TA** בחריץ הקטן הדחוס (PDF pp. 229–239).",
+            "הנוקלאוזום נפרם מעצמו ~4 פעמים/שנייה (10–50 ms), ובתא פועלים **רימודלרים מונעי-ATP** (1 ל-5 נוקלאוזומים; Sliding, החלפת H2A–H2B כגון SWR1, סילוק אוקטמר מדי 1–2 h) להנגשת הרצף; בצד הדחיסה, **Histone H1 (1:1)** ואינטראקציות **זנב H4** מארגנים מוערמות **זיגזג** (PDF pp. 239–242)."
+          ],
+          "originalMapping": [
+            {
+              "original": "Human genome (3.1 Gb, ~1% protein-coding exons) compresses ~2 m into ~6 µm and requires multiple origins, one centromere, and two telomeres. Nucleosomes wrap 147 bp in 1.7 left-handed turns around Lys/Arg-rich octamers (~200 bp repeat; AA/TT/TA preferred in compressed minor groove).",
+              "simplified": "~2 מטרים של DNA (3.1 Gb הפלואידי ב-22 זוגות אוטוזומים + 2 מין; רק ~1% באקסונים לחלבון, 131 bp מול אינטרון 1,747 bp; פי מעל 7,000 קיצור ב-Chr 22) נדחסים לגרעין ~6 µm ונדרשים למוצאי שכפול מרובים, צנטרומר אחד ושני טלומרים. יחידת הבסיס — הנוקלאוזום — כורכת 147 bp ב-1.7 ליפופים שמאליים על אוקטמר 2×(H2A, H2B, H3, H4) עשיר ב-Lys/Arg (מחזור ~200 bp, ~30M בתא), עם העדפת AA/TT/TA בחריץ הקטן הדחוס (PDF pp. 229–239)."
+            },
+            {
+              "original": "Nucleosomal DNA transiently unwraps ~4 times/s (10–50 ms); ATP-dependent chromatin remodelers (~1 per 5 nucleosomes) slide octamers, exchange H2A-H2B dimers (SWR1), or evict cores every 1–2 h, while linker histone H1 (1:1) and H4 tails promote zigzag fiber compaction.",
+              "simplified": "הנוקלאוזום נפרם מעצמו ~4 פעמים/שנייה (10–50 ms), ובתא פועלים רימודלרים מונעי-ATP (1 ל-5 נוקלאוזומים; Sliding, החלפת H2A–H2B כגון SWR1, סילוק אוקטמר מדי 1–2 h) להנגשת הרצף; בצד הדחיסה, Histone H1 (1:1) ואינטראקציות זנב H4 מארגנים מוערמות זיגזג (PDF pp. 239–242)."
+            }
+          ]
+        },
+        {
+          "type": "mini_quiz",
+          "quizNum": 1,
+          "totalQuizzes": 3,
+          "coversSteps": "שלבים 1–2",
+          "question": "אילו פרטים מתארים באופן **מדויק** את מבנה הסליל הכפול, אלמנטי הכרומוזום ואריזת ה-DNA בנוקלאוזום?",
+          "options": [
+            "הליבה הנוקלאוזומלית בנויה משש יחידות של היסטון H1 המלופפות ב-50 bp ימניים, ואין כל שונות ברצף ה-DNA המקודד ל-50% מאקסוני האדם.",
+            "שלד סוכר–פוספט מוחזק בקשר מימן של חומצות אמינו, וקצות הגדיל מאוחדים בקוטביות מקבילה 5′→5′ רק בנוכחות היסטון H4 טהור בלי אוקטמר.",
+            "3′–OH←5′–P פוספודיאסטרי (2 nm, 10.4 bp); Origins + Centromere + 2×Telomeres; אוקטמר כורך 147 bp (1.7 שמאליים) עם רימודלינג ATP ודחיסת H1.",
+            "כרומוזום אנושי מחזיק רק מוצא שכפול יחיד וללא טלומרים כלל, ונוקלאוזום יחיד סובב לצמיתות ללא כל פרימה טבעית או מנוע ATPase."
+          ],
+          "correctIndex": 2,
+          "simpleReteach": "**קשר 3′–OH←5′–P** (סליל 2 nm, 10.4 bp); **Origins + Centromere + 2×Telomeres**; **נוקלאוזום 147 bp ב-1.7 שמאליים (Octamer) + רימודלר ATP + H1**.",
+          "correctExplanation": "מצוין! חיבור מדויק בין הכימיה של ה-DNA למבנה ה-Chr והנוקלאוזום."
+        },
+        {
+          "type": "concept",
+          "conceptNum": 3,
+          "totalConcepts": 5,
+          "title": "אפיגנטיקה של כרומטין — Reader–Writer, צנטרומרים ו-H3K27M",
+          "diagramId": "molbio_ch04_unit3_chromatin_epigenetics_pevs",
+          "diagramCaption": "איור 3: ~80% כרומטין סגור (~40% שקט + ~40% הטרוכרומטין ביחס 2:1 H3K9me3 מול H3K27me3) vs ~20% פתוח; תחרות אצטילציה/מתילציה על Lys; התפשטות Reader–Writer (HP1 ו-PRC2) ומחסומי Barrier (PEV ב-White); הורשה אפיגנטית בחלוקה שווה של טטרמר H3–H4 (CENP-A/Neocentromeres) ואונקו-היסטון H3K27M (DIPG) (Figs. 4–31..4–44)",
+          "sentences": [
+            "רק **~20%** מהגנום פתוח (H3K9ac, H4K4me3) מול **~80% סגור** (40% שקט, 40% הטרוכרומטין ב-**HP1/H3K9me3 קונסטיטוטיבי מול PRC2/H3K27me3 פקולטטיבי**, 2:1; ב-Table 4–2 נדפס H4K4me3 במקום H3K4me3). אצטילציה על Lys מבטלת מטען חיובי ומונעת מתילציה, ולכולם פרט ל-H4 יש **וריאנטים** לאורך אינטרפאזה. כשנפגם Barrier (HAT/עגינה), **Reader–Writer** מתפשט וגורם ל-**PEV** (PDF pp. 242–253).",
+            "צנטרומרים באדם מוגדרים **אפיגנטית** ע״י **CENP-A** (אף יצירת **Neocentromeres** נטולי Alpha satellite), ובשכפול **H3–H4 טטרמרים ישנים מתפצלים 50:50** ומשחזרים סימני CENP-A/H3K9me3/H3K27me3 לדורות (בחולייתנים גם עם מתילציית C). אונקו-היסטון **H3K27M** (4% סרטנים; דומיננטי ב-DIPG) כולא ומשבש את **PRC2** (PDF pp. 253–256)."
+          ],
+          "originalMapping": [
+            {
+              "original": "~20% open vs ~80% closed (~40% quiescent, ~40% heterochromatin: 2:1 H3K9me3/HP1 vs H3K27me3/PRC2). Lys acetylation blocks methylation; all core histones except H4 have variants. Absent barriers, reader-writer complexes spread position effect variegation (PEV).",
+              "simplified": "רק ~20% מהגנום פתוח (H3K9ac, H4K4me3) מול ~80% סגור (40% שקט, 40% הטרוכרומטין ב-HP1/H3K9me3 קונסטיטוטיבי מול PRC2/H3K27me3 פקולטטיבי, 2:1; ב-Table 4–2 נדפס H4K4me3 במקום H3K4me3). אצטילציה על Lys מבטלת מטען חיובי ומונעת מתילציה, ולכולם פרט ל-H4 יש וריאנטים לאורך אינטרפאזה. כשנפגם Barrier (HAT/עגינה), Reader–Writer מתפשט וגורם ל-PEV (PDF pp. 242–253)."
+            },
+            {
+              "original": "Human centromeres (~20 MTs) and neocentromeres are epigenetically defined by CENP-A nucleosomes. During replication, parental H3-H4 tetramers split equally between daughter strands allowing reader-writers to propagate chromatin memory; dominant oncohistone H3K27M traps PRC2 in DIPG.",
+              "simplified": "צנטרומרים באדם מוגדרים אפיגנטית ע״י CENP-A (אף יצירת Neocentromeres נטולי Alpha satellite), ובשכפול H3–H4 טטרמרים ישנים מתפצלים 50:50 ומשחזרים סימני CENP-A/H3K9me3/H3K27me3 לדורות (בחולייתנים גם עם מתילציית C). אונקו-היסטון H3K27M (4% סרטנים; דומיננטי ב-DIPG) כולא ומשבש את PRC2 (PDF pp. 253–256)."
+            }
+          ]
+        },
+        {
+          "type": "concept",
+          "conceptNum": 4,
+          "totalConcepts": 5,
+          "title": "מבנה גלובלי — Lampbrush/Polytene, טריטוריות, Hi-C וטבעות SMC",
+          "diagramId": "molbio_ch04_unit4_global_loops_hi_c_smc",
+          "diagramCaption": "איור 4: לולאות Lampbrush ו-Polytene (~3,700 פסים 95%, Puffs פעילים); 46 טריטוריות גרעין (הטרוכרומטין בלמינה מול הגרעין ההפוך של קני לילה); Hi-C לחשיפת ~10,000 TADs הנמשכים ב-Cohesin (ATP) ונעצרים ב-CTCF; והחלפה במיטוזה ל-Condensin II (Topo II) ו-Condensin I לקיצור סה״כ פי 10,000 (Figs. 4–45..4–62)",
+          "sentences": [
+            "כרומוזומי Lampbrush ו-**Polytene** (~3,700 פסים 95%, התרחבות ל-Puffs בשעתוק) הדגימו לולאות גמישות. בגרעין האינטרפאזה יושבים 46 הכרומוזומים ב**טריטוריות נפרדות** כש-H3K9me3 מעוגן ללמינה וגנים פעילים פורצים פנימה — מלבד **הגרעינים ההפוכים של פוטורצפטורי קנה ביונקי לילה** שאיבדו עגינת למינה (PDF pp. 256–266).",
+            "שיטת **Hi-C** (הצלבה, רסטריקציה, מיהול ואיחוי ביוטין) חושפת **~10,000 TADs (50 kb–1 Mb)** שמציירת טבעת **Cohesin (SMC + ATP)** הנבלמת במבודדי **CTCF** (Phase separation של HP1 מפרידה הטרוכרומטין). במיטוזה מתפנה רוב הקוהזין, ו**Condensin II + Topoisomerase II** יחד עם **Condensin I** (לולאות-בתוך-לולאות) מביאים לדחיסה של פי **~10,000** מ-2 nm ל-1,400 nm (PDF pp. 261–268)."
+          ],
+          "originalMapping": [
+            {
+              "original": "Lampbrush and polytene (~3,700 bands, transcription puffs) demonstrate extended loops. 46 interphase chromosomes occupy discrete territories with H3K9me3 tethered at the nuclear lamina and active genes looping inward—except inverted nuclei of nocturnal mammal rods lacking lamina tethering.",
+              "simplified": "כרומוזומי Lampbrush ו-Polytene (~3,700 פסים 95%, התרחבות ל-Puffs בשעתוק) הדגימו לולאות גמישות. בגרעין האינטרפאזה יושבים 46 הכרומוזומים בטריטוריות נפרדות כש-H3K9me3 מעוגן ללמינה וגנים פעילים פורצים פנימה — מלבד הגרעינים ההפוכים של פוטורצפטורי קנה ביונקי לילה שאיבדו עגינת למינה (PDF pp. 256–266)."
+            },
+            {
+              "original": "Hi-C proximity ligation reveals ~10,000 dynamic TAD loops (50 kb–1 Mb) extruded by ATP-driven SMC cohesin rings until stalled by CTCF complexes. In mitosis, condensin II (+ topo II) and condensin I generate nested loops yielding 10,000-fold total compaction.",
+              "simplified": "שיטת Hi-C (הצלבה, רסטריקציה, מיהול ואיחוי ביוטין) חושפת ~10,000 TADs (50 kb–1 Mb) שמציירת טבעת Cohesin (SMC + ATP) הנבלמת במבודדי CTCF (Phase separation של HP1 מפרידה הטרוכרומטין). במיטוזה מתפנה רוב הקוהזין, וCondensin II + Topoisomerase II יחד עם Condensin I (לולאות-בתוך-לולאות) מביאים לדחיסה של פי ~10,000 מ-2 nm ל-1,400 nm (PDF pp. 261–268)."
+            }
+          ]
+        },
+        {
+          "type": "mini_quiz",
+          "quizNum": 2,
+          "totalQuizzes": 3,
+          "coversSteps": "שלבים 3–4",
+          "question": "אילו אמיתות אפיגנטיות ומבניות מאפיינות את **הכרומוזום באינטרפאזה ובמיטוזה**?",
+          "options": [
+            "התפשטות Reader–Writer ב-PEV; חלוקה שווה של טטרמרי H3–H4 (CENP-A/H3K9me3); אונקו-היסטון H3K27M ⊣ PRC2; גרעין הפוך בקני לילה; ו-Cohesin→CTCF מול Condensin I/II.",
+            "נוקלאוזומי הליבה מוחלפים כולם בבת אחת ע״י גן H4 הווריאנטי היחיד בשלב G0, וטבעת ה-CTCF מזריקה טרנספוזונים לליזין בדרוזופילה ללא מתילציה כלל.",
+            "טכניקת Hi-C מראה שכל 46 הכרומוזומים סבוכים כקשר בלתי נפרד, ובעת מיטוזה קוהזין עוגן כל לולאה אל קרום המיטוכונדריה בעוד H3K9me3 מדליק שעתוק באקסונים.",
+            "בצנטרומרים האנושיים רצף קצר בודד של 125 bp מכריע לבדו בלי צורך ב-CENP-A, ובמיטוזה נפרשים הכרומוזומים לכפל אורכם האינטרפאזי כדי להימנע מהפרדה בציר."
+          ],
+          "correctIndex": 0,
+          "simpleReteach": "**Reader–Writer + חלוקה שווה של טטרמר H3–H4 (CENP-A, H3K27M)**; **גרעין הפוך בהיעדר עגינת למינה**; **באינטרפאזה Cohesin ← CTCF (TADs) ובמיטוזה Condensin II + I**!",
+          "correctExplanation": "מדויק מאוד! מנגנוני זיכרון אפיגנטי, TADs וקיפול מיטוטי סדורים בבהירות."
+        },
+        {
+          "type": "concept",
+          "conceptNum": 5,
+          "totalConcepts": 5,
+          "title": "אבולוציית הגנום — שימור 10%, שעון מולקולרי, גלובינים ושונות באדם",
+          "diagramId": "molbio_ch04_unit5_genome_evolution_synteny_snvs",
+          "diagramCaption": "איור 5: פילוח גנום האדם (~50% טרנספוזונים, ~10% שמור מול טענת ENCODE), מאזן הוספה/מחיקה (Fugu 0.4 Gb vs Lungfish 300×, אזורי Synteny), שעונים מולקולריים (HAR1F, mtDNA vs rRNA), הכפלת גלובינים (500/300 Mya) ונוגדנים (רקומבינציה אינטרונית), וקיבוע נייטרלי 1/(2N) + GWAS (SNVs) ו-(CA)n בפלילים (Figs. 4–63..4–78, Table 4–3)",
+          "sentences": [
+            "רק כ-**10% מן הגנום האנושי שמור פונקציונלית** (~4.5% שמורים רב-מינית — ורק רבע מהם אקסונים! — ועוד 5% מופחתי שונות), בעוד ~50% הם שרידי **טרנספוזונים** והשאר חופשי לנדוד (**Fugu 0.4 Gb נטול רטרוטרנספוזונים באינטרונים**, מול Lungfish 300×; 180 שברי **Synteny** מאב משותף לעכבר לפני ~90 Mya). **שעונים מולקולריים** רצים מהר באינטרונים, פסאודוגנים ו-mtDNA (~2% ניאנדרתלי) ולאט בהיסטונים/rRNA; אבולוציית **HAR1F (18 שינויים בקורטקס)** והכפלות גלובינים (α2β2 500 Mya, הפרדה בטרנסלוקציה 300 Mya, אימונוגלובולינים דרך אינטרונים) בנו מורכבות (PDF pp. 268–282).",
+            "באוכלוסייה של N פרטים, הסיכוי ל**קיבוע מוטציה נייטרלית** הוא **1/(2N) תוך ~4N דורות** (~800,000 שנה מ-~10,000 אבות), ו**אפקט מייסדים** מעלה שכיחות אללים נדירים; כל ילוד צובר 50–100 מוטציות de novo. מבין 3–4 מיליון **SNVs**, מעל **95% נפוצים עם אפקט חלש (GWAS)** בעוד אללים רבי-עוצמה נדירים, והזיהוי הפלילי מבוסס על החלקות פולימרז ברצפי **(CA)n** (PDF pp. 282–288)."
+          ],
+          "originalMapping": [
+            {
+              "original": "~10% of the human genome is conserved under selection (~4.5% multispecies + 5% constrained human variation; vs ENCODE 76% noise), ~50% transposon fossils; Fugu (0.4 Gb) purged intronic transposons while mouse-human share synteny (~90 Mya, ~180 breaks). Variable molecular clocks track HAR1F (cortex), ~2% Neanderthal DNA, globin duplications (500/300 Mya), and exon recombination.",
+              "simplified": "רק כ-10% מן הגנום האנושי שמור פונקציונלית (~4.5% שמורים רב-מינית — ורק רבע מהם אקסונים! — ועוד 5% מופחתי שונות), בעוד ~50% הם שרידי טרנספוזונים והשאר חופשי לנדוד (Fugu 0.4 Gb נטול רטרוטרנספוזונים באינטרונים, מול Lungfish 300×; 180 שברי Synteny מאב משותף לעכבר לפני ~90 Mya). שעונים מולקולריים רצים מהר באינטרונים, פסאודוגנים ו-mtDNA (~2% ניאנדרתלי) ולאט בהיסטונים/rRNA; אבולוציית HAR1F (18 שינויים בקורטקס) והכפלות גלובינים (α2β2 500 Mya, הפרדה בטרנסלוקציה 300 Mya, אימונוגלובולינים דרך אינטרונים) בנו מורכבות (PDF pp. 268–282)."
+            },
+            {
+              "original": "Neutral fixation occurs at probability 1/(2N) over ~4N generations; founder effects elevate rare alleles and each birth carries 50–100 de novo mutations. Over 95% of 3–4M human SNVs are common weak-effect variants used in GWAS, while polymerase slippage in (CA)n repeats underpins DNA forensics.",
+              "simplified": "באוכלוסייה של N פרטים, הסיכוי לקיבוע מוטציה נייטרלית הוא 1/(2N) תוך ~4N דורות (~800,000 שנה מ-~10,000 אבות), ואפקט מייסדים מעלה שכיחות אללים נדירים; כל ילוד צובר 50–100 מוטציות de novo. מבין 3–4 מיליון SNVs, מעל 95% נפוצים עם אפקט חלש (GWAS) בעוד אללים רבי-עוצמה נדירים, והזיהוי הפלילי מבוסס על החלקות פולימרז ברצפי (CA)n (PDF pp. 282–288)."
+            }
+          ]
+        },
+        {
+          "type": "mini_quiz",
+          "quizNum": 3,
+          "totalQuizzes": 3,
+          "coversSteps": "שלב 5",
+          "question": "מה מאפיין במדויק את אבולוציית הגנום האנושי, מדד **Fugu**, שעונים מולקולריים וקריטריון **GWAS / (CA)n**?",
+          "options": [
+            "רצפי (CA)n לעולם אינם מועתקים בהחלקה ולכן אינם משתנים בין פרטים, והאקסונים הקונסטיטוטיביים של דג-אבו-נפחא מוחלפים באינטרוני טרנספוזונים ארוכים.",
+            "שעונים מולקולריים מודדים שכיחות גבוהה רק על ידי 5 צנטרומרים פעילים, ומוטציה נייטרלית מתקבעת תמיד בסיכוי 2N בפחות מדור אחד באדם.",
+            "מחקר ה-ENCODE הוכיח כי 99% מגנום האדם מקודד ישירות לחומצות אמינו, ושעוני ה-rRNA מתקתקים מהר פי 50 יותר מאינטרונים או מפסאודוגנים.",
+            "~10% משומר (4.5%+5%), דג Fugu (0.4 Gb) איבד עודפי אינטרונים, HAR1F, גלובינים התפצלו 500/300 Mya, קיבוע 1/(2N) (4N דורות), ו-GWAS/(CA)n."
+          ],
+          "correctIndex": 3,
+          "simpleReteach": "**~10% שמור** מול רעש, **Fugu 0.4 Gb**, **שעונים איטיים (rRNA/היסטון) vs מהירים (mtDNA/אינטרון/HAR1F)**, **גלובינים (500/300 Mya)**, **קיבוע נייטרלי 1/(2N) (4N דורות)** ו-**מעל 95% SNVs חלשים (GWAS) / (CA)n פלילי**!",
+          "correctExplanation": "מעולה! השלמת את פרק 4 במלואו (סילבוס מלא ללא החרגות) — וכעת אל פרק 5 על שכפול, תיקון ורקומבינציית DNA!"
+        }
+      ]
+    },
+    "lesson_molecular-biology-ch-05": {
+      "lessonId": "lesson_molecular-biology-ch-05",
+      "chapterId": "molecular-biology-ch-05",
+      "title": "שכפול, תיקון ורקומבינציה של DNA",
+      "needsVerification": [],
+      "steps": [
+        {
+          "type": "concept",
+          "conceptNum": 1,
+          "totalConcepts": 5,
+          "title": "נאמנות 10⁻¹⁰, כיווניות 5′→3′, CMG/Pol α/δ/ε, MMR ו-Topoisomerases",
+          "diagramId": "molbio_ch05_unit1_replication_fork_fidelity",
+          "diagramCaption": "איור 1: נאמנות משולבת 10⁻¹⁰ (10⁵ פילמור × 10² הגהה 3′→5′ × 10³ MutS/MutL); הסיבה להגבלת 5′→3′ ותחלי RNA (\"העתק חשוד\"); מזלג אאוקריוטי (CMG 11 ת״י במוביל, Pol ε במוביל, Pol α/δ+PCNA ב-200 nt אוקזקי, RPA); זיהוי GATC ב-E. coli מול PCNA/פערים/rNTPs (HNPCC); ו-Topo I (ללא ATP) מול Topo II (ATP, פלואורוקוינולונים) (Figs. 5–1..5–23, Table 5–1)",
+          "sentences": [
+            "קצב הטעויות הנמוך להפליא של **~10⁻¹⁰ לחלוקה** (זהה תוך פי 3 בחיידק ובאדם — ~70 מוטציות לקו נבט, מגביל לעד ~30,000 גנים חיוניים) מושג מכיווניות פילמור מחויבת-**5′→3′** המאפשרת ל-**3′→5′ exonuclease** לכרות טעויות בלי להשמיד קצה משופעל, בעוד **Primase** יוצר תחלי **RNA** (~10 nt, \"העתק חשוד\") לאיטום ע״י פולימרז מתקן ו-Ligase + ATP (PDF pp. 293–301).",
+            "באאוקריוטים נפרם המזלג בידי הליקאז **CMG (11 ת״י על המוביל**, הפוך מהבקטריה) עם **RPA**, **Pol ε** (מוביל) ו-**Pol α/δ + PCNA** (~200 nt אוקזקי). מאחור מזהה **MutS/MutL** את הגדיל החדש לפי **GATC (Dam)** בחיידק ולפי **כיווניות PCNA + פערים + סילוק rNTPs** באדם (HNPCC / Aicardi–Goutières); מלפנים משחררים פיתולים **Topo I (ללא ATP)** ו-**Topo II (שער כפול + ATP, יעד פלואורוקוינולונים)** (PDF pp. 301–311)."
+          ],
+          "originalMapping": [
+            {
+              "original": "Combined ~10^-10 fidelity (~3x10^-10 in E. coli, ~1x10^-10 in humans; ~30,000 essential gene limit) requires 5'→3' synthesis so 3'→5' exonucleolytic proofreading preserves an extendable 3'-OH, while primase RNA primers (~10 nt) mark suspect copy for DNA replacement and ATP-driven ligation.",
+              "simplified": "קצב הטעויות הנמוך להפליא של ~10⁻¹⁰ לחלוקה (זהה תוך פי 3 בחיידק ובאדם — ~70 מוטציות לקו נבט, מגביל לעד ~30,000 גנים חיוניים) מושג מכיווניות פילמור מחויבת-5′→3′ המאפשרת ל-3′→5′ exonuclease לכרות טעויות בלי להשמיד קצה משופעל, בעוד Primase יוצר תחלי RNA (~10 nt, \"העתק חשוד\") לאיטום ע״י פולימרז מתקן ו-Ligase + ATP (PDF pp. 293–301)."
+            },
+            {
+              "original": "Eukaryotic CMG helicase (11 subunits on leading template), RPA, Pol ε, and Pol α/δ with PCNA advance the fork. MutS/MutL strand-directed mismatch repair uses Dam/GATC lag in bacteria vs PCNA orientation/gaps (plus rNTP removal; HNPCC/Aicardi-Goutières), while Topo I (ATP-free nick) and Topo II (ATP ds-gate; fluoroquinolone target) relieve tension.",
+              "simplified": "באאוקריוטים נפרם המזלג בידי הליקאז CMG (11 ת״י על המוביל, הפוך מהבקטריה) עם RPA, Pol ε (מוביל) ו-Pol α/δ + PCNA (~200 nt אוקזקי). מאחור מזהה MutS/MutL את הגדיל החדש לפי GATC (Dam) בחיידק ולפי כיווניות PCNA + פערים + סילוק rNTPs באדם (HNPCC / Aicardi–Goutières); מלפנים משחררים פיתולים Topo I (ללא ATP) ו-Topo II (שער כפול + ATP, יעד פלואורוקוינולונים) (PDF pp. 301–311)."
+            }
+          ]
+        },
+        {
+          "type": "concept",
+          "conceptNum": 2,
+          "totalConcepts": 5,
+          "title": "רישוי מוצאים (G1→S), שכפול כרומטין, טלומראז ו-Shelterin",
+          "diagramId": "molbio_ch05_unit2_origins_histones_telomerase",
+          "diagramCaption": "איור 2: E. coli (ori יחיד 4.6 Mb, DnaA/B/C, 1,000 nt/s ← עיכוב SeqA על GATC×11) מול אאוקריוט (50 nt/s, 30,000–50,000 מוצאים; טעינת Mcm ע״י ORC/Cdc6/Cdt1 ב-G1 ← השלמת CMG וחסימת ORC בזרחון ב-S); העברת נוקלאוזומים ב-FACT, CAF1 ו-NAP1 (תוחמי 200 nt אוקזקי); אוביקוויטינציית CMG בהתנגשות; וטלומראז (RNA 451 nt + RT, GGGTTA) עם Shelterin/t-loop (Figs. 5–24..5–36)",
+          "sentences": [
+            "בהשוואה לחיידק (1 מוצא, 1,000 nt/s, **SeqA** מעכב GATC חצי-ממותל ~15 דקות), גנום האדם (~50 nt/s) נסמך על **30,000–50,000 מוצאים** ב-S (~8 שעות) שבהם ה**רישוי** (ORC + Cdc6 + Cdt1 טוען 2× Mcm ב-**G1**) וה**הפעלה** (CMG + **זרחון משתק-ORC** ב-**S**) מופרדים זמנית לשכפול יחיד. המזלג נעזר ב-**FACT**, **מחצה אקראית H3–H4 ל-CAF1** ו-H2A–H2B ב-NAP1 (קובעי אורך אוקזקי ~200 nt), ונפגש לאוביקוויטינציית **CMG** (PDF pp. 311–321).",
+            "בקצות לינאריים משלים **טלומראז (10 חלבונים + 451 nt RNA + RT)** חזרות **GGGTTA** בזנב 3′ כדי לאפשר השלמה מאחרת, וקומפלקס **Shelterin + t-loop** מונעים איחוי כרומוזומים שגוי. איבוד **100–200 nt/חלוקה** מביא סומטיות ל**סנסנציה** (~60 חלוקות), בעוד **~90% מתאי הסרטן** משפעלים טלומראז ומוטציית החסר ב-RNA הטלומראזי מובילה ל-**Dyskeratosis congenita** (PDF pp. 320–323)."
+          ],
+          "originalMapping": [
+            {
+              "original": "Unlike bacteria (single origin, 1,000 nt/s, SeqA on hemimethylated GATC), human replication (~50 nt/s, 30,000–50,000 origins) separates G1 Mcm licensing (ORC/Cdc6/Cdt1) from S-phase CMG activation and ORC inactivation. FACT, CAF1 (50:50 H3-H4), and NAP1 restore chromatin (~200 nt Okazaki limit), while terminating CMGs are ubiquitylated.",
+              "simplified": "בהשוואה לחיידק (1 מוצא, 1,000 nt/s, SeqA מעכב GATC חצי-ממותל ~15 דקות), גנום האדם (~50 nt/s) נסמך על 30,000–50,000 מוצאים ב-S (~8 שעות) שבהם הרישוי (ORC + Cdc6 + Cdt1 טוען 2× Mcm ב-G1) וההפעלה (CMG + זרחון משתק-ORC ב-S) מופרדים זמנית לשכפול יחיד. המזלג נעזר ב-FACT, מחצה אקראית H3–H4 ל-CAF1 ו-H2A–H2B ב-NAP1 (קובעי אורך אוקזקי ~200 nt), ונפגש לאוביקוויטינציית CMG (PDF pp. 311–321)."
+            },
+            {
+              "original": "Telomerase (10 subunits, internal 451-nt RNA template + RT) extends GGGTTA 3' overhangs while shelterin and t-loops mask ends from break repair. Erosion of 100–200 nt/division triggers senescence (~60 divisions), ~90% of cancers reactivate telomerase, and telomerase RNA deficiency causes dyskeratosis congenita.",
+              "simplified": "בקצות לינאריים משלים טלומראז (10 חלבונים + 451 nt RNA + RT) חזרות GGGTTA בזנב 3′ כדי לאפשר השלמה מאחרת, וקומפלקס Shelterin + t-loop מונעים איחוי כרומוזומים שגוי. איבוד 100–200 nt/חלוקה מביא סומטיות לסנסנציה (~60 חלוקות), בעוד ~90% מתאי הסרטן משפעלים טלומראז ומוטציית החסר ב-RNA הטלומראזי מובילה ל-Dyskeratosis congenita (PDF pp. 320–323)."
+            }
+          ]
+        },
+        {
+          "type": "mini_quiz",
+          "quizNum": 1,
+          "totalQuizzes": 3,
+          "coversSteps": "שלבים 1–2",
+          "question": "אילו מן המנגנונים הבאים משמרים במדויק את אמינות השכפול, את בקרת המוצאים ואת הגנת הטלומרים?",
+          "options": [
+            "סינתזת DNA מתבצעת ב-Leading בכיוון 3′→5′, והאנזים MutS מסמן באאוקריוט רק את רצפי GATC הממותלים של מנוע DnaA.",
+            "שילוב 10⁻¹⁰, Primase RNA כ-\"העתק חשוד\", הפרדת G1 (Mcm) / S (CMG + חסימת ORC), חציית H3–H4 (CAF1/FACT), וטלומראז (451 nt RNA) + Shelterin.",
+            "שלוש הפולימרזות האאוקריוטיות פועלות ללא טבעת PCNA, והטלומרים מוגנים באמצעות איחוד מתמשך ע״י ליגאז והטרודימרי Ku.",
+            "כל פולימרז חופשי מתחיל de novo ללא צורך בפריימר RNA, והליקאז CMG פורם בחזרה רק בסיום חלוקת ה-G0 העוברית."
+          ],
+          "correctIndex": 1,
+          "simpleReteach": "**10⁻¹⁰ = פילמור × הגהה (5′→3′) × MMR (PCNA/GATC)**; **רישוי Mcm ב-G1 מול CMG/חסימת ORC ב-S**; **FACT/CAF1** ו-**טלומראז (451 nt RNA + Shelterin/t-loop)**!",
+          "correctExplanation": "מדויק מאוד! איגדת היטב את שלב השכפול, הרישוי התלוי במחזור התא, תנועת ההיסטונים וטלומראז."
+        },
+        {
+          "type": "concept",
+          "conceptNum": 3,
+          "totalConcepts": 5,
+          "title": "נזקים אנדוגניים, BER/NER/TC-NER, TLS ושברי דו-גדיל",
+          "diagramId": "molbio_ch05_unit3_dna_repair_pathways",
+          "diagramCaption": "איור 3: 18,000 דה-פורינציה ו-100 C→U ביום (למה T ולא U? — ו-5mC→T אחראי לשליש מחלות תורשתיות); BER (Base-flipping Glycosylase + AP endonuclease) vs NER (~30 nt, XP ו-TC-NER Cockayne); היפוך O6-meG החד-פעמי; TLS (PCNA-Ub, ללא הגהה, Pol η); ו-NHEJ (Ku, מעל 2,000 צלקות, V(D)J) לצד ATM/ATR (Tables 5–2..5–3, Figs. 5–37..5–46)",
+          "sentences": [
+            "מתוך רבבות פגמים יומיים (18,000 דה-פורינציות, 100 C→U), שרידות מוטציה היא מתחת ל-0.02%: הצבת **T ולא U** מאפשרת ל-Uracil DNA glycosylase לסלק C שניזוק (5-methyl-C→T חומק ותורם ל-**~1/3 ממוטציות מחלות תורשתיות**!). **BER** (Glycosylase Base-flipping + AP endo) מתקן בסיסים פגומים בודדים; **NER** (~30 nt, נפגע ב-XP ובשעתוק **TC-NER / Cockayne**) מסלק עיוותי סליל (T–T dimers), ו-O6-meG עובר העברת מתיל קטלנית-לאנזים (PDF pp. 323–332).",
+            "מול עומסי נזק ב-S מגויסות **7 פולימרזות TLS** חסרות הגהה (Pol η ב-XP variant) ע״י **אוביקוויטינציית PCNA**. שברי דו-גדיל בסומטיות מתוקנים בעיקר ב-**NHEJ** (הטרודימר **Ku**; מותיר מעל 2,000 צלקות בגיל 70 ובשימוש V(D)J) ולא ב-HR (S/G2), בעוד **ATM (DSB, AT)** ו-**ATR (SSB, Seckel)** משהים את מחזור התא להשלמת תיקון (PDF pp. 331–334)."
+          ],
+          "originalMapping": [
+            {
+              "original": "Less than 0.02% of daily lesions (~18,000 depurinations, 100 C→U) persist. Using T lets uracil DNA glycosylase catch C→U, whereas 5mC→T (natural T-G mismatch) causes ~1/3 of inherited single-base disease mutations. BER fixes single bases via base-flipping + AP endo; NER (~30 nt, XP/Cockayne TC-NER) excises bulky distortions; O6-meG uses suicidal methyl transfer.",
+              "simplified": "מתוך רבבות פגמים יומיים (18,000 דה-פורינציות, 100 C→U), שרידות מוטציה היא מתחת ל-0.02%: הצבת T ולא U מאפשרת ל-Uracil DNA glycosylase לסלק C שניזוק (5-methyl-C→T חומק ותורם ל-~1/3 ממוטציות מחלות תורשתיות!). BER (Glycosylase Base-flipping + AP endo) מתקן בסיסים פגומים בודדים; NER (~30 nt, נפגע ב-XP ובשעתוק TC-NER / Cockayne) מסלק עיוותי סליל (T–T dimers), ו-O6-meG עובר העברת מתיל קטלנית-לאנזים (PDF pp. 323–332)."
+            },
+            {
+              "original": "In S-phase emergencies, clamp ubiquitylation switches in one of 7 proofreading-deficient human translesion polymerases (e.g. Pol η). Double-strand breaks in somatic cells rely predominantly on Ku-mediated NHEJ (over 2,000 deletion scars by age 70; also V(D)J), while ATM (DSBs) and ATR (SSBs) trigger cell-cycle checkpoints.",
+              "simplified": "מול עומסי נזק ב-S מגויסות 7 פולימרזות TLS חסרות הגהה (Pol η ב-XP variant) ע״י אוביקוויטינציית PCNA. שברי דו-גדיל בסומטיות מתוקנים בעיקר ב-NHEJ (הטרודימר Ku; מותיר מעל 2,000 צלקות בגיל 70 ובשימוש V(D)J) ולא ב-HR (S/G2), בעוד ATM (DSB, AT) ו-ATR (SSB, Seckel) משהים את מחזור התא להשלמת תיקון (PDF pp. 331–334)."
+            }
+          ]
+        },
+        {
+          "type": "concept",
+          "conceptNum": 4,
+          "totalConcepts": 5,
+          "title": "רקומבינציה הומולוגית — Mre11, שלשות RecA/Rad51, Brca1/2 ומיוזה",
+          "diagramId": "molbio_ch05_unit4_hr_reca_holliday",
+          "diagramCaption": "איור 4: חלוקה ב-S/G2 — כרסום Mre11 5′→3′ (Brca1), ציפוי SSB וטעינת Rad51/RecA (Brca2) ב-ATP לקבוצות שלשות מתוחות (דגימה בלי הידרוליזה, ייצוב ≥15 nt, פירוק ב-ATP); הצלת שבר חד-צדדי ו-Fork reversal מול LOH; ומיוזה (DSB יזום ע״י Spo11 ← נדידת RuvA/B בצמתי הולידיי כפולים, ~90% אי-הצלבה מול Crossover control ו-Gene conversion) (Figs. 5–47..5–57)",
+          "sentences": [
+            "בשלבי **S/G2** כורסם הנוקלאז **Mre11** קצוות שבר ב-5′→3′ (בשליטת **Brca1** ומול **LOH** אם נבחרת תבנית הומולוג זר), ו-**Brca2** מרכיב את סיב **RecA/Rad51 + ATP** שבו ssDNA מתארגן ב**שלשות נוקלאוטידים מתוחות**: הסריקה ללא הידרוליזת ATP, הייצוב דורש **≥15 nt**, וההידרוליזה מפרקת את הסיב! כך נשקמים שבר **חד-צדדי** ומזלג תקוע ב-**Fork reversal** ב\"מפעלי תיקון\" גרעיניים (PDF pp. 335–341).",
+            "במיוזה, קומפלקס **Spo11** חותך בכוונה את ה-DNA (מופנה להומולוג ההורי): **כ-90%** באדם נפתרים כאי-הצלבה, והשאר יוצרים **צמתי הולידיי כפולים** הנודדים במנועי ה-ATPase **RuvA/RuvB** לחלוקת הצלבות מבוקרות (Crossover control). כאשר מתוקן באקראי שוני הטרודופלקס ע״י MMR, מתקבל היפוך מנדלי ל-**3:1 (Gene conversion)** (PDF pp. 341–345)."
+          ],
+          "originalMapping": [
+            {
+              "original": "During S/G2, Mre11 nuclease (regulated by Brca1) resects 5' ends to avoid NHEJ and bias sister-chromatid repair (preventing LOH). Brca2 loads RecA/Rad51-ATP filaments holding ssDNA in stretched triplets—homology search requires no ATP hydrolysis, ≥15 nt pairs stabilize, and ATP hydrolysis disassembles the filament to rescue one-sided or stalled forks.",
+              "simplified": "בשלבי S/G2 כורסם הנוקלאז Mre11 קצוות שבר ב-5′→3′ (בשליטת Brca1 ומול LOH אם נבחרת תבנית הומולוג זר), ו-Brca2 מרכיב את סיב RecA/Rad51 + ATP שבו ssDNA מתארגן בשלשות נוקלאוטידים מתוחות: הסריקה ללא הידרוליזת ATP, הייצוב דורש ≥15 nt, וההידרוליזה מפרקת את הסיב! כך נשקמים שבר חד-צדדי ומזלג תקוע ב-Fork reversal ב\"מפעלי תיקון\" גרעיניים (PDF pp. 335–341)."
+            },
+            {
+              "original": "In meiosis, Spo11 makes programmed DSBs routed to homologs. ~90% resolve as non-crossovers, while double Holliday junctions branch-migrate via RuvA/RuvB ATPases and resolve under crossover control (≥1 per chromosome). Random mismatch repair across heteroduplexes yields 3:1 gene conversion.",
+              "simplified": "במיוזה, קומפלקס Spo11 חותך בכוונה את ה-DNA (מופנה להומולוג ההורי): כ-90% באדם נפתרים כאי-הצלבה, והשאר יוצרים צמתי הולידיי כפולים הנודדים במנועי ה-ATPase RuvA/RuvB לחלוקת הצלבות מבוקרות (Crossover control). כאשר מתוקן באקראי שוני הטרודופלקס ע״י MMR, מתקבל היפוך מנדלי ל-3:1 (Gene conversion) (PDF pp. 341–345)."
+            }
+          ]
+        },
+        {
+          "type": "mini_quiz",
+          "quizNum": 2,
+          "totalQuizzes": 3,
+          "coversSteps": "שלבים 3–4",
+          "question": "אילו עובדות מרכזיות מחברות נכונה את **תיקון ה-DNA** לבין **רקומבינציה הומולוגית** במיטוזה ובמיוזה?",
+          "options": [
+            "שלב הגיהוץ ב-BER מסיר מקטעי 30 nt, והיפוך ישיר של O6-methylguanine מתמחזר עשרות פעמים בידי אותו האנזים בלי איבודו.",
+            "חיפוש שלשות ה-RecA/Rad51 מבזבז שלוש מולקולות ATP על כל בסיס בודד שנדגם בחיפוש, ואילו Spo11 משחזר שברים רק מחוץ לגרעין.",
+            "טבעת Ku של NHEJ מותאמת אידיאלית לחיבור מדויק של שבר מזלג חד-צדדי ב-S, וכל מוטציה בחלבון Brca2 מאיצה את טעינת ה-Rad51.",
+            "5mC→T (~1/3 מחלות); BER (1 nt) vs NER (~30 nt); NHEJ (Ku, צלקות) מול HR (Mre11 ב-S/G2, שלשות Rad51 מ-15 nt, Spo11, Gene conversion)."
+          ],
+          "correctIndex": 3,
+          "simpleReteach": "**5mC→T (1/3)**; **BER (1 nt) vs NER (~30 nt, XP/Cockayne)**; **NHEJ (Ku) מול HR ב-S/G2 (Mre11, שלשות Rad51 [ייצוב 15 nt], Brca1/2, Spo11/RuvA/B ← Gene conversion)**!",
+          "correctExplanation": "ממוקד וברור! ההבחנות בין נתיבי חיתוך, צלקות Ku, סיב Rad51 ו-Gene conversion מדויקות לחלוטין."
+        },
+        {
+          "type": "concept",
+          "conceptNum": 5,
+          "totalConcepts": 5,
+          "title": "טרנספוזונים (DNA, LTR, L1/Alu), SARS-CoV-2 ו-Cre / LoxP",
+          "diagramId": "molbio_ch05_unit5_transposons_virus_cre_lox",
+          "diagramCaption": "איור 5: 3 מחלקות טרנספוזונים — DNA-only (הופכיות, Direct repeats, AmpR, V(D)J, Helitrons), LTR-retrotransposons (RT+Integrase, HIV), ו-L1/Alu (מעל 30% באדם, 3′–OH פריימינג במטרה, Factor VIII); SARS-CoV-2 ([+] 30 kb RNA, בועות ER, 3′→5′ הגהה vs Remdesivir/Molnupiravir); ושחלוף שמרני תלוי-אתר (אי-צורך בסינתזה, Salmonella H1/H2 ו-Cre/LoxP) (Table 5–4, Figs. 5–58..5–66)",
+          "sentences": [
+            "שלוש מחלקות הטרנספוזונים (Table 5–4): **DNA-only** (קצוות הופכיים, Direct repeats בהחדרה, עמידות AmpR, אב ה-V(D)J, ו-**Helitrons** הגוררים מקטעי מארח כמעגל ssDNA); **Retroviral-like** (LTR + RT + Integrase, כמו ב-**HIV**); ו-**Nonretroviral (L1/LINE ו-Alu/SINE, מעל 30% מאדם!)** החורצים את גדיל היעד לפרימינג ישיר מ-3′–OH. להבדיל, לנגיף ה-RNA **SARS-CoV-2** (~30,000 nt, בחללי ER) הגהת **3′→5′ exonuclease** המסכלת Remdesivir אך מפסידה ל-Molnupiravir (PDF pp. 346–354).",
+            "**שחלוף שמרני תלוי-אתר** מחייב אתר הכרה זהה **בשני** שותפיו ושומר קוולנטית את האנרגיה של הפוספט כך **שלא נדרשת כלל סינתזת DNA**. בהתאם לנטיות הקצוות, האנזים מפיק שילוב/מחיקת טבעת או **היפוך (Inversion)**: כך מהפכת **Salmonella** מקטע DNA בן 1,000 bp הכולל פרומוטור (אחת ל-10⁵ חלוקות) למעבר פאזות **Flagellin H1/H2**, ובגנטיקה הפונקציונלית מפעיל המדען את **Cre Recombinase** למחיקת גנים ברקמה ספציפית בין אתרי **LoxP** (PDF pp. 354–356)."
+          ],
+          "originalMapping": [
+            {
+              "original": "Three transposon classes: DNA-only (inverted repeats, staggered direct repeats, bacterial resistance, V(D)J origin; replicative ssDNA-circle helitrons), LTR retrotransposons (RT + integrase; HIV relative), and LINE/SINE (over 30% of human DNA; target 3'-OH-primed RT). RNA-only SARS-CoV-2 (~30 kb, ER membranes) carries a rare 3'→5' exonuclease countering remdesivir.",
+              "simplified": "שלוש מחלקות הטרנספוזונים (Table 5–4): DNA-only (קצוות הופכיים, Direct repeats בהחדרה, עמידות AmpR, אב ה-V(D)J, ו-Helitrons הגוררים מקטעי מארח כמעגל ssDNA); Retroviral-like (LTR + RT + Integrase, כמו ב-HIV); ו-Nonretroviral (L1/LINE ו-Alu/SINE, מעל 30% מאדם!) החורצים את גדיל היעד לפרימינג ישיר מ-3′–OH. להבדיל, לנגיף ה-RNA SARS-CoV-2 (~30,000 nt, בחללי ER) הגהת 3′→5′ exonuclease המסכלת Remdesivir אך מפסידה ל-Molnupiravir (PDF pp. 346–354)."
+            },
+            {
+              "original": "Conservative site-specific recombination demands specific sites on both partners and conserves phosphodiester energy via transient covalent intermediates—requiring no DNA synthesis. Relative orientation toggles integration/excision vs inversion (Salmonella flagellin phase variation H1/H2), harnessed experimentally via tissue-specific Cre/LoxP gene deletion.",
+              "simplified": "שחלוף שמרני תלוי-אתר מחייב אתר הכרה זהה בשני שותפיו ושומר קוולנטית את האנרגיה של הפוספט כך שלא נדרשת כלל סינתזת DNA. בהתאם לנטיות הקצוות, האנזים מפיק שילוב/מחיקת טבעת או היפוך (Inversion): כך מהפכת Salmonella מקטע DNA בן 1,000 bp הכולל פרומוטור (אחת ל-10⁵ חלוקות) למעבר פאזות Flagellin H1/H2, ובגנטיקה הפונקציונלית מפעיל המדען את Cre Recombinase למחיקת גנים ברקמה ספציפית בין אתרי LoxP (PDF pp. 354–356)."
+            }
+          ]
+        },
+        {
+          "type": "mini_quiz",
+          "quizNum": 3,
+          "totalQuizzes": 3,
+          "coversSteps": "שלב 5",
+          "question": "אילו אמירות מתארות כהלכה את עולם **הטרנספוזונים, הנגיפים ורקומבינצית Cre / LoxP**?",
+          "options": [
+            "L1/Alu (מעל 30% מאדם, פרימינג 3′–OH ביעד); V(D)J ממקור DNA-only; 3′→5′ הגהה ב-SARS-CoV-2; ושחלוף שמרני תלוי-אתר בשני הגדילים ללא סינתזת DNA (H1/H2, Cre/LoxP).",
+            "רקומבינאז Cre נדבק לכל רצף אקראי בגנום בדומה ל-L1, וצורך בכל פעולה הידרוליזת עשרה טריפוספטים וסינתזה מסיבית של גדילים חלופיים דרך Pol α.",
+            "אלמנטי Helitron ביונקים עוברים דרך מתווך RNA של LTR, ונגיף ה-SARS-CoV-2 אינו משכפל כלל מחוץ לגרעין משום שהוא תלוי באינטגראז מארח.",
+            "אחת לאלף לידות אנושיות נדרשת חדירת L1 לפגיעה בחצי מהמוגלובין הדם, והאנדונוקלאז של Alu אינו תלוי כלל באנזימים שנוצרים בגן L1."
+          ],
+          "correctIndex": 0,
+          "simpleReteach": "**LINE/SINE (מעל 30%) בפרימינג 3′–OH**, **DNA-only → V(D)J**, **SARS-CoV-2 בהגהת 3′→5′**, ו**שחלוף שמרני תלוי-אתר בשני הצדדים בלי סינתזה (Salmonella H1/H2, Cre/LoxP)**!",
+          "correctExplanation": "שלמות מוחלטת! סיימת את פרק 5 על שכפול, תיקון, רקומבינציה והאלמנטים הניידים במלואו."
+        }
+      ]
+    },
+    "lesson_molecular-biology-ch-06": {
+      "lessonId": "lesson_molecular-biology-ch-06",
+      "chapterId": "molecular-biology-ch-06",
+      "title": "כיצד תאים קוראים את הגנום: מ-DNA לחלבון",
+      "needsVerification": [],
+      "steps": [
+        {
+          "type": "concept",
+          "conceptNum": 1,
+          "totalConcepts": 5,
+          "title": "שעתוק RNAP (5′→3′ בלי פריימר), חלוקת Pol I–III ו-TFIIH",
+          "diagramId": "molbio_ch06_unit1_transcription_polii_ctd",
+          "diagramCaption": "איור 1: בועת השעתוק (~9 bp היבריד, הוספת NTP 5′→3′ בלי פריימר, טעות ~1:10⁴, 3–5% mRNA מול ~80% rRNA); אתחול חיידקי (σ –35/–10, Scrunching, Gyrase) מול אאוקריוט (Table 6–2 Pol I/II/III; TFIID מכופף TATA ב-–30 ← TFIIH בהליקאז ATP + זרחון Ser5 על 52 חזרות CTD ו-Mediator) (Tables 6–1..6–3, Fig. 6–19)",
+          "sentences": [
+            "RNA Polymerase מחברת NTPs בכיוון **5′→3′ ללא פריימר** בהיבריד **~9 bp**, עד **~50 nt/s** ובדיוק **~1:10⁴** (קביל לעותקים זמניים; mRNA הוא 3–5% מכלל ה-RNA מול ~80% rRNA וכ-5,000 ncRNAs; Table 6–1). למרות דמיון במרכז **Mg²⁺**, פולימראזות חיידק (5 תת-יחידות + σ הסורק -35/-10 ב-Scrunching ו-DNA Gyrase) ו-Pol II (12 תת-יחידות) צמחו בשני ענפים עצמאיים (PDF pp. 363–372).",
+            "באאוקריוטים (**Table 6–2**), **Pol I** מפיקה 5.8S/18S/28S rRNA, **Pol II** משעתקת mRNA, miRNA, snoRNA, lncRNA ורוב snRNAs, ו-**Pol III** מפיקה tRNA ו-5S rRNA. אתחול Pol II (**Table 6–3**) נשען על **TFIID (TBP כופף TATA ב--30)**, Mediator, ו-**TFIIH** המפעיל הליקאז **ATP** לפרימת האתחול וקינאז המזרחן **Ser5** על **52 חזרות CTD** (PDF pp. 371–376)."
+          ],
+          "originalMapping": [
+            {
+              "original": "RNA polymerase extends 5'→3' without a primer across a ~9 bp hybrid (~50 nt/s, ~1 in 10⁴ error; mRNA 3–5% vs rRNA 80%). Bacterial (5-subunit + σ at -35/-10 with scrunching and DNA gyrase) and eukaryotic Pol II (12 subunits) represent two distinct lineages sharing Mg²⁺ catalytic domains.",
+              "simplified": "RNA Polymerase מחברת NTPs בכיוון 5′→3′ ללא פריימר בהיבריד ~9 bp, עד ~50 nt/s ובדיוק ~1:10⁴ (קביל לעותקים זמניים; mRNA הוא 3–5% מכלל ה-RNA מול ~80% rRNA וכ-5,000 ncRNAs; Table 6–1). למרות דמיון במרכז Mg²⁺, פולימראזות חיידק (5 תת-יחידות + σ הסורק -35/-10 ב-Scrunching ו-DNA Gyrase) ו-Pol II (12 תת-יחידות) צמחו בשני ענפים עצמאיים (PDF pp. 363–372)."
+            },
+            {
+              "original": "Eukaryotic Pol I makes large rRNAs, Pol II makes mRNAs plus miRNAs/snoRNAs/lncRNAs, and Pol III makes tRNAs and 5S rRNA. Pol II initiation uses TFIID (TBP bending -30 TATA), Mediator, and TFIIH (ATP helicase promoter melting + CTD Ser5 kinase across 52 heptad repeats).",
+              "simplified": "באאוקריוטים (Table 6–2), Pol I מפיקה 5.8S/18S/28S rRNA, Pol II משעתקת mRNA, miRNA, snoRNA, lncRNA ורוב snRNAs, ו-Pol III מפיקה tRNA ו-5S rRNA. אתחול Pol II (Table 6–3) נשען על TFIID (TBP כופף TATA ב--30), Mediator, ו-TFIIH המפעיל הליקאז ATP לפרימת האתחול וקינאז המזרחן Ser5 על 52 חזרות CTD (PDF pp. 371–376)."
+            }
+          ]
+        },
+        {
+          "type": "concept",
+          "conceptNum": 2,
+          "totalConcepts": 5,
+          "title": "עיבוד צמוד-CTD, ריבוזים U2+U6, טורפדו וגרעינון",
+          "diagramId": "molbio_ch06_unit2_capping_spliceosome_polya_nucleolus",
+          "diagramCaption": "איור 2: קוד CTD — Ser5-P לכיפת 5′–5′ של 7mG + 2′–O, ו-Ser2-P לשחבור וסיום 3′; הספלייסוזום כריבוזים (U2+U6 + 2 Mg²⁺, Lariat 2′–5′, ~8 ATP הגהה קינטית, EJC ו-SR/hnRNP; ~10% ממוטציות מחלות); CPSF/CstF + PAP (~200 A) + טורפדו 5′→3′; גרעינון תלת-פאזי (35S + snoRNAs) וגופיפי Cajal (PDF pp. 377–396)",
+          "sentences": [
+            "קוד ה-CTD מסנכרן עיבוד: **Ser5-P** מתקין כיפת **7mG בקשר הפוך 5′–5′** (עם 2′–O לזיהוי נגיפים), ו-**Ser2-P** מגייס את **ריבוזים הספלייסוזום (U2+U6 + 2 Mg²⁺)** הסוגר **Lariat 2′–5′** על ענף A בהגהה קינטית של **~8 ATP**, ומניח **EJC** בהכוונת אקסון (SR vs hnRNPs; **~10% ממוטציות מחלות באדם**) (PDF pp. 377–386).",
+            "סיום 3′ מערב **CPSF (AAUAAA) + CstF** ו-**PAP** המוסיף **~200 A מ-ATP ללא תבנית**, בעוד טורפדו **5′→3′** משחרר Pol II ואקסוזום גרעיני מפרק עודפים מתחת לסף NPC (40 kDa). ב**גרעינון** (קונדנסט תלת-פאזי, ~200 rDNA ב-5 כרומוזומים), **snoRNAs** מכווינים ~100 2′–O–Me + ~100 Ψ על 35S, וגופיפי **Cajal** מזרזים U4/U6 פי 10 (PDF pp. 387–396)."
+          ],
+          "originalMapping": [
+            {
+              "original": "CTD phosphorylation coordinates processing: Ser5-P recruits reverse 5'-to-5' 7mG capping + 2'-O methylation, while Ser2-P recruits the spliceosome ribozyme (U2+U6 + 2 Mg²⁺ catalytic core, ~8 ATP kinetic proofreading, 2'-5' intron lariat excision depositing EJC; ~10% of disease point mutations disrupt splicing).",
+              "simplified": "קוד ה-CTD מסנכרן עיבוד: Ser5-P מתקין כיפת 7mG בקשר הפוך 5′–5′ (עם 2′–O לזיהוי נגיפים), ו-Ser2-P מגייס את ריבוזים הספלייסוזום (U2+U6 + 2 Mg²⁺) הסוגר Lariat 2′–5′ על ענף A בהגהה קינטית של ~8 ATP, ומניח EJC בהכוונת אקסון (SR vs hnRNPs; ~10% ממוטציות מחלות באדם) (PDF pp. 377–386)."
+            },
+            {
+              "original": "3'-end formation joins CPSF (AAUAAA) and CstF with template-independent PAP (~200 As), while a 5'→3' torpedo exonuclease terminates Pol II and nuclear exosomes clear debris. In the three-phase nucleolus (~200 rDNA copies), snoRNAs guide ~100 2'-O-methylations and ~100 pseudouridines on 35S pre-rRNA; Cajal bodies accelerate U4/U6 assembly 10-fold.",
+              "simplified": "סיום 3′ מערב CPSF (AAUAAA) + CstF ו-PAP המוסיף ~200 A מ-ATP ללא תבנית, בעוד טורפדו 5′→3′ משחרר Pol II ואקסוזום גרעיני מפרק עודפים מתחת לסף NPC (40 kDa). בגרעינון (קונדנסט תלת-פאזי, ~200 rDNA ב-5 כרומוזומים), snoRNAs מכווינים ~100 2′–O–Me + ~100 Ψ על 35S, וגופיפי Cajal מזרזים U4/U6 פי 10 (PDF pp. 387–396)."
+            }
+          ]
+        },
+        {
+          "type": "mini_quiz",
+          "quizNum": 1,
+          "totalQuizzes": 3,
+          "coversSteps": "שלבים 1–2",
+          "question": "אילו עובדות מפתח מסכמות את השעתוק ועיבוד ה-RNA בגרעין האאוקריוטי?",
+          "options": [
+            "ה-RNAP זקוקה לתחל DNA של פולימרז α, ו-CPSF מעתיק את ה-200 אדנינים מתוך גן Poly-T בסוף כל אינטרון שבכרומוזום 22.",
+            "קודוני ה-mRNA מהווים 85% מן התא והספלייסוזום פועל כאנזים חלבוני טהור ללא snRNAs וללא קשירת יוני Mg²⁺ בליבה.",
+            "RNAP מסנתזת 5′→3′ בלי פריימר (~1:10⁴ טעות); TFIIH (ATP+Ser5 CTD); ריבוזים U2+U6 (8 ATP, Lariat); PAP (~200 A) + טורפדו ו-snoRNAs בגרעינון.",
+            "כל ה-rRNAs הגדולים (18S/28S/5.8S) מיוצרים ע״י Pol III מיד עם סיום שכפול המיטוכונדריה בגופיפי Cajal החוץ-גרעיניים."
+          ],
+          "correctIndex": 2,
+          "simpleReteach": "**RNAP (5′→3′, בלי פריימר)**; **TFIIH (ATP+Ser5)**; **ריבוזים U2+U6 (Lariat, ~8 ATP, 10% ממחלות)**; **PAP (~200 A) + טורפדו + snoRNAs בגרעינון**.",
+          "correctExplanation": "מדויק לחלוטין! חיברת את כל מסילת DNA → RNA בגרעין."
+        },
+        {
+          "type": "concept",
+          "conceptNum": 3,
+          "totalConcepts": 5,
+          "title": "מתאמי tRNA, מכונת הריבוזום (23S/EF-Tu/EF-G) ו-Kozak מול Shine–Dalgarno",
+          "diagramId": "molbio_ch06_unit3_trna_ribosome_kozak_sd",
+          "diagramCaption": "איור 3: tRNA (~80 nt צורת L, Inosine ב-Wobble, חיתוך-הדבקה חלבוני); 20 סינתטאזות + כיס עריכה הידרוליטי (Val/Ile, דיוק ~1:40,000); ריבוזום E/P/A (הגהה קינטית EF-Tu-GTP + 16S, ריבוזים 23S rRNA בלי מתכת, EF-G, ≥4 פוספטים/קשר, תעלה 10×1.5 nm); אתחול Met-tRNAi ב-P + Kozak vs Shine–Dalgarno + RFs וסלנוציסטאין (PDF pp. 397–416)",
+          "sentences": [
+            "64 קודונים מתורגמים ע״י **tRNA (~80 nt, L, Inosine ב-Wobble**, שחבור tRNA **חלבוני ללא Lariat**) ו-20 סינתטאזות המציידות **כיס עריכה הידרוליטי** (Val מול Ile) לדיוק **~1:40,000**. בריבוזום (2/3 rRNA; אתרי **E, P, A**, max 2 תפוסים), 16S rRNA ו-**EF-Tu-GTP (הגהה קינטית)** מקדימים לקטליזת ה**ריבוזים 23S rRNA בלי מתכות** (מעל 1.8 nm מכל חלבון) ולתזוזת **EF-G**, בסך **לפחות 4 פוספטים לקשר** דרך תעלת יציאה 10 × 1.5 nm (PDF pp. 397–411).",
+            "באתחול אאוקריוטי **Met-tRNAi + eIF2-GTP** מונח ישירות ב-**P** של 40S, נקשר ל-5′ cap (eIF4E/G) וסורק עד **Kozak** (Leaky scanning מפיק קצות-N שונים), בעוד בחיידק **Shine–Dalgarno** מזווג ל-16S ומאפשר mRNA **פוליציסטרוני** (fMet). **פקטורי שחרור (RFs)** מחדירים H₂O בעצירה; פוליזומים מרווחים מ-~80 nt; ו**סלנוציסטאין (21)** נוסף ב-UGA מ-Ser-tRNA (PDF pp. 411–416)."
+          ],
+          "originalMapping": [
+            {
+              "original": "64 codons are decoded by L-shaped tRNAs (~80 nt, wobble inosine, protein cut-and-paste splicing) charged by 20 synthetases with hydrolytic editing (~1:40,000 accuracy). On ribosomes (2/3 rRNA, sites E/P/A), 16S geometry plus EF-Tu GTPase delay drive kinetic proofreading ahead of the metal-free 23S rRNA peptidyl transferase ribozyme and EF-G translocation (≥4 high-energy phosphates per peptide bond).",
+              "simplified": "64 קודונים מתורגמים ע״י tRNA (~80 nt, L, Inosine ב-Wobble, שחבור tRNA חלבוני ללא Lariat) ו-20 סינתטאזות המציידות כיס עריכה הידרוליטי (Val מול Ile) לדיוק ~1:40,000. בריבוזום (2/3 rRNA; אתרי E, P, A, max 2 תפוסים), 16S rRNA ו-EF-Tu-GTP (הגהה קינטית) מקדימים לקטליזת הריבוזים 23S rRNA בלי מתכות (מעל 1.8 nm מכל חלבון) ולתזוזת EF-G, בסך לפחות 4 פוספטים לקשר דרך תעלת יציאה 10 × 1.5 nm (PDF pp. 397–411)."
+            },
+            {
+              "original": "Eukaryotic Met-tRNAi-eIF2 binds directly to the 40S P site, captures the 5' cap via eIF4E/eIF4G, and scans to Kozak 5'-ACCAUGG-3', whereas bacterial Shine–Dalgarno pairs 16S rRNA for polycistronic fMet initiation. Release factors mimic tRNA to add H2O; selenocysteine (21st aa) inserts at recoded UGA from Ser-tRNA.",
+              "simplified": "באתחול אאוקריוטי Met-tRNAi + eIF2-GTP מונח ישירות ב-P של 40S, נקשר ל-5′ cap (eIF4E/G) וסורק עד Kozak (Leaky scanning מפיק קצות-N שונים), בעוד בחיידק Shine–Dalgarno מזווג ל-16S ומאפשר mRNA פוליציסטרוני (fMet). פקטורי שחרור (RFs) מחדירים H₂O בעצירה; פוליזומים מרווחים מ-~80 nt; וסלנוציסטאין (21) נוסף ב-UGA מ-Ser-tRNA (PDF pp. 411–416)."
+            }
+          ]
+        },
+        {
+          "type": "concept",
+          "conceptNum": 4,
+          "totalConcepts": 5,
+          "title": "אנטיביוטיקה (Table 6–4), בקרת NMD/RQC, שפרונים (hsp70/60) ופרוטאזום 26S",
+          "diagramId": "molbio_ch06_unit4_antibiotics_nmd_chaperones_proteasome",
+          "diagramCaption": "איור 4: Table 6–4 (Tetracycline ב-A, Streptomycin בשגיאות, Chloramphenicol ב-PT חיידקי+מיטו, Erythromycin בתעלה, Puromycin בכולם, Rifamycin/α-Amanitin ב-RNAP); בקרת NMD (עצירה לפני EJC ← Upf) ו-RQC; שפרוני ATP (hsp70 ← חבית hsp60/TRiC ~10 s); ופרוטאזום 26S (E2/E3 תולים Lys48-Ub ← כיפה 19S [AAA-ATPase] ← גליל 20S) (PDF pp. 415–428)",
+          "sentences": [
+            "מעכבי תרגום (**Table 6–4**) מנצלים הבדלים מבניים (Tetracycline ב-A, Streptomycin, Erythromycin, **Chloramphenicol בחיידק ובמיטוכונדריה**), להבדיל מ-**Puromycin** הקוטע תרגום בכל יצור. בציטוזול משמיד **NMD (Upf)** תעתיקי mRNA עם קודון עצירה לפני **EJC** (~1/3 ממחלות), **RQC** מטפל בהתנגשויות ריבוזומים, ו**אות הרס של קצה N מואצטל** מסמן תת-יחידות פגומות מתוך ~70% האצטילציות ב-N (PDF pp. 415–421).",
+            "שפרונים תלויי-ATP מסייעים לקיפול: **hsp70 (BiP)** תופס אזורים הידרופוביים (~5 aa), ו**חבית hsp60 (TRiC/GroEL)** מבודדת ומחליפה דופן הידרופובית להידרופילית (~10 s) — ועדיין **1–5%** מכל חלבון חדש מתפרק מהר. קומפלקסי **E2/E3** תולים **Lys48-Polyubiquitin** לחיסול ב**פרוטאזום 26S** (~1% מחלבון התא): **19S (AAA-ATPase מיישר)** מכניס את החלבון לגליל **20S** (PDF pp. 421–428)."
+          ],
+          "originalMapping": [
+            {
+              "original": "Antibiotics exploit ribosomal differences (tetracycline A-site, erythromycin tunnel, chloramphenicol bacterial+mitochondrial peptidyl transferase) unlike universal terminator puromycin. Quality control destroys premature-stop mRNAs upstream of EJCs via Upf-dependent NMD (~1/3 genetic diseases), splits collided ribosomes via RQC, and exposes acetylated N-terminal destruction signals recognized by E3 enzymes.",
+              "simplified": "מעכבי תרגום (Table 6–4) מנצלים הבדלים מבניים (Tetracycline ב-A, Streptomycin, Erythromycin, Chloramphenicol בחיידק ובמיטוכונדריה), להבדיל מ-Puromycin הקוטע תרגום בכל יצור. בציטוזול משמיד NMD (Upf) תעתיקי mRNA עם קודון עצירה לפני EJC (~1/3 ממחלות), RQC מטפל בהתנגשויות ריבוזומים, ואות הרס של קצה N מואצטל מסמן תת-יחידות פגומות מתוך ~70% האצטילציות ב-N (PDF pp. 415–421)."
+            },
+            {
+              "original": "ATP-driven hsp70 (BiP) binds ~5-aa hydrophobic patches and hsp60 chaperonins (TRiC/GroEL) switch isolation-chamber walls from hydrophobic to hydrophilic (~10 s cycles), yet 1–5% of nascent proteins are degraded. E2/E3 Lys48-polyubiquitin targets substrates to 26S proteasomes (19S AAA-ATPase unfoldase caps + 20S proteolytic barrel).",
+              "simplified": "שפרונים תלויי-ATP מסייעים לקיפול: hsp70 (BiP) תופס אזורים הידרופוביים (~5 aa), וחבית hsp60 (TRiC/GroEL) מבודדת ומחליפה דופן הידרופובית להידרופילית (~10 s) — ועדיין 1–5% מכל חלבון חדש מתפרק מהר. קומפלקסי E2/E3 תולים Lys48-Polyubiquitin לחיסול בפרוטאזום 26S (~1% מחלבון התא): 19S (AAA-ATPase מיישר) מכניס את החלבון לגליל 20S (PDF pp. 421–428)."
+            }
+          ]
+        },
+        {
+          "type": "mini_quiz",
+          "quizNum": 2,
+          "totalQuizzes": 3,
+          "coversSteps": "שלבים 3–4",
+          "question": "מה מקשר בדייקנות את מנגנון **הריבוזום והתרגום** אל **אנטיביוטיקה, NMD ומחזור החלבון**?",
+          "options": [
+            "ריבוזים 23S rRNA (≥4 פוספטים/קשר, EF-Tu/EF-G); Met-tRNAi ב-P; Chloramphenicol ב-PT+מיטו; NMD לפני EJC; hsp70/hsp60 ← Lys48-Ub ב-19S/20S.",
+            "הארכת השרשרת צורכת רק פוספט אחד שמקורו ב-CTP, והפרוטאזום מגיב אך ורק לחלבונים שקושרים יוביקויטין יחיד בודד על Lys63 בעזרת אנזים TFIIH.",
+            "פקטורי שחרור פורסים tRNA חופשי לתחילת כל פרק בקריאת Kozak החיידקית, ו-Tetracycline מסייע לשיפור אריזת השפרונים בחבית GroEL האאוקריוטית.",
+            "איחוי חלבוני ב-tRNA יוצר דווקא לאריאט בקשר 2′–5′, וכיס העריכה ב-Val משליך את כל מולקולות ה-Met-tRNAi לאתר E בתום יצירת 1 קשר פפטידי."
+          ],
+          "correctIndex": 0,
+          "simpleReteach": "**ריבוזים 23S (EF-Tu/EF-G, לפחות 4 פוספטים)**; **Met-tRNAi ישר ב-P (Kozak vs SD)**; **NMD (לפני EJC)**; **hsp70/hsp60 ← פרוטאזום 19S (AAA-ATPase) + 20S**!",
+          "correctExplanation": "מדויק מאוד! אינטגרציה מצוינת של ביוסינתזת החלבון ובקרת איכותו."
+        },
+        {
+          "type": "concept",
+          "conceptNum": 5,
+          "totalConcepts": 5,
+          "title": "עולם ה-RNA, ראיית Ribonucleotide Reductase ומעבר ל-DNA",
+          "diagramId": "molbio_ch06_unit5_rna_world_evolution_dna",
+          "diagramCaption": "איור 5: פתרון פרדוקס המידע-קטליזה ב-RNA (שמירת תבנית + ריבוזימי 23S rRNA, U2+U6, RNase P, וסלקציה במבחנה Table 6–5); נתיב היצירה המוקדם (HCHO ל-Ribose/rNTP, ומשם בחיזור ע״י Ribonucleotide reductase ל-dNTP); ומעבר הארכיון ל-DNA (יציב בלי 2′–OH, דו-גדילי לתיקון, T לחשיפת דה-אמינציית C→U) (PDF pp. 428–432)",
+          "sentences": [
+            "מול הפרדוקס ש-DNA אינו זרז וחלבון אינו תבנית, **עולם ה-RNA** מיזג זיווג בסיסים לינארי עם קיפול מרחבי (2′–OH) ל-**Ribozymes** — שעקבותיהם שורדים ב-**23S rRNA** (קשר פפטידי), **U2+U6**, **RNase P** וויראואידים. סלקציה במבחנה (Table 6–5) יצרה ריבוזימי פילמור וקשר אמידי; יתרה מכך, ריבוז נוצר מ-HCHO, ואילו **dNTPs נוצרים ביולוגית רק בידי האנזים החלבוני Ribonucleotide reductase מתוך rNTPs** (PDF pp. 428–431).",
+            "מעבר הארכיון הגנטי מ-RNA אל **DNA** (לצד ריבוזום וקוד מתרחב מכ-10 ח״א) העניק שלוש הגנות מכריעות: (1) השמטת **2′–OH** מייצבת את השלד מהידרוליזה; (2) ה**דו-גדיליות** שומרת גיבוי תבניתי לתיקון; (3) החלפת **U → T (5-Methyl-U)** מאפשרת למערכות התיקון להבחין מיד במוטציית דה-אמינציה ספונטנית **C → U** (PDF pp. 431–432)."
+          ],
+          "originalMapping": [
+            {
+              "original": "Resolving the DNA-versus-protein paradox, RNA both templates replication and folds into catalytic ribozymes—persisting in 23S rRNA (peptide bond), spliceosomal U2+U6, RNase P, and viroids, alongside in vitro selected ribozymes for polymerization and amide bond formation (Table 6–5). Crucially, dNTPs arise exclusively from rNTP reduction by the protein enzyme ribonucleotide reductase.",
+              "simplified": "מול הפרדוקס ש-DNA אינו זרז וחלבון אינו תבנית, עולם ה-RNA מיזג זיווג בסיסים לינארי עם קיפול מרחבי (2′–OH) ל-Ribozymes — שעקבותיהם שורדים ב-23S rRNA (קשר פפטידי), U2+U6, RNase P וויראואידים. סלקציה במבחנה (Table 6–5) יצרה ריבוזימי פילמור וקשר אמידי; יתרה מכך, ריבוז נוצר מ-HCHO, ואילו dNTPs נוצרים ביולוגית רק בידי האנזים החלבוני Ribonucleotide reductase מתוך rNTPs (PDF pp. 428–431)."
+            },
+            {
+              "original": "Once protein enzymes evolved alongside an early ~10-amino-acid code, DNA took over genetic storage because lacking 2'-OH stabilizes the backbone, double strands preserve repair templates, and using T instead of U enables immediate recognition of spontaneous C→U deamination.",
+              "simplified": "מעבר הארכיון הגנטי מ-RNA אל DNA (לצד ריבוזום וקוד מתרחב מכ-10 ח״א) העניק שלוש הגנות מכריעות: (1) השמטת 2′–OH מייצבת את השלד מהידרוליזה; (2) הדו-גדיליות שומרת גיבוי תבניתי לתיקון; (3) החלפת U → T (5-Methyl-U) מאפשרת למערכות התיקון להבחין מיד במוטציית דה-אמינציה ספונטנית C → U (PDF pp. 431–432)."
+            }
+          ]
+        },
+        {
+          "type": "mini_quiz",
+          "quizNum": 3,
+          "totalQuizzes": 3,
+          "coversSteps": "שלב 5",
+          "question": "אילו ראיות מוכיחות את **עולם ה-RNA** ומהן שלוש הסיבות שאפשרו ל-**DNA** להחליפו כמאגר התורשה?",
+          "options": [
+            "ב-HCHO מתארגן תחילה DNA ללא חמצן, ובהמשך הופכת ליבת 19S חלק ממנו למולקולות ריבונוקלאוטידים לצורך אתחול Pol II בלי תבנית.",
+            "האורציל איפשר ל-DNA לדלוג על שלב הקידוד הקודוני לחלבונים ולשמור על שלד פוספטי רופף שנשבר בנקל בכל חשיפה קצרה לחום סביבתי רגיל במים.",
+            "כל הריבוזימים התאיידו מן האוקיינוס לפני מיליארד שנים בלי להותיר שום תפקוד קטליטי ב-23S rRNA, בספלייסוזום או בניסויי האבולוציה ב-Table 6–5.",
+            "ריבוזימים פועלים ב-23S rRNA/U2+U6 + מבחנה (Table 6–5); dNTP נוצר מ-rNTP ב-Ribonucleotide reductase; DNA בלי 2′–OH, דו-גדילי ומתקן C→U עם T."
+          ],
+          "correctIndex": 3,
+          "simpleReteach": "**ריבוזימים חיים (23S rRNA, U2+U6, RNase P)** + **dNTP רק מחיזור rNTP**; **DNA** זכה כי **אין 2′–OH**, הוא **דו-גדילי**, ו-**T חושף C→U**!",
+          "correctExplanation": "מושלם! סיימת את פרק 6 במלואו (סילבוס מלא ללא החרגות) — וכעת אל פרק 7 על בקרת ביטוי גנים!"
+        }
+      ]
+    },
+    "lesson_molecular-biology-ch-07": {
+      "lessonId": "lesson_molecular-biology-ch-07",
+      "chapterId": "molecular-biology-ch-07",
+      "title": "בקרת ביטוי גנים",
+      "needsVerification": [],
+      "steps": [
+        {
+          "type": "concept",
+          "conceptNum": 1,
+          "totalConcepts": 5,
+          "title": "רציפות ה-DNA בהתמיינות ומוטיבי הקשירה (HTH, Homeodomain, חלוצים)",
+          "diagramId": "molbio_ch07_unit1_gene_control_motifs_pioneer",
+          "diagramCaption": "איור 1: ניסויי Gurdon וגזר ו-7 שלבי בקרה (Fig. 7–6, אתחול שעתוק ראשי, 30–60% גנים פעילים); קשירת ~10% מהחלבונים לרצפי 5–12 bp בתוך החריץ הגדול (Panel 7–1: HTH ב-3.4 nm, Homeodomain וזרוע חריץ קטן, Leu zipper, HLH, β-sheet, Zn finger); קואופרטיביות (S) מול חסימת נוקלאוזום (20×/200×) וחלוצי Oct4/Sox2 (Fig. 7–13) (PDF pp. 437–449)",
+          "sentences": [
+            "ניסויי Gurdon, גזר ושיבוט יונקים מוכיחים שביטוי דיפרנציאלי (30–60% מ-~25k גנים, כמו TAT בגלוקוקורטיקואידים בכבד ו-7 תת-נוירונים ב-scRNA-seq) מונע מבקרה בלי שינוי רצף DNA, כאשר **אתחול שעתוק** היא התחנה המרכזית מ-7 (Fig. 7–6). כ-10% מן החלבונים מזהים 5–12 bp בתוך **החריץ הגדול** (~20 קשרים בלי פרימה) במוטיבים מ-Panel 7–1 (HTH 3.4 nm, Homeodomain + חריץ קטן, Leu zipper, HLH, β-sheet, Zn finger) (PDF pp. 437–446).",
+            "דימרים מעלים זיהוי מ-4–8 ל-~12 bp בקישור **קואופרטיבי** (S), בעוד נוקלאוזומים מפחיתים זיקה פי 20 בקצה (**נשימה 1/20 מהזמן**) ופי 200 בליבה — אלא אם פועלים **חלוצים (Oct4, Sox2, Fig. 7–13)** הקושרים ישירות מוטיב חשוף על הנוקלאוזום עצמו (שבריר שנייה לא-ספציפית מול דקות ביעד) (PDF pp. 444–449)."
+          ],
+          "originalMapping": [
+            {
+              "original": "Nuclear transplantation and cloning prove cell differentiation preserves DNA while expressing 30–60% of ~25,000 genes—controlled primarily at transcriptional initiation (Fig. 7–6). ~10% of protein genes encode regulators recognizing 5–12 bp via major-groove motifs (Panel 7–1: 3.4-nm HTH dimers, homeodomain + minor-groove arm, leucine zipper, HLH, β-sheet, zinc finger).",
+              "simplified": "ניסויי Gurdon, גזר ושיבוט יונקים מוכיחים שביטוי דיפרנציאלי (30–60% מ-~25k גנים, כמו TAT בגלוקוקורטיקואידים בכבד ו-7 תת-נוירונים ב-scRNA-seq) מונע מבקרה בלי שינוי רצף DNA, כאשר אתחול שעתוק היא התחנה המרכזית מ-7 (Fig. 7–6). כ-10% מן החלבונים מזהים 5–12 bp בתוך החריץ הגדול (~20 קשרים בלי פרימה) במוטיבים מ-Panel 7–1 (HTH 3.4 nm, Homeodomain + חריץ קטן, Leu zipper, HLH, β-sheet, Zn finger) (PDF pp. 437–446)."
+            },
+            {
+              "original": "Dimers double recognition to ~12 bp with cooperative S-shaped binding. Nucleosomes reduce affinity 20× at ends (1/20 transient breathing) and 200× internally, but pioneer factors (Oct4, Sox2; Fig. 7–13) bind nucleosomal DNA directly.",
+              "simplified": "דימרים מעלים זיהוי מ-4–8 ל-~12 bp בקישור קואופרטיבי (S), בעוד נוקלאוזומים מפחיתים זיקה פי 20 בקצה (נשימה 1/20 מהזמן) ופי 200 בליבה — אלא אם פועלים חלוצים (Oct4, Sox2, Fig. 7–13) הקושרים ישירות מוטיב חשוף על הנוקלאוזום עצמו (שבריר שנייה לא-ספציפית מול דקות ביעד) (PDF pp. 444–449)."
+            }
+          ]
+        },
+        {
+          "type": "concept",
+          "conceptNum": 2,
+          "totalConcepts": 5,
+          "title": "מתגי Lac/Trp/NtrC, Enhancers (≤100 kb), השהיית ~50 nt ו-CTCF",
+          "diagramId": "molbio_ch07_unit2_operons_enhancers_ctcf_repressors",
+          "diagramCaption": "איור 2: אופרוני בקטריה (Lac כשער AND: +Allolactose −Lac repressor וגם −Glucose +cAMP-CAP פי 1,000; Trp קו-רפרסור; NtrC בלולאת DNA); אאוקריוטים (Enhancers עד 100 kb, Mediator מעל 30 ת״י, מפל IFN-β Fig. 7–23: H3K9ac/H4K8ac → H3S10ph → H3K14ac → TFIID/רימודלר); השהיית Pol II ~50 nt, סינרגיה 10,000×, קונדנסטים, 6 דכאים (Fig. 7–27) ומבודדי CTCF (PDF pp. 449–462)",
+          "sentences": [
+            "בחיידקים מתפקד ה-**Lac operon** כשער **AND** (+Allolactose מרחיק Lac repressor **וגם** היעדר גלוקוז מעלה **CAP-cAMP** פי 1,000, ΔG ~18 kJ/mol), מול Trp (קו-רפרסור) ו-NtrC (לולאת DNA המגשרת אל RNAP, Fig. 7–19). באאוקריוטים, **Enhancers (עד 100,000 bp)** נקשרים ב-**Mediator (מעל 30 ת״י)** ופורסים מפל היסטונים (IFN-β, Fig. 7–23: **H3K9ac/H4K8ac → H3S10ph → H3K14ac → TFIID** + רימודלר כרומטין) מול דה-אצטילציה בגוף הגן נגד אתחול מדומה (PDF pp. 449–457).",
+            "**השהיית Pol II (~50 nt)** נטענת להתפרצות מסונכרנת, **סינרגיה** מכפילה (100 × 100 = 10,000×), וקונדנסטי **Nanog + Mediator** מרכזים מנגנוני שעתוק. בצד הבולם: **6 מנגנוני דיכוי (Fig. 7–27)** (תחרות, מיסוך, GTF, רימודלר, HDAC, HMT) תחומים ע״י **מבודדי CTCF (מעל 10,000 לולאות)** מול **Barriers** (PDF pp. 457–462)."
+          ],
+          "originalMapping": [
+            {
+              "original": "Bacterial Lac operates as an AND gate (+allolactose AND high CAP-cAMP in glucose absence, 1000× boost), contrasting with Trp corepression and NtrC DNA looping (Fig. 7–19). Eukaryotic enhancers (up to 100,000 bp) act via Mediator (over 30 subunits) and ordered IFN-β histone cascades (H3K9ac/H4K8ac → H3S10ph → H3K14ac → TFIID + chromatin remodeler), followed by intragenic deacetylation.",
+              "simplified": "בחיידקים מתפקד ה-Lac operon כשער AND (+Allolactose מרחיק Lac repressor וגם היעדר גלוקוז מעלה CAP-cAMP פי 1,000, ΔG ~18 kJ/mol), מול Trp (קו-רפרסור) ו-NtrC (לולאת DNA המגשרת אל RNAP, Fig. 7–19). באאוקריוטים, Enhancers (עד 100,000 bp) נקשרים ב-Mediator (מעל 30 ת״י) ופורסים מפל היסטונים (IFN-β, Fig. 7–23: H3K9ac/H4K8ac → H3S10ph → H3K14ac → TFIID + רימודלר כרומטין) מול דה-אצטילציה בגוף הגן נגד אתחול מדומה (PDF pp. 449–457)."
+            },
+            {
+              "original": "Promoter-proximal Pol II pausing (~50 nt), multiplicative synergy (10,000×), and Nanog-Mediator biomolecular condensates tune burst dynamics. Six repressor modes (Fig. 7–27, including HDAC and HMT recruitment) are compartmentalized by over 10,000 CTCF-cohesin insulator loops and barriers.",
+              "simplified": "השהיית Pol II (~50 nt) נטענת להתפרצות מסונכרנת, סינרגיה מכפילה (100 × 100 = 10,000×), וקונדנסטי Nanog + Mediator מרכזים מנגנוני שעתוק. בצד הבולם: 6 מנגנוני דיכוי (Fig. 7–27) (תחרות, מיסוך, GTF, רימודלר, HDAC, HMT) תחומים ע״י מבודדי CTCF (מעל 10,000 לולאות) מול Barriers (PDF pp. 457–462)."
+            }
+          ]
+        },
+        {
+          "type": "mini_quiz",
+          "quizNum": 1,
+          "totalQuizzes": 3,
+          "coversSteps": "שלבים 1–2",
+          "question": "אילו עובדות מרכזיות מחברות את **מוטיבי קשירת ה-DNA** אל **אופרונים ומבנה האנהנסרים/דכאים**?",
+          "options": [
+            "ה-Lac operon נדלק אוטומטית כשהגלוקוז גבוה בלי אלולקטוז, והומיאודומיין נמנע לגמרי ממגע בחריץ הקטן של הסליל.",
+            "מנגנוני Fig. 7–27 עוקרים 100% מנוקלאוזומי ההיסטונים לגנום מיטוכונדריאלי בודד המופעל תדיר בידי פקטור CAP בלי ATP.",
+            "אתרי Enhancer פועלים רק במרחק של עד 15 bp מה-TATA, ומאחר שאין חלוצים לנוקלאוזום גם Oct4 נבלם פי 2,000 בקצה הסליל.",
+            "חריץ גדול ב-HTH (3.4 nm) ודימרים קואופרטיביים (חלוץ Oct4/Sox2); Lac AND (+אלולקטוז + CAP-cAMP); Mediator ← IFN-β; השהיית ~50 nt ומבודדי CTCF."
+          ],
+          "correctIndex": 3,
+          "simpleReteach": "**חריץ גדול (HTH 3.4 nm, Homeodomain, חלוץ Oct4/Sox2)**; **שער Lac AND (+Allolactose + −Glucose/CAP)**; **IFN-β ← Mediator**; **השהיית ~50 nt, 6 דכאים (Fig. 7–27) ומבודדי CTCF**.",
+          "correctExplanation": "מדויק מאוד! אינטגרציה חדה של רגולציית השעתוק בפרוקריוטים ובאאוקריוטים."
+        },
+        {
+          "type": "concept",
+          "conceptNum": 3,
+          "totalConcepts": 5,
+          "title": "קומבינטוריקה (Eve, iPS), זיכרון CG/5hmC, החתמה ו-Xist",
+          "diagramId": "molbio_ch07_unit3_combinatorial_ips_memory_xist",
+          "diagramCaption": "איור 3: מודול Eve stripe 2 (+Bicoid/Hunchback, −Krüppel/Giant), α-globin R1–R5, הטיות גורל (MyoD, Eyeless, iPS ב-Oct4/Sox2/Klf4 Fig. 7–39) ו-FFL (Fig. 7–44); זיכרון אפיגנטי (Fig. 7–56: Maintenance methyltransferase בחצי-ממותל, ~20k CG islands ב-60% פרומוטורים, Reader–Writer, משוב, פריונים); החתמת Igf2/Kcnq1 ו-Xist (~20 kb ב-cis, 15–20% מילוט ב-CTCF) (PDF pp. 462–484)",
+          "sentences": [
+            "בקרה קומבינטורית ב-**Eve stripe 2 (480 bp: +Bicoid/Hunchback ו-−Krüppel/Giant)** ובמודולי **α-globin (R1–R5)**, הטיות מאסטר (**MyoD, Eyeless, תאי iPS מ-Oct4/Sox2/Klf4** ב-Fig. 7–39) ו**Feed-forward loops (Fig. 7–44)** קובעים זהות תא. הזיכרון מועבר ב-4 אופנים (Fig. 7–56): משובים, פריונים, H3K9/K27me3 (6,000/1,600 גנים בכבד) ו-**Maintenance methyltransferase (CG חצי-ממותל; 5mC→5hmC; ~20k CG islands לא-ממותלים ב-60% גנים)** (PDF pp. 462–480).",
+            "בכ-300 גנים מוחתמים (Angelman): **Igf2** נשלט ע״י מתילציית מבודד **CTCF** אבהית ו-**Kcnq1** מושתק אבהית ע״י **lncRNA ב-cis**. להשוואת מינון ב-X (~900 גנים מול 55 ב-Y), **Xist (~20 kb, ~2,000 עותקים)** מצפה את Xi ב-cis (15–20% מילוט בלולאות CTCF, מוזאיקת חתולות) — להבדיל מפי 2 בזבוב ו-0.5× בשני XX ב-C. elegans (PDF pp. 479–484)."
+          ],
+          "originalMapping": [
+            {
+              "original": "Combinatorial Eve stripe 2 (480 bp), additive α-globin R1–R5, master conversions (MyoD, Eyeless, iPS Oct4/Sox2/Klf4), and feed-forward noise filters specify cell types. Four epigenetic memory loops (Fig. 7–56)—feedback, prions, H3K9/K27me3 reader–writers, and maintenance CG methylation (~20,000 unmethylated CG islands at 60% of promoters)—stabilize lineage identity.",
+              "simplified": "בקרה קומבינטורית ב-Eve stripe 2 (480 bp: +Bicoid/Hunchback ו-−Krüppel/Giant) ובמודולי α-globin (R1–R5), הטיות מאסטר (MyoD, Eyeless, תאי iPS מ-Oct4/Sox2/Klf4 ב-Fig. 7–39) וFeed-forward loops (Fig. 7–44) קובעים זהות תא. הזיכרון מועבר ב-4 אופנים (Fig. 7–56): משובים, פריונים, H3K9/K27me3 (6,000/1,600 גנים בכבד) ו-Maintenance methyltransferase (CG חצי-ממותל; 5mC→5hmC; ~20k CG islands לא-ממותלים ב-60% גנים) (PDF pp. 462–480)."
+            },
+            {
+              "original": "Imprinting (~300 human genes; Angelman) works via paternal CTCF insulator methylation at Igf2 or cis lncRNA silencing at Kcnq1. Dosage compensation in mammals coats one female X (~900 genes) in cis with ~20-kb Xist lncRNA (~2000/X; 15–20% outer CTCF loop escape), contrasting with 2× male X activation in flies and 0.5× XX repression in worms.",
+              "simplified": "בכ-300 גנים מוחתמים (Angelman): Igf2 נשלט ע״י מתילציית מבודד CTCF אבהית ו-Kcnq1 מושתק אבהית ע״י **lncRNA ב-cis. להשוואת מינון ב-X (~900 גנים מול 55 ב-Y), Xist (~20 kb, ~2,000 עותקים)** מצפה את Xi ב-cis (15–20% מילוט בלולאות CTCF, מוזאיקת חתולות) — להבדיל מפי 2 בזבוב ו-0.5× בשני XX ב-C. elegans (PDF pp. 479–484)."
+            }
+          ]
+        },
+        {
+          "type": "concept",
+          "conceptNum": 4,
+          "totalConcepts": 5,
+          "title": "בקרה לאחר שעתוק — ריבוסוויץ׳, ADAR/ApoB, HIV, eIF2 ומאזן Fe",
+          "diagramId": "molbio_ch07_unit4_posttrans_radar_apob_iron",
+          "diagramCaption": "איור 4: שחרור השהיה ב-HIV Tat/TAR, ריבוסוויצ׳י חיידק, שחבור Dscam (38,016) ו-circRNA; CstF↑ בתא B (קרומי ← מופרש); עריכת ADAR (A→I = G) ו-ApoB (C→U עצירת UAA במעי); ייצוא Rev/RRE+Crm1; זרחון eIF2⊣eIF2B (1/5 תרגום, מדליק Gcn4 ב-uORFs) + IRES; וברזל/אקוניטאז (−Fe ⊣ Ferritin 5′ ו-+TfR 3′), ~25 A ו-P-bodies (PDF pp. 484–501)",
+          "sentences": [
+            "**HIV Tat/TAR** משחרר הארכה ו-**Rev/RRE (234 nt) + Crm1** מייצא גנום שלם (~1/20 מ-RNA הגרעין יוצא); חיידקים חשים מטבוליטים ב**ריבוסוויצ׳ים** ללא חלבון; ו-**Dscam (38,016) / circRNAs** בונים גיוון. ב-3′: **CstF↑** בתא B מעביר לנוגדן מופרש; **m6A** (1–3 ל-mRNA); **ADAR1/2** הופך **A→I (G)** בתעלות מוח והגנה נגיפית; ו-**C→U** מציב עצירת **UAA ב-ApoB** במעי לעומת מלא בכבד (PDF pp. 484–495).",
+            "זרחון **eIF2** כולא **eIF2B** ומוריד תרגום ב-G₀ ל-1/5 **אך מעלה Gcn4 ב-uORFs** (IRES ב-~10% מ-mRNAs בעיכול eIF4G). קיצור ל-**~25 A** יוזם דה-קיפה (5′→3′) ל-**P-bodies** (Dcp1a+Argonaute) מול Stress granules; ו-**−Fe** גורם ל**אקוניטאז** לחסום תרגום **Ferritin (5′ UTR)** ולייצב **TfR (3′ UTR)** (PDF pp. 495–501)."
+          ],
+          "originalMapping": [
+            {
+              "original": "HIV Tat/TAR relieves pausing and Rev/RRE+Crm1 exports unspliced RNAs; bacterial riboswitches bind metabolites directly; alternative and back splicing yield 38,016 Dscam isoforms and circRNAs. Elevated B-cell CstF switches membrane to secreted antibody; ADAR converts A→I (read as G) in brain channels, and intestinal C→U inserts a premature UAA stop in ApoB.",
+              "simplified": "HIV Tat/TAR משחרר הארכה ו-Rev/RRE (234 nt) + Crm1 מייצא גנום שלם (~1/20 מ-RNA הגרעין יוצא); חיידקים חשים מטבוליטים בריבוסוויצ׳ים ללא חלבון; ו-Dscam (38,016) / circRNAs בונים גיוון. ב-3′: CstF↑ בתא B מעביר לנוגדן מופרש; m6A (1–3 ל-mRNA); ADAR1/2 הופך A→I (G) בתעלות מוח והגנה נגיפית; ו-C→U מציב עצירת UAA ב-ApoB במעי לעומת מלא בכבד (PDF pp. 484–495)."
+            },
+            {
+              "original": "eIF2 phosphorylation traps limiting eIF2B (cutting global synthesis to 1/5 in G0) while activating Gcn4 via uORFs; IRES drives ~10% of mRNAs. Deadenylation to ~25 As triggers decapping and P-body (Dcp1a/Argonaute) or stress-granule sorting, while in iron deficiency cytosolic aconitase blocks ferritin 5' UTR translation and stabilizes transferrin-receptor 3' UTR mRNA.",
+              "simplified": "זרחון eIF2 כולא eIF2B ומוריד תרגום ב-G₀ ל-1/5 אך מעלה Gcn4 ב-uORFs (IRES ב-~10% מ-mRNAs בעיכול eIF4G). קיצור ל-~25 A יוזם דה-קיפה (5′→3′) ל-P-bodies (Dcp1a+Argonaute) מול Stress granules; ו-−Fe גורם לאקוניטאז לחסום תרגום Ferritin (5′ UTR) ולייצב TfR (3′ UTR) (PDF pp. 495–501)."
+            }
+          ]
+        },
+        {
+          "type": "mini_quiz",
+          "quizNum": 2,
+          "totalQuizzes": 3,
+          "coversSteps": "שלבים 3–4",
+          "question": "אילו עובדות מקשרות נכונה בין **הזיכרון האפיגנטי/החתמה/Xist** לבקרות **העיבוד, ApoB, eIF2 ומאזן הברזל**?",
+          "options": [
+            "מערכות miR/piRNA משתיקות Xist כדי להחליף במעי UAA ל-CAA, ובמחסור ברזל Ferritin עולה פי עשרה בחסות זרחון eIF2B המזרז מיד תרגום Gcn4.",
+            "CG islands פתוחים (60% פרומוטורים) + החתמת Igf2/Kcnq1; Xist ב-cis; CstF↑ מפריש נוגדן; ADAR A→I ו-ApoB C→U במעי; eIF2-P מעלה Gcn4 ו-−Fe אקוניטאז ⊣ Ferritin / +TfR.",
+            "שמירת תורשת המתילציה מבוססת ב-H1 תלוי-גואנין שמתרגם כרומוזום X שלישי, ו-HIV Rev מוחק כל סימון m6A מן האינטרון האחרון לפני שהנוגדן מופרש ב-NPC.",
+            "אנזימי Maintenance הופכים 100% מ-CG islands לסגורים בלי מחיקה ב-5hmC, וריבוסוויץ׳ ביונקים מחייב שיתוף של שבע אקוניטאזות לפירוק מלא של Stress granules."
+          ],
+          "correctIndex": 1,
+          "simpleReteach": "**CG islands (60%)**, **החתמת Igf2/Kcnq1**, **Xist (cis)**; **CstF↑** (נוגדן מופרש), **ADAR A→I** & **ApoB C→U**; **eIF2-P ← Gcn4**; **−Fe אקוניטאז ⊣ Ferritin 5′ / +TfR 3′**.",
+          "correctExplanation": "מצוין! השלמת את מערך הזיכרון האפיגנטי והבקרה הפוסט-שעתוקית."
+        },
+        {
+          "type": "concept",
+          "conceptNum": 5,
+          "totalConcepts": 5,
+          "title": "RNA לא-מקודד — miRNA, siRNA/RITS, piRNA, CRISPR ו-lncRNAs",
+          "diagramId": "molbio_ch07_unit5_ncrna_mirna_sirna_pirna_crispr",
+          "diagramCaption": "איור 5: miRNA (≥50% מגני אדם, מעובד ב-Dicer (~23 nt) אל RISC/Argonaute, עם Seed בקצה 5′ של ≥7 nt ל-3′ UTR); siRNA (מ-Dicer אל RISC ב-Transthyretin ו-RITS גרעיני לגיוס H3K9me3); piRNA (מעל 1M באשך, בלי Dicer, 2′–O–Me בקצה 3′); KRAB-ZPF; חיסון CRISPR–Cas (קצה 5′ של המערך כרונולוגי + מוטיב PAM בפולש) ו-lncRNAs מעל 200 nt (~5,000 מול ~75% רעש) (PDF pp. 501–511)",
+          "sentences": [
+            "מעל 1,000 גני **miRNA** (מווסתים **≥50%** מהגנים) מעובדים ב-**Dicer (~23 nt) ← Argonaute/RISC** ומזהים ב-**Seed בקצה 5′ (≥7 nt)** אזורי 3′ UTR לדיכוי ופירוק (חיתוך מלא בצמחים). **siRNAs** (dsRNA ← Dicer) מנתבים חיתוך RISC (תרופת **Transthyretin amyloidosis** בכבד) וגם **RITS** להשראת **H3K9me3 הטרוכרומטין** בצנטרומרים וטרנספוזונים (RdRP בחלק מהיצורים); ואילו **piRNAs** (מעל 1M באשך, **בלי Dicer, 2′–O–Me ב-3′**) ו-**KRAB-ZPF** מגינים בקו הנבט (PDF pp. 501–507).",
+            "בפרוקריוטים, מערכת **CRISPR–Cas** צוברת ספייסרים נגיפיים חדשים בקצה **5′ של CRISPR** (יומן הדבקות כרונולוגי), פועלת עם ~30 nt crRNAs ותלויה במוטיב **PAM** בפולש כדי להגן על המערך הגנומי העצמי; ואילו **~5,000 lncRNAs (מעל 200 nt)** מתפקדים כפיגומים/מוליכים (Xist, קונדנסטים, ספוגי miRNA) לצד ~75% רעש שעתוקי (PDF pp. 506–511)."
+          ],
+          "originalMapping": [
+            {
+              "original": "Over 1,000 human miRNAs (regulating ≥50% of protein genes) are processed by Dicer (~23 nt) into Argonaute/RISC to repress/deadenylate targets via ≥7-nt 5' seeds. Dicer-derived siRNAs drive RISC slicing (transthyretin therapy) and nuclear RITS-mediated H3K9me3 heterochromatin, while Dicer-independent piRNAs (over 1M in testis, 3' 2'-O-methyl) and KRAB-ZPF silence germ-line transposons.",
+              "simplified": "מעל 1,000 גני miRNA (מווסתים ≥50% מהגנים) מעובדים ב-Dicer (~23 nt) ← Argonaute/RISC ומזהים ב-Seed בקצה 5′ (≥7 nt) אזורי 3′ UTR לדיכוי ופירוק (חיתוך מלא בצמחים). siRNAs (dsRNA ← Dicer) מנתבים חיתוך RISC (תרופת Transthyretin amyloidosis בכבד) וגם RITS להשראת H3K9me3 הטרוכרומטין בצנטרומרים וטרנספוזונים (RdRP בחלק מהיצורים); ואילו piRNAs (מעל 1M באשך, בלי Dicer, 2′–O–Me ב-3′) ו-KRAB-ZPF מגינים בקו הנבט (PDF pp. 501–507)."
+            },
+            {
+              "original": "Prokaryotic CRISPR–Cas integrates viral spacers chronologically at the 5' end of the CRISPR locus, producing ~30-nt crRNAs requiring an invader PAM motif so Cas spares the host CRISPR locus. Beyond ~75% low-level transcription noise, ~5,000 human lncRNAs (over 200 nt) serve as cis/trans scaffolds, guides, condensates, or miRNA sponges.",
+              "simplified": "בפרוקריוטים, מערכת CRISPR–Cas צוברת ספייסרים נגיפיים חדשים בקצה 5′ של CRISPR (יומן הדבקות כרונולוגי), פועלת עם ~30 nt crRNAs ותלויה במוטיב PAM בפולש כדי להגן על המערך הגנומי העצמי; ואילו ~5,000 lncRNAs (מעל 200 nt) מתפקדים כפיגומים/מוליכים (Xist, קונדנסטים, ספוגי miRNA) לצד ~75% רעש שעתוקי (PDF pp. 506–511)."
+            }
+          ]
+        },
+        {
+          "type": "mini_quiz",
+          "quizNum": 3,
+          "totalQuizzes": 3,
+          "coversSteps": "שלב 5",
+          "question": "אילו תפקידים ומנגנונים מבדילים בין **miRNA**, **siRNA/RITS**, **piRNA** ו-**CRISPR–Cas**?",
+          "options": [
+            "מוטיב PAM מעיד שהגנום החיידקי מייצר ~200 nt אקוניטאז כדי לנטרל Dicer בכל נגיפי HIV שבמעי הדק ובקומפלקס Argonaute.",
+            "כחצי אחוז מהגנים נתון ל-miRNA, ואילו piRNA נחתך ע״י Dicer רק בתאי כבד בוגרים לשיתוק גני ה-Transthyretin.",
+            "miRNA (≥50% גנים, Dicer/RISC ≥7 nt); siRNA (TTR + RITS → H3K9me3); piRNA (ללא Dicer, 2′–O–Me); ו-CRISPR (קצה 5′ + PAM).",
+            "כל ה-lncRNAs מתפקדים כאנזימי קידוד פפטידיים בריבוזום החיידקי, ו-RITS מפנה ה-H3K9me3 מהצנטרומר כדי לבטל סינפסות במוח."
+          ],
+          "correctIndex": 2,
+          "simpleReteach": "**miRNA (Dicer/RISC, ≥7 nt seed, ≥50% גנים)**; **siRNA (RISC ל-TTR + RITS → H3K9me3)**; **piRNA (בלי Dicer, 2′–O–Me)**; **CRISPR (קצה 5′ + PAM)**!",
+          "correctExplanation": "כל הכבוד! השלמת את פרק 7 על כל 7 תתי-הנושאים שלו — וכעת אל פרק 8 על שיטות מחקר וניתוח מערכתי!"
+        }
+      ]
+    },
+    "lesson_molecular-biology-ch-08": {
+      "lessonId": "lesson_molecular-biology-ch-08",
+      "chapterId": "molecular-biology-ch-08",
+      "title": "ניתוח תאים, מולקולות ומערכות",
+      "needsVerification": [],
+      "steps": [
+        {
+          "type": "concept",
+          "conceptNum": 1,
+          "totalConcepts": 5,
+          "title": "בידוד תאים, היברידומות (PEG), צנטריפוגה וכרומטוגרפיה",
+          "diagramId": "molbio_ch08_unit1_culture_centrifuge_chromatography",
+          "diagramCaption": "איור 1: הפרדת רקמות (Trypsin/Collagenase/EDTA), קווי תרבית (25–40 חלוקות, PtK) והיברידומה (PEG + מצע ברירה למונוקלונליים); סרכוז מהירות (S תלוי צורה: Hb 4.3S vs Tropomyosin 2.6S) מול שיווי-משקל Sucrose/CsCl; ו-3 עמודות (Ion-exchange, Gel-filtration גדול יוצא ראשון, עד 20× לשלב; Affinity עד 1,000–10,000× ו-TAP-tag) (PDF pp. 515–525)",
+          "sentences": [
+            "רקמות מפורקות ב-Trypsin/Collagenase/EDTA; פיברובלסטים אנושיים חולקים **25–40** פעמים לפני סנסנציה, ומיזוג תא B לתא גידול ב-**PEG + מצע ברירה** יוצר **היברידומה** נצחית לנוגדנים מונוקלונליים (PDF pp. 515–519, Fig. 8–3).",
+            "בצנטריפוגה (~500,000 g), **שקיעת מהירות (S)** מפרידה לפי מסה **וצורה** (Tropomyosin 93 kDa = 2.6S איטי מ-Hb 65 kDa = 4.3S), ו**צפיפות שיווי-משקל (Sucrose/CsCl)** לפי צפיפות נטו. ב-**Gel-filtration הגדולים עוקפים ונפלטים ראשונים** (≤20× לשלב, מול **Affinity 1,000–10,000×** ו-**TAP-tag** דו-שלבי) (PDF pp. 519–525)."
+          ],
+          "originalMapping": [
+            {
+              "original": "Trypsin, collagenase, and EDTA dissociate tissues for primary culture; human fibroblasts cease after 25–40 divisions, whereas PEG-fused B-cell×tumor hybridomas in selective medium yield unlimited monoclonal antibodies (Fig. 8–3).",
+              "simplified": "רקמות מפורקות ב-Trypsin/Collagenase/EDTA; פיברובלסטים אנושיים חולקים 25–40 פעמים לפני סנסנציה, ומיזוג תא B לתא גידול ב-PEG + מצע ברירה יוצר היברידומה נצחית לנוגדנים מונוקלונליים (PDF pp. 515–519, Fig. 8–3)."
+            },
+            {
+              "original": "Velocity sedimentation (S) resolves mass and shape (elongated 93-kDa tropomyosin 2.6S slower than 65-kDa hemoglobin 4.3S), whereas equilibrium density resolves density alone. Gel-filtration elutes large molecules FIRST (each regular step ≤20× vs 1,000–10,000× single-pass affinity and two-step TAP-tagging).",
+              "simplified": "בצנטריפוגה (~500,000 g), שקיעת מהירות (S) מפרידה לפי מסה וצורה (Tropomyosin 93 kDa = 2.6S איטי מ-Hb 65 kDa = 4.3S), וצפיפות שיווי-משקל (Sucrose/CsCl) לפי צפיפות נטו. ב-Gel-filtration הגדולים עוקפים ונפלטים ראשונים (≤20× לשלב, מול Affinity 1,000–10,000× ו-TAP-tag דו-שלבי) (PDF pp. 519–525)."
+            }
+          ]
+        },
+        {
+          "type": "concept",
+          "conceptNum": 2,
+          "totalConcepts": 5,
+          "title": "2D-PAGE/Western, ספקטרומטריית מסה, FRET/Anisotropy ו-X-ray/NMR",
+          "diagramId": "molbio_ch08_unit2_sdspage_ms_fret_xray_nmr",
+          "diagramCaption": "איור 2: SDS–PAGE (β-mercaptoethanol, kDa) + pI ב-2D-PAGE (~2,000 כתמים) ו-Western (מתחת ל-1 ng); זיהוי ב-MALDI-TOF (Δm/z +80 בזרחון) ו-LC–MS/MS (רצף פפטידי) + co-IP; אינטראקציות ב-Fluorescence anisotropy ו-FRET (~1–5 nm); ופענוח מבני X-ray (0.1–0.15 nm, גבישים) מול NMR (תמיסה, ≤30 kDa) ו-BLAST (PDF pp. 526–537)",
+          "sentences": [
+            "**SDS–PAGE** (SDS + β-mercaptoethanol) מפריד לפי מסה (kDa), **2D-PAGE** מצרף מיקוד איזואלקטרי **pI** לפתרון ~2,000 כתמים, ו-**Western blot** מזהה **מתחת ל-1 ng**. **MALDI-TOF** מודד m/z (תוספת **+80 Da** לזרחון), **LC–MS/MS** מרצף פפטידים ומאתר מודיפיקציות, ו-**co-IP** מושך שותפים (PDF pp. 526–532).",
+            "בזמן אמת מדווחים **Fluorescence anisotropy** (ירידת סחרור בקשירה) ו-**FRET** (רק בטווח **~1–5 nm**, Fig. 8–19). למבנה אטומי: **X-ray** (0.1–0.15 nm) מחייב גיבוש, ואילו **NMR** צופה בתמיסה עד מגבלת **≤~30 kDa** לצד השוואות **BLAST** (PDF pp. 532–537)."
+          ],
+          "originalMapping": [
+            {
+              "original": "SDS–PAGE with β-mercaptoethanol separates by mass, 2D-PAGE overlays pI to resolve ~2,000 proteins, and Western blotting detects under 1 ng. MALDI-TOF measures peptide m/z (+80 phosphorylation shift), LC–MS/MS sequences fragmented ions, and co-IP recovers bound partners.",
+              "simplified": "SDS–PAGE (SDS + β-mercaptoethanol) מפריד לפי מסה (kDa), 2D-PAGE מצרף מיקוד איזואלקטרי pI לפתרון ~2,000 כתמים, ו-Western blot מזהה מתחת ל-1 ng. MALDI-TOF מודד m/z (תוספת +80 Da לזרחון), LC–MS/MS מרצף פפטידים ומאתר מודיפיקציות, ו-co-IP מושך שותפים (PDF pp. 526–532)."
+            },
+            {
+              "original": "Optical binding kinetics exploit fluorescence anisotropy and FRET (within about 1–5 nm). Atomic X-ray crystallography (~0.1–0.15 nm) demands crystals while solution NMR captures dynamics below ~30 kDa, complemented by BLAST sequence searches.",
+              "simplified": "בזמן אמת מדווחים Fluorescence anisotropy (ירידת סחרור בקשירה) ו-FRET (רק בטווח ~1–5 nm, Fig. 8–19). למבנה אטומי: X-ray (0.1–0.15 nm) מחייב גיבוש, ואילו NMR צופה בתמיסה עד מגבלת ≤~30 kDa לצד השוואות BLAST (PDF pp. 532–537)."
+            }
+          ]
+        },
+        {
+          "type": "mini_quiz",
+          "quizNum": 1,
+          "totalQuizzes": 3,
+          "coversSteps": "שלבים 1–2",
+          "question": "אילו כללים משולבים נכונים בהפרדת תאים, טיהור חלבונים ובניתוחם הסטרוקטורלי?",
+          "options": [
+            "היברידומות (PEG + מצע ברירה); ב-Gel-filtration הגדולים יוצאים ראשונים; S תלוי צורה (Hb 4.3S מול Tropomyosin 2.6S); MALDI (+80); FRET (1–5 nm); NMR ≤30 kDa.",
+            "בעמודת Gel-filtration המולקולות הגדולות ביותר נבלעות בחרוזים ויוצאות תמיד אחרונות, ושיטת NMR מפענחת אך ורק גבישי חלבון של מאה מגה-דלטון ומעלה.",
+            "Equilibrium density מפרידה תמיד אך ורק לפי אורך מקלות חלבון ללא קשר לצפיפות, ושיטת Western blot זקוקה למעל חמישה גרם של תמיסה כדי לחשוף נוגדן.",
+            "חלבוני SDS-PAGE נודדים רק לפי נקודת ה-pI חסרת קשרי דיסולפיד בלי קשר למסתם, ואניזוטרופיה אופטית תמדוד קשר רק במרחק של חצי מיקרומטר ומעלה."
+          ],
+          "correctIndex": 0,
+          "simpleReteach": "**היברידומות (PEG + מצע ברירה)**; **שקיעה (S) תלוית צורה**; **Gel-filtration: גדולים ראשונים!** **2D (pI × kDa) / Western מתחת ל-1 ng**; **MALDI +80 Da / LC–MS/MS**; **FRET (~1–5 nm)**; **NMR עד ~30 kDa**!",
+          "correctExplanation": "מדויק לחלוטין! חיברת את כל שיטות החלבונים מן הרקמה עד למבנה האטומי."
+        },
+        {
+          "type": "concept",
+          "conceptNum": 3,
+          "totalConcepts": 5,
+          "title": "הנדסת DNA — BAC, cDNA, FISH/PCR, Gibson, ו-Sanger/Illumina/SMRT/Nanopore",
+          "diagramId": "molbio_ch08_unit3_cdna_pcr_gibson_sequencing",
+          "diagramCaption": "איור 3: BACs (1–2 עותקים, ≤1 Mb) ו-cDNA (RT+RNase H, עלול להחמיץ 5′); גלאי 30 nt (1:10¹⁸ FISH); PCR (20–30 מחזורים, STRs 1:10¹⁰) ו-Gibson assembly (5′ exonuclease 15–40 bp); וריצוף: דור 1 Sanger ddNTP, דור 2 Illumina (~1k צברים/3′ הפיך), דור 3 SMRT (20 zL פוספט) ו-Nanopore (ללא סינתזה + 5mC, עם RNA-seq על 6 ORFs) (PDF pp. 537–557)",
+          "sentences": [
+            "**BAC** (1–2 עותקים) שומר **עד 1 Mb** בלי שחלוף; **cDNA** (Poly-T+RT+RNase H) נטול אינטרונים אך מחמיץ לעיתים קצה **5′** (Fig. 8–30); ו-**PFGE** מפריד כרומוזומים. גלאי **30 nt (FISH)** אקראי ל-1:10¹⁸; **PCR (20–30 מחזורים; STRs 1:10¹⁰)** ו-**Gibson** (5′ exonuclease 15–40 bp, פלסמיד קהה, מעט רסטריקציה) מניעים הנדסת-על (PDF pp. 537–551).",
+            "**Sanger** עוצר עם **ddNTP בלי 3′–OH**; **Illumina** קורא מצברי **~1,000 עותקים** עם **חוסם 3′ הפיך** (מתחת ל-1,000 דולר); **SMRT** (20 zL) עוקב בזמן אמת אחרי פוספטים סופיים; ו-**Nanopore ללא סינתזת DNA כלל** קורא שינויי זרם (כולל **5mC**) — לצד **6 מסגרות ORF + RNA-seq** לאיתור אקסונים (PDF pp. 551–557)."
+          ],
+          "originalMapping": [
+            {
+              "original": "Low-copy BACs stably carry up to 1 Mb; RNase-H-synthesized cDNA lacks introns yet often misses extreme 5' ends; PFGE resolves giant chromosomes. 30-nt FISH probes (1 in 10¹⁸), 20–30-cycle PCR (5–10 forensic STRs = 1 in 10 billion), and 5'-exonuclease Gibson assembly empower DNA engineering.",
+              "simplified": "BAC (1–2 עותקים) שומר עד 1 Mb בלי שחלוף; cDNA (Poly-T+RT+RNase H) נטול אינטרונים אך מחמיץ לעיתים קצה 5′ (Fig. 8–30); ו-PFGE מפריד כרומוזומים. גלאי 30 nt (FISH) אקראי ל-1:10¹⁸; PCR (20–30 מחזורים; STRs 1:10¹⁰) ו-Gibson (5′ exonuclease 15–40 bp, פלסמיד קהה, מעט רסטריקציה) מניעים הנדסת-על (PDF pp. 537–551)."
+            },
+            {
+              "original": "Sequencing evolved from chain-terminating Sanger ddNTPs lacking 3'-OH, to Illumina flow-cell clusters (~1,000 copies) with reversible 3'-terminators, 20-zeptoliter SMRT real-time phosphate pulses, and synthesis-free Nanopore current shifts detecting modified 5mC directly alongside 6-frame ORF + RNA-seq annotation.",
+              "simplified": "Sanger עוצר עם ddNTP בלי 3′–OH; Illumina קורא מצברי ~1,000 עותקים עם חוסם 3′ הפיך (מתחת ל-1,000 דולר); SMRT (20 zL) עוקב בזמן אמת אחרי פוספטים סופיים; ו-Nanopore ללא סינתזת DNA כלל קורא שינויי זרם (כולל 5mC) — לצד 6 מסגרות ORF + RNA-seq לאיתור אקסונים (PDF pp. 551–557)."
+            }
+          ]
+        },
+        {
+          "type": "concept",
+          "conceptNum": 4,
+          "totalConcepts": 5,
+          "title": "גנטיקה (Complementation, Epistasis), CRISPR, ברקודים, ChIP-seq וריבוזומים",
+          "diagramId": "molbio_ch08_unit4_genetics_crispr_chipseq_ribo",
+          "diagramCaption": "איור 4: קומפלמנטציה (תקין = שונה), אפיסטזיס Null (ER לפני Golgi), מוות סינתטי (נתיבים מקבילים), אסוציאציית SNPs מול נדירות de novo; ES-cell Knockout, Tet-Doxycycline, CRISPR–Cas9 (PAM, NHEJ/HR, Cas9 מומתת) ו-6,000 שמרי ברקוד (~1,000 חיוניים); RNAi (Off-target), qRT-PCR, scRNA-seq, ChIP-seq (~200 nt) ו-Ribosome profiling (~20 nt) (PDF pp. 557–581)",
+          "sentences": [
+            "בגנטיקה קלאסית (Panel 8–1): **ts מוטנטים**, **Dominant-negative**, **קומפלמנטציה** (צאצא תקין = גנים שונים), **אפיסטזיס ב-Null** (ER עוצר לפני Golgi ← ER ראשון), ו**מוות סינתטי** (**נתיבים מקבילים**); באדם **SNPs** (מעל 1%, במחקרי אסוציאציה כלל-גנומיים) מול **מוטציות נדירות de novo** חזקות (PDF pp. 557–567).",
+            "בגנטיקה הפוכה: **Knockout (ES)**, מתג **Tet-Doxycycline**, ו-**CRISPR–Cas9** (gRNA + PAM ← NHEJ/HR, ו-Cas9 מומתת); **6,000 ברקודי שמר** הראו שרק **~1,000 חיוניים** (ו-Agrobacterium יצר **Golden Rice**). **RNAi** מועד ל-Off-target; **qRT-PCR**, **scRNA-seq**, **ChIP-seq (~200 nt)** ו-**Ribosome profiling (~20 nt, גנים בני 20 ח״א)** משלימים תמונת-על (PDF pp. 567–581)."
+          ],
+          "originalMapping": [
+            {
+              "original": "Classical genetics uses ts alleles, dominant-negatives, complementation tests (normal offspring = distinct genes), null-allele epistasis ordering pathways (ER before Golgi), and synthetic lethality revealing parallel pathways—complementing human genome-wide association haplotypes vs rare high-effect de novo mutations.",
+              "simplified": "בגנטיקה קלאסית (Panel 8–1): ts מוטנטים, Dominant-negative, קומפלמנטציה (צאצא תקין = גנים שונים), אפיסטזיס ב-Null (ER עוצר לפני Golgi ← ER ראשון), ומוות סינתטי (נתיבים מקבילים); באדם SNPs (מעל 1%, במחקרי אסוציאציה כלל-גנומיים) מול מוטציות נדירות de novo חזקות (PDF pp. 557–567)."
+            },
+            {
+              "original": "Reverse genetics pairs Tet switches and ES knockouts with CRISPR–Cas9/inactive Cas9 (gRNA + PAM) and bar-coded fitness screens (~1,000 of 6,000 yeast genes essential), plus Agrobacterium Golden Rice. Despite RNAi off-target limits, qRT-PCR, scRNA-seq clustering, ChIP-seq (~200 nt), and ribosome profiling (~20 nt footprints) decode expression.",
+              "simplified": "בגנטיקה הפוכה: Knockout (ES), מתג Tet-Doxycycline, ו-CRISPR–Cas9 (gRNA + PAM ← NHEJ/HR, ו-Cas9 מומתת); 6,000 ברקודי שמר הראו שרק ~1,000 חיוניים (ו-Agrobacterium יצר Golden Rice). RNAi מועד ל-Off-target; qRT-PCR, scRNA-seq, ChIP-seq (~200 nt) ו-Ribosome profiling (~20 nt, גנים בני 20 ח״א) משלימים תמונת-על (PDF pp. 567–581)."
+            }
+          ]
+        },
+        {
+          "type": "mini_quiz",
+          "quizNum": 2,
+          "totalQuizzes": 3,
+          "coversSteps": "שלבים 3–4",
+          "question": "מה מקשר בדייקנות את שיטות ה-**DNA והריצוף** עם **ניתוח גנים קלאסי ו-CRISPR / ChIP-seq**?",
+          "options": [
+            "בשיטת cDNA מקבלים תמיד 100% מקצה ה-5′ עם כל האינטרונים שמורים, ו-Synthetic lethality הוכיחה ששני הגנים שייכים דווקא לאותו השלב ברצף ה-Golgi.",
+            "Illumina מתבססת על חוט בודד העובר נקבובית חלבון ללא פולימרז בכלל, בעוד שמר ה-S. cerevisiae צריך כ-5,900 גנים מתוך 6,000 כדי לשרוד במצע תקני.",
+            "BAC (≤1 Mb), cDNA (RNase H), Gibson (5′ exo), Sanger/Illumina/SMRT/Nanopore (5mC); קומפלמנטציה + אפיסטזיס Null + מוות סינתטי; CRISPR (PAM) ו-ChIP-seq (~200 nt).",
+            "מוטציות Dominant-negative פועלות רק כרצסיביות נעלמות בנוכחות אלל תקין, ו-Ribosome profiling חוסם כל רצפי mRNA של 20 ח״א כדי למנוע זיהוי של גנים קטנים."
+          ],
+          "correctIndex": 2,
+          "simpleReteach": "**BAC (≤1 Mb) + cDNA + Gibson (5′ exo)**; **Nanopore ללא סינתזה + 5mC**; **קומפלמנטציה/אפיסטזיס Null/מוות סינתטי**; **CRISPR (PAM) + ChIP-seq + Ribosome profiling (~20 nt)**!",
+          "correctExplanation": "מצוין! בקרת כל הכלים המולקולריים והגנטיים של פרק 8 בשליטה מלאה."
+        },
+        {
+          "type": "concept",
+          "conceptNum": 5,
+          "totalConcepts": 5,
+          "title": "ניתוח מתמטי — τX, משובים, Nullclines דו-יציבים ומוטיבי FFL",
+          "diagramId": "molbio_ch08_unit5_odes_feedback_nullclines_ffl",
+          "diagramCaption": "איור 5: קצב Eqs. 8–4..8–6 (הכפלת kon+koff = האצה בלי שינוי שיווי-משקל; קיצור τX = הפחתת [Xst] והאצת תגובה 1–exp(–t/τX)); משוב שלילי (מאיץ+חוסן vs עיכוב 5-שלבי המייצר אוסצילציות); Hill (h≫1) ומשוב חיובי (Nullclines ב-3 חיתוכים = 2 יציבים + 1 לא-יציב, Hysteresis); Incoherent FFL (פולס) vs Coherent (סינון רעש) וסטוכסטיות (Elowitz) (PDF pp. 581–598)",
+          "sentences": [
+            "קישור K = kon/koff (הכפלת **שניהם** מקצרת מ-5 s ל-2 s בלי לשנות שיווי משקל) ומאזן חלבון [Xst] = β·m·τX·K[A]/(1+K[A]) מלמדים כי **קיצור זמן החיים τX** מוריד לינארית את [Xst] אך **מאיץ את מהירות התגובה** (1–exp(–t/τX), במחיר אנרגטי). **משוב שלילי מהיר** מאיץ יציבות ובולם תנודות (Robustness), ועיכוב בלולאה ארוכה (5 שלבים) מייצר **אוסצילציות** (PDF pp. 582–590).",
+            "צירוף קואופרטיביות (**Hill h גבוה**) עם **משוב חיובי / דיכוי-כפול** מוליד **Nullclines ב-3 חיתוכים (2 יציבים + 1 לא-יציב) ← דו-יציבות, Hysteresis ואזור משיכה**. **Incoherent FFL (CAP/GalS, KA≪KR)** יורה **פולס זמני**, **Coherent FFL (CAP/AraC, AND)** **מאשר רק אות מתמשך**, ו**סטוכסטיות (Elowitz)** מחייבת מודלים סטוכסטיים/בוליאניים/סוכנים לצד סטטיסטיקה (PDF pp. 590–598)."
+          ],
+          "originalMapping": [
+            {
+              "original": "Doubling kon and koff speeds approach (from 5 s to 2 s) with identical equilibrium. Protein [Xst] scales directly with lifetime τX, yet shorter τX responds faster (1–exp(–t/τX)) at higher metabolic cost. Rapid negative feedback speeds steady-state stabilization and confers robustness against fluctuations, whereas delayed 5-stage loops oscillate.",
+              "simplified": "קישור K = kon/koff (הכפלת שניהם מקצרת מ-5 s ל-2 s בלי לשנות שיווי משקל) ומאזן חלבון [Xst] = β·m·τX·K[A]/(1+K[A]) מלמדים כי קיצור זמן החיים τX מוריד לינארית את [Xst] אך מאיץ את מהירות התגובה (1–exp(–t/τX), במחיר אנרגטי). משוב שלילי מהיר מאיץ יציבות ובולם תנודות (Robustness), ועיכוב בלולאה ארוכה (5 שלבים) מייצר אוסצילציות (PDF pp. 582–590)."
+            },
+            {
+              "original": "Cooperative (h≫1) positive feedback or double-negative switches yield three nullcline intersections—two stable states separated by one unstable boundary, giving hysteresis and regions of attraction. Incoherent FFLs (CAP/GalS) generate pulses, coherent FFLs (CAP/AraC) filter brief noise, and stochasticity (Elowitz E. coli) requires stochastic/Boolean/agent-based modeling.",
+              "simplified": "צירוף קואופרטיביות (Hill h גבוה) עם משוב חיובי / דיכוי-כפול מוליד Nullclines ב-3 חיתוכים (2 יציבים + 1 לא-יציב) ← דו-יציבות, Hysteresis ואזור משיכה. Incoherent FFL (CAP/GalS, KA≪KR) יורה פולס זמני, Coherent FFL (CAP/AraC, AND) מאשר רק אות מתמשך, וסטוכסטיות (Elowitz) מחייבת מודלים סטוכסטיים/בוליאניים/סוכנים לצד סטטיסטיקה (PDF pp. 590–598)."
+            }
+          ]
+        },
+        {
+          "type": "mini_quiz",
+          "quizNum": 3,
+          "totalQuizzes": 3,
+          "coversSteps": "שלב 5",
+          "question": "אילו אמירות מתמטיות נכונות על **זמן חיים τX**, **משוב שלילי/חיובי (Nullclines)**, ומוטיבי **FFL**?",
+          "options": [
+            "חלבון יציב בעל τX ארוך מגיב מהר יותר משינויים לעומת חלבון המתפרק מהר, ומשוב שלילי מהיר תמיד מאט את קצב הגעה אל היעד.",
+            "קיצור τX מוריד [Xst] אך מאיץ תגובה; משוב שלילי מאיץ ומקנה חוסן (5-שלבי מתנודד); חיובי (h≫1) = 2 יציבים + 1 לא-יציב; Coherent FFL מסנן רעשים.",
+            "חיתוכי Nullclines של מפסק חיובי תמיד יציבים כולן ב-3 נקודות בלי שום היסטרזיס, ואופרון AraJ מגיב אך ורק בפולס קצר של מאית שנייה.",
+            "מדדי זרימה סיטומטריים מוכיחים כי מודלים בוליאניים משחזרים במדויק 100% מן הריכוזים הקינטיים של ODE, וללא שום תנודות סטוכסטיות."
+          ],
+          "correctIndex": 1,
+          "simpleReteach": "**קיצור τX = תגובה מהירה ([Xst] קטן יותר)**; **משוב שלילי מהיר = האצה+חוסן (מעוכב = אוסצילציה)**; **חיובי (h≫1) = 2 יציבים + 1 לא-יציב (Hysteresis)**; **Incoherent = פולס vs Coherent = סינון רעש**!",
+          "correctExplanation": "שלמות מוחלטת! סיימת בהצלחה את פרק 8 על כל הכלים והמודלים המתמטיים — וכעת אל פרק 9 על מיקרוסקופיית אור ואלקטרונים!"
+        }
+      ]
+    },
+    "lesson_molecular-biology-ch-09": {
+      "lessonId": "lesson_molecular-biology-ch-09",
+      "chapterId": "molecular-biology-ch-09",
+      "title": "הדמיית תאים והמולקולות שלהם",
+      "needsVerification": [],
+      "steps": [
+        {
+          "type": "concept",
+          "conceptNum": 1,
+          "totalConcepts": 5,
+          "title": "עקרונות מיקרוסקופ האור (NA), גילוי מול הפרדה, רעש √N, וצפייה בתא חי",
+          "diagramId": "molbio_ch09_unit1_lm_resolution_contrast_noise",
+          "diagramCaption": "איור 1: נוסחת 0.61 λ/(n sin θ) (~0.2 µm בשמן n=1.51/NA=1.4 מול אוויר NA≤1); גילוי 25 nm מיקרוטובול המורחב עקיפתית ל-≥0.2 µm (Fig. 9–14); רעש פוטונים √N + מצלמות CMOS; ניגודיות תאים חיים (Dark-field, Phase-contrast, DIC) מול קיבוע Glutaraldehyde, חיתוך Microtome (0.5–10 µm) וצביעת H&E (PDF pp. 603–609)",
+          "sentences": [
+            "סף ההפרדה (0.61 λ / (n·sin θ), עדשת שמן NA = 1.4) עומד על **~0.2 µm (200 nm)**: אפשר **לגלות** חוט מיקרוטובול (25 nm) מואר מתחת לסף, אך עקיפה תרחיב בבואתו ל-**≥0.2 µm** (Fig. 9–14). רעש גדל כ-**√N** פוטונים ומצלמות **CMOS** סופרות פוטונים באור חלש (100× מהעין) (PDF pp. 604–608).",
+            "בצפייה בתא שקוף **חי**: **Dark-field** אוסף אור מפוזר מלוכסן על רקע שחור, ו-**Phase-contrast / DIC** הופכים הפרשי פאזה ממקדם שבירה לניגודיות עוצמה. לחתכי רקמות (0.5–10 µm ב-Microtome), מקבע **Glutaraldehyde** אמינים וצביעת **Hematoxylin** מדגישה חומצות גרעין שליליות לצד **Eosin** (PDF pp. 606–609)."
+          ],
+          "originalMapping": [
+            {
+              "original": "Diffraction sets conventional light-microscope resolution (0.61 λ / n sin θ) near 0.2 μm (oil NA 1.4); fluorescent 25-nm microtubules remain detectable but blur ≥0.2 μm (Fig. 9–14). Because shot noise scales as √N, single-photon CMOS sensors boost signal-to-noise at low damaging light.",
+              "simplified": "סף ההפרדה (0.61 λ / (n·sin θ), עדשת שמן NA = 1.4) עומד על ~0.2 µm (200 nm): אפשר לגלות חוט מיקרוטובול (25 nm) מואר מתחת לסף, אך עקיפה תרחיב בבואתו ל-≥0.2 µm (Fig. 9–14). רעש גדל כ-√N פוטונים ומצלמות CMOS סופרות פוטונים באור חלש (100× מהעין) (PDF pp. 604–608)."
+            },
+            {
+              "original": "Unstained living cells show high contrast in dark-field (scattered oblique light), phase-contrast, and DIC (translating phase shifts into brightness). Fixed tissues use glutaraldehyde cross-linking, 0.5–10 μm microtome sections, and hematoxylin (DNA/RNA) + eosin histology.",
+              "simplified": "בצפייה בתא שקוף חי: Dark-field אוסף אור מפוזר מלוכסן על רקע שחור, ו-Phase-contrast / DIC הופכים הפרשי פאזה ממקדם שבירה לניגודיות עוצמה. לחתכי רקמות (0.5–10 µm ב-Microtome), מקבע Glutaraldehyde אמינים וצביעת Hematoxylin מדגישה חומצות גרעין שליליות לצד Eosin (PDF pp. 606–609)."
+            }
+          ]
+        },
+        {
+          "type": "concept",
+          "conceptNum": 2,
+          "totalConcepts": 5,
+          "title": "פלואורסצנציה, GFP, FRET/FRAP והדמיית 3D (Deconvolution, Confocal, Multiphoton)",
+          "diagramId": "molbio_ch09_unit2_fluorescence_gfp_confocal_2p",
+          "diagramCaption": "איור 2: מראה דיכרואית (עוררות קצרה ↗ פליטה ארוכה) ובהירות ביחס ישר ל-NA⁴; אימונוציטוכימיה עקיפה; חבית 11-β של GFP (כרומופור אוטוקטליטי Ser+Tyr); FRET (1–5 nm, 1/r⁶: Ca²⁺ מעלה vs cAMP מפחית) ו-FRAP; ועומקי 3D (Deconvolution PSF ~40 µm ← Confocal נקבוביות ~150 µm ← Multiphoton שני פוטוני IR תוך ~1 fs עד ~0.5 mm במוח חי) (PDF pp. 609–619)",
+          "sentences": [
+            "פלואורסצנציה ממירה פוטון קצר לפליטה ארוכה דרך **מראה דיכרואית**, עם בהירות **ביחס ישר ל-NA⁴** (Fig. 9–10) והגברה ב**אימונוציטוכימיה עקיפה**. חבית **11 גדילי β של GFP** מרכיבה אוטוקטליטית כרומופור (Ser+Tyr), ומניעה **FRET** (1–5 nm, 1/r⁶: Ca²⁺ מקרב vs cAMP מרחיק, Fig. 9–22) ו-**FRAP** (מדידת דיפוזיה מהלבנה) (PDF pp. 609–617).",
+            "חתך 3D: **Deconvolution** (PSF, יעיל-פוטון בדגימות חלשות עד **~40 µm**) ו**קונפוקל** (נקבובית כפולה דוחה טשטוש עד **~150 µm**), מעמיקים במיוחד ב**דו-פוטוני (Multiphoton)** הממזג 2 פוטוני IR תוך **~1 fs** לחדירת **~0.5 mm בקורטקס מוח עכבר חי** (PDF pp. 617–619)."
+          ],
+          "originalMapping": [
+            {
+              "original": "Fluorescence uses dichroic beam-splitters with image brightness scaling as NA⁴, amplified by indirect secondary antibodies. GFP's 11-β-strand barrel auto-forms its Ser-Tyr fluorophore, enabling FRET (under 5 nm, 1/r⁶; Ca²⁺ up vs cAMP down) and FRAP live diffusion kinetics.",
+              "simplified": "פלואורסצנציה ממירה פוטון קצר לפליטה ארוכה דרך מראה דיכרואית, עם בהירות ביחס ישר ל-NA⁴ (Fig. 9–10) והגברה באימונוציטוכימיה עקיפה. חבית 11 גדילי β של GFP מרכיבה אוטוקטליטית כרומופור (Ser+Tyr), ומניעה FRET (1–5 nm, 1/r⁶: Ca²⁺ מקרב vs cAMP מרחיק, Fig. 9–22) ו-FRAP (מדידת דיפוזיה מהלבנה) (PDF pp. 609–617)."
+            },
+            {
+              "original": "Optical 3D sectioning spans computational PSF deconvolution (~40 μm depth, photon-efficient CMOS) and hardware confocal pinholes (~150 μm) to multiphoton excitation (two ~1-fs coincident near-IR photons penetrating ~0.5 mm into live brain cortex).",
+              "simplified": "חתך 3D: Deconvolution (PSF, יעיל-פוטון בדגימות חלשות עד ~40 µm) וקונפוקל (נקבובית כפולה דוחה טשטוש עד ~150 µm), מעמיקים במיוחד בדו-פוטוני (Multiphoton) הממזג 2 פוטוני IR תוך ~1 fs לחדירת ~0.5 mm בקורטקס מוח עכבר חי (PDF pp. 617–619)."
+            }
+          ]
+        },
+        {
+          "type": "mini_quiz",
+          "quizNum": 1,
+          "totalQuizzes": 3,
+          "coversSteps": "שלבים 1–2",
+          "question": "אילו נתוני מפתח נכונים ב**מיקרוסקופיית האור הקלאסית, GFP/FRET וצילום 3D**?",
+          "options": [
+            "מיקרוטובול של 25 nm נעלם לגמרי ללא זיהוי מתחת ל-200 nm, וחדירת Deconvolution (~500 µm) גדולה פי עשרה מחדירת שני הפוטונים ב-Multiphoton.",
+            "כרומופור ה-GFP תלוי בנוגדן חיצוני מזורז בקור, ובהירות הפלואורסצנציה צונחת בחדות לפי חזקת 1/NA⁴ ככל שמשתמשים בעדשת שמן רחבה יותר (n=1.51).",
+            "עקיפה ~200 nm מול גילוי (25 nm כ-≥0.2 µm), רעש √N; DIC/Dark-field חיים; מראה דיכרואית ובהירות NA⁴; GFP (Ser+Tyr); ו-Deconv (~40) ← Confocal (~150) ← 2P (~500 µm).",
+            "בהעלאת cAMP בחיישן GEF מתגבר מעבר ה-FRET למרחק 50 nm, ובקיבוע רקמות ב-Glutaraldehyde מסתובבים התאים חיים במצע Hematoxylin במבחנה."
+          ],
+          "correctIndex": 2,
+          "simpleReteach": "**הפרדה ~200 nm מול גילוי (25 nm מורחב)**; **רעש √N**; **DIC/Phase חיים**; **דיכרואי + NA⁴**; **GFP (11 β אוטוקטליטי)**; **חדירת 3D: 40 µm (Deconv) ← 150 µm (Confocal) ← 500 µm (2P)**!",
+          "correctExplanation": "מדויק מאוד! בסיס האופטיקה, הפלואורסצנציה וה-3D יושב בחדות."
+        },
+        {
+          "type": "concept",
+          "conceptNum": 3,
+          "totalConcepts": 5,
+          "title": "פריצת גבול 200 nm — SIM, STED, PALM/STORM, ExM, Light-sheet ו-TIRF",
+          "diagramId": "molbio_ch09_unit3_superres_exm_lightsheet_tirf",
+          "diagramCaption": "איור 3: SIM (~100 nm מוארה, כל צבע); STED (~20 nm, לייזר דונאט מכבה סביבה, NPC 8-צדדי); SMLM PALM/STORM (הפעלה דלילה ← מרכז גאוסי ~1–20 nm לפי פוטונים, 190 nm טבעות אקטין); הרחבה ExM (~25 nm בניפוח ג׳ל אקרילט 4–10× במים); Light-sheet (מתחת ל-1 µm מאונך, נטול הלבנה) ו-TIRF (זווית קריטית ← גל דועך ~200 nm למנועים/קלתרין) (PDF pp. 619–627)",
+          "sentences": [
+            "מחסום 200 nm נפרץ ב**סופר-רזולוציה**: **SIM (~100 nm מוארה לכל צבע)**; **STED (~20 nm לייזר דונאט מכבה, NPC)**; **SMLM (PALM/STORM, הדלקה דלילה בזמן לחישוב מרכז גאוסי ~1–20 nm לפי מספר פוטונים, 190 nm טבעות אקטין–ספקטרין)**; ובמבחנה — **הרחבת ExM** מנפחת במים ג׳ל אקרילט מעוכל-חלבון פי **4–10 (~25 nm על מיקרוסקופ רגיל!)** (PDF pp. 619–625).",
+            "לצילום נפחי ממושך בלי פגיעה: **Light-sheet** מאיר יריעה **מתחת ל-1 µm במאונך לעדשת הצפייה** (100 מישורים/שנייה לאורך ימים בעוברים ובמוח מורחב). לפני שטח הקרומים: **TIRF** שולח לייזר בזווית קריטית כך שרק **גל דועך (Evanescent) בעומק ~200 nm** מעיר מנועים בודדים או קלתרין (10 s) בלי רעש רקע (PDF pp. 625–627)."
+          ],
+          "originalMapping": [
+            {
+              "original": "Bypassing the 200-nm barrier: SIM (~100 nm moiré for standard dyes), STED (~20 nm doughnut depletion laser), SMLM (PALM/STORM sparse temporal switching & Gaussian centroid localization ~1–20 nm, revealing 190-nm axonal actin–spectrin rings), and ExM (proteinase-digested 4–10× hydrogel expansion giving ~25 nm on conventional scopes).",
+              "simplified": "מחסום 200 nm נפרץ בסופר-רזולוציה: SIM (~100 nm מוארה לכל צבע); STED (~20 nm לייזר דונאט מכבה, NPC); SMLM (PALM/STORM, הדלקה דלילה בזמן לחישוב מרכז גאוסי ~1–20 nm לפי מספר פוטונים, 190 nm טבעות אקטין–ספקטרין); ובמבחנה — הרחבת ExM מנפחת במים ג׳ל אקרילט מעוכל-חלבון פי 4–10 (~25 nm על מיקרוסקופ רגיל!) (PDF pp. 619–625)."
+            },
+            {
+              "original": "Light-sheet microscopy projects an orthogonal sub-1-μm laser plane for gentle rapid 3D imaging over days in living embryos and expanded brains, while critical-angle TIRF excites an ~200-nm evanescent field at the coverslip to watch single motors and 10-s clathrin endocytosis background-free.",
+              "simplified": "לצילום נפחי ממושך בלי פגיעה: Light-sheet מאיר יריעה מתחת ל-1 µm במאונך לעדשת הצפייה (100 מישורים/שנייה לאורך ימים בעוברים ובמוח מורחב). לפני שטח הקרומים: TIRF שולח לייזר בזווית קריטית כך שרק גל דועך (Evanescent) בעומק ~200 nm מעיר מנועים בודדים או קלתרין (10 s) בלי רעש רקע (PDF pp. 625–627)."
+            }
+          ]
+        },
+        {
+          "type": "concept",
+          "conceptNum": 4,
+          "totalConcepts": 5,
+          "title": "מיקרוסקופ אלקטרונים (TEM ו-SEM) — 0.05–1 nm, זיגוג וצביעות (U/Pb/Os וצביעה שלילית)",
+          "diagramId": "molbio_ch09_unit4_tem_sem_vitreous_negstain",
+          "diagramCaption": "איור 4: עיוות עדשות מגנטיות (100 kV λ=0.004 nm + θ זעיר ← 0.05 nm גרפן / ~1 nm ביולוגי ב-TEM 25–100 nm בוואקום); הקפאת −180°C ל-Vitreous ice (בלי גבישים, Freeze substitution) ו-Immunogold (10 nm); צביעת מתכות כבדות גבוהות-Z (U, Pb, Os בממברנות) מול צביעה שלילית בהירה (~2 nm, Uranyl); ומיקרוסקופ SEM (אלקטרונים מהמשטח, 3D עומק שדה, 0.5–10 nm) (PDF pp. 627–632)",
+          "sentences": [
+            "בהאצת 100 kV אורך גל אלקטרון הוא 0.004 nm, אך **עיוותים בעדשות מגנטיות מאלצים זווית איסוף θ זעירה** — כך שמתקבלים ~0.05 nm בגרפן ו-**~1 nm** בחומר ביולוגי (TEM בחתכי **25–100 nm בוואקום**). הקפאה ב-**−180°C / לחץ גבוה יוצרת Vitreous ice (קרח אמורפי בלי גבישים!)**, הניתן ל-Freeze substitution, ולסימון ב-**Immunogold בגדלי זהב שונים** (PDF pp. 627–630).",
+            "יוני **מתכות כבדות גבוהות-Z (U, Pb, Os)** מפזרים אלקטרונים ומייצרים תמונה **כהה** (Osmium לממברנות); לעומת זאת ב**צביעה שלילית (Uranyl acetate)**, החלקיק עצמו דוחה צבע ומעביר יותר אלקטרונים לתמונה **בהירה הפוכה (~2 nm גרגרי)** (Problem 9–11). **SEM** אוסף אלקטרונים מוחזרים מהמשטח לתמונת **3D בעומק שדה רחב** (~10 nm רגיל, 0.5–10 nm Fig. 9–45, וב-FEG מתחרה ב-~2 nm) (PDF pp. 630–632)."
+          ],
+          "originalMapping": [
+            {
+              "original": "100-kV electrons (λ = 0.004 nm) face magnetic lens aberrations requiring a tiny aperture θ (Problem 9–9), yielding ~0.05 nm ideal and ~1 nm biological resolution in 25–100 nm vacuum TEM sections. Plunge freezing (-180°C) produces noncrystalline vitreous ice (supporting freeze substitution) and multi-size colloidal immunogold labeling.",
+              "simplified": "בהאצת 100 kV אורך גל אלקטרון הוא 0.004 nm, אך עיוותים בעדשות מגנטיות מאלצים זווית איסוף θ זעירה — כך שמתקבלים ~0.05 nm בגרפן ו-~1 nm בחומר ביולוגי (TEM בחתכי 25–100 nm בוואקום). הקפאה ב-−180°C / לחץ גבוה יוצרת Vitreous ice (קרח אמורפי בלי גבישים!), הניתן ל-Freeze substitution, ולסימון ב-Immunogold בגדלי זהב שונים (PDF pp. 627–630)."
+            },
+            {
+              "original": "High-Z heavy metals (U, Pb, Os; staining lipid bilayers dark) scatter electrons darkly, whereas negative staining leaves particles excluding stain bright (~2-nm grain resolution). SEM collects surface-scattered electrons for wide depth-of-field 3D morphology (~10 nm typical; 0.5–10 nm Fig. 9–45; FEG rivaling ~2-nm negative stain).",
+              "simplified": "יוני מתכות כבדות גבוהות-Z (U, Pb, Os) מפזרים אלקטרונים ומייצרים תמונה כהה (Osmium לממברנות); לעומת זאת בצביעה שלילית (Uranyl acetate), החלקיק עצמו דוחה צבע ומעביר יותר אלקטרונים לתמונה בהירה הפוכה (~2 nm גרגרי) (Problem 9–11). SEM אוסף אלקטרונים מוחזרים מהמשטח לתמונת 3D בעומק שדה רחב (~10 nm רגיל, 0.5–10 nm Fig. 9–45, וב-FEG מתחרה ב-~2 nm) (PDF pp. 630–632)."
+            }
+          ]
+        },
+        {
+          "type": "mini_quiz",
+          "quizNum": 2,
+          "totalQuizzes": 3,
+          "coversSteps": "שלבים 3–4",
+          "question": "אילו התאמות מדויקות מאחדות בין **סופר-רזולוציה (SIM/STED/ExM/TIRF)** לבין **הכנה וניגודיות ב-TEM/SEM**?",
+          "options": [
+            "SIM (מוארה, כל צבע); STED (~20 nm דונאט); SMLM (מרכז גאוסי); ExM (4–10×); TIRF (~200 nm דועך); EM (θ זעיר ← ~1 nm, Vitreous ice, צביעה שלילית בהירה ~2 nm, SEM 3D).",
+            "באלומת אלקטרונים בעלת זווית 60° ב-TEM נוצרים מיד 0.002 nm בתאים חיים שלמים, וצביעת אורניל שלילית מדגישה רק חלקיקי חלבון שוקעים בצבע שחור עמוק על זכוכית יבשה.",
+            "ג׳ל ExM דוחס מולקולות בעזרת Cryo של -180°C פי עשרה בלי מים, בעוד Light-sheet יורה קו מקביל לחזית הצפייה רק של TIRF בעומק סנטימטר במוח המת.",
+            "לייזר STED של דונאט מאיר ומדליק כל תווית סביבתית בקו 200 nm בלבד, וקרח Vitreous יוצר גבישים גדולים המבליטים אברונים במצלמת Dark-field."
+          ],
+          "correctIndex": 0,
+          "simpleReteach": "**SIM (100 nm) / STED (20 nm) / SMLM (מרכז גאוסי) / ExM (4–10×) / TIRF (200 nm)**; **EM: מגבלת θ, Vitreous ice, צביעה שלילית בהירה (~2 nm), SEM משטחי 3D**!",
+          "correctExplanation": "מדויק לחלוטין! חיבור מושלם בין אופטיקת העילית ל-EM."
+        },
+        {
+          "type": "concept",
+          "conceptNum": 5,
+          "totalConcepts": 5,
+          "title": "טומוגרפיה (±60°), CryoEM (0.12 nm מול X-ray), CLEM, FIB–SEM ופשרות",
+          "diagramId": "molbio_ch09_unit5_tomography_cryoem_clem_fibsem",
+          "diagramCaption": "איור 5: טומוגרפיית ±60° נגד הטלת TEM + Subtomogram averaging (COP1 מתחת ל-2 nm, Spike 0.35 nm); Single-particle CryoEM (300 kV / −160°C, מאות e⁻/nm² ← מיצוע אלפי עותקים, ≥100 kDa, Apoferritin 0.12 nm = 1.2 Å); 5 יתרונות CryoEM על X-ray; CLEM (IRE1 ב-ER) ו-FIB–SEM (גליום ~10 nm + SIM ← ~5 nm נפח תא); ופירמידת הפשרות (PDF pp. 632–639)",
+          "sentences": [
+            "הטיית במה **±60° ב-EM Tomography** (ו-**Subtomogram averaging** ל-COP1 **מתחת ל-2 nm** ו-Spike 0.35 nm) מתקנת הטלה שטוחה של TEM. מול נזק קרינה (מאות e⁻/nm²), **Single-particle CryoEM (300 kV, −160°C)** ממצע אלפי חלקיקים (≥~100 kDa) עד **0.12 nm (1.2 Å, Apoferritin)** — ובולט על **X-ray** בהיותו **ללא גבישים, מתאים לקומפלקסים/ממברנות, מפענח קונפורמציות (F1 ATPase), שומר גליקנים/לולאות וצורך דוגמה זעירה** (PDF pp. 632–636).",
+            "**CLEM** משדך תיוג פלואורסצנטי (כמו IRE1 בצינוריות ER) להקשר הטומוגרפי התאי, ו-**FIB–SEM** מגרד ב**קרן יוני גליום ~10 nm לשכבה** לצד SIM/SMLM לשחזור נפחי מלא ב-**~5 nm** — כאשר כל הדמיה תמיד מציבה **משוואת פשרות (Trade-offs: חי/מת, רזולוציה/מהירות, עומק/קרינה, אות/רעש)** (PDF pp. 636–639)."
+          ],
+          "originalMapping": [
+            {
+              "original": "±60° EM tomography + subtomogram averaging resolves in-situ complexes (sub-2 nm COP1; 0.35 nm viral spike). Facing beam damage (~hundreds e⁻/nm²), 300-kV single-particle cryoEM aligns hundreds of thousands of vitrified particles down to 0.12 nm (apoferritin; ≥~100 kDa) while outperforming X-ray by needing no crystals, resolving membrane complexes, multiple conformations, flexible glycans, and tiny samples.",
+              "simplified": "הטיית במה ±60° ב-EM Tomography (ו-Subtomogram averaging ל-COP1 מתחת ל-2 nm ו-Spike 0.35 nm) מתקנת הטלה שטוחה של TEM. מול נזק קרינה (מאות e⁻/nm²), Single-particle CryoEM (300 kV, −160°C) ממצע אלפי חלקיקים (≥~100 kDa) עד 0.12 nm (1.2 Å, Apoferritin) — ובולט על X-ray בהיותו ללא גבישים, מתאים לקומפלקסים/ממברנות, מפענח קונפורמציות (F1 ATPase), שומר גליקנים/לולאות וצורך דוגמה זעירה (PDF pp. 632–636)."
+            },
+            {
+              "original": "CLEM overlays fluorescence specificity onto EM ultrastructure (IRE1 ER networks), and FIB–SEM combines superresolution fluorescence with 10-nm gallium-ion milling to map entire frozen cells at ~5 nm—embodying microscopy's inescapable trade-offs across resolution, speed, depth, damage, context, and live dynamics.",
+              "simplified": "CLEM משדך תיוג פלואורסצנטי (כמו IRE1 בצינוריות ER) להקשר הטומוגרפי התאי, ו-FIB–SEM מגרד בקרן יוני גליום ~10 nm לשכבה לצד SIM/SMLM לשחזור נפחי מלא ב-~5 nm — כאשר כל הדמיה תמיד מציבה משוואת פשרות (Trade-offs: חי/מת, רזולוציה/מהירות, עומק/קרינה, אות/רעש) (PDF pp. 636–639)."
+            }
+          ]
+        },
+        {
+          "type": "mini_quiz",
+          "quizNum": 3,
+          "totalQuizzes": 3,
+          "coversSteps": "שלב 5",
+          "question": "אילו עובדות מכריעות מתארות את **טומוגרפיית EM**, **CryoEM מול X-ray**, **CLEM** ו-**FIB–SEM**?",
+          "options": [
+            "מכונות ה-CryoEM מוגבלות לחלבונים קטנים מ-5 kDa בלבד ומצריכות קילו-גרמים של גבישים תלת-ממדיים סגורים מראש לפני ההקפאה החטופה במעבדה.",
+            "טומוגרפיה ±60° (COP1 מתחת ל-2 nm); CryoEM ממצע למרות נזק הקרינה עד 0.12 nm (Apoferritin; 5 יתרונות על X-ray בלי גביש); CLEM ו-FIB–SEM (גליום ~10 nm ← ~5 nm).",
+            "כלי ה-FIB–SEM משתמש במלחי גלוטראלדהיד נוזליים לסריקה פסיבית של רקמות חיות לעומק 10 סנטימטרים בלי להסיר אף מיקרון מן המשטח המוגבר.",
+            "מיקרוסקופ האור המודרני מיתר כליל את פשרות התא, משום שהצפייה באלקטרונים מתבצעת ישירות בדגימה חיה תוך שימור מוחלט של דיפוזיה ללא הידרוגנציה."
+          ],
+          "correctIndex": 1,
+          "simpleReteach": "**טומוגרפיה ±60° (COP1 מתחת ל-2 nm)**; **CryoEM (0.12 nm Apoferritin, ≥100 kDa, 5 יתרונות על X-ray)**; **CLEM** + **FIB–SEM (גליום 10 nm ← 5 nm)** ו**משוואת הפשרות**!",
+          "correctExplanation": "מושלם! השלמת את פרק 9 ואת כל לימודי המיקרוסקופיה והביולוגיה המולקולרית של Wave 3!"
+        }
+      ]
     }
   },
   "taughtQuestions": {
@@ -3178,6 +4340,440 @@
         "qId": "q_cell_ch19_new_12",
         "cardIdx": 4,
         "kpIdx": 2
+      }
+    ],
+    "lesson_molecular-biology-ch-01": [
+      {
+        "qId": "q_molbio_ch01_new_01",
+        "cardIdx": 0,
+        "kpIdx": 0
+      },
+      {
+        "qId": "q_molbio_ch01_new_02",
+        "cardIdx": 0,
+        "kpIdx": 3
+      },
+      {
+        "qId": "q_molbio_ch01_new_03",
+        "cardIdx": 1,
+        "kpIdx": 2
+      },
+      {
+        "qId": "q_molbio_ch01_new_04",
+        "cardIdx": 1,
+        "kpIdx": 3
+      },
+      {
+        "qId": "q_molbio_ch01_new_05",
+        "cardIdx": 2,
+        "kpIdx": 0
+      },
+      {
+        "qId": "q_molbio_ch01_new_06",
+        "cardIdx": 2,
+        "kpIdx": 1
+      },
+      {
+        "qId": "q_molbio_ch01_new_07",
+        "cardIdx": 2,
+        "kpIdx": 2
+      },
+      {
+        "qId": "q_molbio_ch01_new_08",
+        "cardIdx": 3,
+        "kpIdx": 1
+      },
+      {
+        "qId": "q_molbio_ch01_new_09",
+        "cardIdx": 3,
+        "kpIdx": 2
+      },
+      {
+        "qId": "q_molbio_ch01_new_10",
+        "cardIdx": 4,
+        "kpIdx": 1
+      },
+      {
+        "qId": "q_molbio_ch01_new_11",
+        "cardIdx": 4,
+        "kpIdx": 3
+      },
+      {
+        "qId": "q_molbio_ch01_new_12",
+        "cardIdx": 4,
+        "kpIdx": 2
+      }
+    ],
+    "lesson_molecular-biology-ch-04": [
+      {
+        "qId": "q_molbio_ch04_new_01",
+        "cardIdx": 0,
+        "kpIdx": 0
+      },
+      {
+        "qId": "q_molbio_ch04_new_02",
+        "cardIdx": 0,
+        "kpIdx": 3
+      },
+      {
+        "qId": "q_molbio_ch04_new_03",
+        "cardIdx": 1,
+        "kpIdx": 0
+      },
+      {
+        "qId": "q_molbio_ch04_new_04",
+        "cardIdx": 1,
+        "kpIdx": 1
+      },
+      {
+        "qId": "q_molbio_ch04_new_05",
+        "cardIdx": 1,
+        "kpIdx": 2
+      },
+      {
+        "qId": "q_molbio_ch04_new_06",
+        "cardIdx": 2,
+        "kpIdx": 1
+      },
+      {
+        "qId": "q_molbio_ch04_new_07",
+        "cardIdx": 2,
+        "kpIdx": 2
+      },
+      {
+        "qId": "q_molbio_ch04_new_08",
+        "cardIdx": 2,
+        "kpIdx": 3
+      },
+      {
+        "qId": "q_molbio_ch04_new_09",
+        "cardIdx": 3,
+        "kpIdx": 1
+      },
+      {
+        "qId": "q_molbio_ch04_new_10",
+        "cardIdx": 3,
+        "kpIdx": 3
+      },
+      {
+        "qId": "q_molbio_ch04_new_11",
+        "cardIdx": 4,
+        "kpIdx": 0
+      },
+      {
+        "qId": "q_molbio_ch04_new_12",
+        "cardIdx": 4,
+        "kpIdx": 3
+      }
+    ],
+    "lesson_molecular-biology-ch-05": [
+      {
+        "qId": "q_molbio_ch05_new_01",
+        "cardIdx": 0,
+        "kpIdx": 0
+      },
+      {
+        "qId": "q_molbio_ch05_new_02",
+        "cardIdx": 0,
+        "kpIdx": 1
+      },
+      {
+        "qId": "q_molbio_ch05_new_03",
+        "cardIdx": 0,
+        "kpIdx": 2
+      },
+      {
+        "qId": "q_molbio_ch05_new_04",
+        "cardIdx": 0,
+        "kpIdx": 3
+      },
+      {
+        "qId": "q_molbio_ch05_new_05",
+        "cardIdx": 1,
+        "kpIdx": 0
+      },
+      {
+        "qId": "q_molbio_ch05_new_06",
+        "cardIdx": 1,
+        "kpIdx": 2
+      },
+      {
+        "qId": "q_molbio_ch05_new_07",
+        "cardIdx": 2,
+        "kpIdx": 0
+      },
+      {
+        "qId": "q_molbio_ch05_new_08",
+        "cardIdx": 2,
+        "kpIdx": 1
+      },
+      {
+        "qId": "q_molbio_ch05_new_09",
+        "cardIdx": 3,
+        "kpIdx": 0
+      },
+      {
+        "qId": "q_molbio_ch05_new_10",
+        "cardIdx": 3,
+        "kpIdx": 3
+      },
+      {
+        "qId": "q_molbio_ch05_new_11",
+        "cardIdx": 4,
+        "kpIdx": 1
+      },
+      {
+        "qId": "q_molbio_ch05_new_12",
+        "cardIdx": 4,
+        "kpIdx": 3
+      }
+    ],
+    "lesson_molecular-biology-ch-06": [
+      {
+        "qId": "q_molbio_ch06_new_01",
+        "cardIdx": 0,
+        "kpIdx": 0
+      },
+      {
+        "qId": "q_molbio_ch06_new_02",
+        "cardIdx": 0,
+        "kpIdx": 3
+      },
+      {
+        "qId": "q_molbio_ch06_new_03",
+        "cardIdx": 1,
+        "kpIdx": 1
+      },
+      {
+        "qId": "q_molbio_ch06_new_04",
+        "cardIdx": 1,
+        "kpIdx": 2
+      },
+      {
+        "qId": "q_molbio_ch06_new_05",
+        "cardIdx": 1,
+        "kpIdx": 3
+      },
+      {
+        "qId": "q_molbio_ch06_new_06",
+        "cardIdx": 2,
+        "kpIdx": 0
+      },
+      {
+        "qId": "q_molbio_ch06_new_07",
+        "cardIdx": 2,
+        "kpIdx": 2
+      },
+      {
+        "qId": "q_molbio_ch06_new_08",
+        "cardIdx": 2,
+        "kpIdx": 3
+      },
+      {
+        "qId": "q_molbio_ch06_new_09",
+        "cardIdx": 3,
+        "kpIdx": 0
+      },
+      {
+        "qId": "q_molbio_ch06_new_10",
+        "cardIdx": 3,
+        "kpIdx": 2
+      },
+      {
+        "qId": "q_molbio_ch06_new_11",
+        "cardIdx": 4,
+        "kpIdx": 0
+      },
+      {
+        "qId": "q_molbio_ch06_new_12",
+        "cardIdx": 4,
+        "kpIdx": 3
+      }
+    ],
+    "lesson_molecular-biology-ch-07": [
+      {
+        "qId": "q_molbio_ch07_new_01",
+        "cardIdx": 0,
+        "kpIdx": 0
+      },
+      {
+        "qId": "q_molbio_ch07_new_02",
+        "cardIdx": 0,
+        "kpIdx": 2
+      },
+      {
+        "qId": "q_molbio_ch07_new_03",
+        "cardIdx": 0,
+        "kpIdx": 3
+      },
+      {
+        "qId": "q_molbio_ch07_new_04",
+        "cardIdx": 1,
+        "kpIdx": 0
+      },
+      {
+        "qId": "q_molbio_ch07_new_05",
+        "cardIdx": 1,
+        "kpIdx": 1
+      },
+      {
+        "qId": "q_molbio_ch07_new_06",
+        "cardIdx": 1,
+        "kpIdx": 3
+      },
+      {
+        "qId": "q_molbio_ch07_new_07",
+        "cardIdx": 2,
+        "kpIdx": 1
+      },
+      {
+        "qId": "q_molbio_ch07_new_08",
+        "cardIdx": 2,
+        "kpIdx": 2
+      },
+      {
+        "qId": "q_molbio_ch07_new_09",
+        "cardIdx": 2,
+        "kpIdx": 3
+      },
+      {
+        "qId": "q_molbio_ch07_new_10",
+        "cardIdx": 3,
+        "kpIdx": 1
+      },
+      {
+        "qId": "q_molbio_ch07_new_11",
+        "cardIdx": 3,
+        "kpIdx": 3
+      },
+      {
+        "qId": "q_molbio_ch07_new_12",
+        "cardIdx": 4,
+        "kpIdx": 1
+      }
+    ],
+    "lesson_molecular-biology-ch-08": [
+      {
+        "qId": "q_molbio_ch08_new_01",
+        "cardIdx": 0,
+        "kpIdx": 0
+      },
+      {
+        "qId": "q_molbio_ch08_new_02",
+        "cardIdx": 0,
+        "kpIdx": 1
+      },
+      {
+        "qId": "q_molbio_ch08_new_03",
+        "cardIdx": 0,
+        "kpIdx": 2
+      },
+      {
+        "qId": "q_molbio_ch08_new_04",
+        "cardIdx": 1,
+        "kpIdx": 0
+      },
+      {
+        "qId": "q_molbio_ch08_new_05",
+        "cardIdx": 1,
+        "kpIdx": 2
+      },
+      {
+        "qId": "q_molbio_ch08_new_06",
+        "cardIdx": 2,
+        "kpIdx": 0
+      },
+      {
+        "qId": "q_molbio_ch08_new_07",
+        "cardIdx": 2,
+        "kpIdx": 3
+      },
+      {
+        "qId": "q_molbio_ch08_new_08",
+        "cardIdx": 3,
+        "kpIdx": 1
+      },
+      {
+        "qId": "q_molbio_ch08_new_09",
+        "cardIdx": 3,
+        "kpIdx": 2
+      },
+      {
+        "qId": "q_molbio_ch08_new_10",
+        "cardIdx": 4,
+        "kpIdx": 0
+      },
+      {
+        "qId": "q_molbio_ch08_new_11",
+        "cardIdx": 4,
+        "kpIdx": 2
+      },
+      {
+        "qId": "q_molbio_ch08_new_12",
+        "cardIdx": 4,
+        "kpIdx": 3
+      }
+    ],
+    "lesson_molecular-biology-ch-09": [
+      {
+        "qId": "q_molbio_ch09_new_01",
+        "cardIdx": 0,
+        "kpIdx": 0
+      },
+      {
+        "qId": "q_molbio_ch09_new_02",
+        "cardIdx": 0,
+        "kpIdx": 2
+      },
+      {
+        "qId": "q_molbio_ch09_new_03",
+        "cardIdx": 1,
+        "kpIdx": 0
+      },
+      {
+        "qId": "q_molbio_ch09_new_04",
+        "cardIdx": 1,
+        "kpIdx": 1
+      },
+      {
+        "qId": "q_molbio_ch09_new_05",
+        "cardIdx": 2,
+        "kpIdx": 0
+      },
+      {
+        "qId": "q_molbio_ch09_new_06",
+        "cardIdx": 2,
+        "kpIdx": 2
+      },
+      {
+        "qId": "q_molbio_ch09_new_07",
+        "cardIdx": 3,
+        "kpIdx": 0
+      },
+      {
+        "qId": "q_molbio_ch09_new_08",
+        "cardIdx": 3,
+        "kpIdx": 1
+      },
+      {
+        "qId": "q_molbio_ch09_new_09",
+        "cardIdx": 3,
+        "kpIdx": 2
+      },
+      {
+        "qId": "q_molbio_ch09_new_10",
+        "cardIdx": 4,
+        "kpIdx": 0
+      },
+      {
+        "qId": "q_molbio_ch09_new_11",
+        "cardIdx": 4,
+        "kpIdx": 1
+      },
+      {
+        "qId": "q_molbio_ch09_new_12",
+        "cardIdx": 4,
+        "kpIdx": 3
       }
     ]
   }
