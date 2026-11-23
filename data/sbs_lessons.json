@@ -1670,6 +1670,665 @@
           "correctExplanation": "מצוין! השלמת פרק 15 כולו — ועם זאת את סיום חמשת פרקי Wave 2A של ביולוגיה של התא (Alberts Ch. 10, 12, 13, 14, 15)!"
         }
       ]
+    },
+    "lesson_cell-biology-ch-16": {
+      "lessonId": "lesson_cell-biology-ch-16",
+      "chapterId": "cell-biology-ch-16",
+      "title": "שלד התא",
+      "needsVerification": [],
+      "steps": [
+        {
+          "type": "concept",
+          "conceptNum": 1,
+          "totalConcepts": 5,
+          "title": "שלוש משפחות השלד, מספרי ריינולדס, Cc, Treadmilling ורעלי שלד",
+          "diagramId": "cell_ch16_unit1_dynamics_treadmilling_drugs",
+          "diagramCaption": "איור 1: שלוש מערכות השלד (Actin 8 nm ATP, MT 25 nm GTP, IF ~10 nm), פיזיקה Re~10⁻⁴, קביעת Cc(D) מעל Cc(T) ל-Treadmilling, וחמש התרופות המרכזיות (Phalloidin/Taxol מייצבים מול Cytochalasin/Latrunculin/Colchicine מפרקים) (Figs. 16–5..16–11, Panels 16–1..16–3)",
+          "sentences": [
+            "תאי אאוקריוט מתפקדים במספר ריינולדס מזערי (~10⁻⁴ — אפס אינרציה, עצירה באנגסטרומים!) ונשענים על 3 מערכות (\"שבילי נמלים\" דינמיים): **אקטין (8 nm, ATP)** בקורטקס ונדידה, **מיקרוטובולים (25 nm, GTP)** קשיחים פי מעל 10 לכישור והובלה, ו**סיבי ביניים (~10 nm, ללא נוקלאוטיד)** אלסטיים ומחזיקים מתח מתיחה פי 3 (PDF pp. 988–997).",
+            "במצב נוקלאוטידי אחיד **$C_c = k_{\\text{off}}/k_{\\text{on}}$ זהה בשני הקצוות** אף שקצה הפלוס מהיר פי ~10; אך הידרוליזת ATP/GTP מאיצה אי-יציבות בצורת D ומציבה **$C_c(D)$ מעל $C_c(T)$**, וביניהם מתרחש **Treadmilling** (פלוס-T מתארך ומינוס-D מתפרק). מעבדתית וקלינית, **Phalloidin** ו-**Taxol** מייצבים דפנות סיב מול **Cytochalasin B**, **Latrunculin** ו-**Colchicine/Nocodazole** המפרקים (PDF pp. 997–1004)."
+          ],
+          "originalMapping": [
+            {
+              "original": "Low Reynolds number (10^-4) world: 8-nm actin (ATP, cortex/motility), 25-nm stiff microtubules (GTP, over 10x persistence length, spindle/transport), and ~10-nm nucleotide-free intermediate filaments (stretch over 3x).",
+              "simplified": "תאי אאוקריוט מתפקדים במספר ריינולדס מזערי (~10⁻⁴ — אפס אינרציה, עצירה באנגסטרומים!) ונשענים על 3 מערכות (\"שבילי נמלים\" דינמיים): אקטין (8 nm, ATP) בקורטקס ונדידה, מיקרוטובולים (25 nm, GTP) קשיחים פי מעל 10 לכישור והובלה, וסיבי ביניים (~10 nm, ללא נוקלאוטיד) אלסטיים ומחזיקים מתח מתיחה פי 3 (PDF pp. 988–997)."
+            },
+            {
+              "original": "Uniform nucleotide state gives equal Cc at both ends (despite ~10x faster +/- kinetics), whereas ATP/GTP hydrolysis pushes Cc(D) above Cc(T), driving treadmilling between them. Stabilizers (phalloidin actin, taxol MTs) oppose depolymerizers (cytochalasin plus-cap, latrunculin monomer, colchicine/nocodazole tubulin).",
+              "simplified": "במצב נוקלאוטידי אחיד $C_c = k_{\\text{off}}/k_{\\text{on}}$ זהה בשני הקצוות אף שקצה הפלוס מהיר פי ~10; אך הידרוליזת ATP/GTP מאיצה אי-יציבות בצורת D ומציבה $C_c(D)$ מעל $C_c(T)$, וביניהם מתרחש Treadmilling (פלוס-T מתארך ומינוס-D מתפרק). מעבדתית וקלינית, Phalloidin ו-Taxol מייצבים דפנות סיב מול Cytochalasin B, Latrunculin ו-Colchicine/Nocodazole המפרקים (PDF pp. 997–1004)."
+            }
+          ]
+        },
+        {
+          "type": "concept",
+          "conceptNum": 2,
+          "totalConcepts": 5,
+          "title": "אקטין — Arp2/3, Formin, מווסתים (Profilin/Thymosin/Cofilin) ונדידה",
+          "diagramId": "cell_ch16_unit2_actin_arp_formin_migration",
+          "diagramCaption": "איור 2: אקטין G→F (375 aa, מחזור 37 nm), Arp2/3 (בקצה מינוס, 70°, NPF/ActA ב-Listeria) מול Formin (בקצה פלוס, ישר + Profilin מול Thymosin), Cofilin (מפרק ADP-actin), כיפות/צולבים (Fimbrin/α-actinin/Filamin), ומזנכימלית מול אמבואידית ו-Blebbing (Figs. 16–8..16–20)",
+          "sentences": [
+            "סיבים עתיקי-ADP נפרמים ב-**Cofilin**, מוגנים ב-**CapZ** (פלוס) וב-**Tropomodulin** (מינוס), נחתכים ב-**Gelsolin**, ומעוצבים ב-**Fimbrin** (צרור צפוף), **α-actinin** (צרור מרווח לכיווץ), **Filamin** (ג׳ל רשתי) ו-**ERM**. בהתאם, תאים נעים ב**מזנכימלית איטית** (מתחת ל-1 µm/min, Focal adhesions), **אמבואידית מהירה** פי מאות (**Pseudopodia** בלויקוציטים, בוחרת מעבר רחב ב-3D), או **Blebbing** הידרוסטטי (PDF pp. 1008–1014)."
+          ],
+          "originalMapping": [
+            {
+              "original": "Cofilin disassembles ADP-actin, CapZ/tropomodulin cap ends, gelsolin severs, and fimbrin/α-actinin/filamin/ERM sculpt arrays supporting slow mesenchymal (under 1 μm/min), fast amoeboid (pseudopodia navigating widest 3D pores), and hydrostatic blebbing migration.",
+              "simplified": "סיבים עתיקי-ADP נפרמים ב-Cofilin, מוגנים ב-CapZ (פלוס) וב-Tropomodulin (מינוס), נחתכים ב-Gelsolin, ומעוצבים ב-Fimbrin (צרור צפוף), α-actinin (צרור מרווח לכיווץ), Filamin (ג׳ל רשתי) ו-ERM. בהתאם, תאים נעים במזנכימלית איטית (מתחת ל-1 µm/min, Focal adhesions), אמבואידית מהירה פי מאות (Pseudopodia בלויקוציטים, בוחרת מעבר רחב ב-3D), או Blebbing הידרוסטטי (PDF pp. 1008–1014)."
+            }
+          ]
+        },
+        {
+          "type": "mini_quiz",
+          "quizNum": 1,
+          "totalQuizzes": 3,
+          "coversSteps": "שלבים 1–2",
+          "question": "בהשוואת תפקוד **קומפלקסי הנוקלאציה, המווסתים ורעלי האקטין** במבחנה ובתא הנודד: איזו התאמה היא **המדויקת ביותר**?",
+          "options": [
+            "Arp2/3 נשאר בקצה הפלוס ומייצר סיבים ישרים ל-Focal adhesions, ואילו Phalloidin לוכד מונומרי G-actin מסיסים בציטוזול כדי לפרק סופית את זנבות Listeria.",
+            "Cofilin בולם את הידרוליזת ה-ATP של סיבי F-actin החדשים בקצה הפלוס, בעוד Cytochalasin B מתיישב דופן לדופן ומקשיח את הסיב כפי שעושה Taxol באקטין.",
+            "Arp2/3 בונה סיעוף 70° ונשאר במינוס מול Formin בפלוס (מואץ ב-Profilin מול Thymosin); Cofilin מפרק ADP-actin, ו-Phalloidin מייצב דפנות מול Cytochalasin/Latrunculin.",
+            "נדידה מזנכימלית של פיברובלסטים נעה פי מאות מהר יותר מזו של נויטרופילים אמבואידיים משום ש-Fimbrin מפעיל זרימת Blebs הידרוסטטית בצומת של ה-Arp2/3."
+          ],
+          "correctIndex": 2,
+          "simpleReteach": "**Arp2/3 = בקצה המינוס (70°)** מול **Formin = בקצה הפלוס** (Profilin מאיץ); **Cofilin** מפרק ADP-actin; **Phalloidin** מייצב דפנות מול **Cytochalasin (כיפת פלוס) / Latrunculin (מונומר)**!",
+          "correctExplanation": "מדויק מאוד! מיקום קצוות, נוקלאטורים, מווסתים ורעלים מאורגנים בלי אף בלבול."
+        },
+        {
+          "type": "concept",
+          "conceptNum": 3,
+          "totalConcepts": 5,
+          "title": "מנועי Myosin, מחזור Rigor → Power stroke, סרקומר ושריר חלק vs שלד",
+          "diagramId": "cell_ch16_unit3_myosin_cycle_sarcomere_reg",
+          "diagramCaption": "איור 3: מחזור Myosin II (קשירת ATP=ניתוק מ-Rigor ← הידרוליזה ← יציאת Pᵢ=Power stroke ~5 nm; ~5% אחיזה!), Myosin VI (היחיד למינוס!) מול Myosin V תהליכי (30–40 nm לשמר), וסרקומר (Troponin T/I/C + Tropomyosin, CapZ/Nebulin/Tropomodulin/Titin) מול שריר חלק (Ca²⁺/Calmodulin→MLCK) (Figs. 16–24..16–36)",
+          "sentences": [
+            "מבין **~40 גני מיוזין באדם** (9 בשערות האוזן הפנימית!), כולם פרט ל-**Myosin VI (היחיד ההולך למינוס!)** נעים לפלוס: **Myosin II** מתנתק ממצב **Rigor בקשירת ATP** ומכה (**Power stroke ~5 nm**) ב**שחרור Pᵢ**, נצמד רק **~5%** מזמן המחזור (~300 ראשים לסליל עבה); **Myosin I** פועל במיקרווילי/אנדוציטוזה, ו-**Myosin V** צועד **ברציפות (30–40 nm)** לנשיאת אברונים לניצן השמר (PDF pp. 1014–1025).",
+            "ב**סרקומר שריר שלד (2.2 µm)**: Z מעוגן ב-**CapZ + α-actinin**, **Nebulin** מודד אורך סיב דק עד כיפת המינוס **Tropomodulin**, ו-**Titin** (Z→M) שומר אלסטיות; שחרור Ca²⁺ מ-T-tubule/SR נקשר ל-**Troponin C** ומסלק עיכוב Troponin I/Tropomyosin תוך מילישניות (Ca²⁺-ATPase מרפה תוך ~30 ms). לעומתו ב**שריר חלק** (ולא-שרירי) אין טרופונין — **Ca²⁺/Calmodulin מפעיל MLCK** המזרחן שרשרת קלה להרכבה ולהתכווצות **איטית פי ~10** (PDF pp. 1018–1024)."
+          ],
+          "originalMapping": [
+            {
+              "original": "All myosins walk toward actin plus end except minus-directed myosin VI; in myosin II (~5% duty cycle), ATP binding releases rigor and Pi release powers the ~5-nm stroke. Myosin V walks processively (30–40 nm steps) delivering yeast-bud cargoes.",
+              "simplified": "מבין ~40 גני מיוזין באדם (9 בשערות האוזן הפנימית!), כולם פרט ל-Myosin VI (היחיד ההולך למינוס!) נעים לפלוס: Myosin II מתנתק ממצב Rigor בקשירת ATP ומכה (Power stroke ~5 nm) בשחרור Pᵢ, נצמד רק ~5% מזמן המחזור (~300 ראשים לסליל עבה); Myosin I פועל במיקרווילי/אנדוציטוזה, ו-Myosin V צועד ברציפות (30–40 nm) לנשיאת אברונים לניצן השמר (PDF pp. 1014–1025)."
+            },
+            {
+              "original": "Sarcomere (CapZ/α-actinin Z-disc, nebulin ruler, tropomodulin minus-cap, Z-to-M titin): Ca2+ binds troponin C removing troponin I/tropomyosin block rapidly; smooth/non-muscle cells lack troponin and activate slower (10x) contraction via Ca2+/calmodulin → MLCK light-chain phosphorylation.",
+              "simplified": "בסרקומר שריר שלד (2.2 µm): Z מעוגן ב-CapZ + α-actinin, Nebulin מודד אורך סיב דק עד כיפת המינוס Tropomodulin, ו-Titin (Z→M) שומר אלסטיות; שחרור Ca²⁺ מ-T-tubule/SR נקשר ל-Troponin C ומסלק עיכוב Troponin I/Tropomyosin תוך מילישניות (Ca²⁺-ATPase מרפה תוך ~30 ms). לעומתו בשריר חלק (ולא-שרירי) אין טרופונין — Ca²⁺/Calmodulin מפעיל MLCK המזרחן שרשרת קלה להרכבה ולהתכווצות איטית פי ~10 (PDF pp. 1018–1024)."
+            }
+          ]
+        },
+        {
+          "type": "concept",
+          "conceptNum": 4,
+          "totalConcepts": 5,
+          "title": "מיקרוטובולים (13, γ-TuRC), אי-יציבות דינמית, Kinesin/Dynein ואקסונמת 9+2",
+          "diagramId": "cell_ch16_unit4_microtubules_dynamic_motors_cilia",
+          "diagramCaption": "איור 4: מיקרוטובולים (13 פרוטופילמנטים αβ, מינוס ב-γ-TuRC בעל Seam / Augmin בצמחים, פלוס עם GTP cap, EB1, XMAP215 מול Catastrophe, Kinesin-13, Stathmin [2 דימרים], Katanin [איי GTP]); מנועי Kinesin-1/5/14 vs Dynein+Dynactin, וסיליית 9+2 (תסמונת קרטגנר) (Figs. 16–37..16–61)",
+          "sentences": [
+            "גלילי **25 nm** של **13 פרוטופילמנטים (α במינוס, β הידרוליטי בפלוס)** מנובטים בצנטרוזום (9 שלשות על **SAS-6**) דרך **γ-TuRC בעל Seam** (ובצמחים חסרי-צנטריול ע״י **Augmin**); כיפת **GTP** שומרת גדילה ואובדנה יוצר **Catastrophe**. **EB1** (+TIP) מסמן פלוס גדל, **XMAP215** מאיץ, **Kinesin-13** מקלף, **Stathmin** כובל שני דימרים (כבוי בזרחון), ו-**Katanin** קוטע ב-ATP אך יוצר במפתיע **איי GTP** המאיצים Rescue (PDF pp. 1026–1038).",
+            "במנועי MT: **Kinesin-1** צועד לפלוס ב-8 nm (Hand-over-hand), **Kinesin-5** (טטרמר) מחליק מקבילות אנטי-כיווניות, ו-**Kinesin-14 (C-terminal)** נע למינוס; כל **Dynein** (ציטוזולי 1 + **Dynactin**, הנעדר בצמחים פורחים!; ציטוזולי 2 ב-IFT; ואקסונמלי) נע למינוס. באקסונמת **9+2** (מ-Basal body), ליקוי תורשתי ב-Axonemal dynein גורם ל**תסמונת קרטגנר (PCD)**: Situs inversus, עקרות גברית וזיהומי ריאה (מול **Primary cilia** חושיות) (PDF pp. 1038–1046)."
+          ],
+          "originalMapping": [
+            {
+              "original": "13-protofilament αβ-tubulin cylinders nucleated at minus-end γ-TuRC (creating seam; centrosome 9 SAS-6 triplets, plant augmin) undergo dynamic instability controlled by β-GTP cap; EB1 marks growing +ends, XMAP215 accelerates, kinesin-13 drives catastrophe, stathmin sequesters two dimers, and katanin stabilizes paradoxically via GTP-tubulin islands.",
+              "simplified": "גלילי 25 nm של 13 פרוטופילמנטים (α במינוס, β הידרוליטי בפלוס) מנובטים בצנטרוזום (9 שלשות על SAS-6) דרך γ-TuRC בעל Seam (ובצמחים חסרי-צנטריול ע״י Augmin); כיפת GTP שומרת גדילה ואובדנה יוצר Catastrophe. EB1 (+TIP) מסמן פלוס גדל, XMAP215 מאיץ, Kinesin-13 מקלף, Stathmin כובל שני דימרים (כבוי בזרחון), ו-Katanin קוטע ב-ATP אך יוצר במפתיע איי GTP המאיצים Rescue (PDF pp. 1026–1038)."
+            },
+            {
+              "original": "Kinesin-1 walks plus-ward (8-nm hand-over-hand), tetrameric kinesin-5 slides antiparallel MTs, and C-terminal kinesin-14 walks minus-ward; dyneins (+ dynactin; cytoplasmic dynein 1 missing in flowering plants, dynein 2 IFT) walk minus-ward. Defective axonemal dynein in 9+2 motile cilia causes Kartagener's syndrome (situs inversus, male sterility, lung infections).",
+              "simplified": "במנועי MT: Kinesin-1 צועד לפלוס ב-8 nm (Hand-over-hand), Kinesin-5 (טטרמר) מחליק מקבילות אנטי-כיווניות, ו-Kinesin-14 (C-terminal) נע למינוס; כל Dynein (ציטוזולי 1 + Dynactin, הנעדר בצמחים פורחים!; ציטוזולי 2 ב-IFT; ואקסונמלי) נע למינוס. באקסונמת 9+2 (מ-Basal body), ליקוי תורשתי ב-Axonemal dynein גורם לתסמונת קרטגנר (PCD): Situs inversus, עקרות גברית וזיהומי ריאה (מול Primary cilia חושיות) (PDF pp. 1038–1046)."
+            }
+          ]
+        },
+        {
+          "type": "mini_quiz",
+          "quizNum": 2,
+          "totalQuizzes": 3,
+          "coversSteps": "שלבים 3–4",
+          "question": "אילו מהניגודים הבאים בין **מיוזין II/סרקומר/שריר חלק** לבין **מיקרוטובולים/מנועי MT/קרטגנר** מדויקים לחלוטין?",
+          "options": [
+            "בהידרוליזה של ATP במיוזין מתנתק הראש ממצב Rigor ורק בחזרת הפוספט חוזרים לאקטין, בעוד Kinesin-1 ו-Kinesin-14 צועדים שניהם אל קצה הפלוס בסיוע חלבון ה-Dynactin.",
+            "בשלד: ATP מנתק Rigor ו-Pᵢ מניע Power stroke, ו-Ca²⁺→Troponin C (מול MLCK בשריר חלק); ובמיקרוטובולים: Kinesin-14 למינוס, Dynein 1 חסר בצמחים, ואובדן אקסונמלי ← קרטגנר.",
+            "חסר בחלבון ה-Katanin מונע לחלוטין פתיחת קצוות מינוס בצמחים משום שרק Katanin מנובט מצנטרוזומים בעלי שלשות SAS-6 באברי השורש והגבעול של צמחים פורחים.",
+            "מבין כל המנועים התאיים רק מנוע Myosin V נע לקצה המינוס של האקטין בכיווץ סרקומרי, ואילו סיליה ניידות אינן צורכות ATP כלל אלא מסתמכות על הפרשי מפל Na⁺."
+          ],
+          "correctIndex": 1,
+          "simpleReteach": "**מיוזין II = ATP מנתק Rigor / יציאת Pᵢ מכה**; **שלד (Troponin C) vs חלק (MLCK)**; **Kinesin-14 למינוס**, **Dynein 1 חסר בצמחי פרחים**, ואובדן **Axonemal dynein = קרטגנר (9+2)**.",
+          "correctExplanation": "מושלם! זיהית גם את היוצאים מן הכלל (Myosin VI ו-Kinesin-14 ההולכים למינוס, חסרון Dynein 1 בצמחים, והיפוך תפקיד ATP מול Pᵢ)."
+        },
+        {
+          "type": "concept",
+          "conceptNum": 5,
+          "totalConcepts": 5,
+          "title": "סיבי ביניים (32 סלילים, חסרי-ATP), Septins, חיידקים וקוטביות (Cdc42 / PAR / Rac–Rho)",
+          "diagramId": "cell_ch16_unit5_ifs_septins_polarity_rac_rho",
+          "diagramCaption": "איור 5: IF (דימר → טטרמר א-קוטבי → 8 טטרמרים = 32 סלילים ללא ATP; EBS קרטין, ALS, Desmin, Plectin + SUN–KASH) + Septins + חיידקים (MreB/ParM/FtsZ/Crescentin); וקוטביות התא (Cdc42 בשמר, PAR+Crumbs ⊣⊢ Scribble, וחזית Gi/PIP₃/Rac/WAVE מול אחור G₁₂/₁₃/Rho/ROCK) (Figs. 16–62..16–81)",
+          "sentences": [
+            "**סיבי ביניים (~10 nm, 70 גנים, ללא ATP/GTP, נעדרים בחרקים)** בונים מהלמינים הגרעיניים כבל סימטרי א-קוטבי של **8 טטרמרים אנטי-מקבילים (32 סלילים!)**: קרטינים פגומים גורמים **EBS** (שבר מתחת לגרעין), NF-L/M/H מרחיבים אקסונים ומצטברים ב-**ALS**, Desmin/Lamin A פגועים במחלות שריר, ו-**Plectin מחבר את השלד לגשר הגרעיני SUN–KASH**. **Septins** (GTP) חוצצים ממברנה בניצן שמר ובבסיס Primary cilium (חסרים בצמחים יבשתיים!), ובחיידקים מצויים **MreB/Mbl** (אקטין), **ParM** (פלזמידים), **Crescentin** (IF) ו-**FtsZ** (Z-ring עם t½ ~30s, גם בכלורופלסטים!) (PDF pp. 1046–1056).",
+            "בקוטביות התא: בשמר, משוב **Cdc42-GTP → PAK → GEF** נועל ניצן יחיד (Formin + Myosin V + Septin); בנמטודה כישור הזרע מפנה Rho GEF מאחור לחלוקת **Par-3/Par-6/aPKC** קדמי מול **Par-2** אחורי; ובאפיתל **PAR + Crumbs ⊣⊢ Scribble** (אובדן Scribble יוצר גידול ממאיר!). בכימוטקסיס בנויטרופיל, קולטני שטח משדרים במקביל **Gi → PI(3,4,5)P₃ → Rac → WAVE → Arp2/3** בחזית ו-**G₁₂/₁₃ → Rho → Formin + ROCK** (המפעיל **LIMK ⊣ Cofilin** וחוסם MLC phosphatase) מאחור באינהיביציה הדדית (PAK) ומצפן +TIPs (PDF pp. 1056–1063)."
+          ],
+          "originalMapping": [
+            {
+              "original": "Nonpolar IFs (32 α-helical coils, 8 antiparallel tetramers, ATP/GTP-independent, absent in arthropods): keratins (EBS), NF (ALS), desmin, lamin A, plectin + SUN–KASH. GTP-septins seal yeast buds & primary cilia (absent in land plants); prokaryotic MreB/ParM/FtsZ (Z-ring also in chloroplasts)/Crescentin.",
+              "simplified": "סיבי ביניים (~10 nm, 70 גנים, ללא ATP/GTP, נעדרים בחרקים) בונים מהלמינים הגרעיניים כבל סימטרי א-קוטבי של 8 טטרמרים אנטי-מקבילים (32 סלילים!): קרטינים פגומים גורמים EBS (שבר מתחת לגרעין), NF-L/M/H מרחיבים אקסונים ומצטברים ב-ALS, Desmin/Lamin A פגועים במחלות שריר, ו-Plectin מחבר את השלד לגשר הגרעיני SUN–KASH. Septins (GTP) חוצצים ממברנה בניצן שמר ובבסיס Primary cilium (חסרים בצמחים יבשתיים!), ובחיידקים מצויים MreB/Mbl (אקטין), ParM (פלזמידים), Crescentin (IF) ו-FtsZ (Z-ring עם t½ ~30s, גם בכלורופלסטים!) (PDF pp. 1046–1056)."
+            },
+            {
+              "original": "Yeast Cdc42→PAK→GEF feedback picks a single bud (formin/myosin V); C. elegans sperm aster depletes posterior Rho GEF splitting anterior PAR from Par-2; epithelial PAR+Crumbs oppose tumor-suppressing Scribble. Migrating neutrophils separate Gi/PI(3,4,5)P3/Rac→WAVE→Arp2/3 at front from G12/13/Rho→Formin+ROCK (LIMK⊣Cofilin, myosin contraction) at rear.",
+              "simplified": "בקוטביות התא: בשמר, משוב Cdc42-GTP → PAK → GEF נועל ניצן יחיד (Formin + Myosin V + Septin); בנמטודה כישור הזרע מפנה Rho GEF מאחור לחלוקת Par-3/Par-6/aPKC קדמי מול Par-2 אחורי; ובאפיתל PAR + Crumbs ⊣⊢ Scribble (אובדן Scribble יוצר גידול ממאיר!). בכימוטקסיס בנויטרופיל, קולטני שטח משדרים במקביל Gi → PI(3,4,5)P₃ → Rac → WAVE → Arp2/3 בחזית ו-G₁₂/₁₃ → Rho → Formin + ROCK (המפעיל LIMK ⊣ Cofilin וחוסם MLC phosphatase) מאחור באינהיביציה הדדית (PAK) ומצפן +TIPs (PDF pp. 1056–1063)."
+            }
+          ]
+        },
+        {
+          "type": "mini_quiz",
+          "quizNum": 3,
+          "totalQuizzes": 3,
+          "coversSteps": "שלב 5",
+          "question": "אילו שיוכים בין **סיבים א-קוטביים (IF/Septin/FtsZ)** לבין **מסלולי קוטביות התא ונדידת נויטרופילים** מדויקים לחלוטין?",
+          "options": [
+            "סיבי ביניים (32 סלילים ללא ATP/GTP, נעדרים בחרקים; SUN–KASH); FtsZ טובולין בחיידק וכלורופלסט; אובדן Scribble ממאיר; וחזית Gi→Rac→WAVE מול אחור G₁₂/₁₃→Rho→ROCK.",
+            "סיבי ביניים מוסיפים תת-יחידות אך ורק בקצה הפלוס בעזרת הידרוליזת ATP, בעוד צמחים יבשתיים מסתמכים על רשתות צפופות של חלבון ה-Septin לאטימת צוואר השורש.",
+            "חלבון ROCK שבגב התא הנודד מדליק מחדש את ה-Cofilin לצד שיתוק סופי של Myosin II, ובמקביל החלבון Cdc42 מונע כל גיוס של GEF כדי ליצור שורה של ניצנים בשמר.",
+            "בחיידק *E. coli*, החלבון MreB שולט בעיקר על הפרדת חוטי המיטוכונדריה בגרעין, בעוד KASH בממברנה החיצונית של הכלורופלסט פורק תת-יחידות אקטין של דופן התא."
+          ],
+          "correctIndex": 0,
+          "simpleReteach": "**IF (32 סלילים, ללא ATP/GTP, אין בארתרופודים) + SUN–KASH**; **FtsZ** בחיידקים וכלורופלסטים; **PAR+Crumbs ⊣⊢ Scribble (מדכא גידול)**; **נויטרופיל: חזית Gi/Rac/WAVE/Arp2/3 מול אחור G₁₂/₁₃/Rho/ROCK**!",
+          "correctExplanation": "מצוין! השלמת בהצלחה את הפרק הארוך של שלד התא — ונעבור כעת אל פרק 17: מחזור התא וחלוקתו."
+        }
+      ]
+    },
+    "lesson_cell-biology-ch-17": {
+      "lessonId": "lesson_cell-biology-ch-17",
+      "chapterId": "cell-biology-ch-17",
+      "title": "מחזור התא",
+      "needsVerification": [],
+      "steps": [
+        {
+          "type": "concept",
+          "conceptNum": 1,
+          "totalConcepts": 5,
+          "title": "מחזור התא ורשת המתגים (Cdks, Greatwall–PP2A, APC/C, SCF)",
+          "diagramId": "cell_ch17_unit1_phases_cdk_switches",
+          "diagramCaption": "איור 1: שלבי המחזור ביונק (23h אינטרפאזה עם S של 10–12h ו-30–40% EdU, מול M מתחת לשעה; Fucci) ומתגי הבקרה: M-Cdk מדליק Cdc25/Greatwall→Ensa ומכבה Wee1/PP2A-B55 ← הפעלת APC/C–Cdc20 ← החלפה ל-APC/C–Cdh1 + p27/Sic1 ב-G1 (מול SCF מבוקר-יעד) (Figs. 17–6..17–20)",
+          "sentences": [
+            "ביונקים תא מתרבה משלים אינטרפאזה תוך ~23 שעות (**שלב S = 10–12 שעות**, **30–40%** בפעימת **EdU**; כיוון ב-Fucci ע״י **Geminin** המפורק ב-APC/C ו-Cdt1) ושלב **M בפחות משעה** (וחריגים: **S↔M** עובר מוקדם ו-**Endocycle** מרובה-S בלי M). מערכת הבקרה השמורה למעלה ממיליארד שנה פועלת ב-4 ציקלינים (D, E, A, B) על רמת Cdk קבועה (Cdk1 יחיד בשמר), כשהמפתח המושלם תלוי ב-**CAK**, **Wee1/Myt1** ו-**Cdc25** (PDF pp. 1066–1075).",
+            "מעבר **G2/M** מובטח ב**שני מעגלי משוב חיובי משולבים**: **M-Cdk** מדליק את **Cdc25** ומכבה **Wee1**, ובמקביל מדליק את **Greatwall → Ensa** להשבתת **PP2A-B55** (המתנגדת גם ל-Greatwall וגם ל-Cdc25). בהמשך מדליק M-Cdk את **APC/C–Cdc20** (פירוק **Securin** ו-**S/M-cyclins**), וכיבוי Cdks משיב **APC/C–Cdh1 + Sic1/p27** לקיבוע G1; מנגד **SCF** פעיל תמידית ותלוי ב**זרחון סובסטרטים** בזיהוי **F-box** (PDF pp. 1074–1081)."
+          ],
+          "originalMapping": [
+            {
+              "original": "Mammalian cycle spends ~23h in interphase (10–12h S phase, 30–40% EdU pulse; Fucci APC/C-degraded geminin vs Cdt1) and under 1h in M (embryonic S-M vs endocycle variations). Conserved Cyclin D/E/A/B regulate constant Cdks (single Cdk1 in yeast) alongside T-loop CAK, inhibitory Wee1, and activating Cdc25.",
+              "simplified": "ביונקים תא מתרבה משלים אינטרפאזה תוך ~23 שעות (שלב S = 10–12 שעות, 30–40% בפעימת EdU; כיוון ב-Fucci ע״י Geminin המפורק ב-APC/C ו-Cdt1) ושלב M בפחות משעה (וחריגים: S↔M עובר מוקדם ו-Endocycle מרובה-S בלי M). מערכת הבקרה השמורה למעלה ממיליארד שנה פועלת ב-4 ציקלינים (D, E, A, B) על רמת Cdk קבועה (Cdk1 יחיד בשמר), כשהמפתח המושלם תלוי ב-CAK, Wee1/Myt1 ו-Cdc25 (PDF pp. 1066–1075)."
+            },
+            {
+              "original": "Dual interlocked positive feedback locks G2/M: M-Cdk activates Cdc25/inhibits Wee1 and drives Greatwall→Ensa inhibition of PP2A-B55. M-Cdk then triggers APC/C–Cdc20 (destroying securin and S/M-cyclins) before switching to APC/C–Cdh1 + Sic1/p27 to stabilize G1, whereas SCF stays active and recognizes phosphorylated F-box targets.",
+              "simplified": "מעבר G2/M מובטח בשני מעגלי משוב חיובי משולבים: M-Cdk מדליק את Cdc25 ומכבה Wee1, ובמקביל מדליק את Greatwall → Ensa להשבתת PP2A-B55 (המתנגדת גם ל-Greatwall וגם ל-Cdc25). בהמשך מדליק M-Cdk את APC/C–Cdc20 (פירוק Securin ו-S/M-cyclins), וכיבוי Cdks משיב APC/C–Cdh1 + Sic1/p27 לקיבוע G1; מנגד SCF פעיל תמידית ותלוי בזרחון סובסטרטים בזיהוי F-box (PDF pp. 1074–1081)."
+            }
+          ]
+        },
+        {
+          "type": "concept",
+          "conceptNum": 2,
+          "totalConcepts": 5,
+          "title": "שלב S — רישוי מקורות השכפול, Cohesin והצנטרוזום",
+          "diagramId": "cell_ch17_unit2_sphase_licensing_cohesin",
+          "diagramCaption": "איור 2: רישוי ב-G1 (ORC + Cdc6 + Cdt1 ← 2×Mcm כבוי כש-Cdh1 מפרק Geminin) מול הפעלה ב-S (S-Cdk + DDK → CMG: Cdc45–Mcm–GINS) וחסימת-יתר משולשת (עיכוב ORC/Cdc6, Geminin, והרס Cdt1 ב-CRL4–Cdt2), טבעת Cohesin (אצטילציית Smc3), ורישוי הצנטרוזום (Figs. 17–21..17–23, 17–29)",
+          "sentences": [
+            "הבטחת שכפול DNA **פעם אחת בלבד** נסמכת על הפרדת זמנים: ב-M מאוחרת/G1 (Cdk נמוך, APC/C–Cdh1 מפרק **Geminin**) טוענים **ORC + Cdc6 + Cdt1** זוג טבעות **Mcm helicase** לא-פעילות; עם כניסת S, **S-Cdk + DDK** מרכיבים **Cdc45 + GINS** ליצירת **CMG פעיל** ובשלב יחיד חוסמים טעינה חוזרת בשלוש זרועות — זרחון-עיכוב של ORC/Cdc6, צבירת Geminin (עוצר Cdt1 חופשי), והרס Cdt1 במזלג ע״י **CRL4–Cdt2** (PDF pp. 1082–1085).",
+            "במקביל לסינתזת ההיסטונים ב-S, **טבעת Cohesin (Smc1–Smc3–Scc1–Scc3)** המועמסת *לפני S* ננעלת סביב הכרומטידות החדשות ב**אצטילציית תחום ה-ATPase של Smc3** (Scc1 לאחר S אינו מציל!), בעוד **Topoisomerase II** מתירה שזירת גדילים; ושכפול הצנטרוזום ב-G1/S-Cdk + Plk4 מחכה ל-Disengagement במיטוזה בטרם יורשה בשנית (PDF pp. 1084–1086, 1092–1094)."
+          ],
+          "originalMapping": [
+            {
+              "original": "Once-per-cycle replication separates late-M/G1 Mcm loading (ORC, Cdc6, Cdt1; APC/C–Cdh1 degrades geminin) from S-phase CMG assembly (Cdc45–Mcm–GINS via S-Cdk + DDK), simultaneously blocking re-licensing via ORC/Cdc6 phosphorylation, geminin accumulation, and CRL4–Cdt2 Cdt1 degradation.",
+              "simplified": "הבטחת שכפול DNA פעם אחת בלבד נסמכת על הפרדת זמנים: ב-M מאוחרת/G1 (Cdk נמוך, APC/C–Cdh1 מפרק Geminin) טוענים ORC + Cdc6 + Cdt1 זוג טבעות Mcm helicase לא-פעילות; עם כניסת S, S-Cdk + DDK מרכיבים Cdc45 + GINS ליצירת CMG פעיל ובשלב יחיד חוסמים טעינה חוזרת בשלוש זרועות — זרחון-עיכוב של ORC/Cdc6, צבירת Geminin (עוצר Cdt1 חופשי), והרס Cdt1 במזלג ע״י CRL4–Cdt2 (PDF pp. 1082–1085)."
+            },
+            {
+              "original": "Pre-loaded cohesin rings (Smc1/3, Scc1, Scc3) lock sisters during S phase via Smc3 acetylation (post-S Scc1 expression fails) while Topoisomerase II resolves DNA intertwining; G1/S-Cdk and Plk4 duplicate the centrosome once, requiring mitotic centriole disengagement to license the next round.",
+              "simplified": "במקביל לסינתזת ההיסטונים ב-S, טבעת Cohesin (Smc1–Smc3–Scc1–Scc3) המועמסת *לפני S* ננעלת סביב הכרומטידות החדשות באצטילציית תחום ה-ATPase של Smc3 (Scc1 לאחר S אינו מציל!), בעוד Topoisomerase II מתירה שזירת גדילים; ושכפול הצנטרוזום ב-G1/S-Cdk + Plk4 מחכה ל-Disengagement במיטוזה בטרם יורשה בשנית (PDF pp. 1084–1086, 1092–1094)."
+            }
+          ]
+        },
+        {
+          "type": "mini_quiz",
+          "quizNum": 1,
+          "totalQuizzes": 3,
+          "coversSteps": "שלבים 1–2",
+          "question": "באיזו התאמה משולבים במדויק תפקיד **PP2A-B55 / APC/C–Cdh1** ומנגנון **הרישוי החד-פעמי ב-S וטבעת ה-Cohesin**?",
+          "options": [
+            "שלב S טוען מקורות רק כשפעילות S-Cdk נמצאת בשיאה, והליגאז SCF מפרק Securin במטפאזה בעוד Topoisomerase II חותכת קוהזין צנטרומרי באנאפזה.",
+            "M-Cdk עוצר PP2A-B55 ב-Greatwall→Ensa; כיבוי Cdk משחרר APC/C–Cdh1 המנקה Geminin ומאפשר טעינת Mcm ב-G1; ו-S-Cdk+DDK מדליקים CMG, חוסמים ORC/Cdc6/Cdt1 ונועלים קוהזין באצטילציית Smc3.",
+            "טבעת Cohesin תלויית-ATP יכולה להתלפף בחוזקה סביב הכרומטידות האחיות גם אם מוסיפים Scc1 לראשונה רק באמצע שלב G2 אחרי תום השכפול, בלי צורך לעבור כלל דרך מזלג השכפול.",
+            "קומפלקס APC/C–Cdc20 מופעל בזמן ירידת הציקלינים בשלהי G1 כדי לשמר מצב שקט, ואילו הקינאז CAK נדלק לזמן קצרצר במעבר G2/M בלחץ חסר חמצן להפרדת אתרי Wee1."
+          ],
+          "correctIndex": 1,
+          "simpleReteach": "**M-Cdk → Greatwall/Ensa ⊣ PP2A-B55**; כיבוי Cdk מפעיל **APC/C–Cdh1** המנקה **Geminin** לרישוי **Mcm** ב-G1; **S-Cdk+DDK → CMG** + חסימה משולשת (**ORC/Cdc6, Geminin, CRL4–Cdt2**) + אצטילציית **Smc3 ב-Cohesin** תוך כדי S.",
+          "correctExplanation": "מדויק לחלוטין! קשר לוגי שלם בין מחזור ה-Cdk, טיהור הגמינין, רישוי ההליקאז ועיגון האחיות."
+        },
+        {
+          "type": "concept",
+          "conceptNum": 3,
+          "totalConcepts": 5,
+          "title": "מיטוזה — Condensin, כישור עצמי Ran-GTP, מתח Aurora-B ו-SAC → Separase",
+          "diagramId": "cell_ch17_unit3_mitosis_spindle_sac_anaphase",
+          "diagramCaption": "איור 3: Condensin + הסרת קוהזין זרועות; הרכבת כישור (γ-TuRC + Augmin + Ran-GTP→TPX2→Aurora-A ומנועי Kinesin-5/Dynein/Kinesin-14/4,10); תיקון מתח ב-Aurora-B ⊣ Ndc80; מעצור Mad2 ⊣ APC/C–Cdc20 ← פירוק Securin ← Separase על Scc1; ואנאפזה A (ללא ATP vs Flux) ו-B (Figs. 17–25..17–41)",
+          "sentences": [
+            "בכניסה למיטוזה (M-Cdk, Plk1, Aurora-A/B), **Condensin** (Smc2/4) דוחסת לולאות ב-ATP, קוהזין הזרועות נפתח לא-פרוטאוליטית ומעטפת הגרעין מתמוססת בזרחון נקבוביות ולמינים. מול קשירת K-fibers (10–40 בחיה, 1 בשמר על CENP-A + Ndc80), הכרומוזומים מפעילים **Ran-GTP → TPX2 → Aurora-A + Augmin** ויחד עם **Kinesin-5**, **Dynein**, **Kinesin-14** ו-**Kinesin-4/10 (Polar wind)** מקימים כישור דו-קוטבי מתפקד **גם בלי צנטרוזום** (צמחים, אוציטים — אך בלי Astral MTs למיקום) (PDF pp. 1086–1096).",
+            "חישת **Bi-orientation** נאכפת ע״י **Aurora-B** המזרחנת ומחלישה **Ndc80** בהיעדר מתח (עד שמשיכה דו-קוטבית מרחיקה ונועלת). קינטוכור פנוי ממיר **Mad2 החוסם דיפוזית את APC/C–Cdc20** (SAC), ועם חיבור האחרון נהרס **Securin ← Separase חותכת Scc1** בצנטרומר. **Anaphase A** צועדת מדפולימריזציית קצה פלוס **בלא ATP** בסומאטיים (מול Flux בעוברים) ו-**Anaphase B** (Dynein קורטיקלי + Kinesin-5) מתארכת ~2× באדם (עד **15×** בשמרים) (PDF pp. 1096–1103)."
+          ],
+          "originalMapping": [
+            {
+              "original": "Mitotic entry drives condensin compaction, arm cohesin release, and NE breakdown; chromatin activates Ran-GTP→TPX2→Aurora-A + augmin alongside kinesin-5, dynein, kinesin-14, and chromokinesins (kinesin-4/10 polar wind), assembling bipolar spindles even without centrosomes (though lacking astral positioning).",
+              "simplified": "בכניסה למיטוזה (M-Cdk, Plk1, Aurora-A/B), Condensin (Smc2/4) דוחסת לולאות ב-ATP, קוהזין הזרועות נפתח לא-פרוטאוליטית ומעטפת הגרעין מתמוססת בזרחון נקבוביות ולמינים. מול קשירת K-fibers (10–40 בחיה, 1 בשמר על CENP-A + Ndc80), הכרומוזומים מפעילים Ran-GTP → TPX2 → Aurora-A + Augmin ויחד עם Kinesin-5, Dynein, Kinesin-14 ו-Kinesin-4/10 (Polar wind) מקימים כישור דו-קוטבי מתפקד גם בלי צנטרוזום (צמחים, אוציטים — אך בלי Astral MTs למיקום) (PDF pp. 1086–1096)."
+            },
+            {
+              "original": "Lack of tension leaves inner-kinetochore Aurora-B phosphorylating Ndc80 to release bad attachments until bi-orientation; unattached kinetochores convert Mad2 to inhibit APC/C–Cdc20 until attachment unleashes securin destruction and separase cleavage of Scc1, initiating ATP-independent Anaphase A (plus-end depolymerization vs embryonic flux) and Anaphase B (2x in mammals, 15x in yeast).",
+              "simplified": "חישת Bi-orientation נאכפת ע״י Aurora-B המזרחנת ומחלישה Ndc80 בהיעדר מתח (עד שמשיכה דו-קוטבית מרחיקה ונועלת). קינטוכור פנוי ממיר Mad2 החוסם דיפוזית את APC/C–Cdc20 (SAC), ועם חיבור האחרון נהרס Securin ← Separase חותכת Scc1 בצנטרומר. Anaphase A צועדת מדפולימריזציית קצה פלוס בלא ATP בסומאטיים (מול Flux בעוברים) ו-Anaphase B (Dynein קורטיקלי + Kinesin-5) מתארכת ~2× באדם (עד 15× בשמרים) (PDF pp. 1096–1103)."
+            }
+          ]
+        },
+        {
+          "type": "concept",
+          "conceptNum": 4,
+          "totalConcepts": 5,
+          "title": "ציטוקינזיס (RhoA / Midbody / Phragmoplast) ומיוזה (Prophase I / Shugoshin)",
+          "diagramId": "cell_ch17_unit4_cytokinesis_meiosis_shugoshin",
+          "diagramCaption": "איור 4: ציטוקינזיס (Aurora-B/Centralspindlin → Ect2 → RhoA → Formin+ROCK + גזירת Midbody ב-ESCRT-III מול צמחים: Preprophase band + Phragmoplast/Syntaxin → Cell plate, וסינציטיום Drosophila) ומיוזה (5 שלבי Prophase I, קינטוכורים מאוחים, Chiasmata ו-Shugoshin שומר צנטרומר) (Figs. 17–45..17–58)",
+          "sentences": [
+            "ציטוקינזיס חייתי ממקם טבעת **Formin + Myosin II** דרך **Aurora-B → Centralspindlin (Cyk4) → Ect2 → RhoA-GTP → ROCK** במידזון (בעוד Astral MTs מדכאים בצדדים), והתכווצות טבעת האקטין-מיוזין נחתכת ב-**Midbody ב-ESCRT-III** (ללא נקודת עצירה תחת **Cytochalasin D**!). בצמחים **Preprophase band** מסמן קו חלוקה ו-**Phragmoplast (Syntaxin)** בונה **Cell plate מן המרכז החוצה**; ועוברי *Drosophila* (13 חלוקות ← Syncytium), הפטוציטים ומגקריוציטים מדגימים מיטוזה בלי ציטוקינזיס (PDF pp. 1103–1110).",
+            "מיוזה עוקבת באדם אחר **92 כרומטידות** לשני סבבי הפרדה: **Prophase I (Leptotene → Zygotene [SC 100 nm] → Pachytene → Diplotene [Chiasmata, עצירת ביצית לשנים!] → Diakinesis)**. שלוש התאמות מונעות הפרדת אחיות ב-Meiosis I: **קינטוכוריות-אחיות מאוחות לצד אחד**, **כיאזמות (Crossover interference, 2–3 לביולנט באדם)** ו-**Shugoshin** המגייס פוספטאז המונע חיתוך קוהזין צנטרומרי עד Meiosis II (ואי-הפרדה עולה עם גיל האם ב**טריזומיות 21/18**) (PDF pp. 1110–1116)."
+          ],
+          "originalMapping": [
+            {
+              "original": "Centralspindlin–Ect2 activates equatorial RhoA-GTP (Formin + ROCK myosin contraction; astral MTs suppress polar sites), closing to a midbody severed by ESCRT-III (blocked actin causes binucleation, like Drosophila 13-division syncytium); plants build a cell plate inside-out via phragmoplast and syntaxin.",
+              "simplified": "ציטוקינזיס חייתי ממקם טבעת Formin + Myosin II דרך Aurora-B → Centralspindlin (Cyk4) → Ect2 → RhoA-GTP → ROCK במידזון (בעוד Astral MTs מדכאים בצדדים), והתכווצות טבעת האקטין-מיוזין נחתכת ב-Midbody ב-ESCRT-III (ללא נקודת עצירה תחת Cytochalasin D!). בצמחים Preprophase band מסמן קו חלוקה ו-Phragmoplast (Syntaxin) בונה Cell plate מן המרכז החוצה; ועוברי *Drosophila* (13 חלוקות ← Syncytium), הפטוציטים ומגקריוציטים מדגימים מיטוזה בלי ציטוקינזיס (PDF pp. 1103–1110)."
+            },
+            {
+              "original": "Meiosis tracks 92 chromatids across Prophase I (L→Z 100-nm SC→P→D chiasmata, arrested in oocytes→Dia); homolog segregation in Meiosis I requires fused sister kinetochores, regulated crossovers, and centromeric Shugoshin-recruited phosphatase protecting centromeric cohesin until Meiosis II (maternal-age nondisjunction in trisomy 21/18).",
+              "simplified": "מיוזה עוקבת באדם אחר 92 כרומטידות לשני סבבי הפרדה: Prophase I (Leptotene → Zygotene [SC 100 nm] → Pachytene → Diplotene [Chiasmata, עצירת ביצית לשנים!] → Diakinesis). שלוש התאמות מונעות הפרדת אחיות ב-Meiosis I: קינטוכוריות-אחיות מאוחות לצד אחד, כיאזמות (Crossover interference, 2–3 לביולנט באדם) ו-Shugoshin המגייס פוספטאז המונע חיתוך קוהזין צנטרומרי עד Meiosis II (ואי-הפרדה עולה עם גיל האם בטריזומיות 21/18) (PDF pp. 1110–1116)."
+            }
+          ]
+        },
+        {
+          "type": "mini_quiz",
+          "quizNum": 2,
+          "totalQuizzes": 3,
+          "coversSteps": "שלבים 3–4",
+          "question": "אילו שילובים בין **חישת מתח ופירוק אחיות במיטוזה** לבין **ציטוקינזיס ושימור צנטרומר במיוזה I** מדויקים לחלוטין?",
+          "options": [
+            "בחוסר מתח, Separase מזרחן את Shugoshin ב-Midbody לצורך משיכה תלויית-ATP בקינטוכור החיצוני, ואילו צמחים מנתקים את הדופן מבחוץ פנימה באמצעות Aurora-B.",
+            "קינטוכורים קשורים מעבירים את Mad2 להדליק את Centralspindlin עוד במטפאזה, וטבעת הכיווץ החייתית מנצלת מנועי Kinesin-5 כמרכיב היחיד הנע על גבי Phragmoplast גרעיני.",
+            "במיוזה I, כרומטידות אחיות פונות מיד אל שני קטבים מנוגדים ללא שחלופים, והחלבון Ndc80 מבצע Abscission בקרום שלפוחיות ה-ESCRT-III ב-Zygotene.",
+            "Aurora-B ⊣ Ndc80 משחררת קשר נטול-מתח ו-Mad2 עוצר APC/C–Cdc20 עד התייצבות האחרון; באנאפזה Ect2/RhoA מכווץ טבעת ל-ESCRT-III, ובמיוזה I Shugoshin מגן על קוהזין צנטרומרי."
+          ],
+          "correctIndex": 3,
+          "simpleReteach": "**Aurora-B ⊣ Ndc80** (מנגנון מתח); **Mad2 ⊣ APC/C–Cdc20** (SAC ← Securin ← **Separase** על Scc1); **Ect2 → RhoA → ROCK + ESCRT-III בציטוקינזיס**; ו-**Shugoshin** השומר קוהזין צנטרומרי במיוזה I!",
+          "correctExplanation": "מדויק מאוד! חיבור מקיף של בקרת מיטוזה, הפרדה, ציטוקינזיס ומיוזה."
+        },
+        {
+          "type": "concept",
+          "conceptNum": 5,
+          "totalConcepts": 5,
+          "title": "בקרת חלוקה (Rb–E2F, p53–p21, Telomerase) וגדילת תא (mTORC1)",
+          "diagramId": "cell_ch17_unit5_mitogens_dna_damage_mtorc1",
+          "diagramCaption": "איור 5: מיטוגן (Ras–MAPK→Myc→Cyclin D/Cdk4,6 ⊣ Rb → E2F → Cyclin E/A + כיבוי Cdh1) מול מעצר TGFβ/G0; נזק DNA/טלומר חשוף (ATM/ATR→Chk1/2→[p53 משוחרר מ-Mdm2→p21] + [עיכוב Cdc25]); וציר הגדילה PI 3-kinase+aa→mTORC1→S6K1/4EBP/Lipin-SREBP/⊣Ulk1 (Figs. 17–59..17–62)",
+          "sentences": [
+            "אורך המחזור בבוגר נשלט כמעט כולו ב-**G1 / G0** (S→M קבוע ~12–24 h): **מיטוגן** (PDGF/EGF/Erythropoietin מול המעכב **TGFβ**) מפעיל **Ras → MAPK → Myc → Cyclin D (Cdk4/6)** המזרחן ו**משבית Rb** ← שחרור **E2F** (+) וציקליני E/A (העמידים ל-APC/C–Cdh1 ומכבים את Cdh1!). בנזק DNA (או בתום **25–50 הכפלות** בפיברובלסטים אנושיים חסרי-**Telomerase**!), **ATM/ATR → Chk1/2** פורקים **p53 מ-Mdm2** לשעתוק **p21 (ב-G1)**, מדכאים **Cdc25 (ב-G2/M)**, או משליכים את התא ל**אפופטוזיס (p53 מוטנטי ב-≥50% מסרטנים)** (PDF pp. 1117–1123).",
+            "פקטורי גדילה (PI 3-kinase) + חומצות אמינו ציטוזוליות מפעילים את **mTORC1** הממריץ סינתזת חלבונים (**S6K1, 4EBP → eIF4E/B**) וליפידים (**Lipin → SREBP**) ומעכב פירוק חלבונים (**Ulk1**). בעוד שבשמר סף גדילה/נוטריינטים מכתיב חלוקה, בחיות גודל וחלוקה מתואמים במסלולים משותפים (Myc) או נפרדים — ואף מתנתקים כליל בגדילת נוירון G0 בוגר תחת **NGF** ובביציות/חלוקות עובר (PDF pp. 1122–1125)."
+          ],
+          "originalMapping": [
+            {
+              "original": "Mitogens drive Ras–MAPK→Myc→Cyclin D/Cdk4,6 to phosphorylate Rb and free E2F (Cyclin D/E resist and silence APC/C–Cdh1, opposed by TGFβ). DNA damage or uncapped telomeres (after 25–50 doublings without telomerase) trigger ATM/ATR→Chk1/2 to stabilize p53 (blocking Mdm2) for p21 arrest/apoptosis and inhibit Cdc25 at G2/M.",
+              "simplified": "אורך המחזור בבוגר נשלט כמעט כולו ב-G1 / G0 (S→M קבוע ~12–24 h): מיטוגן (PDGF/EGF/Erythropoietin מול המעכב TGFβ) מפעיל Ras → MAPK → Myc → Cyclin D (Cdk4/6) המזרחן ומשבית Rb ← שחרור E2F (+) וציקליני E/A (העמידים ל-APC/C–Cdh1 ומכבים את Cdh1!). בנזק DNA (או בתום 25–50 הכפלות בפיברובלסטים אנושיים חסרי-Telomerase!), ATM/ATR → Chk1/2 פורקים p53 מ-Mdm2 לשעתוק p21 (ב-G1), מדכאים Cdc25 (ב-G2/M), או משליכים את התא לאפופטוזיס (p53 מוטנטי ב-≥50% מסרטנים) (PDF pp. 1117–1123)."
+            },
+            {
+              "original": "Growth factors (PI 3-kinase) plus amino acids activate mTORC1 to stimulate protein (S6K1, 4EBP→eIF4E/B) and lipid (Lipin→SREBP) synthesis while suppressing Ulk1-mediated turnover; growth and division can be nutrient-coupled (yeast), dual-signaled (Myc), or uncoupled (NGF-sized neurons, oocytes, early embryos).",
+              "simplified": "פקטורי גדילה (PI 3-kinase) + חומצות אמינו ציטוזוליות מפעילים את mTORC1 הממריץ סינתזת חלבונים (S6K1, 4EBP → eIF4E/B) וליפידים (Lipin → SREBP) ומעכב פירוק חלבונים (Ulk1). בעוד שבשמר סף גדילה/נוטריינטים מכתיב חלוקה, בחיות גודל וחלוקה מתואמים במסלולים משותפים (Myc) או נפרדים — ואף מתנתקים כליל בגדילת נוירון G0 בוגר תחת NGF ובביציות/חלוקות עובר (PDF pp. 1122–1125)."
+            }
+          ]
+        },
+        {
+          "type": "mini_quiz",
+          "quizNum": 3,
+          "totalQuizzes": 3,
+          "coversSteps": "שלב 5",
+          "question": "מה מתאר נכונה את פעילות **ציר Rb–E2F**, את ההבחנה בתגובת **נזק DNA והיעדר טלומראז**, ואת השליטה המטבולית של **mTORC1**?",
+          "options": [
+            "Cyclin D/E עמידים ל-APC/C–Cdh1, וזרחון Rb משחרר E2F; ב-25–50 הכפלות בלי Telomerase נדלק ATM/ATR→Chk1/2→p53 (p21+עיכוב Cdc25); ו-mTORC1 מדליק S6K1/4EBP/SREBP ובולם Ulk1.",
+            "החלבון Mdm2 מתפקד כתעתיק מאיץ של p21 ברגע שזרחון Chk1 מתגבר, והקינאז ATM מונע פירוק Rb ע״י עיכוב מיידי של פעילות Cyclin D בלבד בתוך גרעין פיברובלסטים של מכרסמים.",
+            "מכלול mTORC1 משתתק בהוספת חומצות אמינו או PI 3-kinase, מפעיל מידית את Ulk1 לפירוק כל חלבוני ההיסטון במבחנה, ומשחרר את E2F לחסימת תרגום mRNA בריבוזומים.",
+            "כל התאים הסומאטיים של עכברים במעבדה מפסיקים להתחלק אחרי חמישה מחזורים עקב היעדר Telomerase, ונוירון בוגר מתרחב פי מאה ב-G0 באמצעות חידוש הפעלת Cyclin B–Cdk1 בגרעין."
+          ],
+          "correctIndex": 0,
+          "simpleReteach": "**Myc → Cyclin D/Cdk4,6 ⊣ Rb → E2F** (Cyclin D/E עוקפים Cdh1); **נזק / טלומר קצר (25–50 הכפלות) = ATM/ATR → Chk1/2 → p53 (⊣ Mdm2) ← p21 + עיכוב Cdc25**; **mTORC1 = S6K1/4EBP + SREBP + ⊣ Ulk1**.",
+          "correctExplanation": "מצוין! סיכום מושלם של פרק 17 — והשלמת היחידה האחרונה של גל 2B (פרקים 16–19)!"
+        }
+      ]
+    },
+    "lesson_cell-biology-ch-18": {
+      "lessonId": "lesson_cell-biology-ch-18",
+      "chapterId": "cell-biology-ch-18",
+      "title": "מוות תאי",
+      "needsVerification": [],
+      "steps": [
+        {
+          "type": "concept",
+          "conceptNum": 1,
+          "totalConcepts": 5,
+          "title": "אפופטוזיס מול נקרוזיס ומפל ה-Caspases (יוזמים מול מוציאים לפועל)",
+          "diagramId": "cell_ch18_unit1_apoptosis_vs_necrosis_caspases",
+          "diagramCaption": "איור 1: אפופטוזיס (כיווץ, Blebs, בליעה ללא דלקת; מעל מיליון/שנייה, אצבעות, זנב ראשן, כבד בפנוברביטל) מול נקרוזיס (פיצוץ ודלקת); וקסקדת Caspases (יוזמים 8/9 מונומרים→דימריזציה ← מוציאים לפועל 3/6/7 דימרים→חיתוך, Lamins ו-iCAD→CAD) (Figs. 18–1..18–5)",
+          "sentences": [
+            "בבוגר הבריא מתים לפחות **מיליון תאים לשנייה באפופטוזיס** (ייחודית לבעלי חיים) לפיסול אצבעות, ספיגת זנב הראשן בתירואיד, סינון לימפוציטים והקטנת הכבד אחרי **פנוברביטל**. בניגוד ל**נקרוזיס** (התנפחות ופיצוץ בדלקת; או מוות פעיל כגון Necroptosis/Pyroptosis), תא אפופטוטי מתכווץ, מצמיח **Blebs / Apoptotic bodies** ונבלע שלם **ללא דלקת** (PDF pp. 1128–1130).",
+            "הפרוטאזות האפופטוטיות הן **קספאזות (Cysteine חותך אחרי Asp; Caspase-1 פועל בדלקת!)**: **יוזמות (Caspase-8, -9)** מצויות כ**מונומרים** ומופעלות רק ב**דימריזציה** + חיתוך הדדי בתוך קומפלקס מתווך, ואילו **מוציאות לפועל (Caspase-3, -6, -7)** מצויות כ**דימרים** ומופעלות ב**חיתוך** לקסקדה מגבירה ו**בלתי-הפיכה**. **Caspase-6** מפרק למינים גרעיניים, **Caspase-3** מפרק **iCAD** לשחרור **CAD** (סולם DNA בין נוקלאוזומים), ומניעת חיתוך מטרה יחידה אינה עוצרת מוות (PDF pp. 1130–1132)."
+          ],
+          "originalMapping": [
+            {
+              "original": "Apoptosis (animals only, ≥1M/sec in adult) sculpts digits, removes tadpole tail (thyroid) & unwanted lymphocytes, and restores phenobarbital liver size; neat shrinkage/blebbing/phagocytosis without inflammation vs necrotic swelling/bursting.",
+              "simplified": "בבוגר הבריא מתים לפחות מיליון תאים לשנייה באפופטוזיס (ייחודית לבעלי חיים) לפיסול אצבעות, ספיגת זנב הראשן בתירואיד, סינון לימפוציטים והקטנת הכבד אחרי פנוברביטל. בניגוד לנקרוזיס (התנפחות ופיצוץ בדלקת; או מוות פעיל כגון Necroptosis/Pyroptosis), תא אפופטוטי מתכווץ, מצמיח Blebs / Apoptotic bodies ונבלע שלם ללא דלקת (PDF pp. 1128–1130)."
+            },
+            {
+              "original": "Caspases (Cys protease cleaving after Asp; caspase-1 inflammatory): monomeric initiators (caspase-8, -9) activate via adaptor-driven dimerization & cross-cleavage, then cleave dimeric executioners (caspase-3, -6, -7) in an irreversible cascade (caspase-6 lamins; caspase-3 iCAD→CAD DNA ladder).",
+              "simplified": "הפרוטאזות האפופטוטיות הן קספאזות (Cysteine חותך אחרי Asp; Caspase-1 פועל בדלקת!): יוזמות (Caspase-8, -9) מצויות כמונומרים ומופעלות רק בדימריזציה + חיתוך הדדי בתוך קומפלקס מתווך, ואילו מוציאות לפועל (Caspase-3, -6, -7) מצויות כדימרים ומופעלות בחיתוך לקסקדה מגבירה ובלתי-הפיכה. Caspase-6 מפרק למינים גרעיניים, Caspase-3 מפרק iCAD לשחרור CAD (סולם DNA בין נוקלאוזומים), ומניעת חיתוך מטרה יחידה אינה עוצרת מוות (PDF pp. 1130–1132)."
+            }
+          ]
+        },
+        {
+          "type": "concept",
+          "conceptNum": 2,
+          "totalConcepts": 5,
+          "title": "המסלול החיצוני (Fas–FADD–DISC, FLIP, ALPS) מול הפנימי (Cyt c–Apaf1–Caspase-9)",
+          "diagramId": "cell_ch18_unit2_extrinsic_disc_vs_intrinsic_apoptosome",
+          "diagramCaption": "איור 2: המסלול החיצוני (טרימרי FasL/Fas → Death domain → FADD/DED → סליל עד 8 Caspase-8 ב-DISC, עיכוב FLIP, מוטציית 1/8 ב-ALPS) מול הפנימי (MOMP → Cytochrome c + dATP + Apaf1 הפטמר CARD + Caspase-9 = Apoptosome) (Figs. 18–6..18–8)",
+          "sentences": [
+            "ב**מסלול החיצוני**, הומותרימר של **Fas ligand** מקבץ קולטני **Fas הומותרימריים** (משפחת TNF — 8 באדם) לחשיפת Death domain ← מתווך **FADD** (DED) ← סליל עד **8 מונומרי Caspase-8** (Caspase-10 לא הכרחי) בתוך ה-**DISC**. מעכב **FLIP** (חסר הציסטאין הפעיל!) יוצר דימר עקר עם Caspase-8; ובתסמונת **ALPS**, מוטנט מבוטא הטרוזיגוטי משאיר רק **1/8** טרימרי Fas תקינים (PDF pp. 1132–1133, 1142).",
+            "ב**מסלול הפנימי** (האחראי לרוב המוות בחולייתנים), **MOMP** משחרר מן המיטוכונדריה **Cytochrome c**, שנקשר בציטוזול (במנותק מנשימה) למתווך **Apaf1** + **dATP → dADP** להרכבת **הפטמר גלגלי** החושף **CARD** (דומה ל-DED) ומגייס **Caspase-9** ליצירת ה-**Apoptosome**. מיקרוסקופיית תא בודד (Cytochrome c–GFP) הוכיחה כי השחרור בכל תא מהיר מאוד (~6–8 דקות) אך אסינכרוני בין תאים (PDF pp. 1133–1135, 1143)."
+          ],
+          "originalMapping": [
+            {
+              "original": "Extrinsic pathway: trimeric FasL clusters trimeric Fas exposing death domains → FADD (DED) → up to 8 caspase-8 monomers in DISC (blocked by catalytically dead cysteine-less FLIP; dominant expressed Fas mutants in ALPS leave only 1/8 intact trimers).",
+              "simplified": "במסלול החיצוני, הומותרימר של Fas ligand מקבץ קולטני Fas הומותרימריים (משפחת TNF — 8 באדם) לחשיפת Death domain ← מתווך FADD (DED) ← סליל עד 8 מונומרי Caspase-8 (Caspase-10 לא הכרחי) בתוך ה-DISC. מעכב FLIP (חסר הציסטאין הפעיל!) יוצר דימר עקר עם Caspase-8; ובתסמונת ALPS, מוטנט מבוטא הטרוזיגוטי משאיר רק 1/8 טרימרי Fas תקינים (PDF pp. 1132–1133, 1142)."
+            },
+            {
+              "original": "Intrinsic mitochondrial pathway (major vertebrate route): MOMP releases cytochrome c, binding Apaf1 + dATP (hydrolyzed to dADP) into a heptameric wheel with CARDs recruiting caspase-9 (apoptosome); single-cell release takes ~6–8 min at variable trigger times.",
+              "simplified": "במסלול הפנימי (האחראי לרוב המוות בחולייתנים), MOMP משחרר מן המיטוכונדריה Cytochrome c, שנקשר בציטוזול (במנותק מנשימה) למתווך Apaf1 + dATP → dADP להרכבת הפטמר גלגלי החושף CARD (דומה ל-DED) ומגייס Caspase-9 ליצירת ה-Apoptosome. מיקרוסקופיית תא בודד (Cytochrome c–GFP) הוכיחה כי השחרור בכל תא מהיר מאוד (~6–8 דקות) אך אסינכרוני בין תאים (PDF pp. 1133–1135, 1143)."
+            }
+          ]
+        },
+        {
+          "type": "mini_quiz",
+          "quizNum": 1,
+          "totalQuizzes": 3,
+          "coversSteps": "שלבים 1–2",
+          "question": "בהשוואה מדויקת בין שני מנגנוני ההתחלה: מה מאפיין את הפעלת **המסלול החיצוני ב-DISC** לעומת **המסלול הפנימי ב-Apoptosome**, ומה תפקיד **FLIP ו-CAD**?",
+          "options": [
+            "ה-DISC הוא הפטמר של Apaf1 ו-dATP המפעיל מונומרים של Caspase-3, בעוד החלבון FLIP חותך את iCAD לשחרור ה-DNase החותך DNA בגרעין התא.",
+            "ב-DISC, טרימר Fas מגייס FADD (DED) + Caspase-8 (נבלם ב-FLIP חסר-ציסטאין); ב-Apoptosome, Cyt c + Apaf1 + dATP (הפטמר CARD) מפעילים Caspase-9, ו-Caspase-3 פותח CAD.",
+            "כיוון ש-Caspase-8 ו-Caspase-9 נוצרים מראש כדימרים שלמים בציטוזול, שניהם מופעלים אך ורק באמצעות חיתוך ע״י Caspase-6 ללא צורך ב-FADD או ב-Apaf1.",
+            "בהטרוזיגוטים למחלת ALPS נותרים 7/8 מקולטני ה-Fas תקינים לחלוטין על פני הממברנה, ואילו בתא הבודד יציאת ציטוכרום c אורכת 12 שעות רצופות ואיטיות."
+          ],
+          "correctIndex": 1,
+          "simpleReteach": "**חיצוני = FasL–Fas–FADD(DED)–Caspase-8 ב-DISC (FLIP חסר ציסטאין מעכב)**; **פנימי = Cyt c + Apaf1 + dATP (CARD) ← Caspase-9 ב-Apoptosome**; שניהם חותכים **Caspase-3/7** (וב-3: iCAD → CAD).",
+          "correctExplanation": "מדויק מאוד! חיבור מלא בין קולטני מוות, תת-מכלולי ההפעלה ומנגנון יצירת הסולם הגרעיני."
+        },
+        {
+          "type": "concept",
+          "conceptNum": 3,
+          "totalConcepts": 5,
+          "title": "בקרת Bcl2 (BH1–4, Bak/Bax, BH3-only), גשר Bid ו-XIAP מול Smac / Omi",
+          "diagramId": "cell_ch18_unit3_bcl2_momp_bid_xiap_smac",
+          "diagramCaption": "איור 3: Bcl2 (BH1–4 אנטי-אפופטוטי) מול Bak/Bax (חסרי BH4; Bak קרומי, Bax ציטוזולי), שתי זרועות BH3-only (Bad מול Bim/Bid; p53→Puma/Noxa), גשר Caspase-8→Bid, ו-XIAP (חוסם+E3 לקספאזות 9/3/7) הנפרץ ע״י Smac/Omi (Figs. 18–9..18–11)",
+          "sentences": [
+            "בקרת **MOMP** נתונה לשלוש תת-משפחות **Bcl2** החולקות רק את תחום **BH3**: (א) אנטי-אפופטוטיים (**Bcl2, BclxL, Mcl1**, **BH1–4**, כל תא צריך לפחות 1); (ב) אפקטורים (**Bak, Bax**, חסרי **BH4**; **Bak כבר ב-OMM, Bax מציטוזול → OMM**; חובה שלפחות אחד יתפקד לביצוע MOMP); (ג) **BH3-only** המשתקים Bcl2/BclxL (**Bad**) או מדליקים ישירות Bak/Bax (**Bim, Bid**), כאשר נזק DNA מפעיל **p53 ← שעתוק Puma ו-Noxa** (PDF pp. 1135–1137).",
+            "להגנה מאפופטוזיס מקרי בציטוזול, **XIAP** (ה-IAP היחיד ביונקים שחוסם קספאזות ישירות — ואף נושא דומיין **Ubiquitin-ligase**!) משתק ומסמן לפרוטאוזום את **Caspase-9, -3, -7**. פריצת מחסום זה מחייבת **MOMP** המשחרר יחד עם Cyt c את שני חלבוני ה-Anti-IAP: **Smac ו-Omi** (Fig. 18–11), ולכן תאים בעלי XIAP מתגברים במסלול החיצוני דרך **חיתוך Bid בידי Caspase-8 ← הפעלת Bax/Bak ← MOMP** (PDF pp. 1137–1138)."
+          ],
+          "originalMapping": [
+            {
+              "original": "Bcl2 subclasses share only BH3: anti-apoptotic (Bcl2/BclxL/Mcl1, BH1–4); effectors (Bak at OMM, cytosolic Bax moving to OMM, lack BH4; Bak-/-Bax-/- prevents MOMP); BH3-only either inhibit Bcl2 (Bad) or directly activate Bak/Bax (Bim, Bid), with p53 inducing Puma/Noxa.",
+              "simplified": "בקרת MOMP נתונה לשלוש תת-משפחות Bcl2 החולקות רק את תחום BH3: (א) אנטי-אפופטוטיים (Bcl2, BclxL, Mcl1, BH1–4, כל תא צריך לפחות 1); (ב) אפקטורים (Bak, Bax, חסרי BH4; Bak כבר ב-OMM, Bax מציטוזול → OMM; חובה שלפחות אחד יתפקד לביצוע MOMP); (ג) BH3-only המשתקים Bcl2/BclxL (Bad) או מדליקים ישירות Bak/Bax (Bim, Bid), כאשר נזק DNA מפעיל p53 ← שעתוק Puma ו-Noxa (PDF pp. 1135–1137)."
+            },
+            {
+              "original": "Mammalian XIAP directly inhibits and polyubiquitylates caspase-9, -3, and -7 for proteasomal destruction; MOMP releases anti-IAPs Smac and Omi to neutralize XIAP, explaining why extrinsic caspase-8 must cleave Bid in XIAP-expressing cells.",
+              "simplified": "להגנה מאפופטוזיס מקרי בציטוזול, XIAP (ה-IAP היחיד ביונקים שחוסם קספאזות ישירות — ואף נושא דומיין Ubiquitin-ligase!) משתק ומסמן לפרוטאוזום את Caspase-9, -3, -7. פריצת מחסום זה מחייבת MOMP המשחרר יחד עם Cyt c את שני חלבוני ה-Anti-IAP: Smac ו-Omi (Fig. 18–11), ולכן תאים בעלי XIAP מתגברים במסלול החיצוני דרך חיתוך Bid בידי Caspase-8 ← הפעלת Bax/Bak ← MOMP (PDF pp. 1137–1138)."
+            }
+          ]
+        },
+        {
+          "type": "concept",
+          "conceptNum": 4,
+          "totalConcepts": 5,
+          "title": "בקרת פקטורי הישרדות (Akt, נוירונים) וסילוק נקי (Flippase / Scramblase והסרת \"Don't eat me\")",
+          "diagramId": "cell_ch18_unit4_survival_akt_ps_phagocytosis",
+          "diagramCaption": "איור 4: תחרות נוירונים על פקטורי הישרדות (Bcl2/BclxL שעתוק; Akt→זרחון Bad ודיכוי שעתוק Bim; קולטני מוות בהיעדר ליגנד), והצגת PS ב-2 חיתוכי קספאזות (השבתת Flippase + הפעלת Scramblase) לצד הסרת \"Don't eat me\" (Figs. 18–12..18–14)",
+          "sentences": [
+            "תאי בעלי חיים תלויים באותות **הישרדות חוץ-תאיים** (נוירונים מתפתחים מתחרים בעודף על כמות מוגבלת של פקטור להתאמת מספרם לגודל המטרה, כשבחלקם הקולטן הריק משגר אקטיבית מוות!). קישור פקטורי ההישרדות מעלה שעתוק **Bcl2/BclxL** או מפעיל את הקינאז **Akt (Ser/Thr)** המזרחן/משבית את **Bad** ובולם שעתוק גנים פרו-אפופטוטיים כמו **Bim** (PDF pp. 1137–1139).",
+            "סילוק מהיר בידי מקרופאגים מתבצע כש-**Phosphatidylserine (PS)** עובר לעלון החיצוני (\"eat me\") בתיווך חלבוני גישור. הדבר נגרם ב**שני חיתוכי קספאזות מוציאות לפועל**: **השבתת Phospholipid flippase** תלויית-ATP (שמחזירה PS ו-PE פנימה) ו**הפעלת Phospholipid scramblase** המערבבת עלונים. כדי למנוע בליעת טסיות ותאי T פעילים החושפים זמנית PS, התא האפופטוטי חייב **לסלק גם את אותות ה-\"Don't eat me\"** שמפעילים קולטנים מעכבים במקרופאג (PDF pp. 1139–1140)."
+          ],
+          "originalMapping": [
+            {
+              "original": "Excess neurons compete for limited target survival factors (and some receptors actively induce death when unoccupied); survival signals raise Bcl2/BclxL transcription or activate Akt to phosphorylate/inactivate Bad and silence Bim transcription.",
+              "simplified": "תאי בעלי חיים תלויים באותות הישרדות חוץ-תאיים (נוירונים מתפתחים מתחרים בעודף על כמות מוגבלת של פקטור להתאמת מספרם לגודל המטרה, כשבחלקם הקולטן הריק משגר אקטיבית מוות!). קישור פקטורי ההישרדות מעלה שעתוק Bcl2/BclxL או מפעיל את הקינאז Akt (Ser/Thr) המזרחן/משבית את Bad ובולם שעתוק גנים פרו-אפופטוטיים כמו Bim (PDF pp. 1137–1139)."
+            },
+            {
+              "original": "Executioner caspases simultaneously cleave-inactivate ATP-dependent phospholipid flippase and cleave-activate scramblase to expose PS ('eat me' bridged to phagocytes), while apoptotic cells must also remove 'don't eat me' signals that protect activated platelets/T cells.",
+              "simplified": "סילוק מהיר בידי מקרופאגים מתבצע כש-Phosphatidylserine (PS) עובר לעלון החיצוני (\"eat me\") בתיווך חלבוני גישור. הדבר נגרם בשני חיתוכי קספאזות מוציאות לפועל: השבתת Phospholipid flippase תלויית-ATP (שמחזירה PS ו-PE פנימה) והפעלת Phospholipid scramblase המערבבת עלונים. כדי למנוע בליעת טסיות ותאי T פעילים החושפים זמנית PS, התא האפופטוטי חייב לסלק גם את אותות ה-\"Don't eat me\" שמפעילים קולטנים מעכבים במקרופאג (PDF pp. 1139–1140)."
+            }
+          ]
+        },
+        {
+          "type": "mini_quiz",
+          "quizNum": 2,
+          "totalQuizzes": 3,
+          "coversSteps": "שלבים 3–4",
+          "question": "אילו שתי השפעות מתואמות יוצר חיתוך ע״י קספאזות בחשיפת **PS** מול ניטרול **XIAP**, וכיצד תורם **Akt** לשרידות התא?",
+          "options": [
+            "השבתת Flippase + הפעלת Scramblase חושפות PS (לצד הסרת \"Don't eat me\"); Smac/Omi מנטרלים XIAP; ו-Akt משבית Bad ובולם שעתוק Bim.",
+            "פליפאז מופעל ע״י Caspase-8 לשאיבת PS אל מחוץ לתא, בעוד Akt מזרחן את Bcl2 כדי לשגרו לפירוק בפרוטאוזום בסיוע ליגאז ה-XIAP.",
+            "היעדר Smac מונע פירוק iCAD באפופטוזיס רק בנוירונים, בעוד טסיות דם מוגנות מבליעה עקב היותן חסרות גנים המקודדים ל-Scramblase או ל-Akt.",
+            "חלבוני ה-BH3-only כמו Bad נוצרים עם זנב BH4 כפול לחסימת Flippase, ואילו Omi חוסם ישירות את קולטני Fas עוד לפני פתיחת ה-MOMP."
+          ],
+          "correctIndex": 0,
+          "simpleReteach": "**PS = השבתת Flippase + הפעלת Scramblase** (והסרת \"Don't eat me\"); **Smac/Omi** פורקים מחסום **XIAP**; **Akt** מזרחן ומשבית את **Bad** וחוסם שעתוק **Bim**.",
+          "correctExplanation": "מושלם! זוג המנגנונים הכפול בחשיפת PS לצד בקרת XIAP ו-Akt תפוס בחדות מלאה."
+        },
+        {
+          "type": "concept",
+          "conceptNum": 5,
+          "totalConcepts": 5,
+          "title": "מחלות עודף/חסר באפופטוזיס ותרופות **BH3-Mimetic (Venetoclax)**",
+          "diagramId": "cell_ch18_unit5_apoptosis_disease_venetoclax",
+          "diagramCaption": "איור 5: עודף אפופטוזיס (שחזור זרימה בשבץ/אוטם לבבי ← תמותת שורדים) מול חסר אפופטוזיס (מוטציית Fas/FasL → אוטואימוניות ולימפומה; טרנסלוקציית Bcl2 + מוטציית p53 ב-~50% מהסרטנים ← עמידות לתרופות) ותרופת BH3-mimetic (Venetoclax ב-CLL) (Fig. 18–15)",
+          "sentences": [
+            "**עודף אפופטוזיס** מחריף אובדן רקמה לאחר אוטם שריר הלב ושבץ: תאים מתים תחילה בנקרוזיס, אך עם **פתיחת כלי הדם** בצנתור או ממיסי קרישים חלק מן התאים ששרדו את המחסור בחמצן מתים באפופטוזיס. מנגד, **חסר באפופטוזיס** הנובע ממוטציות חסר ב-**Fas/FasL** צובר לימפוציטים בטחול ובקשריות ומוליד **מחלות אוטואימוניות ולימפומות** (PDF pp. 1140–1141).",
+            "הגידול **B-cell lymphoma** העניק למשפחה את שמה עקב טרנסלוקציה המפריזה בביטוי **Bcl2** האנטי-אפופטוטי, ומדכא הגידולים **p53** מוטנטי בכ-**50% מסוגי הסרטן** — שני ליקויים המקנים לתאי הגידול הישרדות, צבירת מוטציות ועמידות לכימותרפיה מבוססת-אפופטוזיס. תרופות **BH3-mimetic** כמו **Venetoclax** נקשרות ספציפית ל**חריץ ה-BH3 של Bcl2** ומשמשות קלינית ב-**CLL** (PDF pp. 1141–1142)."
+          ],
+          "originalMapping": [
+            {
+              "original": "Reopening blocked vessels in heart attack/stroke triggers apoptosis in surviving oxygen-deprived cells after initial necrosis; inactivating Fas/FasL mutations accumulate splenic/nodal lymphocytes driving autoimmunity and lymphomas.",
+              "simplified": "עודף אפופטוזיס מחריף אובדן רקמה לאחר אוטם שריר הלב ושבץ: תאים מתים תחילה בנקרוזיס, אך עם פתיחת כלי הדם בצנתור או ממיסי קרישים חלק מן התאים ששרדו את המחסור בחמצן מתים באפופטוזיס. מנגד, חסר באפופטוזיס הנובע ממוטציות חסר ב-Fas/FasL צובר לימפוציטים בטחול ובקשריות ומוליד מחלות אוטואימוניות ולימפומות (PDF pp. 1140–1141)."
+            },
+            {
+              "original": "Bcl2 translocation overexpression (B-cell lymphoma) and p53 mutation (~50% of human cancers) block apoptosis and confer drug resistance; BH3-mimetic drugs (venetoclax) occupy Bcl2's BH3-binding groove to treat chronic lymphocytic leukemia (CLL).",
+              "simplified": "הגידול B-cell lymphoma העניק למשפחה את שמה עקב טרנסלוקציה המפריזה בביטוי Bcl2 האנטי-אפופטוטי, ומדכא הגידולים p53 מוטנטי בכ-50% מסוגי הסרטן — שני ליקויים המקנים לתאי הגידול הישרדות, צבירת מוטציות ועמידות לכימותרפיה מבוססת-אפופטוזיס. תרופות BH3-mimetic כמו Venetoclax נקשרות ספציפית לחריץ ה-BH3 של Bcl2 ומשמשות קלינית ב-CLL (PDF pp. 1141–1142)."
+            }
+          ]
+        },
+        {
+          "type": "mini_quiz",
+          "quizNum": 3,
+          "totalQuizzes": 3,
+          "coversSteps": "שלב 5",
+          "question": "מה מאפיין קלינית וטיפולית מצבי **חסר באפופטוזיס** ב-Fas, ב-Bcl2, ב-p53 ובשימוש ב-**Venetoclax**?",
+          "options": [
+            "מוטציות p53 מתרחשות בפחות מ-2% מהסרטנים האנושיים ומגבירות תמותה ספונטנית תחת קרינה בלי לפתח עמידות לתרופות כימותרפיות.",
+            "תרופת Venetoclax פועלת כחלבון-על הפותח חסימת קרישים בעורק הכלילי כדי לזרז את הנקרוזיס המשלימה בתאי שריר הלב והמוח ההיפוקסי.",
+            "חסר פעילות ב-Fas/FasL משתק מקרופאגים בלבד, בעוד טרנסלוקציית Bcl2 מחליפה את תחום ה-BH3 בתחום DED של המתווך FADD.",
+            "חסר Fas/FasL ← אוטואימוניות ולימפומות; עודף Bcl2 או חסר p53 (~50%) ← עמידות; Venetoclax חוסמת חריץ BH3 של Bcl2 ב-CLL."
+          ],
+          "correctIndex": 3,
+          "simpleReteach": "**אובדן Fas/FasL** ← אוטואימוניות + לימפומות; **טרנסלוקציית Bcl2 / אובדן p53 (~50%)** ← בריחה מאפופטוזיס ועמידות לטיפול; **Venetoclax (BH3-mimetic)** ← חוסמת את **Bcl2 ב-CLL**.",
+          "correctExplanation": "מצוין! השלמת את פרק 18 (מוות תאי) במלואו ועברת לשלב הבא של גל 2B."
+        }
+      ]
+    },
+    "lesson_cell-biology-ch-19": {
+      "lessonId": "lesson_cell-biology-ch-19",
+      "chapterId": "cell-biology-ch-19",
+      "title": "צומתי תאים והמטריצה החוץ-תאית",
+      "needsVerification": [],
+      "steps": [
+        {
+          "type": "concept",
+          "conceptNum": 1,
+          "totalConcepts": 5,
+          "title": "צומתי עגינה תא-תא (Cadherins, Adherens, α-Catenin/Vinculin ו-Desmosomes)",
+          "diagramId": "cell_ch19_unit1_cadherins_adherens_desmosomes",
+          "diagramCaption": "איור 1: קדהרינים (מעל 180 באדם, הומופיליה תלויית-Ca²⁺ ו-Velcro), מעבר Rac↑Rho↓ ← Rho↑ וגילוי אתר Vinculin ב-α-Catenin (Adherens → אקטין), מול Desmosomes (Desmoglein/Desmocollin → Plakoglobin/Plakophilin/Desmoplakin → סיבי ביניים קרטין/דזמין; חסר בדרוזופילה; פמפיגוס) (Figs. 19–4..19–17)",
+          "sentences": [
+            "ב**אפיתל**, שלד התא נושא את המתח המכני בעזרת **על-משפחת הקדהרינים (מעל 180 באדם; קיימת גם ב-Choanoflagellates וחסרה בצמחים/פטריות)**: הדבקה **הומופילית** של דומיינים חוץ-תאיים (EC) המוקשחים ביוני **Ca²⁺** (בלעדיהם הציריות מתגמשות והמגע קורס!), הפועלים בעקרון **Velcro** למיון רקמות איכותי וכמותי (PDF pp. 1144–1151).",
+            "ב-**Adherens junctions** הקדהרינים הקלאסיים (p120/β/α-catenin ← **אקטין**) מתחילים בהפעלת **Rac ועיכוב Rho** (להרפיית מתח קורטיקלי והגדלת מגע), מתעצמים ב-Rho וחגורת מיוזין II (קיפול צינורות אפיתל; אינטרקלציה עם אנדוציטוזת קלתרין), וכאשר מתח מותח את **α-catenin נחשף אתר חבוי ל-Vinculin**. ב-**Desmosomes** (בחולייתנים, נעדרים בדרוזופילה!), **Desmoglein/Desmocollin** עוגנים ל**סיבי ביניים** (קרטין/דזמין) דרך **Plakoglobin, Plakophilin ו-Desmoplakin** (נוגדנים נגדם = **פמפיגוס**) (PDF pp. 1151–1156)."
+          ],
+          "originalMapping": [
+            {
+              "original": "Epithelial stress carried by cytoskeleton via over 180 human cadherins (present in choanoflagellates, absent in plants/fungi): Ca2+-rigidified homophilic EC domains binding in parallel 'Velcro' arrays drive selective cell sorting.",
+              "simplified": "באפיתל, שלד התא נושא את המתח המכני בעזרת על-משפחת הקדהרינים (מעל 180 באדם; קיימת גם ב-Choanoflagellates וחסרה בצמחים/פטריות): הדבקה הומופילית של דומיינים חוץ-תאיים (EC) המוקשחים ביוני Ca²⁺ (בלעדיהם הציריות מתגמשות והמגע קורס!), הפועלים בעקרון Velcro למיון רקמות איכותי וכמותי (PDF pp. 1144–1151)."
+            },
+            {
+              "original": "Adherens assembly switches Rac↑/Rho↓ (relax cortical tension) to Rho↑; myosin pulling stretches α-catenin exposing cryptic vinculin site. Vertebrate desmosomes (absent in Drosophila) link desmoglein/desmocollin via plakoglobin/plakophilin/desmoplakin to keratin/desmin IF (targeted in pemphigus).",
+              "simplified": "ב-Adherens junctions הקדהרינים הקלאסיים (p120/β/α-catenin ← אקטין) מתחילים בהפעלת Rac ועיכוב Rho (להרפיית מתח קורטיקלי והגדלת מגע), מתעצמים ב-Rho וחגורת מיוזין II (קיפול צינורות אפיתל; אינטרקלציה עם אנדוציטוזת קלתרין), וכאשר מתח מותח את α-catenin נחשף אתר חבוי ל-Vinculin. ב-Desmosomes (בחולייתנים, נעדרים בדרוזופילה!), Desmoglein/Desmocollin עוגנים לסיבי ביניים (קרטין/דזמין) דרך Plakoglobin, Plakophilin ו-Desmoplakin (נוגדנים נגדם = פמפיגוס) (PDF pp. 1151–1156)."
+            }
+          ]
+        },
+        {
+          "type": "concept",
+          "conceptNum": 2,
+          "totalConcepts": 5,
+          "title": "אטימת Tight Junctions, תקשורת Gap / Plasmodesmata ו-Selectins / IgSF",
+          "diagramId": "cell_ch19_unit2_tight_gap_plasmodesmata_selectins",
+          "diagramCaption": "איור 2: Tight Junctions (Claudin ×24 עם מעבר Mg²⁺/מוות עורי, Occludin, Tricellulin, ZO PDZ; מעי פי 10,000 מכיס שתן) מול Gap Junctions (2–4 nm, 6 Connexin/Innexin ← 1.4 nm עד 1,000 Da, t½ שעות) ו-Plasmodesmata (20–40 nm + Desmotubule עד 800 Da), ורצף Selectin (Ca²⁺) → LFA1 → ICAM1 (IgSF ללא Ca²⁺) (Figs. 19–18..19–29)",
+          "sentences": [
+            "**Tight junctions** יוצרים מחסום אפיקלי ו\"גדר\" ממברנלית: מונעים דליפה (אך המעי חדיר פי **10,000** ל-Na⁺ לעומת כיס השתן!) ונבנים ב-**Claudins (24 באדם; Claudin-1⁻/⁻ מת תוך יום מהתייבשות, וספיגת Mg²⁺ בכליה)**, Occludin (בקרת חדירות), Tricellulin (3 תאים) ופיגומי **ZO-1/2/3 (PDZ)**. מנגד, **Gap junctions (2–4 nm)** מחברים חשמלית ומטבולית (≤ 1,000 Da דרך נקב **~1.4 nm** של **6 Connexins (21 באדם; Innexins בחסרי חוליות)** בתחלופה של שעות ספורות: הוספה בהיקף, פירוק במרכז) (PDF pp. 1156–1163).",
+            "בצמחים, תעלות **Plasmodesmata (20–40 nm)** ברציפות ממברנה חוצות את הדופן עם **Desmotubule (ER חלק)** במרכזן ומעבירות מומסים עד **~800 daltons**. ובזרם הדם, לויקוציטים מגולגלים ע״י **Selectins (L, P, E — קושרי סוכר תלויי-Ca²⁺)** ואז נעצרים חזק בעזרת האינטגרין **LFA1** הנקשר ל-**ICAM1 (Ig superfamily — NCAM, Nectin, שאינם זקוקים ל-Ca²⁺!)** (PDF pp. 1163–1166)."
+          ],
+          "originalMapping": [
+            {
+              "original": "Tight junctions (fence + paracellular seal; gut 10,000x more Na+-permeable than bladder) built of 24 claudins (claudin-1 dehydration lethality, renal Mg2+ pore), occludin, tricellulin, and ZO PDZ scaffolds; gap junctions (2–4 nm, 6 connexins/innexins, 1.4 nm pore, ~1000 Da, rapid hours turnover at plaque periphery/center).",
+              "simplified": "Tight junctions יוצרים מחסום אפיקלי ו\"גדר\" ממברנלית: מונעים דליפה (אך המעי חדיר פי 10,000 ל-Na⁺ לעומת כיס השתן!) ונבנים ב-Claudins (24 באדם; Claudin-1⁻/⁻ מת תוך יום מהתייבשות, וספיגת Mg²⁺ בכליה), Occludin (בקרת חדירות), Tricellulin (3 תאים) ופיגומי ZO-1/2/3 (PDZ). מנגד, Gap junctions (2–4 nm) מחברים חשמלית ומטבולית (≤ 1,000 Da דרך נקב ~1.4 nm של 6 Connexins (21 באדם; Innexins בחסרי חוליות) בתחלופה של שעות ספורות: הוספה בהיקף, פירוק במרכז) (PDF pp. 1156–1163)."
+            },
+            {
+              "original": "Plant plasmodesmata (20–40 nm membrane-lined walls with ER-derived desmotubule, ~800 Da limit); leukocyte extravasation shifts from Ca2+-dependent lectin selectins (rolling) to LFA1 integrin binding Ca2+-independent Ig-superfamily ICAM1.",
+              "simplified": "בצמחים, תעלות Plasmodesmata (20–40 nm) ברציפות ממברנה חוצות את הדופן עם Desmotubule (ER חלק) במרכזן ומעבירות מומסים עד ~800 daltons. ובזרם הדם, לויקוציטים מגולגלים ע״י Selectins (L, P, E — קושרי סוכר תלויי-Ca²⁺) ואז נעצרים חזק בעזרת האינטגרין LFA1 הנקשר ל-ICAM1 (Ig superfamily — NCAM, Nectin, שאינם זקוקים ל-Ca²⁺!) (PDF pp. 1163–1166)."
+            }
+          ]
+        },
+        {
+          "type": "mini_quiz",
+          "quizNum": 1,
+          "totalQuizzes": 3,
+          "coversSteps": "שלבים 1–2",
+          "question": "בהשוואת **רכיבי השלד הפנימי** ו**התלות ביוני Ca²⁺** בצמתים ובמולקולות ההדבקה: איזו התאמה היא **המדויקת ביותר**?",
+          "options": [
+            "מבין כל המולקולות, משפחת IgSF (ICAM1/NCAM) תלויה ב-Ca²⁺ ואילו קדהרינים פועלים בלעדיו, ובדזמוזומים הקצה הפנימי נאחז בסיבי האקטין דרך ZO-1.",
+            "בצומתי ה-Gap מעבירים חלבוני Claudin שרשראות RNA באורך אלפי נוקלאוטידים דרך נקב 20 nm, ובמעי הדק הצומתי Tight אטומים מכיס השתן פי 10,000.",
+            "Adherens ו-Tight (ZO) מעגנים לאקטין; Desmosome (Desmoplakin, חסר בדרוזופילה) לסיבי ביניים; ו-IgSF (ICAM1) היא היחידה שאינה תלויה ב-Ca²⁺.",
+            "בהיווצרות Adherens, מתיחת החלבון Desmoplakin משתקת את פעילות Rac כדי למנוע מחלבון האדפטור Vinculin להיצמד אל ה-α-Catenin התאי."
+          ],
+          "correctIndex": 2,
+          "simpleReteach": "**לאקטין** ← Adherens + Tight (ZO); **לסיבי ביניים** ← Desmosome (Desmoplakin, פגוע בפמפיגוס); **בלתי תלוי ב-Ca²⁺** ← **Ig superfamily** (מול Cadherins/Integrins/Selectins התלויים בקטיונים!).",
+          "correctExplanation": "מדויק מאוד! הפרדה חדה בין שלדי הקשירה הפנימיים לבין תלות Ca²⁺."
+        },
+        {
+          "type": "concept",
+          "conceptNum": 3,
+          "totalConcepts": 5,
+          "title": "מטריצת החי — GAGs, קולגנים (ויטמין C), אלסטין (מרפן), פיברונקטין ו-Basal Lamina",
+          "diagramId": "cell_ch19_unit3_ecm_gags_collagen_elastin_lamina",
+          "diagramCaption": "איור 3: GAGs/Hyaluronan (ללא סולפט/ליבה, מ-PM ← Aggrecan 10⁸ Da ו-Syndecan/FGF) מול קולגן (25%, Gly–X–Y 300 nm, ויטמין C ← Scurvy, צליבת Lys רק עם אלסטין) ו-Elastin/Fibrillin (50% מאאורטה ← Marfan), ומול Fibronectin (RGD במתח) ו-Basal lamina (Laminin + Type IV + Nidogen + Perlecan, MMPs) (Figs. 19–30..19–55)",
+          "sentences": [
+            "**GAGs** (פחות מ-10% ממשקל החלבון) טעונים שלילית וסופחים Na⁺/מים לבלימת **דחיסה** (Heparin = צפיפות מטען שיא; Dermatan sulfate חסר ← הזדקנות מוקדמת). **Hyaluronan** חריג: **ללא סולפט וללא ליבת חלבון, נטווה בקרום הפלזמה** (25,000 יחידות) ונושא ~100 יחידות **Aggrecan** (≥10⁸ Da); על הקרום **Syndecans/Glypicans** מרכזים **FGF/VEGF**. לבלימת **מתיחה**, **קולגן (25% מחלבון היונקים, Gly–X–Y 300 nm)** זקוק ל**ויטמין C** ב-ER (**צפדינה/Scurvy**), עובר צליבת **Lys משותפת רק לקולגן ולאלסטין**, ו-**Elastin (50% מאאורטה, תמיכת Fibrillin 10 nm הפגוע ב-Marfan)** בעל תחלופה אפסית וצובר D-Asp (PDF pp. 1168–1177).",
+            "הגליקופרוטאין הדימרי **Fibronectin** מכיל את **RGD** (FN3) לקשירת אינטגרינים ונשזר לסיבים **רק תחת מתח מכני** כדי למנוע קרישי דם. ה-**Basal lamina (40–120 nm)** נבנית משיתוף אפיתל–סטרומה: **Laminin** (αβγ, פגם ב-332 ← JEB), רשת גמישה של **Type IV collagen** (מעל 20 קיטועים), **Nidogen** (Nid1/2 מחפים, אך איבוד אתר ב-γ1 קטלני!), ו-**Perlecan** (ומכילה **Agrin** ב-NMJ לשחזור סינפסות); חצייתה מצריכה **~50 MMPs (Ca²⁺/Zn²⁺)** ו-Serine proteases (PDF pp. 1178–1185, 1200)."
+          ],
+          "originalMapping": [
+            {
+              "original": "Polyanionic GAGs resist compression via hydrated Na+ turgor (plasma-membrane-spun nonsulfated hyaluronan anchors ~100 aggrecan monomers; syndecans cluster FGF/VEGF). Collagens (25% mammalian protein, Gly-X-Y 300 nm) require ER vitamin C (scurvy), extracellular propeptide cleavage & Lys cross-linking shared uniquely with elastin (50% of aorta, fibrillin scaffold in Marfan, zero turnover accumulates D-Asp).",
+              "simplified": "GAGs (פחות מ-10% ממשקל החלבון) טעונים שלילית וסופחים Na⁺/מים לבלימת דחיסה (Heparin = צפיפות מטען שיא; Dermatan sulfate חסר ← הזדקנות מוקדמת). Hyaluronan חריג: ללא סולפט וללא ליבת חלבון, נטווה בקרום הפלזמה (25,000 יחידות) ונושא ~100 יחידות Aggrecan (≥10⁸ Da); על הקרום Syndecans/Glypicans מרכזים FGF/VEGF. לבלימת מתיחה, קולגן (25% מחלבון היונקים, Gly–X–Y 300 nm) זקוק לויטמין C ב-ER (צפדינה/Scurvy), עובר צליבת Lys משותפת רק לקולגן ולאלסטין, ו-Elastin (50% מאאורטה, תמיכת Fibrillin 10 nm הפגוע ב-Marfan) בעל תחלופה אפסית וצובר D-Asp (PDF pp. 1168–1177)."
+            },
+            {
+              "original": "Dimeric fibronectin (RGD) requires tension to expose fibril-assembly sites; 40–120 nm basal lamina (epithelium+stroma) combines laminin (laminin-332 in JEB), kinked Type IV collagen (over 20 breaks), redundant Nidogen1/2 (laminin-γ1 site lethal), and perlecan/agrin (NMJ regeneration), remodeled by ~50 Ca2+/Zn2+ MMPs and serine proteases.",
+              "simplified": "הגליקופרוטאין הדימרי Fibronectin מכיל את RGD (FN3) לקשירת אינטגרינים ונשזר לסיבים רק תחת מתח מכני כדי למנוע קרישי דם. ה-Basal lamina (40–120 nm) נבנית משיתוף אפיתל–סטרומה: Laminin (αβγ, פגם ב-332 ← JEB), רשת גמישה של Type IV collagen (מעל 20 קיטועים), Nidogen (Nid1/2 מחפים, אך איבוד אתר ב-γ1 קטלני!), ו-Perlecan (ומכילה Agrin ב-NMJ לשחזור סינפסות); חצייתה מצריכה ~50 MMPs (Ca²⁺/Zn²⁺) ו-Serine proteases (PDF pp. 1178–1185, 1200)."
+            }
+          ]
+        },
+        {
+          "type": "concept",
+          "conceptNum": 4,
+          "totalConcepts": 5,
+          "title": "אינטגרינים (24), מיתוג דו-כיווני, המידזמוזום ו-Talin / FAK",
+          "diagramId": "cell_ch19_unit4_integrins_switch_hemidesmosome_fak",
+          "diagramCaption": "איור 4: 24 אינטגרינים (18α×8β, Ca²⁺/Mg²⁺, RGD/LDV): 23/24 ← אקטין (Focal adhesions; β2 → LAD; αIIbβ3 → Glanzmann) מול α6β4 ב-Hemidesmosomes (Plectin + BP230 + Collagen XVII → קרטין, Bullous pemphigoid); מיתוג מקופל↔מזדקף (Outside-in vs Inside-out: Thrombin→Rap1→RIAM→Talin+Kindlin), מתיחת Talin→Vinculin ו-FAK→Src (Anchorage dependence) (Figs. 19–56..19–61)",
+          "sentences": [
+            "מבין **24 האינטגרינים (18α × 8β, קושרי RGD/LDV, תלויי-Ca²⁺/Mg²⁺)**, **23 מתחברים לאקטין** (כגון **Focal adhesions**), אך **α6β4 ב-Hemidesmosomes** (לצד **Collagen XVII**) עוגן דרך **Plectin ו-BP230 לסיבי ביניים מקרטין** (נוגדנים עצמיים = **Bullous pemphigoid**). קלינית: מוטציות **β2** בלויקוציטים (LFA1–ICAM1) ← **LAD** (זיהומים חוזרים), ומוטציות **αIIbβ3** בטסיות ← **Glanzmann** (דימומים מרובים) (PDF pp. 1186–1189).",
+            "אינטגרינים ממותגים דו-כיוונית בין קונפורמציה **מקופלת חלשה** (D723–R995 נעולים זה בזה) ל**מזדקפת פעילה**: ב-**Outside-in**, קשירת RGD פותחת זנב β; ב-**Inside-out** בטסיות, **Thrombin → GPCR → Rap1 → RIAM → Talin + Kindlin** דוחקים את זנב α ומזקיפים את הקולטן. תחת עומס מכני, מתיחת **Talin** (12 סלילים) חושפת אתרי **Vinculin** לחיזוק אקטין, וקינאז **FAK מגייסת Src** ומשתפת את **Ras–MAPK** לתלות-עיגון (**Anchorage dependence**, שבהיעדרה תאים נורמליים עוברים אפופטוזיס) (PDF pp. 1189–1193)."
+          ],
+          "originalMapping": [
+            {
+              "original": "24 Ca2+/Mg2+-dependent αβ integrins (18α×8β): 23 connect to actin (RGD/LDV), whereas hemidesmosome α6β4 + collagen XVII connect via plectin/BP230 to keratin IF (bullous pemphigoid). Leukocyte β2 loss causes LAD; platelet αIIbβ3 loss causes Glanzmann bleeding.",
+              "simplified": "מבין 24 האינטגרינים (18α × 8β, קושרי RGD/LDV, תלויי-Ca²⁺/Mg²⁺), 23 מתחברים לאקטין (כגון Focal adhesions), אך α6β4 ב-Hemidesmosomes (לצד Collagen XVII) עוגן דרך Plectin ו-BP230 לסיבי ביניים מקרטין (נוגדנים עצמיים = Bullous pemphigoid). קלינית: מוטציות β2 בלויקוציטים (LFA1–ICAM1) ← LAD (זיהומים חוזרים), ומוטציות αIIbβ3 בטסיות ← Glanzmann (דימומים מרובים) (PDF pp. 1186–1189)."
+            },
+            {
+              "original": "Bidirectional conformational switch (folded↔extended): outside-in RGD binding vs inside-out platelet thrombin-GPCR→Rap1→RIAM→Talin+Kindlin displacing α–β tail clasp. Tension stretches 12-helix talin rod exposing vinculin sites, and FAK→Src signaling cooperates with growth factors in Ras-MAPK & anchorage dependence.",
+              "simplified": "אינטגרינים ממותגים דו-כיוונית בין קונפורמציה מקופלת חלשה (D723–R995 נעולים זה בזה) למזדקפת פעילה: ב-Outside-in, קשירת RGD פותחת זנב β; ב-Inside-out בטסיות, Thrombin → GPCR → Rap1 → RIAM → Talin + Kindlin דוחקים את זנב α ומזקיפים את הקולטן. תחת עומס מכני, מתיחת Talin (12 סלילים) חושפת אתרי Vinculin לחיזוק אקטין, וקינאז FAK מגייסת Src ומשתפת את Ras–MAPK לתלות-עיגון (Anchorage dependence, שבהיעדרה תאים נורמליים עוברים אפופטוזיס) (PDF pp. 1189–1193)."
+            }
+          ]
+        },
+        {
+          "type": "mini_quiz",
+          "quizNum": 2,
+          "totalQuizzes": 3,
+          "coversSteps": "שלבים 3–4",
+          "question": "אילו שילובים בין **רכיבי המטריצה, האינטגרינים ומנגנוני המתח** מדויקים לחלוטין על פי הטקסט?",
+          "options": [
+            "מתיחת Talin חושפת אתרי Vinculin; חסר αIIbβ3 גורם Glanzmann (β2←LAD); רק לקולגן ולאלסטין צליבת Lys; וה-Hyaluronan החריג אינו סולפטי ונוצר בממברנה.",
+            "Hyaluronan מיוצר בגולג׳י על ליבת סרין עם שלושה סולפטים בכל דו-סוכר, בעוד המידזמוזום (α6β4) מחבר את המיטוכונדריה לסיבי האקטין דרך Plakophilin.",
+            "חסר ויטמין C מונע פירוק Hyaluronidase בלב ובאאורטה (Marfan syndrome), ואינטגרינים בטסיות מתקפלים מן המצב הפעיל רק לאחר קישור חלבון RIAM אל שרשרת ה-α.",
+            "מוטציית Nidogen-1 לבדה קוטלת כל עובר טרם התפתחות, ואילו תאי אפיתל מנותקים ממטריצה ממשיכים להתחלק ללא הפסקה עקב הפעלה אוטומטית של ה-FAK וה-Src."
+          ],
+          "correctIndex": 0,
+          "simpleReteach": "**חיישן מתיחה Talin → Vinculin**; **αIIbβ3 = Glanzmann**, **β2 = LAD**; **צליבת Lys משותפת לקולגן+אלסטין**; **Hyaluronan** = ללא סולפט/ליבה ומיוצר ישירות מקרום הפלזמה!",
+          "correctExplanation": "מעולה! מיפוי אינטגרטיבי חד של מטריצת החי, צומתי העגינה והמחלות הגנטיות."
+        },
+        {
+          "type": "concept",
+          "conceptNum": 5,
+          "totalConcepts": 5,
+          "title": "דופן התא בצמחים — מרוכב חסר-חנקן, טורגור, רוזטות צלולוז ומיקרוטובולים",
+          "diagramId": "cell_ch19_unit5_plant_cell_wall_rosettes_mt",
+          "diagramCaption": "איור 5: דופן צמחית דלת-חנקן (צלולוז 18 שרשראות β1,4 + גליקנים מול מתיחה, פקטין + Ca²⁺ ב-Middle lamella מול דחיסה, ליגנין בשניונית מבפנים; טורגור ≥10 atm) ורוזטות Cellulose synthase (6 טרימרים ← UDP-glucose) המתועלות ע״י מיקרוטובולים קורטיקליים (~20 nm) (Figs. 19–62..19–66)",
+          "sentences": [
+            "דופן הצמח (הצומחת מ-Cell plate בחלוקה) חוסכת בחנקן קרקעי נדיר ומתבססת על פולימרים דלי-חנקן: **צלולוז (~18 שרשראות β1,4-glucose מקבילות בעובי מתיחה של פלדה + Cross-linking glycans)** בתוך רשת בולמת-דחיסה של **פקטין (חומצה גלקטורונית שלילית + ג׳ל Ca²⁺, עשיר במיוחד ב-Middle lamella המדביק שכנים)**. הדופן השניונית (Lignin פנולי עמיד למים בעצה) וכל שכבה חדשה מתרבדות **מבפנים** (הישנות בחוץ), ולחץ **טורגור (≥10 atm)** דוחף התרחבות **בניצב** לכיוון הסיבים הפנימיים (PDF pp. 1193–1197).",
+            "בניגוד לפקטין והמיצלולוז (גולג׳י), **צלולוז נטווה ישירות מקרום הפלזמה** ממצע ציטוזולי **UDP-glucose** ע״י **רוזטות Cellulose synthase (6 טרימרים של תוצרי 3 גני CESA ראשוניים או 3 שניוניים)**. סיב הצמיחה דוחף את הרוזטה בתעלות שמתווים **מיקרוטובולים קורטיקליים (~20 nm מהקרום)** — והריסתם אינה משתקת סינתזת צלולוז ואינה הורסת המשך כיוון קיים, **אלא חוסמת לחלוטין כל החלפה התפתחותית של כיוון ההנחה בשכבה החדשה!** (PDF pp. 1197–1199)."
+          ],
+          "originalMapping": [
+            {
+              "original": "Nitrogen-conserving plant cell wall combines tensile 18-chain cellulose microfibrils + cross-linking glycans inside compression-resistant galacturonic-rich pectin gel (+Ca2+, middle lamella); secondary walls add waterproof lignin inside; ≥10 atm turgor expands cells perpendicular to innermost microfibrils.",
+              "simplified": "דופן הצמח (הצומחת מ-Cell plate בחלוקה) חוסכת בחנקן קרקעי נדיר ומתבססת על פולימרים דלי-חנקן: צלולוז (~18 שרשראות β1,4-glucose מקבילות בעובי מתיחה של פלדה + Cross-linking glycans) בתוך רשת בולמת-דחיסה של פקטין (חומצה גלקטורונית שלילית + ג׳ל Ca²⁺, עשיר במיוחד ב-Middle lamella המדביק שכנים). הדופן השניונית (Lignin פנולי עמיד למים בעצה) וכל שכבה חדשה מתרבדות מבפנים (הישנות בחוץ), ולחץ טורגור (≥10 atm) דוחף התרחבות בניצב לכיוון הסיבים הפנימיים (PDF pp. 1193–1197)."
+            },
+            {
+              "original": "Plasma-membrane rosettes (6 CESA trimers, cytosolic UDP-glucose) spin 18-chain cellulose directly outside, pushed along membrane channels delimited by ~20 nm cortical microtubules; microtubule depolymerization leaves cellulose synthesis and existing alignment intact but prevents any developmental switch in microfibril orientation.",
+              "simplified": "בניגוד לפקטין והמיצלולוז (גולג׳י), צלולוז נטווה ישירות מקרום הפלזמה ממצע ציטוזולי UDP-glucose ע״י רוזטות Cellulose synthase (6 טרימרים של תוצרי 3 גני CESA ראשוניים או 3 שניוניים). סיב הצמיחה דוחף את הרוזטה בתעלות שמתווים מיקרוטובולים קורטיקליים (~20 nm מהקרום) — והריסתם אינה משתקת סינתזת צלולוז ואינה הורסת המשך כיוון קיים, אלא חוסמת לחלוטין כל החלפה התפתחותית של כיוון ההנחה בשכבה החדשה! (PDF pp. 1197–1199)."
+            }
+          ]
+        },
+        {
+          "type": "mini_quiz",
+          "quizNum": 3,
+          "totalQuizzes": 3,
+          "coversSteps": "שלב 5",
+          "question": "מה מאפיין במדויק את **מקור והנחת סיבי הצלולוז בדופן הצמחית** ואת המסקנה הניסויית מהרס **המיקרוטובולים הקורטיקליים**?",
+          "options": [
+            "שלושת רכיבי הדופן הראשונית עשירים בחנקן קולגני המופרש בגולג׳י והתאים מתרחבים בדיוק במקביל לכיוון השכבה העתיקה ביותר החיצונית.",
+            "רוזטת 6 טרימרים (PM) הופכת UDP-glucose ל-18 שרשראות, שכבות נוצרות מבפנים והתא מתרחב בניצב לסיבים; הרס MT מתיר טווייה אך מונע שינוי כיוון.",
+            "קומפלקס ה-Cellulose synthase מצוי בלומן ה-ER והפקטין נטווה ישירות בקרום הפלזמה בלי יוני Ca²⁺ או ג׳ל של חומצה גלקטורונית.",
+            "הרס המיקרוטובולים הקורטיקליים מפרק את קשרי ה-Lignin שבדופן השניונית ומשחרר מידית את הטורגור אל תוך ה-Desmotubule שבשכנים."
+          ],
+          "correctIndex": 1,
+          "simpleReteach": "**צלולוז נטווה בקרום (רוזטת 6 טרימרים מ-UDP-glucose ← 18 שרשראות)**; **הנחה מבפנים**, התארכות **בניצב** לסיבים הפנימיים; **הרס מיקרוטובולים (~20 nm) מתיר ייצור אך חוסם החלפת כיוון**!",
+          "correctExplanation": "מצוין! השלמת את פרק 19 במלואו (סילבוס מלא ללא החרגות — ומעתה לשיעורי השלד והמחזור פרקים 16 ו-17)!"
+        }
+      ]
     }
   },
   "taughtQuestions": {
@@ -2271,6 +2930,254 @@
         "qId": "q_cell_ch15_new_12",
         "cardIdx": 4,
         "kpIdx": 3
+      }
+    ],
+    "lesson_cell-biology-ch-16": [
+      {
+        "qId": "q_cell_ch16_new_01",
+        "cardIdx": 0,
+        "kpIdx": 1
+      },
+      {
+        "qId": "q_cell_ch16_new_02",
+        "cardIdx": 0,
+        "kpIdx": 3
+      },
+      {
+        "qId": "q_cell_ch16_new_03",
+        "cardIdx": 1,
+        "kpIdx": 0
+      },
+      {
+        "qId": "q_cell_ch16_new_04",
+        "cardIdx": 1,
+        "kpIdx": 3
+      },
+      {
+        "qId": "q_cell_ch16_new_05",
+        "cardIdx": 2,
+        "kpIdx": 0
+      },
+      {
+        "qId": "q_cell_ch16_new_06",
+        "cardIdx": 2,
+        "kpIdx": 3
+      },
+      {
+        "qId": "q_cell_ch16_new_07",
+        "cardIdx": 3,
+        "kpIdx": 0
+      },
+      {
+        "qId": "q_cell_ch16_new_08",
+        "cardIdx": 3,
+        "kpIdx": 3
+      },
+      {
+        "qId": "q_cell_ch16_new_09",
+        "cardIdx": 4,
+        "kpIdx": 0
+      },
+      {
+        "qId": "q_cell_ch16_new_10",
+        "cardIdx": 4,
+        "kpIdx": 1
+      },
+      {
+        "qId": "q_cell_ch16_new_11",
+        "cardIdx": 4,
+        "kpIdx": 2
+      },
+      {
+        "qId": "q_cell_ch16_new_12",
+        "cardIdx": 4,
+        "kpIdx": 3
+      }
+    ],
+    "lesson_cell-biology-ch-17": [
+      {
+        "qId": "q_cell_ch17_new_01",
+        "cardIdx": 0,
+        "kpIdx": 0
+      },
+      {
+        "qId": "q_cell_ch17_new_02",
+        "cardIdx": 0,
+        "kpIdx": 1
+      },
+      {
+        "qId": "q_cell_ch17_new_03",
+        "cardIdx": 0,
+        "kpIdx": 3
+      },
+      {
+        "qId": "q_cell_ch17_new_04",
+        "cardIdx": 1,
+        "kpIdx": 0
+      },
+      {
+        "qId": "q_cell_ch17_new_05",
+        "cardIdx": 1,
+        "kpIdx": 2
+      },
+      {
+        "qId": "q_cell_ch17_new_06",
+        "cardIdx": 2,
+        "kpIdx": 0
+      },
+      {
+        "qId": "q_cell_ch17_new_07",
+        "cardIdx": 2,
+        "kpIdx": 1
+      },
+      {
+        "qId": "q_cell_ch17_new_08",
+        "cardIdx": 2,
+        "kpIdx": 3
+      },
+      {
+        "qId": "q_cell_ch17_new_09",
+        "cardIdx": 3,
+        "kpIdx": 0
+      },
+      {
+        "qId": "q_cell_ch17_new_10",
+        "cardIdx": 3,
+        "kpIdx": 2
+      },
+      {
+        "qId": "q_cell_ch17_new_11",
+        "cardIdx": 4,
+        "kpIdx": 0
+      },
+      {
+        "qId": "q_cell_ch17_new_12",
+        "cardIdx": 4,
+        "kpIdx": 3
+      }
+    ],
+    "lesson_cell-biology-ch-18": [
+      {
+        "qId": "q_cell_ch18_new_01",
+        "cardIdx": 0,
+        "kpIdx": 0
+      },
+      {
+        "qId": "q_cell_ch18_new_02",
+        "cardIdx": 0,
+        "kpIdx": 1
+      },
+      {
+        "qId": "q_cell_ch18_new_03",
+        "cardIdx": 1,
+        "kpIdx": 0
+      },
+      {
+        "qId": "q_cell_ch18_new_04",
+        "cardIdx": 1,
+        "kpIdx": 2
+      },
+      {
+        "qId": "q_cell_ch18_new_05",
+        "cardIdx": 2,
+        "kpIdx": 0
+      },
+      {
+        "qId": "q_cell_ch18_new_06",
+        "cardIdx": 2,
+        "kpIdx": 1
+      },
+      {
+        "qId": "q_cell_ch18_new_07",
+        "cardIdx": 2,
+        "kpIdx": 2
+      },
+      {
+        "qId": "q_cell_ch18_new_08",
+        "cardIdx": 3,
+        "kpIdx": 0
+      },
+      {
+        "qId": "q_cell_ch18_new_09",
+        "cardIdx": 3,
+        "kpIdx": 2
+      },
+      {
+        "qId": "q_cell_ch18_new_10",
+        "cardIdx": 4,
+        "kpIdx": 0
+      },
+      {
+        "qId": "q_cell_ch18_new_11",
+        "cardIdx": 4,
+        "kpIdx": 2
+      },
+      {
+        "qId": "q_cell_ch18_new_12",
+        "cardIdx": 2,
+        "kpIdx": 0
+      }
+    ],
+    "lesson_cell-biology-ch-19": [
+      {
+        "qId": "q_cell_ch19_new_01",
+        "cardIdx": 0,
+        "kpIdx": 0
+      },
+      {
+        "qId": "q_cell_ch19_new_02",
+        "cardIdx": 0,
+        "kpIdx": 3
+      },
+      {
+        "qId": "q_cell_ch19_new_03",
+        "cardIdx": 1,
+        "kpIdx": 0
+      },
+      {
+        "qId": "q_cell_ch19_new_04",
+        "cardIdx": 1,
+        "kpIdx": 3
+      },
+      {
+        "qId": "q_cell_ch19_new_05",
+        "cardIdx": 2,
+        "kpIdx": 0
+      },
+      {
+        "qId": "q_cell_ch19_new_06",
+        "cardIdx": 2,
+        "kpIdx": 1
+      },
+      {
+        "qId": "q_cell_ch19_new_07",
+        "cardIdx": 2,
+        "kpIdx": 3
+      },
+      {
+        "qId": "q_cell_ch19_new_08",
+        "cardIdx": 3,
+        "kpIdx": 0
+      },
+      {
+        "qId": "q_cell_ch19_new_09",
+        "cardIdx": 3,
+        "kpIdx": 2
+      },
+      {
+        "qId": "q_cell_ch19_new_10",
+        "cardIdx": 3,
+        "kpIdx": 3
+      },
+      {
+        "qId": "q_cell_ch19_new_11",
+        "cardIdx": 4,
+        "kpIdx": 0
+      },
+      {
+        "qId": "q_cell_ch19_new_12",
+        "cardIdx": 4,
+        "kpIdx": 2
       }
     ]
   }

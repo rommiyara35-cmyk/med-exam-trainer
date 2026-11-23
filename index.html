@@ -881,7 +881,12 @@ function formatRTL(str, accentBold = false) {
   const bdiPlaceholders = [];
   const saveBdi = (content, nowrap = false) => {
     const idx = bdiPlaceholders.length;
-    bdiPlaceholders.push(`<bdi dir="ltr"${nowrap ? ' style="white-space:nowrap"' : ''}>${content}</bdi>`);
+    const autoNowrap = nowrap || (!/[\s\uE100-\uE4FF]/.test(content) && !content.includes('<') && content.length <= 24);
+    let rendered = content;
+    if (!autoNowrap && !rendered.includes('<')) {
+      rendered = rendered.replace(/[A-Za-zα-ωΑ-ΩΔ]+[-–][A-Za-z0-9α-ωΑ-ΩΔ\/]+(?:,\d+)*/g, m => m.length <= 22 ? `<span style="white-space:nowrap">${m}</span>` : m);
+    }
+    bdiPlaceholders.push(`<bdi dir="ltr"${autoNowrap ? ' style="white-space:nowrap"' : ''}>${rendered}</bdi>`);
     return String.fromCharCode(0xE100 + idx);
   };
   // 1. Render and wrap LaTeX math ($...$ or $$...$$) in <bdi dir="ltr"> (keep short inline math unbroken across lines)
@@ -891,24 +896,24 @@ function formatRTL(str, accentBold = false) {
     const inner = m.slice(1, -1);
     return /[A-Za-z0-9α-ωΑ-ΩΔ¹²³⁰-⁹₀-₉ᵢ\u00BC-\u00BE\uE100-\uE4FF±+\-/%]/.test(inner) ? saveBdi(m) : m;
   });
-  // 1b. Wrap standalone chemical/lipid formulas with parenthesized indices (e.g., PI(4,5)P₂) and bracketed ratios ([ATP]/[ADP][Pᵢ])
-  s = s.replace(/(?:^|(?<=[\s(\[\/\-–,]))[A-Za-z][A-Za-z0-9]*\([0-9,]+\)[A-Za-z0-9¹²³₀-₉⁰-⁹ᵢ⁺⁻]*/g, m => saveBdi(m));
+  // 1b. Wrap standalone chemical/lipid formulas with parenthesized indices (e.g., PI(4,5)P₂, Cc(D)) and bracketed ratios ([ATP]/[ADP][Pᵢ])
+  s = s.replace(/(?:^|(?<=[\s(\[\/\-–,]))[A-Za-z][A-Za-z0-9]*\([0-9,+−\-A-Za-z]{1,6}\)[A-Za-z0-9¹²³₀-₉⁰-⁹ᵢ⁺⁻]*/g, m => saveBdi(m));
   s = s.replace(/\[[A-Za-zα-ωΑ-ΩΔ][A-Za-z0-9α-ωΑ-ΩΔ¹²³₀-₉⁰-⁹ᵢ⁺⁻]*\](?:\/?\[[A-Za-zα-ωΑ-ΩΔ][A-Za-z0-9α-ωΑ-ΩΔ¹²³₀-₉⁰-⁹ᵢ⁺⁻]*\])*/g, m => saveBdi(m));
   // 1c. Wrap compact inline equations/assignments with numbers/ranges or parenthesized factors (e.g., ΔG₀ = -n(0.096)ΔE'₀)
   s = s.replace(/[A-Za-zα-ωΑ-ΩΔ][A-Za-z0-9α-ωΑ-ΩΔ¹²³₀-₉⁰-⁹ᵢ⁺⁻′'’]*\s*[=≈]\s*(?:[+-]?\d+(?:\.\d+)?(?:\.\.[+-]?\d+(?:\.\d+)?)?(?:\s*(?:kJ\/mole?|kcal\/mole?|mV|mM|µM|nM|pM|kDa|Da|nm|µm|mm|cm|mL|dL|L|mg|g|kg|mmol|µmol|s|ms|Hz|%|°C|°|rpm))?|[+-]?[A-Za-zα-ωΑ-ΩΔ][A-Za-z0-9α-ωΑ-ΩΔ¹²³⁰-⁹₀-₉ᵢ⁺⁻′'’]*(?:\([0-9.]+\)[A-Za-z0-9α-ωΑ-ΩΔ¹²³⁰-⁹₀-₉ᵢ⁺⁻′'’]*)?)/g, m => saveBdi(m));
   // 3. Wrap signed numbers or ranges (with or without trailing unit) when preceded by start/space/paren/bracket/eq/comma/arrow
   s = s.replace(/(^|[\s(\[=→←:,])([+-]\d+(?:\.\d+)?(?:\.\.[+-]?\d+(?:\.\d+)?)?(?:\s*(?:mV|mM|µM|nM|pM|kDa|Da|nm|µm|mm|cm|mL|dL|L|mg|g|kg|kcal|kJ|mol|mmol|µmol|s|ms|Hz|%|°C|°)(?:\/[A-Za-z0-9]+)?)?)/g,
     (m, pre, token) => pre + saveBdi(token));
-  // 4. Wrap English/Latin/scientific/numeric-unit phrases (including Unicode sub/superscripts, vulgar fractions t½, tight arrows, and numeric ratios like 2.5/NADH)
-  s = s.replace(/(?:[~≤≥]?\d+(?:[.,]\d+)?(?:\s*\/\s*|\s+(?=[A-Za-zα-ωΑ-ΩΔ])))?[A-Za-zα-ωΑ-ΩΔ][A-Za-z0-9α-ωΑ-ΩΔ¹²³₀-₉⁰-⁹ᵢ⁺⁻\u00BC-\u00BE•°′'’\-\–\/↔→←⇌.,+:;]*(\s+[A-Za-z0-9α-ωΑ-ΩΔ¹²³₀-₉⁰-⁹ᵢ⁺⁻\u00BC-\u00BE•°′'’\-\–\/↔→←⇌.,+:;]+)*|~?\d+(?:[.,]\d+)?(?:\s*(?:mV|mM|µM|nM|pM|kDa|Da|nm|µm|mm|cm|mL|dL|L|mg|g|kg|kcal|kJ|mol|mmol|µmol|s|ms|Hz|%|°C|°|טור|mmHg)(?:\/[A-Za-z0-9]+)?)?/g,
+  // 4. Wrap English/Latin/scientific/numeric-unit phrases (keeping arrows anchored only between LTR tokens, commas inside LTR lists, and atomic tokens nowrap)
+  s = s.replace(/(?:[~≤≥]?\d+(?:[.,]\d+)?×?(?:\s*\/\s*|[ \t]*)(?=[A-Za-zα-ωΑ-ΩΔ]))?[A-Za-zα-ωΑ-ΩΔ\uE100-\uE4FF][A-Za-z0-9α-ωΑ-ΩΔ¹²³₀-₉⁰-⁹ᵢ⁺⁻\u00BC-\u00BE•°′'’\-\–\/.,+:;=~×↑↓\uE100-\uE4FF]*(?:(?:[ \t]*,[ \t]*(?=[A-Za-z0-9α-ωΑ-ΩΔ+\-\uE100-\uE4FF])|[ \t]*(?:[↔→←⇌⊣=≈+·\/×][ \t]*(?=[A-Za-z0-9α-ωΑ-ΩΔ+\-\uE100-\uE4FF])|[ \t]+(?=[A-Za-z0-9α-ωΑ-ΩΔ+\-\uE100-\uE4FF])))[A-Za-z0-9α-ωΑ-ΩΔ¹²³⁰-⁹₀-₉ᵢ⁺⁻\u00BC-\u00BE•°′'’\-\–\/.,+:;=~×↑↓\uE100-\uE4FF]+)*|[~≤≥±]?\d+(?:[.,]\d+)?(?:\/\d+)*(?:[¹²³⁰-⁹⁻⁺]+)?(?:\.\.\d+(?:[.,]\d+)?)?(?:–\d+(?:[.,]\d+)?)?(?:\s*[×])?(?:\s*(?:mV|mM|µM|nM|pM|kDa|Da|nm|µm|mm|cm|mL|dL|L|mg|g|kg|kcal|kJ|mol|mmol|µmol|s|ms|min|h|Hz|%|°C|°|atm|טור|mmHg)(?:\/[A-Za-z0-9]+)?)?/g,
     m => {
-      // Keep trailing sentence punctuation/hyphens and trailing " +" outside <bdi>, while preserving radical O₂•–
-      const trailMatch = m.match(/((?:(?<!•)[\-–]|[.,:;])+|\s+\+)$/);
+      const trailMatch = m.match(/((?:\s*[↔→←⇌⊣]|(?<!•)[\-–]|[.,:;])+|(?<!\+|\))\s+\+)$/);
+      const emit = c => /^[\uE100-\uE4FF]$/.test(c) ? c : saveBdi(c);
       if (trailMatch) {
         const core = m.slice(0, -trailMatch[1].length);
-        return core ? saveBdi(core) + trailMatch[1] : m;
+        return core ? emit(core) + trailMatch[1] : m;
       }
-      return saveBdi(m);
+      return emit(m);
     });
   // Restore BDI placeholders (loop in case an outer paren placeholder contains an inner math placeholder)
   for (let pass = 0; pass < 4 && /[\uE100-\uE4FF]/.test(s); pass++) {
@@ -1562,7 +1567,9 @@ const ACTIVE_LEARN_AUDIT = {
     'lesson_cell-biology-ch-14',
     'lesson_cell-biology-ch-15',
     'lesson_cell-biology-ch-16',
+    'lesson_cell-biology-ch-17',
     'lesson_cell-biology-ch-18',
+    'lesson_cell-biology-ch-19',
     'lesson_physiology-ch-01',
     'lesson_physiology-ch-02',
     'lesson_physiology-ch-04',
@@ -1570,9 +1577,7 @@ const ACTIVE_LEARN_AUDIT = {
     'lesson_physiology-ch-06',
     'lesson_physiology-ch-12'
   ],
-  missingLessonChapterIds: [
-    'cell-biology-ch-19' // צומתי תאים והמטריצה החוץ-תאית — אין רשומת שיעור ב-lessons.json
-  ],
+  missingLessonChapterIds: [],
   telegraphicKeyPointLessonIds: [
     'lesson_biochemistry-ch-01',
     'lesson_biochemistry-ch-03',
@@ -1589,8 +1594,7 @@ const ACTIVE_LEARN_AUDIT = {
     'lesson_molecular-biology-ch-01',
     'lesson_molecular-biology-ch-04',
     'lesson_molecular-biology-ch-08',
-    'lesson_molecular-biology-ch-09',
-    'lesson_cell-biology-ch-17'
+    'lesson_molecular-biology-ch-09'
   ]
 };
 
