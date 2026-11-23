@@ -3491,6 +3491,1168 @@
           "correctExplanation": "מושלם! השלמת את פרק 9 ואת כל לימודי המיקרוסקופיה והביולוגיה המולקולרית של Wave 3!"
         }
       ]
+    },
+    "lesson_biochemistry-ch-01": {
+      "lessonId": "lesson_biochemistry-ch-01",
+      "chapterId": "biochemistry-ch-01",
+      "title": "יסודות הביוכימיה — הבסיס הכימי והפיזיקלי של החיים",
+      "needsVerification": [],
+      "steps": [
+        {
+          "type": "concept",
+          "conceptNum": 1,
+          "totalConcepts": 5,
+          "title": "אחדות כימית, יסודות החיים וגאומטריית הפחמן",
+          "diagramId": "biochem_ch01_unit1_carbon_geometry",
+          "diagramCaption": "איור 1: הרכב היסודות של התא (H, O, N, C מעל 99% מהמסה) וגאומטריית הקישור של פחמן: טטרהדרון (109.5°, קשר יחיד 0.154 nm עם סיבוב חופשי) לעומת קשר כפול מישורי וקשיח (0.134 nm) (Lehninger 8e Fig. 1-13, PDF pp. 128–131).",
+          "sentences": [
+            "החיים הופיעו על כדור הארץ לפני כ-4 מיליארד שנים (10 מיליארד שנים לאחר המפץ הגדול).",
+            "ארבעת היסודות H, O, N, C מהווים מעל 99% ממסת התא, בעוד יסודות קורט כברזל (0.3% ממשקל ההמוגלובין) חיוניים לתפקוד חלבונים. אטום הפחמן יוצר 4 קשרים קוולנטיים: בקשר יחיד C—C (0.154 nm) הגאומטריה היא טטרהדרלית (109.5°) עם סיבוב חופשי, ואילו בקשר כפול C=C (0.134 nm) הגאומטריה מישורית וקשיחה ללא סיבוב חופשי."
+          ],
+          "originalMapping": [
+            {
+              "original": "Fourteen billion years ago, the universe arose as a cataclysmic eruption; around 4 billion years ago simple microorganisms arose. H, O, N, and C make up more than 99% of the mass of most cells, and iron makes up 0.3% of hemoglobin.",
+              "simplified": "החיים הופיעו על כדור הארץ לפני כ-4 מיליארד שנים (10 מיליארד שנים לאחר המפץ הגדול)."
+            },
+            {
+              "original": "Tetrahedral carbon single bonds (109.5°, 0.154 nm) rotate freely, whereas C=C double bonds are shorter (0.134 nm), rigid, and planar.",
+              "simplified": "ארבעת היסודות H, O, N, C מהווים מעל 99% ממסת התא, בעוד יסודות קורט כברזל (0.3% ממשקל ההמוגלובין) חיוניים לתפקוד חלבונים. אטום הפחמן יוצר 4 קשרים קוולנטיים: בקשר יחיד C—C (0.154 nm) הגאומטריה היא טטרהדרלית (109.5°) עם סיבוב חופשי, ואילו בקשר כפול C=C (0.134 nm) הגאומטריה מישורית וקשיחה ללא סיבוב חופשי."
+            }
+          ]
+        },
+        {
+          "type": "mini_quiz",
+          "quizNum": 1,
+          "totalQuizzes": 3,
+          "coversSteps": "שלב 1",
+          "question": "מהו ההבדל הגאומטרי והמבני בין קשר יחיד C—C לבין קשר כפול C=C בשלד של ביומולקולה לפי Lehninger 8e?",
+          "options": [
+            "קשר יחיד C—C הוא באורך 0.154 nm עם זווית טטרהדרלית של 109.5° וסיבוב חופשי, בעוד קשר כפול C=C קצר יותר (0.134 nm), מישורי וקשיח ללא סיבוב חופשי.",
+            "קשר יחיד C—C הוא מישורי וקשיח באורך 0.134 nm, בעוד קשר כפול C=C הוא טטרהדרלי באורך 0.154 nm ומאפשר סיבוב חופשי, בניגוד לנתוני הפרק.",
+            "שני הקשרים זהים באורכם (0.154 nm) ומאפשרים סיבוב חופשי מלא בטמפרטורת הגוף, דבר הסותר את ממצאי הניסויים הקלאסיים ואת נתוני המבנה המולקולרי.",
+            "קשר כפול C=C ארוך יותר (0.200 nm) ויוצר זווית של 90° בין האורביטלים, אף שתהליך כזה אינו מתרחש בתנאי מצב עמיד פיזיולוגיים בתא החי."
+          ],
+          "correctIndex": 0,
+          "simpleReteach": "לפי Fig. 1-13 (PDF p. 131), קשר יחיד C—C (0.154 nm) יוצר גאומטריה טטרהדרלית (109.5°) ומאפשר סיבוב חופשי סביב ציר הקשר, ואילו קשר כפול C=C (0.134 nm) הוא קצר יותר, מישורי ומונע סיבוב חופשי.",
+          "correctExplanation": "מצוין! לפי Fig. 1-13 (PDF p. 131), קשר יחיד C—C (0.154 nm) יוצר גאומטריה טטרהדרלית (109.5°) ומאפשר סיבוב חופשי סביב ציר הקשר, ואילו קשר כפול C=C (0.134 nm) הוא קצר יותר, מישורי ומונע סיבוב חופשי."
+        },
+        {
+          "type": "concept",
+          "conceptNum": 2,
+          "totalConcepts": 5,
+          "title": "קבוצות פונקציונליות, Mr לעומת m, מטבולום והיררכיית המקרומולקולות",
+          "diagramId": "biochem_ch01_unit2_molecular_hierarchy",
+          "diagramCaption": "איור 2: קבוצות פונקציונליות ב-Acetyl-CoA, ההבחנה בין Mr (חסר יחידות) למסה מולקולרית ב-Da/u, והתפלגות המרכיבים המולקולריים בתא E. coli (Lehninger 8e Fig. 1-14, Box 1-1, Table 1-1, PDF pp. 132–137).",
+          "sentences": [
+            "מולקולות רב-תפקודיות כמו Acetyl-CoA משלבות קבוצות תיואסטר, אמיד, פוספואנהידריד ואימידזול. מסתן מתוארת כ-Mr חסר יחידות או כמסה מולקולרית m בדלטון (1 Da = 1 u = 1.6606 × 10⁻²⁴ g).",
+            "אוסף המולקולות הקטנות בתא (מטבוליטים מרכזיים Mr ~ 100–500 ומשניים) נקרא המטבולום. מקרומולקולות מוגדרות כפולימרים בעלי Mr גדול מ-5,000 (חלבונים 15%, RNA 6%, רב-סוכרים 3%, DNA 1% ב-E. coli), בעוד ליפידים (2%, Mr 750–1,500) אינם מקרומולקולות."
+          ],
+          "originalMapping": [
+            {
+              "original": "Acetyl-CoA contains thioester, amido, phosphoanhydride, phosphoryl, hydroxyl, amino, and imidazole functional groups. Relative molecular mass Mr is dimensionless, whereas molecular mass m is expressed in daltons (1 Da = 1 u = 1.6606 × 10⁻²⁴ g).",
+              "simplified": "מולקולות רב-תפקודיות כמו Acetyl-CoA משלבות קבוצות תיואסטר, אמיד, פוספואנהידריד ואימידזול. מסתן מתוארת כ-Mr חסר יחידות או כמסה מולקולרית m בדלטון (1 Da = 1 u = 1.6606 × 10⁻²⁴ g)."
+            },
+            {
+              "original": "Central metabolites (Mr ~100–500) and secondary metabolites compose the metabolome; macromolecules have Mr above ~5,000 (in E. coli: water 70%, protein 15%, RNA 6%, polysaccharides 3%, DNA 1%), whereas lipids (Mr 750–1,500, 2%) are not classified as macromolecules.",
+              "simplified": "אוסף המולקולות הקטנות בתא (מטבוליטים מרכזיים Mr ~ 100–500 ומשניים) נקרא המטבולום. מקרומולקולות מוגדרות כפולימרים בעלי Mr גדול מ-5,000 (חלבונים 15%, RNA 6%, רב-סוכרים 3%, DNA 1% ב-E. coli), בעוד ליפידים (2%, Mr 750–1,500) אינם מקרומולקולות."
+            }
+          ]
+        },
+        {
+          "type": "concept",
+          "conceptNum": 3,
+          "totalConcepts": 5,
+          "title": "תצורה לעומת קונפורמציה, כיראליות וסטריאוספציפיות",
+          "diagramId": "biochem_ch01_unit3_stereochemistry",
+          "diagramCaption": "איור 3: השוואה בין תצורה (Configuration: איזומריית cis/trans ב-11-cis-retinal → all-trans-retinal [250 kJ/mol] ומרכזים כיראליים 2ⁿ) לבין קונפורמציה (Conformation: סיבוב סביב קשר יחיד באתאן) וסטריאוספציפיות בקולטן (Lehninger 8e Figs. 1-18..1-22, PDF pp. 140–152).",
+          "sentences": [
+            "שינוי תצורה (Configuration) מחייב שבירת קשרים קוולנטיים — בין אם באיזומרים גאומטריים cis/trans (כמו חומצה מלאית לעומת פומרית, או המרת 11-cis-retinal ל-all-trans-retinal על ידי אור של ~250 kJ/mol) ובין אם סביב n מרכזים כיראליים היוצרים 2ⁿ סטריאואיזומרים (אננטיומרים כתמונות ראי ודיאסטריאומרים שאינם תמונות ראי).",
+            "לעומת זאת, שינוי קונפורמציה (Conformation) מתרחש בסיבוב סביב קשרים יחידים ללא שבירת קשרים. אנזימים וקולטנים הם סטריאוספציפיים לחלוטין (כגון אספרטיים מתוק לעומת האיזומר המר, או (S)-citalopram הפעיל בחצי מינון)."
+          ],
+          "originalMapping": [
+            {
+              "original": "Configuration requires bond breaking to interconvert: geometric cis/trans isomers (maleic vs fumaric acid; 11-cis-retinal to all-trans-retinal absorbing ~250 kJ/mol) and chiral centers yielding 2^n stereoisomers (enantiomers vs diastereomers; Pasteur 1843).",
+              "simplified": "שינוי תצורה (Configuration) מחייב שבירת קשרים קוולנטיים — בין אם באיזומרים גאומטריים cis/trans (כמו חומצה מלאית לעומת פומרית, או המרת 11-cis-retinal ל-all-trans-retinal על ידי אור של ~250 kJ/mol) ובין אם סביב n מרכזים כיראליים היוצרים 2ⁿ סטריאואיזומרים (אננטיומרים כתמונות ראי ודיאסטריאומרים שאינם תמונות ראי)."
+            },
+            {
+              "original": "Conformation involves rotation about single bonds without bond breaking (staggered vs eclipsed ethane). Biological interactions are stereospecific: L-amino acids in proteins, sweet L-aspartame vs bitter stereoisomer, and active (S)-citalopram (Lexapro) at half the racemic Celexa dose.",
+              "simplified": "לעומת זאת, שינוי קונפורמציה (Conformation) מתרחש בסיבוב סביב קשרים יחידים ללא שבירת קשרים. אנזימים וקולטנים הם סטריאוספציפיים לחלוטין (כגון אספרטיים מתוק לעומת האיזומר המר, או (S)-citalopram הפעיל בחצי מינון)."
+            }
+          ]
+        },
+        {
+          "type": "mini_quiz",
+          "quizNum": 2,
+          "totalQuizzes": 3,
+          "coversSteps": "שלבים 2–3",
+          "question": "מולקולה אורגנית מכילה 4 מרכזים כיראליים אסימטריים וללא קשרים כפולים. כמה סטריאואיזומרים שונים אפשריים למולקולה זו, ומה נדרש כדי להמיר אננטיומר אחד שלה למשנהו?",
+          "options": [
+            "8 סטריאואיזומרים; ההמרה מתרחשת באופן ספונטני על ידי סיבוב חופשי סביב קשרי C—C יחידים ללא שבירת קשרים, בניגוד לנתוני הפרק.",
+            "16 סטריאואיזומרים; ההמרה בין אננטיומרים היא שינוי קונפורמציה המתבצע במעבר ממצב staggered למצב eclipsed, בניגוד לנתוני הפרק.",
+            "16 סטריאואיזומרים (2⁴ = 16); מאחר שמדובר בהבדל תצורה (Configuration), המרה בין אננטיומרים מחייבת שבירה ויצירה מחדש של קשרים קוולנטיים.",
+            "4 סטריאואיזומרים; כולם דיאסטריאומרים בעלי תכונות כימיות ופיזיקליות זהות לחלוטין, בניגוד לנתוני הפרק ומנגנוניו המולקולריים."
+          ],
+          "correctIndex": 2,
+          "simpleReteach": "לפי הכלל 2ⁿ (PDF p. 143), למולקולה עם n = 4 מרכזים כיראליים יש 2⁴ = 16 סטריאואיזומרים. אננטיומרים נבדלים בתצורה (Configuration), ולכן לא ניתן להמירם זה לזה בסיבוב קונפורמציוני אלא רק בשבירת קשרים קוולנטיים.",
+          "correctExplanation": "מצוין! לפי הכלל 2ⁿ (PDF p. 143), למולקולה עם n = 4 מרכזים כיראליים יש 2⁴ = 16 סטריאואיזומרים. אננטיומרים נבדלים בתצורה (Configuration), ולכן לא ניתן להמירם זה לזה בסיבוב קונפורמציוני אלא רק בשבירת קשרים קוולנטיים."
+        },
+        {
+          "type": "concept",
+          "conceptNum": 4,
+          "totalConcepts": 5,
+          "title": "מצב עמיד דינמי, אנטרופיה ואנרגיה חופשית של גיבס",
+          "diagramId": "biochem_ch01_unit4_thermodynamics_steady_state",
+          "diagramCaption": "איור 4: התא כמערכת פתוחה במצב עמיד דינמי: קליטת אנרגיה חופשית, הגדלת אנטרופיית הסביבה (7 מולקולות → 12 מולקולות בחמצון גלוקוז), בניית סדר פנימי (מידע = אנטרופיה שלילית) ומשוואת גיבס Δ G = Δ H - TΔ S (Lehninger 8e Fig. 1-24..1-26, Box 1-3, PDF pp. 155–163).",
+          "sentences": [
+            "תא חי הוא מערכת פתוחה במצב עמיד דינמי רחוק משיווי משקל.",
+            "לפי החוק השני של התרמודינמיקה, התא שומר על סדר פנימי ועל מקרומולקולות עתירות מידע (אנטרופיה שלילית) על ידי הגדלת אנטרופיית הסביבה (למשל חמצון גלוקוז שבו 7 מולקולות הופכות ל-12 מולקולות CO₂ ו-H₂O). לפי משוואת גיבס Δ G = Δ H - TΔ S, תגובה ספונטנית היא אקסרגונית (Δ G קטן מ-0) ותגובה הדורשת השקעת אנרגיה היא אנדרגונית (Δ G גדול מ-0)."
+          ],
+          "originalMapping": [
+            {
+              "original": "Living cells are open systems in a dynamic steady state far from equilibrium, maintaining internal order (information as negative entropy) by increasing the entropy of their surroundings (e.g., 1 glucose + 6 O2 [7 molecules] → 6 CO2 + 6 H2O [12 molecules]).",
+              "simplified": "תא חי הוא מערכת פתוחה במצב עמיד דינמי רחוק משיווי משקל."
+            },
+            {
+              "original": "Gibbs free energy change ΔG = ΔH − TΔS determines spontaneity: exergonic reactions release free energy (negative ΔG), endergonic reactions require energy input (positive ΔG), and at equilibrium ΔG = 0.",
+              "simplified": "לפי החוק השני של התרמודינמיקה, התא שומר על סדר פנימי ועל מקרומולקולות עתירות מידע (אנטרופיה שלילית) על ידי הגדלת אנטרופיית הסביבה (למשל חמצון גלוקוז שבו 7 מולקולות הופכות ל-12 מולקולות CO₂ ו-H₂O). לפי משוואת גיבס Δ G = Δ H - TΔ S, תגובה ספונטנית היא אקסרגונית (Δ G קטן מ-0) ותגובה הדורשת השקעת אנרגיה היא אנדרגונית (Δ G גדול מ-0)."
+            }
+          ]
+        },
+        {
+          "type": "concept",
+          "conceptNum": 5,
+          "totalConcepts": 5,
+          "title": "צימוד תגובות, Δ G° לעומת Δ G, זירוז אנזימטי ובקרת משוב",
+          "diagramId": "biochem_ch01_unit5_coupling_catalysis_feedback",
+          "diagramCaption": "איור 5: צימוד אנדרגוני-אקסרגוני בזרחון גלוקוז (+13.8 - 30.5 = -16.7 kJ/mol), הורדת מחסום השפעול Δ G‡ על ידי אנזים ללא שינוי ב-Δ G, ועיכוב משוב של L-isoleucine על E₁ (האנזים הראשון במסלול) (Lehninger 8e Figs. 1-26..1-28, PDF pp. 165–180).",
+          "sentences": [
+            "זרחון גלוקוז האנדרגוני (Δ G°₁ = +13.8 kJ/mol) מונע על ידי צימוד להידרוליזת ATP (Δ G°₂ = -30.5 kJ/mol) דרך העברת קבוצת פוספוריל (Δ G°(total) = -16.7 kJ/mol).",
+            "מתוך Δ G° = -RTln K(eq) (K(eq) = 2.22 × 10⁵ M להידרוליזת ATP), בריכוזי התא (Q = 5.0 × 10⁻⁴ M) משתחררים בפועל כ-50 kJ/mol. אנזימים מאיצים תגובות פי 10⁶ ויותר על ידי הורדת אנרגיית השפעול Δ G‡, ומסלולים אנבוליים מווסתים בעיכוב משוב (כגון עיכוב E₁, threonine dehydratase, על ידי התוצר הסופי L-isoleucine)."
+          ],
+          "originalMapping": [
+            {
+              "original": "Endergonic glucose phosphorylation (ΔG°1 = +13.8 kJ/mol) is coupled via a shared phosphoryl intermediate to ATP hydrolysis (ΔG°2 = −30.5 kJ/mol, Keq = 2.22 × 10⁵ M) yielding ΔG°total = −16.7 kJ/mol; at cellular concentrations (Q = 5.0 × 10⁻⁴ M via ΔG = ΔG° + RT ln Q) ATP hydrolysis releases ~50 kJ/mol.",
+              "simplified": "זרחון גלוקוז האנדרגוני (Δ G°₁ = +13.8 kJ/mol) מונע על ידי צימוד להידרוליזת ATP (Δ G°₂ = -30.5 kJ/mol) דרך העברת קבוצת פוספוריל (Δ G°(total) = -16.7 kJ/mol)."
+            },
+            {
+              "original": "Enzymes accelerate reaction rates by 10⁶ or more by lowering activation energy ΔG‡ via transition-state complementarity without altering ΔG or Keq; catabolism yields ATP/NADH/NADPH for anabolism, and L-isoleucine allosterically feedback-inhibits E1 (the first enzyme in the pathway).",
+              "simplified": "מתוך Δ G° = -RTln K(eq) (K(eq) = 2.22 × 10⁵ M להידרוליזת ATP), בריכוזי התא (Q = 5.0 × 10⁻⁴ M) משתחררים בפועל כ-50 kJ/mol. אנזימים מאיצים תגובות פי 10⁶ ויותר על ידי הורדת אנרגיית השפעול Δ G‡, ומסלולים אנבוליים מווסתים בעיכוב משוב (כגון עיכוב E₁, threonine dehydratase, על ידי התוצר הסופי L-isoleucine)."
+            }
+          ]
+        },
+        {
+          "type": "mini_quiz",
+          "quizNum": 3,
+          "totalQuizzes": 3,
+          "coversSteps": "שלבים 4–5",
+          "question": "מדוע הידרוליזת ATP בתוך תא חי משחררת בפועל כ-50 kJ/mol (Δ G ≈ -50 kJ/mol), בעוד שינוי האנרגיה החופשית התקני שלה הוא Δ G° = -30.5 kJ/mol בלבד?",
+          "options": [
+            "משום שאנזימים תאיים מורידים את אנרגיית השפעול Δ G‡ ובכך מגדילים ישירות את הערך המוחלט של Δ G פי שניים, בניגוד למדידות הפיזיקליות והביוכימיות המדויקות המוצגות בפרק.",
+            "משום שהתא שומר במצב עמיד על יחס ריכוזים Q = [ADP][Pi]/[ATP] = 5.0 × 10⁻⁴ M הקטן בהרבה מקבוע שיווי המשקל K(eq) ≈ 2 × 10⁵ M, ולכן האיבר RTln Q שלילי מאוד.",
+            "משום שבתוך התא התגובה מתרחשת ללא מעורבות של תוצר ביניים משותף ולכן האנטרופיה מתאפסת, דבר הסותר את ממצאי הניסויים הקלאסיים ואת נתוני המבנה המולקולרי, בניגוד לנתוני הפרק ומנגנוניו המולקולריים.",
+            "משום שבתנאי התא קבוע שיווי המשקל K(eq) יורד לערך הקטן מ-1, אף שתהליך כזה אינו מתרחש בתנאי מצב עמיד פיזיולוגיים בתא החי, בניגוד למדידות הפיזיקליות והביוכימיות המדויקות המוצגות בפרק."
+          ],
+          "correctIndex": 1,
+          "simpleReteach": "לפי Worked Example 1-1 & 1-3 (PDF pp. 168–171), Δ G = Δ G° + RTln Q. מאחר שבתא [ATP] = 5.0 mM, [ADP] = 0.50 mM ו-[Pi] = 5.0 mM, מתקבל Q = 5.0 × 10⁻⁴ M (רחוק מאוד מ-K(eq) = 2.22 × 10⁵ M), מה שהופך את Δ G התאי לשלילי הרבה יותר מ-Δ G°. אנזימים מורידים רק את Δ G‡ ואינם משנים את Δ G.",
+          "correctExplanation": "מצוין! לפי Worked Example 1-1 & 1-3 (PDF pp. 168–171), Δ G = Δ G° + RTln Q. מאחר שבתא [ATP] = 5.0 mM, [ADP] = 0.50 mM ו-[Pi] = 5.0 mM, מתקבל Q = 5.0 × 10⁻⁴ M (רחוק מאוד מ-K(eq) = 2.22 × 10⁵ M), מה שהופך את Δ G התאי לשלילי הרבה יותר מ-Δ G°. אנזימים מורידים רק את Δ G‡ ואינם משנים את Δ G."
+        }
+      ]
+    },
+    "lesson_biochemistry-ch-02": {
+      "lessonId": "lesson_biochemistry-ch-02",
+      "chapterId": "biochemistry-ch-02",
+      "title": "מים — הממס של החיים, אינטראקציות חלשות, pH ומערכות בופר",
+      "needsVerification": [],
+      "steps": [
+        {
+          "type": "concept",
+          "conceptNum": 1,
+          "totalConcepts": 5,
+          "title": "מבנה מולקולת המים, קשרי מימן וחוק קולון",
+          "diagramId": "biochem_ch02_unit1_water_hbond_coulomb",
+          "diagramCaption": "איור 1: גאומטריית מולקולת המים (104.5°), קשרי מימן בקרח (4) לעומת מים נוזליים (3.4, ~23 kJ/mol, 1–20 ps), כיווניות קווית ומיסוך יוני לפי חוק קולון (ε = 78.5) (Lehninger 8e Figs. 2-1..2-6, PDF pp. 253–261).",
+          "sentences": [
+            "מולקולת המים היא בעלת גאומטריה טטרהדרלית מעוותת (104.5°) ודו-קוטב חשמלי היוצר קשרי מימן (~23 kJ/mol, 10% קוולנטי ו-90% אלקטרוסטטי) לעומת 470 kJ/mol של קשר O—H קוולנטי.",
+            "בקרח כל מולקולה יוצרת 4 קשרי מימן, ובמים נוזליים 3.4 קשרי מימן בממוצע עם זמן חיים של 1–20 ps והתחדשות תוך 0.1 ps (flickering clusters). הקבוע הדיאלקטרי הגבוה של מים (ε = 78.5 ב-25 °C) מחליש משיכה יונית לפי F = Q₁ Q₂ / (ε r²) ומאפשר המסת מלחים."
+          ],
+          "originalMapping": [
+            {
+              "original": "Water makes up ≥70% of most organisms; outer-shell sp³ orbitals around oxygen yield an H—O—H bond angle of 104.5° and a strong electric dipole forming hydrogen bonds (~23 kJ/mol, 10% covalent and 90% electrostatic, vs 470 kJ/mol for covalent O—H).",
+              "simplified": "מולקולת המים היא בעלת גאומטריה טטרהדרלית מעוותת (104.5°) ודו-קוטב חשמלי היוצר קשרי מימן (~23 kJ/mol, 10% קוולנטי ו-90% אלקטרוסטטי) לעומת 470 kJ/mol של קשר O—H קוולנטי."
+            },
+            {
+              "original": "Liquid water forms an average of 3.4 H-bonds per molecule (lifetime 1–20 ps, reforming within 0.1 ps in flickering clusters) vs 4 H-bonds in ice (ΔHmelt = +5.9 kJ/mol, ΔHvap = +44.0 kJ/mol), and water's high dielectric constant (ε = 78.5 at 25 °C vs 4.6 in benzene) screens ionic interactions by F = Q1Q2 / (εr²).",
+              "simplified": "בקרח כל מולקולה יוצרת 4 קשרי מימן, ובמים נוזליים 3.4 קשרי מימן בממוצע עם זמן חיים של 1–20 ps והתחדשות תוך 0.1 ps (flickering clusters). הקבוע הדיאלקטרי הגבוה של מים (ε = 78.5 ב-25 °C) מחליש משיכה יונית לפי F = Q₁ Q₂ / (ε r²) ומאפשר המסת מלחים."
+            }
+          ]
+        },
+        {
+          "type": "mini_quiz",
+          "quizNum": 1,
+          "totalQuizzes": 3,
+          "coversSteps": "שלב 1",
+          "question": "מהו חוזקו הממוצע ומספרו של קשר המימן במים נוזליים לעומת קרח גבישי לפי Lehninger 8e?",
+          "options": [
+            "אנרגיית פירוק של כ-23 kJ/mol (10% קוולנטי ו-90% אלקטרוסטטי); במים נוזליים כל מולקולה יוצרת בממוצע 3.4 קשרי מימן (1–20 ps) לעומת 4 קשרי מימן בקרח.",
+            "אנרגיית פירוק של 470 kJ/mol; במים נוזליים כל מולקולה יוצרת 4 קשרי מימן קבועים לעומת 2 קשרי מימן בקרח, בניגוד לנתוני הפרק ומנגנוניו המולקולריים.",
+            "אנרגיית פירוק של 4 kJ/mol (100% קוולנטי); במים נוזליים ובקרח כל מולקולה יוצרת בדיוק 6 קשרי מימן, בניגוד לנתוני הפרק ומנגנוניו המולקולריים.",
+            "אנרגיית פירוק של 350 kJ/mol; קשרי המימן חזקים ביותר כאשר שלושת האטומים יוצרים זווית של 90°, בניגוד לנתוני הפרק ומנגנוניו המולקולריים."
+          ],
+          "correctIndex": 0,
+          "simpleReteach": "לפי PDF pp. 254–258, אנרגיית הדיסוציאציה של קשר מימן במים היא ~23 kJ/mol (לעומת 470 kJ/mol לקשר קוולנטי O—H ו-350 kJ/mol ל-C—C), עם 10% אופי קוולנטי ו-90% אלקטרוסטטי. בקרח כל מולקולה יוצרת 4 קשרי מימן ובמים נוזליים 3.4 בממוצע.",
+          "correctExplanation": "מצוין! לפי PDF pp. 254–258, אנרגיית הדיסוציאציה של קשר מימן במים היא ~23 kJ/mol (לעומת 470 kJ/mol לקשר קוולנטי O—H ו-350 kJ/mol ל-C—C), עם 10% אופי קוולנטי ו-90% אלקטרוסטטי. בקרח כל מולקולה יוצרת 4 קשרי מימן ובמים נוזליים 3.4 בממוצע."
+        },
+        {
+          "type": "concept",
+          "conceptNum": 2,
+          "totalConcepts": 5,
+          "title": "האפקט ההידרופובי, קשרי ואן דר ואלס ואוסמולריות",
+          "diagramId": "biochem_ch02_unit2_hydrophobic_osmosis",
+          "diagramCaption": "איור 2: האפקט ההידרופובי (שחרור כלובי מים מסודרים → Δ S גדול מ-0), שרשרת 5 מולקולות המים בציטוכרום f, ולחץ אוסמוטי (Π = icRT) באגירת גליקוגן ובליזוזום (0.26 M סוכרוז) (Lehninger 8e Figs. 2-7..2-12, PDF pp. 262–275).",
+          "sentences": [
+            "מולקולות לא-קוטביות כופות על המים סביבן להסתדר בכלובים מופחתי-אנטרופיה; התקבצותן משחררת את מולקולות המים ומגדילה את האנטרופיה (Δ S גדול מ-0) — זהו האפקט ההידרופובי.",
+            "בטווח קצר פועלות אינטראקציות ואן דר ואלס (~4 kJ/mol), ובחלבונים כציטוכרום f שרשרת של 5 מולקולות מים קשורות מוליכה פרוטונים. הלחץ האוסמוטי ניתן על ידי Π = icRT: אגירת 1,000 יחידות גלוקוז כגליקוגן מקטינה את האוסמולריות פי 1,000, וליזוזום עם 0.1 M KCl ו-0.03 M NaCl מאוזן על ידי 0.26 M סוכרוז."
+          ],
+          "originalMapping": [
+            {
+              "original": "Nonpolar gases (N2 0.018 g/L, O2 0.035 g/L) are poorly soluble compared with polar NH3 (900 g/L); the hydrophobic effect is driven by the entropy increase (positive ΔS) of water released from structured solvation cages when nonpolar surfaces cluster.",
+              "simplified": "מולקולות לא-קוטביות כופות על המים סביבן להסתדר בכלובים מופחתי-אנטרופיה; התקבצותן משחררת את מולקולות המים ומגדילה את האנטרופיה (Δ S גדול מ-0) — זהו האפקט ההידרופובי."
+            },
+            {
+              "original": "Short-range van der Waals interactions (~4 kJ/mol) and bound water chains (such as the 5-water proton-hopping chain in cytochrome f) stabilize proteins; osmolarity follows Π = icRT (storing 1,000 glucose units as glycogen lowers osmolarity 1,000-fold, and 0.1 M KCl + 0.03 M NaCl in a lysosome matches 0.26 M sucrose).",
+              "simplified": "בטווח קצר פועלות אינטראקציות ואן דר ואלס (~4 kJ/mol), ובחלבונים כציטוכרום f שרשרת של 5 מולקולות מים קשורות מוליכה פרוטונים. הלחץ האוסמוטי ניתן על ידי Π = icRT: אגירת 1,000 יחידות גלוקוז כגליקוגן מקטינה את האוסמולריות פי 1,000, וליזוזום עם 0.1 M KCl ו-0.03 M NaCl מאוזן על ידי 0.26 M סוכרוז."
+            }
+          ]
+        },
+        {
+          "type": "mini_quiz",
+          "quizNum": 2,
+          "totalQuizzes": 3,
+          "coversSteps": "שלבים 1–2",
+          "question": "ליזוזום מבודד מכיל 0.1 M KCl ו-0.03 M NaCl. איזה ריכוז של סוכרוז (מומס שאינו מתיינן, i = 1) נדרש במדיום החיצוני כדי לשמור על תנאים איזוטוניים ולמנוע התנפחות וליזיס של הליזוזום (Worked Example 2-1)?",
+          "options": [
+            "0.13 M סוכרוז, משום שסכום הריכוזים המולריים של KCl ו-NaCl הוא 0.1 + 0.03 = 0.13 M, בניגוד לנתוני הפרק.",
+            "0.26 M סוכרוז, משום שכל מלח מתפרק לשני יונים (i = 2) ולכן האוסמולריות הפנימית היא 2(0.1) + 2(0.03) = 0.26 osmol/L.",
+            "0.52 M סוכרוז, משום שסוכרוז מתפרק במים לארבעה יונים טעונים, דבר הסותר את ממצאי הניסויים הקלאסיים ואת נתוני המבנה המולקולרי.",
+            "0.065 M סוכרוז, משום שהמשקל המולקולרי של סוכרוז (Mr = 342) גבוה מזה של NaCl, בניגוד לנתוני הפרק."
+          ],
+          "correctIndex": 1,
+          "simpleReteach": "לפי Worked Example 2-1 (PDF p. 275), לחץ אוסמוטי תלוי ב-ic ולא במסת המומס. עבור KCl ו-NaCl מתקיים i = 2, ולכן ריכוז החלקיקים הכולל בליזוזום הוא 2(0.1 M) + 2(0.03 M) = 0.26 M אוסמולים, הדורש 0.26 M סוכרוז (i = 1).",
+          "correctExplanation": "מצוין! לפי Worked Example 2-1 (PDF p. 275), לחץ אוסמוטי תלוי ב-ic ולא במסת המומס. עבור KCl ו-NaCl מתקיים i = 2, ולכן ריכוז החלקיקים הכולל בליזוזום הוא 2(0.1 M) + 2(0.03 M) = 0.26 M אוסמולים, הדורש 0.26 M סוכרוז (i = 1)."
+        },
+        {
+          "type": "concept",
+          "conceptNum": 3,
+          "totalConcepts": 5,
+          "title": "קפיצת פרוטונים, מכפלת היונים Kw וסולם ה-pH",
+          "diagramId": "biochem_ch02_unit3_proton_hopping_kw_ph",
+          "diagramCaption": "איור 3: קפיצת פרוטונים (Proton Hopping) בין מולקולות מים, גזירת מכפלת היונים Kw = (55.5 M)(1.8 × 10⁻¹⁶ M) = 10⁻¹⁴ M², וסולם ה-pH הפיזיולוגי (Lehninger 8e Figs. 2-13, 2-14, Table 2-5, PDF pp. 289–298).",
+          "sentences": [
+            "פרוטונים נעים במהירות גבוהה במים באמצעות Proton Hopping בין מולקולות מים קשורות במימן.",
+            "מתוך ריכוז המים הטהורים [H₂O] = 55.5 M וקבוע שיווי המשקל K(eq) = 1.8 × 10⁻¹⁶ M ב-25 °C, מתקבלת מכפלת היונים Kw = [H⁺][OH⁻] = 1.0 × 10⁻¹⁴ M². סולם ה-pH מוגדר כ-pH = -log[H⁺] ומקיים pH + pOH = 14."
+          ],
+          "originalMapping": [
+            {
+              "original": "Protons move rapidly through water via proton hopping between hydrogen-bonded H2O molecules; from [H2O] = 55.5 M and Keq = 1.8 × 10⁻¹⁶ M at 25 °C, the ion product of water is Kw = [H+][OH−] = 1.0 × 10⁻¹⁴ M².",
+              "simplified": "פרוטונים נעים במהירות גבוהה במים באמצעות Proton Hopping בין מולקולות מים קשורות במימן."
+            },
+            {
+              "original": "The pH scale is defined as pH = −log[H+] with pH + pOH = 14 (10-fold [H+] change per pH unit); human blood plasma is maintained at pH 7.35–7.45, below which acidosis occurs (as in Haldane's NH4Cl experiment) and above which alkalosis occurs.",
+              "simplified": "מתוך ריכוז המים הטהורים [H₂O] = 55.5 M וקבוע שיווי המשקל K(eq) = 1.8 × 10⁻¹⁶ M ב-25 °C, מתקבלת מכפלת היונים Kw = [H⁺][OH⁻] = 1.0 × 10⁻¹⁴ M². סולם ה-pH מוגדר כ-pH = -log[H⁺] ומקיים pH + pOH = 14."
+            }
+          ]
+        },
+        {
+          "type": "concept",
+          "conceptNum": 4,
+          "totalConcepts": 5,
+          "title": "חומצות חלשות, עקומות טיטרציה ומשוואת הנדרסון-הסלבלך",
+          "diagramId": "biochem_ch02_unit4_titration_henderson_hasselbalch",
+          "diagramCaption": "איור 4: השוואת עקומות הטיטרציה ואזורי הבופריות (pKa ± 1) של חומצה אצטית (pKa = 4.76), פוספט (pKa = 6.86) ואמוניום (pKa = 9.25) לפי משוואת הנדרסון-הסלבלך (Lehninger 8e Figs. 2-15..2-18, PDF pp. 303–316).",
+          "sentences": [
+            "חומצות חלשות מתאפיינות ב-Ka = [H⁺][A⁻]/[HA] וב-pKa = -log Ka (חומצה אצטית 4.76, דיהידרוגן פוספט 6.86, אמוניום 9.25).",
+            "לפי משוואת הנדרסון-הסלבלך pH = pKa + log([A⁻]/[HA]), בנקודת האמצע של הטיטרציה מתקיים [A⁻] = [HA] ו-pH = pKa, ואזור הבופריות האפקטיבי הוא pKa ± 1."
+          ],
+          "originalMapping": [
+            {
+              "original": "Weak acids and their conjugate bases are characterized by Ka = [H+][A−]/[HA] and pKa = −log Ka: acetic acid pKa = 4.76, dihydrogen phosphate (H2PO4−) pKa = 6.86, and ammonium ion (NH4+) pKa = 9.25.",
+              "simplified": "חומצות חלשות מתאפיינות ב-Ka = [H⁺][A⁻]/[HA] וב-pKa = -log Ka (חומצה אצטית 4.76, דיהידרוגן פוספט 6.86, אמוניום 9.25)."
+            },
+            {
+              "original": "The Henderson-Hasselbalch equation pH = pKa + log([A−]/[HA]) shows that at the titration midpoint ([A−] = [HA]) pH = pKa, and the effective buffering region spans pKa ± 1 (10% to 90% titration).",
+              "simplified": "לפי משוואת הנדרסון-הסלבלך pH = pKa + log([A⁻]/[HA]), בנקודת האמצע של הטיטרציה מתקיים [A⁻] = [HA] ו-pH = pKa, ואזור הבופריות האפקטיבי הוא pKa ± 1."
+            }
+          ]
+        },
+        {
+          "type": "concept",
+          "conceptNum": 5,
+          "totalConcepts": 5,
+          "title": "מערכות הבופר הביולוגיות, אופטימום pH אנזימטי וחמצת/בססת",
+          "diagramId": "biochem_ch02_unit5_bicarbonate_buffers_acidosis",
+          "diagramCaption": "איור 5: מערכת בופר הביקרבונט הפתוחה בדם ובריאות (pK(combined) = 6.1, יחס 24 mM / 1.2 mM = 20:1 → pH 7.4), עקומות אופטימום ה-pH של פפסין וטריפסין, וחמצת קטוטית בסוכרת (Lehninger 8e Figs. 2-20, 2-21, PDF pp. 324–333).",
+          "sentences": [
+            "הציטופלזמה מבוקרת על ידי שיירי היסטידין (pKa = 6.0; ב-pH 7.3 היחס [His]/[HisH⁺] = 20:1, כלומר 95.2% לא-מיונן) ומערכת הפוספט (pKa = 6.86, טווח 5.9–7.9).",
+            "פלזמת הדם מבוקרת על ידי מערכת הביקרבונט הפתוחה בריאות: איחוד Kh = 3.0 × 10⁻³ M ו-Ka = 2.7 × 10⁻⁴ M (pKa = 3.57) נותן pK(combined) = 6.1; בריכוזי הדם ([HCO₃⁻] = 24 mM ו-[H₂CO₃] = 1.2 mM ב-pCO₂ = 4.8 kPa) היחס הוא 20:1 ו-pH = 6.1 + log(20) = 7.4. בסוכרת לא מטופלת הצטברות β-hydroxybutyric acid ו-acetoacetic acid (90 mg/100 mL) גורמת לחמצת (pH קטן מ-7.35)."
+          ],
+          "originalMapping": [
+            {
+              "original": "Intracellular fluids are buffered by protein histidine residues (imidazole pKa = 6.0; at pH 7.3 [His]/[HisH+] = 20:1, 95.2% unprotonated) and the phosphate buffer system (pKa = 6.86, effective pH 5.9–7.9).",
+              "simplified": "הציטופלזמה מבוקרת על ידי שיירי היסטידין (pKa = 6.0; ב-pH 7.3 היחס [His]/[HisH⁺] = 20:1, כלומר 95.2% לא-מיונן) ומערכת הפוספט (pKa = 6.86, טווח 5.9–7.9)."
+            },
+            {
+              "original": "Blood plasma is buffered by the open bicarbonate system (Kh = 3.0 × 10⁻³ M and Ka = 2.7 × 10⁻⁴ M [pKa = 3.57] give Kcombined = 8.1 × 10⁻⁷ M², pKcombined = 6.1; [HCO3−] = 24 mM / [H2CO3] = 1.2 mM at pCO2 = 4.8 kPa = 20:1 → pH 7.4); untreated diabetes causes ketoacidosis (β-hydroxybutyric and acetoacetic acids at 90 mg/100 mL plasma, 5 g/24 h urine).",
+              "simplified": "פלזמת הדם מבוקרת על ידי מערכת הביקרבונט הפתוחה בריאות: איחוד Kh = 3.0 × 10⁻³ M ו-Ka = 2.7 × 10⁻⁴ M (pKa = 3.57) נותן pK(combined) = 6.1; בריכוזי הדם ([HCO₃⁻] = 24 mM ו-[H₂CO₃] = 1.2 mM ב-pCO₂ = 4.8 kPa) היחס הוא 20:1 ו-pH = 6.1 + log(20) = 7.4. בסוכרת לא מטופלת הצטברות β-hydroxybutyric acid ו-acetoacetic acid (90 mg/100 mL) גורמת לחמצת (pH קטן מ-7.35)."
+            }
+          ]
+        },
+        {
+          "type": "mini_quiz",
+          "quizNum": 3,
+          "totalQuizzes": 3,
+          "coversSteps": "שלבים 4–5",
+          "question": "מדוע חומצה פחמתית (H₂CO₃), שה-pKa הישיר שלה ב-37 °C הוא 3.57 בלבד, מצליחה לתפקד כבופר הפיזיולוגי המרכזי של פלזמת הדם ב-pH 7.4?",
+          "options": [
+            "משום שהאנזים פפסין בדם ממיר HCO₃⁻ לפוספט (pKa = 6.86), בניגוד למדידות הפיזיקליות והביוכימיות המדויקות המוצגות בפרק, תוך התעלמות מהאילוצים התרמודינמיים והסטריאוכימיים של המערכת התאית, דבר הסותר את ממצאי הניסויים הקלאסיים ואת נתוני המבנה המולקולרי.",
+            "משום שבטמפרטורת הגוף (37 °C) ה-pKa הישיר של H₂CO₃ עולה מ-3.57 ל-7.40, תוך התעלמות מהאילוצים התרמודינמיים והסטריאוכימיים של המערכת התאית, דבר הסותר את ממצאי הניסויים הקלאסיים ואת נתוני המבנה המולקולרי.",
+            "משום שפלזמת הדם היא מערכת אטומה לחלוטין שבה ריכוז H₂CO₃ גבוה פי 20 מריכוז HCO₃⁻, דבר הסותר את ממצאי הניסויים הקלאסיים ואת נתוני המבנה המולקולרי, אף שתהליך כזה אינו מתרחש בתנאי מצב עמיד פיזיולוגיים בתא החי, בניגוד לנתוני הפרק.",
+            "משום ש-H₂CO₃ מצויה בשיווי משקל עם מאגר עצום של CO₂(aq) ו-CO₂(g) בריאות, מה שיוצר קבוע משולב pK(combined) = 6.1 ויחס [HCO₃⁻]/[H₂CO₃] = 24 mM / 1.2 mM = 20:1 הניתן לוויסות מהיר על ידי קצב הנשימה."
+          ],
+          "correctIndex": 3,
+          "simpleReteach": "לפי PDF pp. 327–330, הקישור הפתוח למאגר CO₂(aq) ו-CO₂(g) בריאות מאפשר להגדיר K(combined) = Kh Ka = (3.0 × 10⁻³)(2.7 × 10⁻⁴) = 8.1 × 10⁻⁷ M², כלומר pK(combined) = 6.1. ביחס הפיזיולוגי 24 mM / 1.2 mM = 20 מתקבל pH = 6.1 + log(20) = 7.4, וקצב הנשימה מתקן במהירות כל סטייה.",
+          "correctExplanation": "מצוין! לפי PDF pp. 327–330, הקישור הפתוח למאגר CO₂(aq) ו-CO₂(g) בריאות מאפשר להגדיר K(combined) = Kh Ka = (3.0 × 10⁻³)(2.7 × 10⁻⁴) = 8.1 × 10⁻⁷ M², כלומר pK(combined) = 6.1. ביחס הפיזיולוגי 24 mM / 1.2 mM = 20 מתקבל pH = 6.1 + log(20) = 7.4, וקצב הנשימה מתקן במהירות כל סטייה."
+        }
+      ]
+    },
+    "lesson_biochemistry-ch-03": {
+      "lessonId": "lesson_biochemistry-ch-03",
+      "chapterId": "biochemistry-ch-03",
+      "title": "חומצות אמינו, פפטידים וחלבונים — מבנה ראשוני, הפרדה וריצוף",
+      "needsVerification": [],
+      "steps": [
+        {
+          "type": "concept",
+          "conceptNum": 1,
+          "totalConcepts": 5,
+          "title": "20 חומצות האמינו, סטריאוכימיה L ובליעת UV ב-280 nm",
+          "diagramId": "biochem_ch03_unit1_amino_acids_absorbance",
+          "diagramCaption": "איור 1: מבנה חומצת α-אמינו ואיזומריית L מול L-glyceraldehyde, סיווג 20 חומצות האמינו ל-5 מחלקות ב-pH 7.0, וספקטרום הבליעה של Trp ו-Tyr ב-280 nm לפי חוק למברט-ביר (Lehninger 8e Figs. 3-2..3-8, Box 3-1, PDF pp. 361–373).",
+          "sentences": [
+            "כל 20 חומצות האמינו בחלבונים הן חומצות α-אמינו מסדרת L (לפי מוסכמת פישר מול L-glyceraldehyde), פרט ל-Gly האכיראלית.",
+            "הן מתחלקות ל-5 מחלקות לפי קבוצת ה-R ב-pH 7.0: אליפטיות לא-קוטביות (Gly, Ala, Pro, Val, Leu, Ile, Met), ארומטיות (Phe, Tyr, Trp), קוטביות לא-טעונות (Ser, Thr, Cys, Asn, Gln), חיוביות בסיסיות (Lys, Arg, His) ושליליות חומציות (Asp, Glu). החומצות הארומטיות Trp ו-Tyr בולעות אור UV ב-280 nm (Trp פי מעל 4 מ-Tyr) ומאפשרות כימות חלבונים לפי חוק למברט-ביר A = log(I₀/I) = ε cl."
+          ],
+          "originalMapping": [
+            {
+              "original": "All 20 common amino acids are α-amino acids (asparagine discovered in 1806, threonine in 1938; single-letter code by Margaret Oakley Dayhoff); all except glycine have a chiral α carbon and occur in proteins almost exclusively as L stereoisomers referenced to L-glyceraldehyde.",
+              "simplified": "כל 20 חומצות האמינו בחלבונים הן חומצות α-אמינו מסדרת L (לפי מוסכמת פישר מול L-glyceraldehyde), פרט ל-Gly האכיראלית."
+            },
+            {
+              "original": "Amino acids are grouped into 5 R-group classes at pH 7.0 (nonpolar aliphatic, aromatic, polar uncharged, positively charged, negatively charged); aromatic Trp and Tyr absorb UV light at 280 nm (Trp מעל 4× Tyr) following the Lambert-Beer law A = log(I0/I) = εcl.",
+              "simplified": "הן מתחלקות ל-5 מחלקות לפי קבוצת ה-R ב-pH 7.0: אליפטיות לא-קוטביות (Gly, Ala, Pro, Val, Leu, Ile, Met), ארומטיות (Phe, Tyr, Trp), קוטביות לא-טעונות (Ser, Thr, Cys, Asn, Gln), חיוביות בסיסיות (Lys, Arg, His) ושליליות חומציות (Asp, Glu). החומצות הארומטיות Trp ו-Tyr בולעות אור UV ב-280 nm (Trp פי מעל 4 מ-Tyr) ומאפשרות כימות חלבונים לפי חוק למברט-ביר A = log(I₀/I) = ε cl."
+            }
+          ]
+        },
+        {
+          "type": "concept",
+          "conceptNum": 2,
+          "totalConcepts": 5,
+          "title": "צוויטריון, עקומות טיטרציה וחישוב הנקודה האיזואלקטרית (pI)",
+          "diagramId": "biochem_ch03_unit2_zwitterion_titration_pi",
+          "diagramCaption": "איור 2: עקומות הטיטרציה והנקודה האיזואלקטרית (pI) של גליצין (pK₁ = 2.34, pK₂ = 9.60 → pI = 5.97), גלוטמט (pI = 3.22) והיסטידין (pI = 7.59), והשפעת הסביבה הכימית על pKa (Lehninger 8e Figs. 3-9..3-12, PDF pp. 373–378).",
+          "sentences": [
+            "ב-pH ניטרלי חומצת אמינו קיימת כצוויטריון אמפוטרי.",
+            "בגליצין משיכת אלקטרונים מורידה את pK₁ ל-2.34 ואת pK₂ ל-9.60, והנקודה האיזואלקטרית שבה המטען נטו מתאפס היא pI = 1/2(2.34 + 9.60) = 5.97. בחומצות אמינו בעלות קבוצת R מתייננת, ה-pI הוא ממוצע שני ערכי ה-pKa התוחמים את הצוויטריון הניטרלי: בגלוטמט pI = 1/2(2.19 + 4.25) = 3.22 ובהיסטידין pI = 1/2(6.00 + 9.17) = 7.59."
+          ],
+          "originalMapping": [
+            {
+              "original": "At neutral pH, monoamino monocarboxylic amino acids exist as amphoteric dipolar ions (zwitterions); in glycine, electron withdrawal lowers pK1 (—COOH) to 2.34 and pK2 (—NH3+) to 9.60, giving an isoelectric point pI = 1/2(2.34 + 9.60) = 5.97.",
+              "simplified": "ב-pH ניטרלי חומצת אמינו קיימת כצוויטריון אמפוטרי."
+            },
+            {
+              "original": "For amino acids with ionizable R groups, pI is the mean of the two pKa values flanking the neutral zwitterion: glutamate pI = 1/2(2.19 + 4.25) = 3.22, and histidine pI = 1/2(6.00 + 9.17) = 7.59 (only His buffers significantly near neutral pH).",
+              "simplified": "בגליצין משיכת אלקטרונים מורידה את pK₁ ל-2.34 ואת pK₂ ל-9.60, והנקודה האיזואלקטרית שבה המטען נטו מתאפס היא pI = 1/2(2.34 + 9.60) = 5.97. בחומצות אמינו בעלות קבוצת R מתייננת, ה-pI הוא ממוצע שני ערכי ה-pKa התוחמים את הצוויטריון הניטרלי: בגלוטמט pI = 1/2(2.19 + 4.25) = 3.22 ובהיסטידין pI = 1/2(6.00 + 9.17) = 7.59."
+            }
+          ]
+        },
+        {
+          "type": "mini_quiz",
+          "quizNum": 1,
+          "totalQuizzes": 3,
+          "coversSteps": "שלבים 1–2",
+          "question": "לחומצת האמינו היסטידין שלושה ערכי pKa: pK₁ = 1.82 (α-COOH), pKR = 6.00 (אימידזול) ו-pK₂ = 9.17 (α-NH₃⁺). מהי הנקודה האיזואלקטרית (pI) של היסטידין ולאיזו אלקטרודה היא תנדוד ב-pH 5.0?",
+          "options": [
+            "pI = 3.91 (ממוצע pK₁ ו-pKR); ב-pH 5.0 היא תנדוד לאנודה (+), בניגוד למדידות הפיזיקליות והביוכימיות המדויקות המוצגות בפרק.",
+            "pI = 7.59 (ממוצע pKR = 6.00 ו-pK₂ = 9.17 התוחמים את הצורה בעלת מטען נטו 0); ב-pH 5.0 (הנמוך מה-pI) המטען נטו שלה חיובי והיא תנדוד לקתודה (−).",
+            "pI = 5.66 (ממוצע כל שלושת ערכי ה-pKa); ב-pH 5.0 המטען שלה הוא אפס, דבר הסותר את ממצאי הניסויים הקלאסיים ואת נתוני המבנה המולקולרי.",
+            "pI = 6.00; ב-pH 5.0 היא טעונה שלילית ותנדוד לאנודה (+), אף שתהליך כזה אינו מתרחש בתנאי מצב עמיד פיזיולוגיים בתא החי, בניגוד לנתוני הפרק ומנגנוניו המולקולריים."
+          ],
+          "correctIndex": 1,
+          "simpleReteach": "לפי Fig. 3-12b (PDF p. 378), הצורה הניטרלית (מטען 0) של היסטידין מתקבלת לאחר דה-פרוטונציה של הקרבוקסיל (—COO⁻, מטען −1) ושל האימידזול (מטען 0) בעוד ה-α-אמינו עודנו פרוטונטי (—NH₃⁺, מטען +1). לכן pI = 1/2(pKR + pK₂) = 1/2(6.00 + 9.17) = 7.59. ב-pH 5.0 קטן מ-pI המטען נטו חיובי והמולקולה נעה לקתודה השלילית.",
+          "correctExplanation": "מצוין! לפי Fig. 3-12b (PDF p. 378), הצורה הניטרלית (מטען 0) של היסטידין מתקבלת לאחר דה-פרוטונציה של הקרבוקסיל (—COO⁻, מטען −1) ושל האימידזול (מטען 0) בעוד ה-α-אמינו עודנו פרוטונטי (—NH₃⁺, מטען +1). לכן pI = 1/2(pKR + pK₂) = 1/2(6.00 + 9.17) = 7.59. ב-pH 5.0 קטן מ-pI המטען נטו חיובי והמולקולה נעה לקתודה השלילית."
+        },
+        {
+          "type": "concept",
+          "conceptNum": 3,
+          "totalConcepts": 5,
+          "title": "הקשר הפפטידי, אומדן מסת שייר (110), פרוטומרים וחלבונים מצומדים",
+          "diagramId": "biochem_ch03_unit3_peptide_bond_conjugated",
+          "diagramCaption": "איור 3: יצירת הקשר הפפטידי בדחיסה (t1/2 ≈ 7 שנים), כיווניות N → C וקבוצות מתייננות בטטרפפטיד, חישוב מסת שייר ממוצעת (128 − 18 = 110), וחלבונים מצומדים (Lehninger 8e Figs. 3-13..3-15, Tables 3-2..3-4, PDF pp. 380–391).",
+          "sentences": [
+            "הקשר הפפטידי נוצר בדחיסה (הוצאת מים, Mr 18) ובעל t1/2 ≈ 7 שנים.",
+            "מאחר שהמשקל הממוצע המשוקלל של חומצת אמינו בחלבון הוא 128, משקלו הממוצע של שייר בפוליפפטיד הוא 128 - 18 = 110. חלבונים אוליגומריים מורכבים מפרוטומרים (כהמוגלובין α₂β₂), וחלבונים מצומדים מכילים קבוצות פרוסתטיות (הם, ליפידים, סוכרים, פלבין או מתכות)."
+          ],
+          "originalMapping": [
+            {
+              "original": "Peptide bonds form by condensation (eliminating H2O, Mr 18) and are kinetically stable with an intracellular half-life t1/2 of about 7 years; sequences are written N-terminus (left) to C-terminus (right), and only terminal groups plus ionizable R groups determine peptide pI.",
+              "simplified": "הקשר הפפטידי נוצר בדחיסה (הוצאת מים, Mr 18) ובעל t1/2 ≈ 7 שנים."
+            },
+            {
+              "original": "Dividing a simple protein's molecular weight by 110 (weighted mean amino acid Mr 128 minus 18 for water) estimates residue number; oligomeric proteins consist of protomers (e.g., hemoglobin α2β2, 574 residues, Mr 64,500; titin has 26,926 residues), and conjugated proteins contain prosthetic groups (Table 3-4).",
+              "simplified": "מאחר שהמשקל הממוצע המשוקלל של חומצת אמינו בחלבון הוא 128, משקלו הממוצע של שייר בפוליפפטיד הוא 128 - 18 = 110. חלבונים אוליגומריים מורכבים מפרוטומרים (כהמוגלובין α₂β₂), וחלבונים מצומדים מכילים קבוצות פרוסתטיות (הם, ליפידים, סוכרים, פלבין או מתכות)."
+            }
+          ]
+        },
+        {
+          "type": "concept",
+          "conceptNum": 4,
+          "totalConcepts": 5,
+          "title": "כרומטוגרפיה, אלקטרופורזה (SDS-PAGE, 2D-PAGE) ופעילות סגולית",
+          "diagramId": "biochem_ch03_unit4_chromatography_electrophoresis",
+          "diagramCaption": "איור 4: שלוש שיטות הכרומטוגרפיה (חילוף יונים, סינון ג׳ל שבו חלבונים גדולים יוצאים ראשונים, וזיקה), אלקטרופורזה דו-ממדית (IEF + SDS-PAGE עם 1.4 g SDS/g), ופעילות סגולית (units/mg) (Lehninger 8e Figs. 3-17..3-22, Table 3-5, PDF pp. 397–414).",
+          "sentences": [
+            "בניקוי חלבון עוברים מהמלחה החוצה ב-(NH₄)₂SO₄ ודיאליזה לכרומטוגרפיית חילוף יונים (במחליף קטיונים שלילי חלבונים שליליים יוצאים ראשונים), סינון ג׳ל (שבו חלבונים גדולים אינם נכנסים לנקבוביות החרוזים ויוצאים ראשונים!) וזיקה.",
+            "ב-SDS-PAGE החלבון קושר 1.4 ממשקלו ב-SDS ומופרד לפי מסה בלבד, וב-2D-PAGE משלבים IEF (לפי pI) עם SDS-PAGE (לפי Mr). ניקיון האנזים נמדד לפי הפעילות הסגולית (units/mg)."
+          ],
+          "originalMapping": [
+            {
+              "original": "Protein purification proceeds from crude extract, ammonium sulfate salting out, and dialysis to column chromatography: cation-exchange resins (negatively charged) retard positively charged proteins so negatively charged proteins elute first; size-exclusion chromatography elutes large proteins first; and affinity chromatography binds specific ligands.",
+              "simplified": "בניקוי חלבון עוברים מהמלחה החוצה ב-(NH₄)₂SO₄ ודיאליזה לכרומטוגרפיית חילוף יונים (במחליף קטיונים שלילי חלבונים שליליים יוצאים ראשונים), סינון ג׳ל (שבו חלבונים גדולים אינם נכנסים לנקבוביות החרוזים ויוצאים ראשונים!) וזיקה."
+            },
+            {
+              "original": "SDS-PAGE binds ~1.4 g SDS per gram of protein (~1 SDS per residue) to separate purely by Mr (linear log Mr vs migration), and 2D-PAGE combines isoelectric focusing (pI) with SDS-PAGE (Mr); purification is tracked by specific activity (enzyme units per mg total protein, where 1 unit transforms 1.0 µmol/min at 25 °C).",
+              "simplified": "ב-SDS-PAGE החלבון קושר 1.4 ממשקלו ב-SDS ומופרד לפי מסה בלבד, וב-2D-PAGE משלבים IEF (לפי pI) עם SDS-PAGE (לפי Mr). ניקיון האנזים נמדד לפי הפעילות הסגולית (units/mg)."
+            }
+          ]
+        },
+        {
+          "type": "mini_quiz",
+          "quizNum": 2,
+          "totalQuizzes": 3,
+          "coversSteps": "שלבים 3–4",
+          "question": "ביוכימאי מפריד שני פפטידים ב-pH 7.0 באמצעות עמודת שרף מחליף קטיונים (Cation-exchange resin): לפפטיד A יש pI = 5.1 ולפפטיד B יש pI = 7.8 (Worked Example 3-1). איזה פפטיד ייצא (Elute) ראשון מהעמודה, ואיזה חלבון יוצא ראשון בעמודת סינון ג׳ל (Size-exclusion chromatography)?",
+          "options": [
+            "פפטיד B ייצא ראשון ממחליף הקטיונים; בסינון ג׳ל החלבונים הקטנים ביותר יוצאים ראשונים, בניגוד למדידות הפיזיקליות והביוכימיות המדויקות המוצגות בפרק.",
+            "פפטיד A ייצא ראשון ממחליף הקטיונים; בסינון ג׳ל חלבונים גדולים וקטנים יוצאים יחד באותו זמן, תוך התעלמות מהאילוצים התרמודינמיים והסטריאוכימיים של המערכת התאית.",
+            "פפטיד A ייצא ראשון ממחליף הקטיונים השלילי (המעכב את פפטיד B החיובי); ובסינון ג׳ל החלבונים הגדולים ביותר יוצאים ראשונים משום שאינם נכנסים לנקבוביות החרוזים.",
+            "שני הפפטידים ייקשרו לצמיתות למחליף הקטיונים; בסינון ג׳ל ההפרדה מבוססת על pI בלבד, אף שתהליך כזה אינו מתרחש בתנאי מצב עמיד פיזיולוגיים בתא החי."
+          ],
+          "correctIndex": 2,
+          "simpleReteach": "לפי Worked Example 3-1 (PDF pp. 399–400), שרף מחליף קטיונים נושא מטענים שליליים ולכן קושר ומעכב את פפטיד B החיובי (pI 7.8 גדול מ-7.0), בעוד פפטיד A השלילי (pI 5.1 קטן מ-7.0) יוצא ראשון. בסינון ג׳ל (PDF p. 400), חלבונים גדולים אינם יכולים להיכנס לנקבוביות החרוזים ועוברים מסלול קצר ומהיר יותר ולכן יוצאים ראשונים.",
+          "correctExplanation": "מצוין! לפי Worked Example 3-1 (PDF pp. 399–400), שרף מחליף קטיונים נושא מטענים שליליים ולכן קושר ומעכב את פפטיד B החיובי (pI 7.8 גדול מ-7.0), בעוד פפטיד A השלילי (pI 5.1 קטן מ-7.0) יוצא ראשון. בסינון ג׳ל (PDF p. 400), חלבונים גדולים אינם יכולים להיכנס לנקבוביות החרוזים ועוברים מסלול קצר ומהיר יותר ולכן יוצאים ראשונים."
+        },
+        {
+          "type": "concept",
+          "conceptNum": 5,
+          "totalConcepts": 5,
+          "title": "ריצוף חלבונים, ספקטרומטריית מסות (MS/MS), סינתזת מריפילד ואבולוציה מולקולרית",
+          "diagramId": "biochem_ch03_unit5_sequencing_ms_evolution",
+          "diagramCaption": "איור 5: ביקוע ספציפי של פוליפפטידים (Trypsin, Chymotrypsin, CNBr), ריצוף ב-Tandem MS/MS (יוני b ו-y), סינתזת מריפילד (C → N עם Fmoc), ואורתולוגים מול פרלוגים (Lehninger 8e Figs. 3-26..3-32, Table 3-6, PDF pp. 421–447).",
+          "sentences": [
+            "המבנה הראשוני מפוענח על ידי שבירת קשרי דיסולפיד (DTT + iodoacetate או performic acid), ביקוע ספציפי (Trypsin ב-Lys/Arg (C), Chymotrypsin ב-Phe/Trp/Tyr (C), CNBr ב-Met (C)), וריצוף בדגרדציית אדמן או ב-Tandem MS/MS (היוצר יוני b ו-y בתא התנגשות).",
+            "בסינתזת מריפילד (1962) על מצע מוצק עם הגנת Fmoc, הפפטיד נבנה מהקצה ה-C לקצה ה-N. השוואת רצפים מזהה רצפי קונצנזוס (P loop, EF hand), פרלוגים (באותו מין), אורתולוגים (במינים שונים, כמו EF-1α / EF-Tu) ורצפי חתימה אבולוציוניים."
+          ],
+          "originalMapping": [
+            {
+              "original": "Primary structure (first sequenced in insulin by Sanger in 1953) is analyzed by cleaving disulfide bonds (performic acid or DTT + iodoacetate), specific fragmentation (trypsin at Lys/Arg [C], chymotrypsin at Phe/Trp/Tyr [C], cyanogen bromide at Met [C]), Edman degradation, and tandem MS/MS (yielding b-type and y-type ions in an Ar/He collision cell; Leu/Ile are isobaric).",
+              "simplified": "המבנה הראשוני מפוענח על ידי שבירת קשרי דיסולפיד (DTT + iodoacetate או performic acid), ביקוע ספציפי (Trypsin ב-Lys/Arg (C), Chymotrypsin ב-Phe/Trp/Tyr (C), CNBr ב-Met (C)), וריצוף בדגרדציית אדמן או ב-Tandem MS/MS (היוצר יוני b ו-y בתא התנגשות)."
+            },
+            {
+              "original": "Merrifield solid-phase peptide synthesis (1962) uses Fmoc protection and proceeds from C-terminus to N-terminus (opposite to ribosomal synthesis); sequence alignments and logos (P loop [AG]-x(4)-G-K-[ST], EF hand) distinguish paralogs (same species) from orthologs (different species, e.g., EF-1α/EF-Tu with a 12-residue archaeal/eukaryotic signature sequence).",
+              "simplified": "בסינתזת מריפילד (1962) על מצע מוצק עם הגנת Fmoc, הפפטיד נבנה מהקצה ה-C לקצה ה-N. השוואת רצפים מזהה רצפי קונצנזוס (P loop, EF hand), פרלוגים (באותו מין), אורתולוגים (במינים שונים, כמו EF-1α / EF-Tu) ורצפי חתימה אבולוציוניים."
+            }
+          ]
+        },
+        {
+          "type": "mini_quiz",
+          "quizNum": 3,
+          "totalQuizzes": 3,
+          "coversSteps": "שלבים 4–5",
+          "question": "מהו כיוון הבנייה של פפטיד בסינתזה כימית על מצע מוצק לפי שיטת מריפילד (Fig. 3-30), וכיצד מוגדרים החלבונים ההומולוגיים EF-1α (באיקריוטים) ו-EF-Tu (בחיידקים)?",
+          "options": [
+            "הסינתזה הכימית מתקדמת מהקצה הקרבוקסילי (C, המעוגן לשרף המוצק) אל הקצה האמיני (N) תוך שימוש בקבוצת ההגנה Fmoc — הפוך מכיוון הסינתזה in vivo; EF-1α ו-EF-Tu הם אורתולוגים.",
+            "הסינתזה הכימית מתקדמת מהקצה האמיני (N) לקצה הקרבוקסילי (C) זהה לריבוזום; EF-1α ו-EF-Tu הם פרלוגים (Paralogs), בניגוד לנתוני הפרק ומנגנוניו המולקולריים.",
+            "הסינתזה הכימית מתבצעת בפאזה גזית בתוך מכשיר ESI-MS; EF-1α ו-EF-Tu אינם חולקים אב קדמון משותף, דבר הסותר את ממצאי הניסויים הקלאסיים ואת נתוני המבנה המולקולרי.",
+            "הסינתזה הכימית מחברת חומצות אמינו באמצעות האנזים טריפסין; EF-1α ו-EF-Tu הם אננטיומרים מסוג D, אף שתהליך כזה אינו מתרחש בתנאי מצב עמיד פיזיולוגיים בתא החי."
+          ],
+          "correctIndex": 0,
+          "simpleReteach": "לפי Fig. 3-30 (PDF p. 436), בסינתזת מריפילד הקצה הקרבוקסילי מעוגן לחרוז הפולימר והשרשרת נבנית מהקצה ה-C אל הקצה ה-N עם הגנת Fmoc — הפוך מכיוון התרגום בתא. לפי PDF p. 444, הומולוגים במינים שונים כמו EF-1α ו-EF-Tu נקראים אורתולוגים (Orthologs), ואילו הומולוגים באותו מין נקראים פרלוגים (Paralogs).",
+          "correctExplanation": "מצוין! לפי Fig. 3-30 (PDF p. 436), בסינתזת מריפילד הקצה הקרבוקסילי מעוגן לחרוז הפולימר והשרשרת נבנית מהקצה ה-C אל הקצה ה-N עם הגנת Fmoc — הפוך מכיוון התרגום בתא. לפי PDF p. 444, הומולוגים במינים שונים כמו EF-1α ו-EF-Tu נקראים אורתולוגים (Orthologs), ואילו הומולוגים באותו מין נקראים פרלוגים (Paralogs)."
+        }
+      ]
+    },
+    "lesson_biochemistry-ch-04": {
+      "lessonId": "lesson_biochemistry-ch-04",
+      "chapterId": "biochemistry-ch-04",
+      "title": "המבנה התלת-ממדי של חלבונים — מבנה שניוני, שלישוני, רביעוני וקיפול",
+      "needsVerification": [],
+      "steps": [
+        {
+          "type": "concept",
+          "conceptNum": 1,
+          "totalConcepts": 5,
+          "title": "יציבות שולית, גשרי מלח ומישוריות הקשר הפפטידי (φ, ψ, ω)",
+          "diagramId": "biochem_ch04_unit1_peptide_plane_dihedrals",
+          "diagramCaption": "איור 1: רזוננס ומישוריות הקבוצה הפפטידית (C—N = 1.32 Å), זוויות הפיתול φ (N—C_α), ψ (C_α—C) ו-ω (99.6% trans), וייצוב הליבה ההידרופובית וגשרי המלח (ε ≈ 4) (Lehninger 8e Figs. 4-1, 4-2, PDF pp. 476–491).",
+          "sentences": [
+            "המבנה הנטיבי של חלבון יציב ב-5–65 kJ/mol בלבד מעל המצב הלא-מקופל ומיוצב בעיקר על ידי האפקט ההידרופובי, קשרי מימן שיתופיים, גשרי מלח (שחוזקם עולה מאוד בליבת החלבון בעלת ε ≈ 4 לעומת ε ≈ 80 במים) וואן דר ואלס (0.3–0.6 nm).",
+            "רזוננס בקשר הפפטידי C—N (1.32 Å) מחזיק את 6 אטומי הקבוצה הפפטידית במישור קשיח (99.6% בתצורת trans, ω = ± 180°), כך שהסיבוב בשלד מתרחש רק סביב N—C_α (זווית φ) ו-C_α—C (זווית ψ)."
+          ],
+          "originalMapping": [
+            {
+              "original": "Native proteins are only marginally stable (ΔG of 5 to 65 kJ/mol between folded and unfolded states) and are stabilized predominantly by the hydrophobic effect, cooperative hydrogen bonds, van der Waals interactions (0.3–0.6 nm), and buried salt bridges strengthened in the low-dielectric protein interior (ε ≈ 4 vs ε ≈ 80 in water).",
+              "simplified": "המבנה הנטיבי של חלבון יציב ב-5–65 kJ/mol בלבד מעל המצב הלא-מקופל ומיוצב בעיקר על ידי האפקט ההידרופובי, קשרי מימן שיתופיים, גשרי מלח (שחוזקם עולה מאוד בליבת החלבון בעלת ε ≈ 4 לעומת ε ≈ 80 במים) וואן דר ואלס (0.3–0.6 nm)."
+            },
+            {
+              "original": "Pauling and Corey showed that resonance gives the peptide C—N bond (1.32 Å) partial double-bond character, keeping the six-atom peptide group planar and rigid (99.6% trans, ω = ±180°); backbone rotation occurs around N—Cα (φ) and Cα—C (ψ).",
+              "simplified": "רזוננס בקשר הפפטידי C—N (1.32 Å) מחזיק את 6 אטומי הקבוצה הפפטידית במישור קשיח (99.6% בתצורת trans, ω = ± 180°), כך שהסיבוב בשלד מתרחש רק סביב N—C_α (זווית φ) ו-C_α—C (זווית ψ)."
+            }
+          ]
+        },
+        {
+          "type": "concept",
+          "conceptNum": 2,
+          "totalConcepts": 5,
+          "title": "סליל α, משטחי β, פניות β, דיאגרמת רמצ׳נדרן ו-CD",
+          "diagramId": "biochem_ch04_unit2_secondary_ramachandran_cd",
+          "diagramCaption": "איור 2: סליל α (3.6 שיירים/סיבוב, 5.4 Å, דיפול חשמלי), משטח β אנטי-מקביל (7.0 Å) ומקביל (6.5 Å), פניית β בת 4 שיירים, דיאגרמת רמצ׳נדרן וספקטרום CD ב-190–250 nm (Lehninger 8e Figs. 4-3..4-9, Table 4-1, PDF pp. 494–513).",
+          "sentences": [
+            "בסליל α ימני יש 3.6 שיירים ו-5.4 Å לסיבוב (1.5 Å לשייר) וקשרי מימן בין i ל-i+4; ל-Ala הנטייה הגבוהה ביותר ליצור סליל ול-Pro ו-Gly הנמוכה ביותר, ולסליל דיפול חשמלי (+ בקצה ה-N, − בקצה ה-C).",
+            "משטחי β הם אנטי-מקבילים (7.0 Å, נפוצים פי 2) או מקבילים (6.5 Å), ומחוברים בפניות β בנות 4 שיירים (180°, קשר מימן 1 ↔ 4) העשירות ב-Gly וב-cis-Pro (~6%). דיאגרמת רמצ׳נדרן מציגה את תחומי φ, ψ המותרים (Gly חורג מהם), ו-CD ב-190–250 nm מודד את תכולת המבנים השניוניים."
+          ],
+          "originalMapping": [
+            {
+              "original": "The right-handed α helix (φ = −57°, ψ = −47°) has 3.6 residues and 5.4 Å per turn (1.5 Å/residue; 80 residues = 120 Å = 12 nm) with i to i+4 hydrogen bonds and a macro-dipole (positive N-terminus, negative C-terminus); Ala has the highest α-helix propensity whereas Pro and Gly destabilize α helices.",
+              "simplified": "בסליל α ימני יש 3.6 שיירים ו-5.4 Å לסיבוב (1.5 Å לשייר) וקשרי מימן בין i ל-i+4; ל-Ala הנטייה הגבוהה ביותר ליצור סליל ול-Pro ו-Gly הנמוכה ביותר, ולסליל דיפול חשמלי (+ בקצה ה-N, − בקצה ה-C)."
+            },
+            {
+              "original": "β sheets are antiparallel (7.0 Å repeat, in-line H-bonds, twice as common) or parallel (6.5 Å repeat), connected by 4-residue 180° β turns (1 ↔ 4 H-bond, enriched in Gly and ~6% cis-Pro); Ramachandran plots map allowed φ/ψ regions (Gly falls outside) and circular dichroism (190–250 nm) measures secondary structure.",
+              "simplified": "משטחי β הם אנטי-מקבילים (7.0 Å, נפוצים פי 2) או מקבילים (6.5 Å), ומחוברים בפניות β בנות 4 שיירים (180°, קשר מימן 1 ↔ 4) העשירות ב-Gly וב-cis-Pro (~6%). דיאגרמת רמצ׳נדרן מציגה את תחומי φ, ψ המותרים (Gly חורג מהם), ו-CD ב-190–250 nm מודד את תכולת המבנים השניוניים."
+            }
+          ]
+        },
+        {
+          "type": "mini_quiz",
+          "quizNum": 1,
+          "totalQuizzes": 3,
+          "coversSteps": "שלבים 1–2",
+          "question": "מהו אורכו (ב-Å וב-nm) של פוליפפטיד בן 80 שיירי חומצות אמינו המקופל כולו כסליל α ימני רציף יחיד (Worked Example 4-1), ואילו שיירי חומצות אמינו ייצבו את שני קצוות הדיפול החשמלי של סליל זה?",
+          "options": [
+            "אורך של 432 Å (43.2 nm); שיירי פרולין בקצה האמיני וגליצין בקצה הקרבוקסילי, בניגוד למדידות הפיזיקליות והביוכימיות המדויקות המוצגות בפרק.",
+            "אורך של 120 Å; שייר טעון שלילית (Asp/Glu) סמוך לקצה האמיני החיובי של דיפול הסליל, ושייר טעון חיובית (Lys/Arg) סמוך לקצה הקרבוקסילי השלילי.",
+            "אורך של 280 Å (28 nm); שייר טעון חיובית בקצה האמיני ושייר טעון שלילית בקצה הקרבוקסילי, בניגוד לנתוני הפרק ומנגנוניו המולקולריים.",
+            "אורך של 80 Å (8.0 nm); דיפול הסליל מתאפס לחלוטין בסליל ארוך מ-10 שיירים, אף שתהליך כזה אינו מתרחש בתנאי מצב עמיד פיזיולוגיים בתא החי."
+          ],
+          "correctIndex": 1,
+          "simpleReteach": "לפי Worked Example 4-1 (PDF p. 499), בסליל α אידיאלי יש 3.6 שיירים לסיבוב ופסיעה של 5.4 Å לסיבוב, כלומר 5.4 / 3.6 = 1.5 Å לשייר, ולכן 80 × 1.5 Å = 120 Å = 12 nm. לפי Fig. 4-4 (PDF pp. 501–502), לדיפול הסליל מטען חיובי חלקי בקצה ה-N (המיוצב על ידי חומצות אמינו שליליות) ומטען שלילי חלקי בקצה ה-C (המיוצב על ידי חומצות אמינו חיוביות).",
+          "correctExplanation": "מצוין! לפי Worked Example 4-1 (PDF p. 499), בסליל α אידיאלי יש 3.6 שיירים לסיבוב ופסיעה של 5.4 Å לסיבוב, כלומר 5.4 / 3.6 = 1.5 Å לשייר, ולכן 80 × 1.5 Å = 120 Å = 12 nm. לפי Fig. 4-4 (PDF pp. 501–502), לדיפול הסליל מטען חיובי חלקי בקצה ה-N (המיוצב על ידי חומצות אמינו שליליות) ומטען שלילי חלקי בקצה ה-C (המיוצב על ידי חומצות אמינו חיוביות)."
+        },
+        {
+          "type": "concept",
+          "conceptNum": 3,
+          "totalConcepts": 5,
+          "title": "חלבונים סיביים (α-קרטין, קולגן, משי), גלובולריים וחסרי מבנה (IDPs)",
+          "diagramId": "biochem_ch04_unit3_fibrous_globular_idp",
+          "diagramCaption": "איור 3: השוואת α-קרטין, קולגן (Gly–X–Y, סליל משולש ופעולת ויטמין C ב-prolyl 4-hydroxylase) ופיברואין המשי, קיפול המיוגלובין וחבית α/β, והקצה ה-C הלא-מסודר של p53 (Lehninger 8e Figs. 4-10..4-22, Box 4-2, PDF pp. 516–551).",
+          "sentences": [
+            "α-קרטין בנוי מסלילי α ימניים המלופפים בסליל-על שמאלי (5.15–5.20 Å) ומחוזקים בקשרי דיסולפיד.",
+            "קולגן (25%–35% מחלבוני היונקים) בנוי משלוש שרשראות שמאליות (3.0 שיירים לסיבוב, רצף Gly–X–Y) המלופפות לסליל משולש ימני; ויטמין C שומר על Fe²⁺ באנזים prolyl 4-hydroxylase ליצירת 4-Hyp בקונפורמציית C_γ-exo (מחסור גורם לצפדינה), והחלפת Gly בודד גורמת ל-Osteogenesis imperfecta או Ehlers-Danlos. חלבונים גלובולריים כמיוגלובין (8 סלילי α, צפיפות 0.75) בנויים ממוטיבים ומתחמים, ואילו IDPs (כגון p27 ו-p53) עשירים ב-Lys, Arg, Glu, Pro ומתקפלים בצורות שונות מול שותפים שונים."
+          ],
+          "originalMapping": [
+            {
+              "original": "Fibrous proteins include α-keratin (right-handed α helices in a left-handed coiled coil of 5.15–5.20 Å repeat cross-linked by disulfide bonds), collagen (25%–35% of mammalian protein; left-handed 3.0-residue/turn Gly–X–Y α chains in a right-handed triple helix with 640 Å fibril striations, requiring vitamin C to maintain Fe²⁺ in prolyl 4-hydroxylase for Cγ-exo 4-Hyp and disrupted by Gly substitutions in osteogenesis imperfecta and Ehlers-Danlos syndrome), and silk fibroin (antiparallel β sheets rich in Ala and Gly).",
+              "simplified": "α-קרטין בנוי מסלילי α ימניים המלופפים בסליל-על שמאלי (5.15–5.20 Å) ומחוזקים בקשרי דיסולפיד."
+            },
+            {
+              "original": "Globular myoglobin (Mr 16,700, 153 residues, 8 α helices מעל 70%, packing density 0.75) and hemoglobin (α2β2 tetramer, 141 and 146 residues) contrast with intrinsically disordered proteins (IDPs, up to 1/3 of human proteins, rich in Lys/Arg/Glu/Pro, e.g., p27 and the C-terminus of p53 with PONDR = 1.0 adopting 4 conformations); SCOP2 classifies ~1,400 folds and ~4,000 families into all α, all β, α/β, and α+β.",
+              "simplified": "קולגן (25%–35% מחלבוני היונקים) בנוי משלוש שרשראות שמאליות (3.0 שיירים לסיבוב, רצף Gly–X–Y) המלופפות לסליל משולש ימני; ויטמין C שומר על Fe²⁺ באנזים prolyl 4-hydroxylase ליצירת 4-Hyp בקונפורמציית C_γ-exo (מחסור גורם לצפדינה), והחלפת Gly בודד גורמת ל-Osteogenesis imperfecta או Ehlers-Danlos. חלבונים גלובולריים כמיוגלובין (8 סלילי α, צפיפות 0.75) בנויים ממוטיבים ומתחמים, ואילו IDPs (כגון p27 ו-p53) עשירים ב-Lys, Arg, Glu, Pro ומתקפלים בצורות שונות מול שותפים שונים."
+            }
+          ]
+        },
+        {
+          "type": "mini_quiz",
+          "quizNum": 2,
+          "totalQuizzes": 3,
+          "coversSteps": "שלבים 2–3",
+          "question": "מהו תפקידו המולקולרי המדויק של ויטמין C (Ascorbate) בביוסינתזה של קולגן לפי Box 4-2 ב-Lehninger 8e, ומדוע החלפת שייר גליצין (Gly) בודד ברצף Gly–X–Y היא הרסנית למבנה הקולגן?",
+          "options": [
+            "ויטמין C משמש כסובסטרט הישיר התורם את אטום החמצן להידרוקסילציה של פרולין; גליצין נדרש ליצירת קשרי דיסולפיד במרכז הסליל, בניגוד למדידות הפיזיקליות והביוכימיות המדויקות המוצגות בפרק.",
+            "ויטמין C מבקע את קשרי הפפטיד של פרולין בקולגן; גליצין נמצא אך ורק על פני השטח החיצוניים של סיב הקולגן, תוך התעלמות מהאילוצים התרמודינמיים והסטריאוכימיים של המערכת התאית, בניגוד לנתוני הפרק.",
+            "ויטמין C מחזר את יון הברזל המחומצן באתר הפעיל של האנזים prolyl 4-hydroxylase כדי להשיב את פעילותו ליצירת 4-hydroxyproline; ורק גליצין הקטן (R = H) יכול להתאים לצומת המגע ההדוק במרכז הסליל המשולש של הקולגן.",
+            "ויטמין C מזרז את הפיכת הקולגן למשטחי β כמו בפיברואין המשי; החלפת גליצין מגדילה את מסיסות הקולגן במים, אף שתהליך כזה אינו מתרחש בתנאי מצב עמיד פיזיולוגיים בתא החי, בניגוד לנתוני הפרק."
+          ],
+          "correctIndex": 2,
+          "simpleReteach": "לפי Box 4-2 (PDF pp. 524–525), בתגובת ההידרוקסילציה הרגילה של prolyl 4-hydroxylase אטום החמצן מגיע מ-O₂ תוך דה-קרבוקסילציה חמצונית של α-ketoglutarate; אך בתגובות לא-מצומדות יון ה-Fe²⁺ של האנזים מתחמצן ל-Fe³⁺ והאנזים מושבת, ואסקורבט (ויטמין C) דרוש לחיזור הברזל חזרה ל-Fe²⁺. לפי PDF pp. 521, 527–528, רק Gly הקטן נכנס במפגש הצפוף בין שלוש השרשראות, והחלפתו ב-Cys או Ser גורמת ל-Osteogenesis imperfecta או Ehlers-Danlos syndrome.",
+          "correctExplanation": "מצוין! לפי Box 4-2 (PDF pp. 524–525), בתגובת ההידרוקסילציה הרגילה של prolyl 4-hydroxylase אטום החמצן מגיע מ-O₂ תוך דה-קרבוקסילציה חמצונית של α-ketoglutarate; אך בתגובות לא-מצומדות יון ה-Fe²⁺ של האנזים מתחמצן ל-Fe³⁺ והאנזים מושבת, ואסקורבט (ויטמין C) דרוש לחיזור הברזל חזרה ל-Fe²⁺. לפי PDF pp. 521, 527–528, רק Gly הקטן נכנס במפגש הצפוף בין שלוש השרשראות, והחלפתו ב-Cys או Ser גורמת ל-Osteogenesis imperfecta או Ehlers-Danlos syndrome."
+        },
+        {
+          "type": "concept",
+          "conceptNum": 4,
+          "totalConcepts": 5,
+          "title": "ניסוי אנפינסן, פרדוקס לוינתל, שפרונים ומחלות קיפול שגוי",
+          "diagramId": "biochem_ch04_unit4_folding_chaperones_amyloid",
+          "diagramCaption": "איור 4: ניסוי הרנטורציה של אנפינסן בריבונוקלאז A (4 קשרי דיסולפיד), משפך האנרגיה החופשית, מחזור השפרון Hsp70/Hsp40/NEF ו-GroEL/GroES, ויצירת סיבי עמילואיד (7–10 nm) ופריונים (PrP(C) → PrPSc) (Lehninger 8e Figs. 4-23..4-29, Box 4-4, PDF pp. 554–579).",
+          "sentences": [
+            "רנטורציה ספונטנית של ריבונוקלאז A לאחר הרחקת אוריאה ו-β-mercaptoethanol (ניסוי אנפינסן) מוכיחה שהרצף קובע את המבנה השלישוני.",
+            "החלבון אינו דוגם באקראי 10¹⁰⁰ קונפורמציות (10⁷⁷ שנים — פרדוקס לוינתל) אלא מתקפל היררכית במורד משפך אנרגיה חופשית, לעתים בסיוע Hsp70/Hsp40 (תלוי-ATP), השפרונינים GroEL/GroES (Hsp60), PDI ו-PPI. קיפול שגוי מוביל לסיבי עמילואיד חוץ-תאיים בקוטר 7–10 nm העשירים במשטחי β הניצבים לציר הסיב (אלצהיימר amyloid-β, סוכרת סוג 2), לפירוק F508Δ CFTR בסיסטיק פיברוזיס, ולהמרת דומינו של פריונים (PrP(C) → PrPSc)."
+          ],
+          "originalMapping": [
+            {
+              "original": "Anfinsen's ribonuclease A experiment (reversible denaturation in urea + β-mercaptoethanol cleaving 4 disulfides to 8 Cys) proved that amino acid sequence determines tertiary structure; Levinthal's paradox (10¹⁰⁰ conformations requiring 10⁷⁷ years at 10⁻¹³ s vs ~5 s in E. coli) is resolved by hierarchical folding down a thermodynamic free-energy funnel.",
+              "simplified": "רנטורציה ספונטנית של ריבונוקלאז A לאחר הרחקת אוריאה ו-β-mercaptoethanol (ניסוי אנפינסן) מוכיחה שהרצף קובע את המבנה השלישוני."
+            },
+            {
+              "original": "Assisted folding uses Hsp70/Hsp40/NEF (ATP-driven), chaperonins GroEL/GroES (10%–15% of E. coli proteins, up to 30% under heat stress; eukaryotic Hsp60), PDI, and PPI; misfolding causes 7–10 nm cross-β amyloid fibrils (Alzheimer amyloid-β and tau, Parkinson α-synuclein Lewy bodies, Huntington polyglutamine, type 2 diabetes), cystic fibrosis (F508Δ CFTR treated with lumacaftor), and prion diseases (PrP^C → PrP^Sc domino conversion, Mr 28,000).",
+              "simplified": "החלבון אינו דוגם באקראי 10¹⁰⁰ קונפורמציות (10⁷⁷ שנים — פרדוקס לוינתל) אלא מתקפל היררכית במורד משפך אנרגיה חופשית, לעתים בסיוע Hsp70/Hsp40 (תלוי-ATP), השפרונינים GroEL/GroES (Hsp60), PDI ו-PPI. קיפול שגוי מוביל לסיבי עמילואיד חוץ-תאיים בקוטר 7–10 nm העשירים במשטחי β הניצבים לציר הסיב (אלצהיימר amyloid-β, סוכרת סוג 2), לפירוק F508Δ CFTR בסיסטיק פיברוזיס, ולהמרת דומינו של פריונים (PrP(C) → PrPSc)."
+            }
+          ]
+        },
+        {
+          "type": "concept",
+          "conceptNum": 5,
+          "totalConcepts": 5,
+          "title": "קריסטלוגרפיית רנטגן, 2D-NMR, Cryo-EM וביולוגיה חישובית",
+          "diagramId": "biochem_ch04_unit5_structural_biology_methods",
+          "diagramCaption": "איור 5: שלוש שיטות הביולוגיה המבנית: קריסטלוגרפיית רנטגן (0.7–1.5 Å, החזרות → התמרת פורייה → מפת צפיפות אלקטרונים), 2D-NMR בתמיסה (NOESY דרך המרחב מול TOCSY), ו-Single-particle Cryo-EM בקרח זגוגי (Lehninger 8e Figs. 4-30..4-33, Box 4-5, PDF pp. 581–597).",
+          "sentences": [
+            "קריסטלוגרפיית רנטגן (0.7–1.5 Å) מפיקה מפת צפיפות אלקטרונים ברזולוציה אטומית מגביש חלבון באמצעות התמרת פורייה. 2D-NMR פועלת על חלבונים בתמיסה (¹H, ¹³C, ¹⁵N, ¹⁹F, ³¹P), מודדת מרחקים דרך המרחב ב-NOESY (NOE) וקשרים קוולנטיים ב-TOCSY, וחושפת דינמיקה ומצבי פרוטונציה.",
+            "Cryo-EM מקפיאה קומפלקסים גדולים או חלבוני ממברנה בקרח זגוגי וממצעת עשרות אלפי תמונות של חלקיקים בודדים (GroEL, Telomerase). כלים חישוביים (Rosetta@home, Foldit) מאפשרים חיזוי קיפול ותכנון אנזימים חדשים."
+          ],
+          "originalMapping": [
+            {
+              "original": "X-ray crystallography (wavelength 0.7–1.5 Å) converts crystal diffraction reflections via a Fourier transform into an atomic-resolution electron-density map, while 2D-NMR in solution (¹H, ¹³C, ¹⁵N, ¹⁹F, ³¹P) measures through-space NOE distances (NOESY) and covalent couplings (TOCSY) to reveal conformational ensembles and dynamics.",
+              "simplified": "קריסטלוגרפיית רנטגן (0.7–1.5 Å) מפיקה מפת צפיפות אלקטרונים ברזולוציה אטומית מגביש חלבון באמצעות התמרת פורייה. 2D-NMR פועלת על חלבונים בתמיסה (¹H, ¹³C, ¹⁵N, ¹⁹F, ³¹P), מודדת מרחקים דרך המרחב ב-NOESY (NOE) וקשרים קוולנטיים ב-TOCSY, וחושפת דינמיקה ומצבי פרוטונציה."
+            },
+            {
+              "original": "Cryo-electron microscopy (cryo-EM) quick-freezes single particles in vitreous ice and computationally combines tens of thousands of 2D projections to solve large dynamic complexes and membrane proteins (e.g., GroEL and the 10.2 Å human telomerase structure by Nogales and Collins), complemented by in silico molecular dynamics (Karplus, Levitt, Warshel) and crowdsourced protein design (Baker's Rosetta@home and Foldit Diels-Alderase).",
+              "simplified": "Cryo-EM מקפיאה קומפלקסים גדולים או חלבוני ממברנה בקרח זגוגי וממצעת עשרות אלפי תמונות של חלקיקים בודדים (GroEL, Telomerase). כלים חישוביים (Rosetta@home, Foldit) מאפשרים חיזוי קיפול ותכנון אנזימים חדשים."
+            }
+          ]
+        },
+        {
+          "type": "mini_quiz",
+          "quizNum": 3,
+          "totalQuizzes": 3,
+          "coversSteps": "שלבים 4–5",
+          "question": "חוקר מעוניין (א) למדוד את הדינמיקה של חלבון קטן בתמיסה ולקבוע את מצב הפרוטונציה (pKa) של שייר היסטידין באתר הפעיל שלו; ו-(ב) לפענח את המבנה התלת-ממדי של קומפלקס חלבוני ממברנלי ענק ודינמי (11 MDa) שאינו ניתן לגיבוש (Problem 15, PDF p. 609). אילו שיטות ביולוגיה מבנית מתאימות ביותר לשתי משימות אלו?",
+          "options": [
+            "משימה (א): תהודה מגנטית גרעינית; משימה (ב): מיקרוסקופיית אלקטרונים קריוגנית (Cryo-EM, המקפיאה חלקיקים בודדים בקרח זגוגי ללא צורך בגיבוש).",
+            "משימה (א): קריסטלוגרפיית רנטגן של גביש קפוא; משימה (ב): ספקטרוסקופיית Circular Dichroism (CD) ב-220 nm, בניגוד לנתוני הפרק.",
+            "משימה (א): SDS-PAGE; משימה (ב): 2D-NMR בתמיסה, דבר הסותר את ממצאי הניסויים הקלאסיים ואת נתוני המבנה המולקולרי.",
+            "משימה (א): Cryo-EM; משימה (ב): קריסטלוגרפיית רנטגן באור נראה (400–700 nm), בניגוד לנתוני הפרק ומנגנוניו המולקולריים."
+          ],
+          "correctIndex": 0,
+          "simpleReteach": "לפי PDF pp. 589–597 ו-Problem 15 (PDF p. 609), NMR היא השיטה הנערכת בתמיסה ומספקת מידע ישיר על הסביבה הכימית ומצב היינון של גרעינים בודדים ועל דינמיקת החלבון, ואילו Cryo-EM בקרח זגוגי היא שיטת הבחירה לקומפלקסים ענקיים ודינמיים (כמו המנוע השוטוני בן 11 MDa או טלומראז) ולחלבוני ממברנה המסרבים להתגבש.",
+          "correctExplanation": "מצוין! לפי PDF pp. 589–597 ו-Problem 15 (PDF p. 609), NMR היא השיטה הנערכת בתמיסה ומספקת מידע ישיר על הסביבה הכימית ומצב היינון של גרעינים בודדים ועל דינמיקת החלבון, ואילו Cryo-EM בקרח זגוגי היא שיטת הבחירה לקומפלקסים ענקיים ודינמיים (כמו המנוע השוטוני בן 11 MDa או טלומראז) ולחלבוני ממברנה המסרבים להתגבש."
+        }
+      ]
+    },
+    "lesson_biochemistry-ch-05": {
+      "lessonId": "lesson_biochemistry-ch-05",
+      "chapterId": "biochemistry-ch-05",
+      "title": "תפקוד חלבונים — קישור הפיך לליגנד, מערכת החיסון ומנועים מולקולריים",
+      "needsVerification": [],
+      "steps": [
+        {
+          "type": "concept",
+          "conceptNum": 1,
+          "totalConcepts": 5,
+          "title": "קבוצת ההם, מיוגלובין וכימות קישור חלבון-ליגנד (Kd ו-P50)",
+          "diagramId": "biochem_ch05_unit1_heme_myoglobin_kd",
+          "diagramCaption": "איור 1: מבנה קבוצת ההם (Fe²⁺ עם 6 קשרי קואורדינציה, His F8 פרוקסימלי ו-His E7 דיסטלי המייצב O₂ בקשר מימן ומוריד את יחס הזיקה CO/O₂ מ-20,000 ל-40), והעקומה ההיפרבולית של מיוגלובין (Y = pO₂ / (pO₂ + P₅₀) עם P₅₀ = 0.26 kPa) (Lehninger 8e Figs. 5-1..5-5, PDF pp. 620–641).",
+          "sentences": [
+            "בקבוצת ההם (Protoporphyrin IX), יון ה-Fe²⁺ יוצר 6 קשרי קואורדינציה (4 לחנקני הטבעת, החמישי ל-Proximal His [His93 / His F8] והשישי ל-O₂), ושייר ה-Distal His (His64 / His E7) במיוגלובין (Mr 16,700, 153 שיירים, 8 סלילי α) יוצר קשר מימן המייצב אלקטרוסטטית את Fe–O₂ פי ~500 ומקטין את יחס הזיקה CO/O₂ מפי 20,000 בהם חופשי לפי ~40 במיוגלובין.",
+            "שבר אתרי הקישור התפוסים מתואר על ידי ההיפרבולה Y = [L] / ([L] + Kd) (או Y = pO₂ / (pO₂ + P₅₀) עם P₅₀ = 0.26 kPa במיוגלובין), שבה [L] = Kd ב-Y = 0.5 ו-[L] = 9 Kd ב-Y = 0.9, וכניסת החמצן לכיס ההם הקבור מתאפשרת הודות לתנודות \"נשימה\" (Breathing) בסקאלת ננו-שניות."
+          ],
+          "originalMapping": [
+            {
+              "original": "In heme (protoporphyrin IX), Fe²⁺ has six coordination bonds (four to porphyrin nitrogens, the fifth to proximal His93/His F8, and the sixth to O2); in myoglobin (Mr 16,700, 153 residues, 8 α helices), distal His64/His E7 hydrogen-bonds to bound O2, enhancing O2 affinity ~500-fold and reducing CO vs O2 affinity from מעל 20,000-fold in free heme to ~40-fold.",
+              "simplified": "בקבוצת ההם (Protoporphyrin IX), יון ה-Fe²⁺ יוצר 6 קשרי קואורדינציה (4 לחנקני הטבעת, החמישי ל-Proximal His [His93 / His F8] והשישי ל-O₂), ושייר ה-Distal His (His64 / His E7) במיוגלובין (Mr 16,700, 153 שיירים, 8 סלילי α) יוצר קשר מימן המייצב אלקטרוסטטית את Fe–O₂ פי ~500 ומקטין את יחס הזיקה CO/O₂ מפי 20,000 בהם חופשי לפי ~40 במיוגלובין."
+            },
+            {
+              "original": "Fractional saturation follows the rectangular hyperbola Y = [L]/([L] + Kd) (or Y = pO2/(pO2 + P50) with P50 = 0.26 kPa for myoglobin), where [L] = Kd at Y = 0.5 and [L] = 9 Kd at Y = 0.9, while nanosecond protein breathing motions allow O2 entry and exit.",
+              "simplified": "שבר אתרי הקישור התפוסים מתואר על ידי ההיפרבולה Y = [L] / ([L] + Kd) (או Y = pO₂ / (pO₂ + P₅₀) עם P₅₀ = 0.26 kPa במיוגלובין), שבה [L] = Kd ב-Y = 0.5 ו-[L] = 9 Kd ב-Y = 0.9, וכניסת החמצן לכיס ההם הקבור מתאפשרת הודות לתנודות \"נשימה\" (Breathing) בסקאלת ננו-שניות."
+            }
+          ]
+        },
+        {
+          "type": "concept",
+          "conceptNum": 2,
+          "totalConcepts": 5,
+          "title": "המוגלובין (α₂β₂), המעבר האלוסטרי T → R ומשוואת היל (nH ≈ 3)",
+          "diagramId": "biochem_ch05_unit2_hemoglobin_tr_cooperativity",
+          "diagramCaption": "איור 2: מעבר הקונפורמציה T ← R בהמוגלובין (יישור טבעת ההם ומשיכת His F8 וסליל F ← שבירת גשרי המלח של His HC3 בממשק α₁β₂), העקומה הסיגמואידית מול מיוגלובין (13.3 kPa בריאות מול 4 kPa ברקמות), גרף היל (nH ≈ 3 מול nH = 1) ומודלי MWC מול Sequential (Lehninger 8e Figs. 5-8..5-14, PDF pp. 645–664).",
+          "sentences": [
+            "המוגלובין בוגר (α₂β₂, Mr 64,500, 141 שיירים ב-α ו-146 ב-β) רווי ב-~96% בדם עורקי מהריאות (13.3 kPa) וב-~64% בדם ורידי מהרקמות (4 kPa); קישור O₂ מיישר את טבעת ההם המקומרת במצב T, מושך את His F8 וסליל F, ושובר גשרי מלח (ובראשם של His HC3 [His146]) בממשק α₁β₂ במעבר למצב R.",
+            "מעבר T → R יוצר עקומת קישור סיגמואידית קואופרטיבית המתוארת במשוואת היל log[Y/(1−Y)] = n log pO₂ − n log P₅₀ עם שיפוע מרבי nH ≈ 3 בהמוגלובין (לעומת nH = 1 במיוגלובין), ומוסברת על ידי המודל המתואם MWC (All-or-none) או המודל הסדרתי של קושלנד (Sequential)."
+          ],
+          "originalMapping": [
+            {
+              "original": "Adult hemoglobin (α2β2, Mr 64,500; α 141 residues, β 146 residues) is ~96% saturated in arterial blood (13.3 kPa) and ~64% in venous blood (4 kPa); O2 binding flattens the puckered T-state heme, pulling proximal His F8 and helix F to break salt bridges (including His HC3/His146) at the α1β2 interface during the T → R transition.",
+              "simplified": "המוגלובין בוגר (α₂β₂, Mr 64,500, 141 שיירים ב-α ו-146 ב-β) רווי ב-~96% בדם עורקי מהריאות (13.3 kPa) וב-~64% בדם ורידי מהרקמות (4 kPa); קישור O₂ מיישר את טבעת ההם המקומרת במצב T, מושך את His F8 וסליל F, ושובר גשרי מלח (ובראשם של His HC3 [His146]) בממשק α₁β₂ במעבר למצב R."
+            },
+            {
+              "original": "The T → R transition produces a sigmoid cooperative binding curve analyzed by the Hill equation log[Y/(1−Y)] = n log pO2 − n log P50 with maximum slope nH ≈ 3 for hemoglobin (vs nH = 1 for myoglobin), modeled by the MWC concerted (all-or-none) and Koshland sequential models.",
+              "simplified": "מעבר T → R יוצר עקומת קישור סיגמואידית קואופרטיבית המתוארת במשוואת היל log[Y/(1−Y)] = n log pO₂ − n log P₅₀ עם שיפוע מרבי nH ≈ 3 בהמוגלובין (לעומת nH = 1 במיוגלובין), ומוסברת על ידי המודל המתואם MWC (All-or-none) או המודל הסדרתי של קושלנד (Sequential)."
+            }
+          ]
+        },
+        {
+          "type": "mini_quiz",
+          "quizNum": 1,
+          "totalQuizzes": 3,
+          "coversSteps": "שלבים 1–2",
+          "question": "מהו תפקידם המדויק של ההיסטידין הפרוקסימלי (His F8) וההיסטידין הדיסטלי (His E7) בגלובינים, ומדוע מציג המוגלובין מקדם היל nH ≈ 3 בעוד מיוגלובין מציג nH = 1?",
+          "options": [
+            "His F8 יוצר קשר מימן עם CO בלבד ו-His E7 קושר את יון ה-Fe³⁺; למיוגלובין יש nH = 1 משום שהוא טטרמר חסר קבוצת הם פעילה בשריר, בניגוד למדידות הפיזיקליות והביוכימיות המדויקות המוצגות בפרק, בניגוד לנתוני הפרק.",
+            "His F8 קשור בקשר הקואורדינציה החמישי ליון ה-Fe²⁺ ומושך את סליל F עם התיישרות ההם במעבר T → R, ואילו His E7 מייצב בקשר מימן את Fe–O₂; המוגלובין הטטרמרי מציג קואופרטיביות חיובית בין תת-היחידות בעוד מיוגלובין המונומרי אינו קואופרטיבי (nH = 1).",
+            "שני שיירי ההיסטידין נמצאים בממשק α₁β₂ מחוץ לכיס ההם; מקדם היל nH ≈ 3 בהמוגלובין מעיד על כך שרק שלוש מתוך ארבע תת-היחידות מכילות קבוצת הם, דבר הסותר את ממצאי הניסויים הקלאסיים ואת נתוני המבנה המולקולרי, בניגוד לנתוני הפרק.",
+            "His E7 מפרק מולקולות חמצן לרדיקלים חופשיים ו-His F8 קושר 2,3-BPG; במיוגלובין nH = 1 מעיד על קואופרטיביות שלילית חזקה בין שמונת סלילי ה-α, אף שתהליך כזה אינו מתרחש בתנאי מצב עמיד פיזיולוגיים בתא החי."
+          ],
+          "correctIndex": 1,
+          "simpleReteach": "His F8 (פרוקסימלי) קשור לקואורדינציה ה-5 של Fe²⁺ ומתווך את משיכת סליל F במעבר T → R, ו-His E7 (דיסטלי) מייצב בקשר מימן את Fe–O₂; הקואופרטיביות של טטרמר ההמוגלובין נותנת nH ≈ 3 לעומת nH = 1 במיוגלובין המונומרי.",
+          "correctExplanation": "מצוין! חיברת במדויק את שני שיירי ההיסטידין של כיס ההם ואת משמעות מקדם היל nH."
+        },
+        {
+          "type": "concept",
+          "conceptNum": 3,
+          "totalConcepts": 5,
+          "title": "הרעלת CO, אפקט בוהר, בקרת 2,3-BPG, HbF ואנמיה חרמשית",
+          "diagramId": "biochem_ch05_unit3_bohr_bpg_hbs",
+          "diagramCaption": "איור 3: אפקט בוהר (pH 7.2 ברקמות מול pH 7.6 בריאות, His146 וקרבמינו-המוגלובין), קישור מולקולת 2,3-BPG בכיס החיובי בין שרשראות β במצב T (5 mM מול 8 mM בגובה רב ו-HbF α₂γ₂), הרעלת CO (נעילת תת-יחידות במצב R), ופלמור deoxyHbS באנמיה חרמשית (Glu6 → Val6) (Lehninger 8e Figs. 5-15..5-19, Box 5-1, PDF pp. 652–678).",
+          "sentences": [
+            "באפקט בוהר, ירידת ה-pH (7.2) ועליית ה-CO₂ ברקמות גורמות לפרוטונציה של His146 (His HC3) (גשר מלח עם Asp94) וליצירת קרבמינו-המוגלובין בקצוות ה-N, המייצבים את מצב T ומשחררים O₂ (המוגלובין מוביל ~40% מה-H⁺ ו-15%–20% מה-CO₂), בעוד קישור CO (זיקה פי 250 מ-O₂) נועל את שאר תת-היחידות במצב R ומונע שחרור חמצן ברקמות.",
+            "מולקולה יחידה של 2,3-BPG נקשרת לחלל החיובי בין שתי תת-יחידות ה-β במצב T (~5 mM בגובה הים ← ~8 mM בגובה 4,500 m), בעוד HbF עוברי (α₂γ₂) קושר BPG בחולשה ולכן קושר O₂ בזיקה גבוהה יותר; באנמיה חרמשית (HbS) החלפת Glu6 ב-Val6 בשרשרת β יוצרת טלאי הידרופובי דביק הגורם לפלמור deoxyHbS לסיבים."
+          ],
+          "originalMapping": [
+            {
+              "original": "In the Bohr effect, lower tissue pH (7.2) and high CO2 protonate His146 (His HC3, forming a salt bridge with Asp94) and form N-terminal carbaminohemoglobin to stabilize the T state and release O2 (transporting ~40% of H+ and 15%–20% of CO2), whereas CO (250-fold higher affinity than O2) locks remaining subunits in the high-affinity R state.",
+              "simplified": "באפקט בוהר, ירידת ה-pH (7.2) ועליית ה-CO₂ ברקמות גורמות לפרוטונציה של His146 (His HC3) (גשר מלח עם Asp94) וליצירת קרבמינו-המוגלובין בקצוות ה-N, המייצבים את מצב T ומשחררים O₂ (המוגלובין מוביל ~40% מה-H⁺ ו-15%–20% מה-CO₂), בעוד קישור CO (זיקה פי 250 מ-O₂) נועל את שאר תת-היחידות במצב R ומונע שחרור חמצן ברקמות."
+            },
+            {
+              "original": "One molecule of 2,3-BPG binds the positively charged cavity between β subunits in the T state (~5 mM at sea level to ~8 mM at 4,500 m), whereas fetal HbF (α2γ2) binds BPG weakly and thus has higher O2 affinity; in sickle cell hemoglobin (HbS), substituting Val6 for Glu6 on β chains creates a sticky hydrophobic patch that polymerizes deoxyHbS into fibers.",
+              "simplified": "מולקולה יחידה של 2,3-BPG נקשרת לחלל החיובי בין שתי תת-יחידות ה-β במצב T (~5 mM בגובה הים ← ~8 mM בגובה 4,500 m), בעוד HbF עוברי (α₂γ₂) קושר BPG בחולשה ולכן קושר O₂ בזיקה גבוהה יותר; באנמיה חרמשית (HbS) החלפת Glu6 ב-Val6 בשרשרת β יוצרת טלאי הידרופובי דביק הגורם לפלמור deoxyHbS לסיבים."
+            }
+          ]
+        },
+        {
+          "type": "concept",
+          "conceptNum": 4,
+          "totalConcepts": 5,
+          "title": "אימונוגלובולינים (IgG–IgM), חיתוך בפפאין ושיטות אימונולוגיות",
+          "diagramId": "biochem_ch05_unit4_immunoglobulins_western_blot",
+          "diagramCaption": "איור 4: מבנה IgG (Mr 150,000, שרשראות כבדות וקלות, מתחמי VH/VL ו-CH/CL, ביקוע בפפאין ל-2 מקטעי Fab ומקטע Fc), התאמה מושרית בקישור אנטיגן (Kd ≈ 10⁻¹⁰ M), פנטמר IgM עם שרשרת J, ושלבי ה-Western Blot (Lehninger 8e Figs. 5-20..5-25, PDF pp. 685–694).",
+          "sentences": [
+            "נוגדנים (20% מחלבוני הדם, מעל 10⁸ ספציפיויות) מיוצרים על ידי תאי B וקולטים אפיטופים ספציפיים (הפטנים בעלי Mr מתחת ל-5,000 דורשים צימוד לחלבון); מולקולת IgG (Mr 150,000, 2 שרשראות כבדות ו-2 קלות בעלות Immunoglobulin fold ממחלקת all-β) נחתכת בפפאין לשני מקטעי Fab (VH + VL, קישור אנטיגן ב-Induced fit עם Kd ≈ 10⁻¹⁰ M) ולמקטע Fc הנקשר למקרופאגים.",
+            "חמש מחלקות הנוגדנים (IgA, IgD, IgE, IgG, IgM עם שרשראות כבדות α, δ, ε, γ, μ) כוללות את פנטמר ה-IgM הראשוני (עם שרשרת J), IgG שניוני, IgA בהפרשות ו-IgE באלרגיה (שחרור היסטמין מתאי פיטום), ונוגדנים מונוקלונליים (המזהים אפיטופ בודד) מנוצלים ב-Western blot לאחר העברה מג׳ל SDS לממברנת ניטרוצלולוז."
+          ],
+          "originalMapping": [
+            {
+              "original": "Antibodies (20% of blood protein, מעל 10⁸ specificities) produced by B cells bind specific epitopes (haptens of Mr מתחת ל-5,000 require protein conjugation); IgG (Mr 150,000, 2 heavy and 2 light chains with all-β immunoglobulin folds) is cleaved by papain into two Fab fragments (VH + VL, binding antigen via induced fit with Kd ≈ 10⁻¹⁰ M) and one Fc fragment recognized by macrophage Fc receptors.",
+              "simplified": "נוגדנים (20% מחלבוני הדם, מעל 10⁸ ספציפיויות) מיוצרים על ידי תאי B וקולטים אפיטופים ספציפיים (הפטנים בעלי Mr מתחת ל-5,000 דורשים צימוד לחלבון); מולקולת IgG (Mr 150,000, 2 שרשראות כבדות ו-2 קלות בעלות Immunoglobulin fold ממחלקת all-β) נחתכת בפפאין לשני מקטעי Fab (VH + VL, קישור אנטיגן ב-Induced fit עם Kd ≈ 10⁻¹⁰ M) ולמקטע Fc הנקשר למקרופאגים."
+            },
+            {
+              "original": "The five immunoglobulin classes (IgA, IgD, IgE, IgG, IgM with heavy chains α, δ, ε, γ, μ) include primary pentameric IgM (with J chain), secondary IgG, secretory IgA, and allergy-mediating IgE (mast cell histamine release), while single-epitope monoclonal antibodies power Western blotting on nitrocellulose membranes.",
+              "simplified": "חמש מחלקות הנוגדנים (IgA, IgD, IgE, IgG, IgM עם שרשראות כבדות α, δ, ε, γ, μ) כוללות את פנטמר ה-IgM הראשוני (עם שרשרת J), IgG שניוני, IgA בהפרשות ו-IgE באלרגיה (שחרור היסטמין מתאי פיטום), ונוגדנים מונוקלונליים (המזהים אפיטופ בודד) מנוצלים ב-Western blot לאחר העברה מג׳ל SDS לממברנת ניטרוצלולוז."
+            }
+          ]
+        },
+        {
+          "type": "mini_quiz",
+          "quizNum": 2,
+          "totalQuizzes": 3,
+          "coversSteps": "שלבים 3–4",
+          "question": "מה המשותף למנגנון הפעולה של 2,3-BPG ושל יוני H⁺ (אפקט בוהר) על טטרמר ההמוגלובין, וכיצד נבדלים נוגדנים מונוקלונליים מנוגדנים פוליקלונליים?",
+          "options": [
+            "הן 2,3-BPG והן H⁺ נקשרים למקטע ה-Fc של ההמוגלובין ומייצבים את מצב ה-R; נוגדנים מונוקלונליים מזהים עשרות אפיטופים שונים על אותו חלבון, בניגוד לנתוני הפרק ומנגנוניו המולקולריים.",
+            "2,3-BPG מייצב את מצב ה-R ואילו H⁺ מייצב את מצב ה-T; נוגדנים פוליקלונליים מיוצרים משבט תאי B יחיד בתרבית ומזהים הפטנים חופשיים בלבד, בניגוד לנתוני הפרק ומנגנוניו המולקולריים.",
+            "הן 2,3-BPG והן פרוטונציה של His146 ב-pH נמוך פועלים כמודולטורים הטרוטרופיים המייצבים את מצב ה-T ומקדמים שחרור O₂ ברקמות; נוגדנים מונוקלונליים מיוצרים משבט תאי B זהים ומזהים כולם את אותו אפיטופ יחיד.",
+            "2,3-BPG נקשר בזיקה גבוהה יותר להמוגלובין עוברי HbF (α₂γ₂) מאשר ל-HbA; ונוגדנים מונוקלונליים חסרים את מקטעי ה-Fab הקושרים את האנטיגן, בניגוד לנתוני הפרק ומנגנוניו המולקולריים."
+          ],
+          "correctIndex": 2,
+          "simpleReteach": "הן 2,3-BPG והן H⁺ (His146 באפקט בוהר) מייצבים את מצב ה-T של המוגלובין ומגבירים פריקת O₂ ברקמות; נוגדנים מונוקלונליים מיוצרים משבט תאי B יחיד ומזהים אפיטופ ספציפי אחד בלבד.",
+          "correctExplanation": "מדויק! שליטה מלאה בבקרה האלוסטרית ההטרוטרופית של המוגלובין ובספציפיות נוגדנים."
+        },
+        {
+          "type": "concept",
+          "conceptNum": 5,
+          "totalConcepts": 5,
+          "title": "אקטין, מיוזין, ארגון הסרקומר ומחזור כיווץ השריר",
+          "diagramId": "biochem_ch05_unit5_actomyosin_sarcomere_cycle",
+          "diagramCaption": "איור 5: ארגון הסרקומר (Z disk, I band, A band, M line, מערך משושה של 6 סיבים דקים סביב כל סיב עבה), מחזור 4 השלבים של מיוזין ATPase (קישור ATP וניתוק ← הידרוליזה ל-ADP+Pi ודריכה ← שחרור Pi וחיזוק קישור ← Power stroke של 3–4 pN / 5–10 nm ושחרור ADP), ובקרת Ca²⁺ דרך Troponin (TnC/TnI/TnT כל 38.5 nm) ו-Tropomyosin (Lehninger 8e Figs. 5-26..5-30, PDF pp. 697–708).",
+          "sentences": [
+            "מיוזין (Mr 520,000, 2 שרשראות כבדות של 220,000 בזנב Coiled coil שמאלי וראש ATPase + 4 שרשראות קלות של 20,000) בונה את הסיבים העבים הדו-קוטביים בפס ה-A (הנחצה על ידי קו M), ואילו מונומרי G-actin (Mr 42,000) מתפלמרים ל-F-actin בסיבים הדקים המעוגנים לדיסק ה-Z בפס ה-I (במערך משושה של 6 סיבים דקים סביב כל סיב עבה).",
+            "במחזור הכיווץ: (1) קישור ATP מנתק מיוזין מאקטין (העדר ATP = Rigor mortis); (2) הידרוליזה ל-ADP + Pi דורכת את הראש; (3) שחרור Pi מחזק את הקישור לאקטין; ו-(4) מכת הכוח (Power stroke, 3–4 pN, 5–10 nm) מושכת את הסיב לקראת דיסק ה-Z ומשחררת ADP — תהליך המופעל כאשר Ca²⁺ מהרשתית הסרקופלזמית נקשר ל-Troponin C (בקומפלקס TnI/TnC/TnT כל 38.5 nm) ומזיז את הטרופומיוזין."
+          ],
+          "originalMapping": [
+            {
+              "original": "Myosin (Mr 520,000; two 220,000 heavy chains with left-handed coiled-coil tail and ATPase head plus four 20,000 light chains) forms bipolar thick filaments in the A band (bisected by the M line), while G-actin monomers (Mr 42,000) polymerize into F-actin thin filaments anchored at the Z disk in the I band (six thin filaments surrounding each thick filament).",
+              "simplified": "מיוזין (Mr 520,000, 2 שרשראות כבדות של 220,000 בזנב Coiled coil שמאלי וראש ATPase + 4 שרשראות קלות של 20,000) בונה את הסיבים העבים הדו-קוטביים בפס ה-A (הנחצה על ידי קו M), ואילו מונומרי G-actin (Mr 42,000) מתפלמרים ל-F-actin בסיבים הדקים המעוגנים לדיסק ה-Z בפס ה-I (במערך משושה של 6 סיבים דקים סביב כל סיב עבה)."
+            },
+            {
+              "original": "In the contraction cycle: (1) ATP binding dissociates myosin from actin (absence of ATP causes rigor mortis); (2) ATP hydrolysis to ADP + Pi cocks the head; (3) Pi release strengthens actin binding; and (4) the power stroke (3–4 pN, 5–10 nm) pulls the filament toward the Z disk followed by ADP release — triggered when sarcoplasmic reticulum Ca²⁺ binds troponin C (in the 38.5 nm TnI/TnC/TnT complex) to shift tropomyosin.",
+              "simplified": "במחזור הכיווץ: (1) קישור ATP מנתק מיוזין מאקטין (העדר ATP = Rigor mortis); (2) הידרוליזה ל-ADP + Pi דורכת את הראש; (3) שחרור Pi מחזק את הקישור לאקטין; ו-(4) מכת הכוח (Power stroke, 3–4 pN, 5–10 nm) מושכת את הסיב לקראת דיסק ה-Z ומשחררת ADP — תהליך המופעל כאשר Ca²⁺ מהרשתית הסרקופלזמית נקשר ל-Troponin C (בקומפלקס TnI/TnC/TnT כל 38.5 nm) ומזיז את הטרופומיוזין."
+            }
+          ]
+        },
+        {
+          "type": "mini_quiz",
+          "quizNum": 3,
+          "totalQuizzes": 3,
+          "coversSteps": "שלבים 4–5",
+          "question": "איזה שלב כימי במחזור ה-ATPase של ראש המיוזין גורם לניתוק המיוזין מסיב ה-F-actin, ואיזה שלב מצית את הסגירה של החריץ בראש המיוזין ואת מכת הכוח (Power stroke)?",
+          "options": [
+            "קישור ATP לראש המיוזין פותח חריץ ומנתק את המיוזין מאקטין, ואילו שחרור הפוספט האי-אורגני (Pi) סוגר את החריץ, מחזק את הקישור לאקטין ומצית מיד את מכת הכוח שלאחריה משתחרר ה-ADP.",
+            "הידרוליזת ה-ATP על ידי מונומר ה-G-actin מנתקת את המיוזין מהאקטין, ואילו קישור יוני Ca²⁺ לשרשראות הקלות של המיוזין מצית את מכת הכוח, בניגוד לנתוני הפרק.",
+            "שחרור הפוספט האי-אורגני (Pi) מנתק את המיוזין מהאקטין וגורם להרפיית הסרקומר, ואילו קישור ATP חדש נועל את המיוזין במצב Rigor mortis, בניגוד לנתוני הפרק.",
+            "שחרור ה-ADP מתרחש לפני הידרוליזת ה-ATP ומנתק את המיוזין מדיסק ה-Z, בעוד הטרופומיוזין מבצע את הידרוליזת ה-ATP בקו ה-M, בניגוד לנתוני הפרק."
+          ],
+          "correctIndex": 0,
+          "simpleReteach": "קישור ATP מנתק את ראש המיוזין מסיב האקטין; הידרוליזת ATP ל-ADP + Pi דורכת את הראש; ושחרור Pi מחזק את הקישור לאקטין ומצית את מכת הכוח (Power stroke, 3–4 pN, 5–10 nm) ואחריה שחרור ADP.",
+          "correctExplanation": "מעולה! השלמת את פרק 5 על תפקוד חלבונים — מגלובינים דרך אימונוגלובולינים ועד המנוע המולקולרי של השריר."
+        }
+      ]
+    },
+    "lesson_biochemistry-ch-06": {
+      "lessonId": "lesson_biochemistry-ch-06",
+      "chapterId": "biochemistry-ch-06",
+      "title": "אנזימים — קטליזה, קינטיקה, מנגנונים ובקרה",
+      "needsVerification": [],
+      "steps": [
+        {
+          "type": "concept",
+          "conceptNum": 1,
+          "totalConcepts": 5,
+          "title": "מבוא לאנזימים, קופקטורים וקו-אנזימים, וסיווג האנזימים הבינלאומי (E.C. 1–7)",
+          "diagramId": "biochem_ch06_unit1_cofactors_ec_classes",
+          "diagramCaption": "איור 1: השוואת אפואנזים + קופקטור/קבוצה פרוסתטית ← הולואנזים, מפת יוני המתכת והקו-אנזימים הנגזרים מוויטמינים (Tables 6-1, 6-2), ועץ 7 מחלקות האנזימים (E.C. 1–7 עם פענוח E.C. 2.7.1.1 להקסוקינאז) (Lehninger 8e Tables 6-1..6-3, PDF pp. 732–736).",
+          "sentences": [
+            "אנזימים הם זרזים חלבוניים (למעט ריבוזימים) המאיצים תגובות פי 10⁵ עד 10¹⁷ (כמו ב-orotidine monophosphate decarboxylase, שמחצית החיים הלא-מזורזת שלו היא 78 מיליון שנה); האנזים השלם והפעיל (Holoenzyme) מורכב מחלק החלבון (Apoenzyme) ומקופקטור מתכתי (Zn²⁺, Mg²⁺, Ni²⁺, Fe²⁺/Fe³⁺) או קו-אנזים הנגזר מוויטמין (TPP/B1, FAD/B2, NAD/B3, CoA/B5, PLP/B6, Biocytin/B7, THF/B9, B12).",
+            "הסיווג הבינלאומי מחלק את האנזימים ל-7 מחלקות (E.C. 1–7): (1) Oxidoreductases, (2) Transferases (כגון הקסוקינאז E.C. 2.7.1.1), (3) Hydrolases, (4) Lyases, (5) Isomerases, (6) Ligases ו-(7) Translocases."
+          ],
+          "originalMapping": [
+            {
+              "original": "Enzymes are protein catalysts (except ribozymes) that enhance reaction rates by 10⁵ to 10¹⁷ (as in orotidine monophosphate decarboxylase, uncatalyzed half-life 78 million years); a catalytically active holoenzyme consists of an apoenzyme plus an inorganic metal ion cofactor or a vitamin-derived coenzyme.",
+              "simplified": "אנזימים הם זרזים חלבוניים (למעט ריבוזימים) המאיצים תגובות פי 10⁵ עד 10¹⁷ (כמו ב-orotidine monophosphate decarboxylase, שמחצית החיים הלא-מזורזת שלו היא 78 מיליון שנה); האנזים השלם והפעיל (Holoenzyme) מורכב מחלק החלבון (Apoenzyme) ומקופקטור מתכתי (Zn²⁺, Mg²⁺, Ni²⁺, Fe²⁺/Fe³⁺) או קו-אנזים הנגזר מוויטמין (TPP/B1, FAD/B2, NAD/B3, CoA/B5, PLP/B6, Biocytin/B7, THF/B9, B12)."
+            },
+            {
+              "original": "The international classification divides enzymes into 7 classes (E.C. 1–7): (1) Oxidoreductases, (2) Transferases (e.g., hexokinase E.C. 2.7.1.1), (3) Hydrolases, (4) Lyases, (5) Isomerases, (6) Ligases, and (7) Translocases.",
+              "simplified": "הסיווג הבינלאומי מחלק את האנזימים ל-7 מחלקות (E.C. 1–7): (1) Oxidoreductases, (2) Transferases (כגון הקסוקינאז E.C. 2.7.1.1), (3) Hydrolases, (4) Lyases, (5) Isomerases, (6) Ligases ו-(7) Translocases."
+            }
+          ]
+        },
+        {
+          "type": "concept",
+          "conceptNum": 2,
+          "totalConcepts": 5,
+          "title": "מצב המעבר (ΔG‡), אנרגיית קישור (ΔGB) ומנגנוני קטליזה כימית",
+          "diagramId": "biochem_ch06_unit2_transition_state_binding_energy",
+          "diagramCaption": "איור 2: דיאגרמת קואורדינטת התגובה (ΔG'° מול ΔG‡ וקיזוז ΔGB), השוואת Stickase המשלים לסובסטרט (מגדיל ΔG‡!) מול אנזים אמיתי המשלים למצב המעבר, אפקט הפחתת האנטרופיה (10⁵ M ← 10⁸ M), ושלושת מנגנוני הקטליזה הכימית (Lehninger 8e Figs. 6-1..6-9, Table 6-5, PDF pp. 739–769).",
+          "sentences": [
+            "אנזימים אינם משנים את שיווי המשקל (ΔG'° = −RT ln K'eq), אלא מורידים את אנרגיית השפעול ΔG‡ במשוואת איירינג k = (kT/h)e^(−ΔG‡/RT) באמצעות השלמה למצב המעבר (בניגוד ל-Stickase המייצב את מצב היסוד ES ומגדיל את ΔG‡) ושחרור אנרגיית קישור ΔGB (60–100 kJ/mol; הורדת 5.7 kJ/mol מאיצה פי 10, וב-triose phosphate isomerase מעל 80% מההאצה נובע מפוספט C-3).",
+            "אנרגיית הקישור מתגברת על הפחתת אנטרופיה (האצה עד פי 10⁸ M), דה-סולבטציה, עיוות סובסטרט והתאמה מושרית (Koshland 1958), ומשתלבת בשלושת מנגנוני הקטליזה הכימית: חומצה-בסיס כללית (Glu, Asp, Lys, Arg, Cys, His, Ser, Tyr), קטליזה קוולנטית ויוני מתכת (~⅓ מהאנזימים)."
+          ],
+          "originalMapping": [
+            {
+              "original": "Enzymes do not alter reaction equilibrium (ΔG'° = −RT ln K'eq) but lower activation energy ΔG‡ via transition-state complementarity (unlike Stickase, which stabilizes ground-state ES) and binding energy ΔGB (60–100 kJ/mol; 5.7 kJ/mol gives a 10-fold rate increase, and C-3 phosphate provides over 80% of rate enhancement in triose phosphate isomerase).",
+              "simplified": "אנזימים אינם משנים את שיווי המשקל (ΔG'° = −RT ln K'eq), אלא מורידים את אנרגיית השפעול ΔG‡ במשוואת איירינג k = (kT/h)e^(−ΔG‡/RT) באמצעות השלמה למצב המעבר (בניגוד ל-Stickase המייצב את מצב היסוד ES ומגדיל את ΔG‡) ושחרור אנרגיית קישור ΔGB (60–100 kJ/mol; הורדת 5.7 kJ/mol מאיצה פי 10, וב-triose phosphate isomerase מעל 80% מההאצה נובע מפוספט C-3)."
+            },
+            {
+              "original": "Binding energy overcomes entropy reduction (up to 10⁸ M acceleration), desolvation, substrate distortion, and induced fit (Koshland 1958), operating alongside general acid-base catalysis, covalent catalysis, and metal ion catalysis (~1/3 of all enzymes).",
+              "simplified": "אנרגיית הקישור מתגברת על הפחתת אנטרופיה (האצה עד פי 10⁸ M), דה-סולבטציה, עיוות סובסטרט והתאמה מושרית (Koshland 1958), ומשתלבת בשלושת מנגנוני הקטליזה הכימית: חומצה-בסיס כללית (Glu, Asp, Lys, Arg, Cys, His, Ser, Tyr), קטליזה קוולנטית ויוני מתכת (~⅓ מהאנזימים)."
+            }
+          ]
+        },
+        {
+          "type": "mini_quiz",
+          "quizNum": 1,
+          "totalQuizzes": 3,
+          "coversSteps": "שלבים 1–2",
+          "question": "מהי הסיבה לכך שהאנזים הדמיוני Stickase (המשלים באופן מושלם לסובסטרט במצב היסוד, Fig. 6-5b) אינו מזרז את התגובה, ומהו המנגנון הנכון באנזים אמיתי?",
+          "options": [
+            "Stickase משנה את ΔG'° של התגובה לערך חיובי, בעוד אנזים אמיתי הופך את ΔG'° לשלילי, בניגוד למדידות הפיזיקליות והביוכימיות המדויקות המוצגות בפרק, בניגוד לנתוני הפרק.",
+            "Stickase מייצב את מצב היסוד ES בבור אנרגטי עמוק ובכך מגדיל את מחסום השפעול ΔG‡, בעוד אנזים אמיתי משלים למצב המעבר (‡) ומשחרר את מלוא אנרגיית הקישור ΔGB רק במצב המעבר כדי להוריד את ΔG‡",
+            "Stickase אינו מסוגל לקשור את הסובסטרט כלל, בעוד אנזים אמיתי קושר את הסובסטרט בקשר קוולנטי בלתי-הפיך, דבר הסותר את ממצאי הניסויים הקלאסיים ואת נתוני המבנה המולקולרי.",
+            "Stickase מגדיל את אנטרופיית המגיבים באתר הפעיל, בעוד אנזים אמיתי פועל אך ורק באמצעות יוני H₃O⁺ מהתמיסה, אף שתהליך כזה אינו מתרחש בתנאי מצב עמיד פיזיולוגיים בתא החי."
+          ],
+          "correctIndex": 1,
+          "simpleReteach": "לפי Lehninger 8e Fig. 6-5, השלמה מושלמת לסובסטרט במצב היסוד מייצבת את ES ומגדילה את ΔG‡; קטליזה יעילה מחייבת שהאנזים יהיה משלים ל**מצב המעבר** של התגובה.",
+          "correctExplanation": "מצוין! לפי Lehninger 8e Fig. 6-5, השלמה מושלמת לסובסטרט במצב היסוד מייצבת את ES ומגדילה את ΔG‡; קטליזה יעילה מחייבת שהאנזים יהיה משלים ל**מצב המעבר** של התגובה."
+        },
+        {
+          "type": "concept",
+          "conceptNum": 3,
+          "totalConcepts": 5,
+          "title": "קינטיקת מיכאליס-מנטן, kcat, השלמות הקטליטית (kcat/Km) ועיכוב אנזימטי",
+          "diagramId": "biochem_ch06_unit3_mm_kinetics_inhibition",
+          "diagramCaption": "איור 3: עקומת מיכאליס-מנטן וגרפי ליינוויבר-ברק עבור שלושת סוגי העיכוב ההפיך (תחרותי: חיתוך על ציר y עם αKm; אל-תחרותי: קווים מקבילים עם Vmax/α' ו-Km/α'; מעורב: חיתוך משמאל לציר y), תצמיד משולש מול Ping-Pong, ומנגנון מעכב ההתאבדות DFMO (Lehninger 8e Figs. 6-11..6-21, Table 6-9, Box 6-1, PDF pp. 773–819).",
+          "sentences": [
+            "במצב עמיד (Briggs & Haldane 1925) מתקיימת משוואת מיכאליס-מנטן V₀ = Vmax[S] / (Km + [S]) עם Km = (k₋₁ + k₂)/k₁ = [S] ב-½Vmax (ובהיפוך ליינוויבר-ברק 1/V₀ = (Km/Vmax)(1/[S]) + 1/Vmax); מספר המחזור הוא kcat = Vmax/[Et] (קטלאז 4 × 10⁷ s⁻¹) והשלמות הקטליטית מוגבלת על ידי דיפוזיה ל-kcat/Km ≈ 10⁸–10⁹ M⁻¹s⁻¹.",
+            "תגובות דו-סובסטרטיות עם תצמיד משולש נותנות קווים נחתכים ואילו Ping-Pong נותן קווים מקבילים; בעיכוב תחרותי Km עולה ל-αKm ו-Vmax קבוע (אתנול בהרעלת מתנול), באל-תחרותי (ES בלבד) Vmax/α' ו-Km/α' יורדים במקביל, במעורב Vmax/α' ו-αKm/α', ומעכב ההתאבדות DFMO משבית את האנזים התלוי-PLP ornithine decarboxylase במחלת השינה האפריקאית (Box 6-1)."
+          ],
+          "originalMapping": [
+            {
+              "original": "Under the steady-state assumption (Briggs & Haldane 1925), the Michaelis-Menten equation V0 = Vmax[S]/(Km + [S]) has Km = (k-1 + k2)/k1 = [S] at 1/2 Vmax (Lineweaver-Burk 1/V0 = (Km/Vmax)(1/[S]) + 1/Vmax); turnover number is kcat = Vmax/[Et] (catalase 4 × 10⁷ s⁻¹) and catalytic perfection reaches the diffusion limit kcat/Km ≈ 10⁸–10⁹ M⁻¹s⁻¹.",
+              "simplified": "במצב עמיד (Briggs & Haldane 1925) מתקיימת משוואת מיכאליס-מנטן V₀ = Vmax[S] / (Km + [S]) עם Km = (k₋₁ + k₂)/k₁ = [S] ב-½Vmax (ובהיפוך ליינוויבר-ברק 1/V₀ = (Km/Vmax)(1/[S]) + 1/Vmax); מספר המחזור הוא kcat = Vmax/[Et] (קטלאז 4 × 10⁷ s⁻¹) והשלמות הקטליטית מוגבלת על ידי דיפוזיה ל-kcat/Km ≈ 10⁸–10⁹ M⁻¹s⁻¹."
+            },
+            {
+              "original": "Bisubstrate ternary-complex reactions yield intersecting lines whereas Ping-Pong yields parallel lines; competitive inhibition raises Km to αKm at constant Vmax (ethanol in methanol poisoning), uncompetitive inhibition (binding ES only) lowers both to Vmax/α' and Km/α' (parallel lines), mixed gives Vmax/α' and αKm/α', and the suicide inactivator DFMO inactivates PLP-dependent ornithine decarboxylase in African sleeping sickness (Box 6-1).",
+              "simplified": "תגובות דו-סובסטרטיות עם תצמיד משולש נותנות קווים נחתכים ואילו Ping-Pong נותן קווים מקבילים; בעיכוב תחרותי Km עולה ל-αKm ו-Vmax קבוע (אתנול בהרעלת מתנול), באל-תחרותי (ES בלבד) Vmax/α' ו-Km/α' יורדים במקביל, במעורב Vmax/α' ו-αKm/α', ומעכב ההתאבדות DFMO משבית את האנזים התלוי-PLP ornithine decarboxylase במחלת השינה האפריקאית (Box 6-1)."
+            }
+          ]
+        },
+        {
+          "type": "mini_quiz",
+          "quizNum": 2,
+          "totalQuizzes": 3,
+          "coversSteps": "שלב 3",
+          "question": "כיצד משפיע מעכב אל-תחרותי (Uncompetitive inhibitor, הנקשר לקומפלקס ES בלבד עם פקטור α' = 1 + [I]/K'I) על הפרמטרים הנצפים Vmax ו-Km ועל גרף ליינוויבר-ברק (Fig. 6-20, Table 6-9)?",
+          "options": [
+            "Vmax נותר ללא שינוי ו-Km עולה ל-αKm, כך שהקווים נחתכים על ציר ה-y, בניגוד למדידות הפיזיקליות והביוכימיות המדויקות המוצגות בפרק.",
+            "Vmax יורד ל-Vmax / α' בעוד Km עולה ל-αKm, כך שהקווים נחתכים על ציר ה-x, בניגוד לנתוני הפרק ומנגנוניו המולקולריים.",
+            "הן Vmax והן Km הנצפים קטנים באותו פקטור בדיוק (Vmax / α' ו-Km / α'), ולכן השיפוע Km / Vmax אינו משתנה ומתקבלים קווים מקבילים",
+            "הן Vmax והן Km גדלים פי α', והעקומה הופכת מהיפרבולית לסיגמואידית, אף שתהליך כזה אינו מתרחש בתנאי מצב עמיד פיזיולוגיים בתא החי."
+          ],
+          "correctIndex": 2,
+          "simpleReteach": "לפי Lehninger 8e Fig. 6-20 & Table 6-9, בעיכוב אל-תחרותי המעכב נקשר ל-ES בלבד (α = 1 ו-α' מעל 1), מוריד באותו יחס את Vmax (Vmax/α') ואת Km (Km/α'), ומניב קווים מקבילים בליינוויבר-ברק.",
+          "correctExplanation": "מצוין! לפי Lehninger 8e Fig. 6-20 & Table 6-9, בעיכוב אל-תחרותי המעכב נקשר ל-ES בלבד (α = 1 ו-α' מעל 1), מוריד באותו יחס את Vmax (Vmax/α') ואת Km (Km/α'), ומניב קווים מקבילים בליינוויבר-ברק."
+        },
+        {
+          "type": "concept",
+          "conceptNum": 4,
+          "totalConcepts": 5,
+          "title": "מנגנוני פעולה אנזימטיים — כימוטריפסין, פרוטאז ה-HIV, הקסוקינאז, אנולאז ופניצילין",
+          "diagramId": "biochem_ch06_unit4_chymotrypsin_mechanisms",
+          "diagramCaption": "איור 4: מנגנון כימוטריפסין (השלשה הקטליטית Ser195–His57–Asp102 עם קשר מימן חסר-מחסום, חור האוקסיאניון Gly193/Ser195, פרופיל ה-pH של His57 ו-Ile16–Asp194, וניסוי ה-Burst phase), פרוטאז ה-HIV האספרטילי, אנולאז (2 Mg²⁺, Lys345, Glu211), ואוגמנטין (אמוקסיצילין + חומצה קלוולנית) (Lehninger 8e Figs. 6-25..6-34, PDF pp. 826–851).",
+          "sentences": [
+            "בכימוטריפסין (Mr 25,191, אצילציה מהירה ודה-אצילציה איטית שהוכחו ב-Burst phase של p-nitrophenylacetate) פועלת השלשה הקטליטית Ser195–His57–Asp102 (קשר מימן חסר-מחסום מעלה את ה-pKa של His57 למעל 12) וחור האוקסיאניון (NH של Gly193 ו-Ser195), ופרופיל ה-pH (8.0) נשלט על ידי His57 (kcat) וגשר המלח Ile16–Asp194 (1/Km).",
+            "פרוטאז ה-HIV האספרטילי משתמש ב-2 שיירי Asp להפעלת מים ללא תוצר ביניים קוולנטי; בהקסוקינאז הסוכר Xylose משרה סגירת אונות ומגביר הידרוליזת ATP; באנולאז פועלים 2 Mg²⁺, Lys345 ו-Glu211; ובאוגמנטין משולב Amoxicillin (מחקה D-Ala–D-Ala בטרנספפטידאז) עם מעכב ההתאבדות Clavulanic acid המשבית β-lactamase."
+          ],
+          "originalMapping": [
+            {
+              "original": "In chymotrypsin (Mr 25,191, fast acylation and slow deacylation shown by p-nitrophenylacetate burst phase), the catalytic triad Ser195–His57–Asp102 (low-barrier H-bond raising His57 pKa above 12) and oxyanion hole (Gly193 and Ser195 backbone NH) catalyze cleavage, with bell-shaped pH optimum 8.0 governed by His57 (kcat) and the Ile16–Asp194 salt bridge (1/Km).",
+              "simplified": "בכימוטריפסין (Mr 25,191, אצילציה מהירה ודה-אצילציה איטית שהוכחו ב-Burst phase של p-nitrophenylacetate) פועלת השלשה הקטליטית Ser195–His57–Asp102 (קשר מימן חסר-מחסום מעלה את ה-pKa של His57 למעל 12) וחור האוקסיאניון (NH של Gly193 ו-Ser195), ופרופיל ה-pH (8.0) נשלט על ידי His57 (kcat) וגשר המלח Ile16–Asp194 (1/Km)."
+            },
+            {
+              "original": "HIV aspartyl protease uses two Asp residues to activate water directly without a covalent intermediate; in hexokinase, xylose induces lobe closure and ATP hydrolysis; enolase uses two Mg²⁺ ions, Lys345, and Glu211; and Augmentin pairs amoxicillin (mimicking D-Ala–D-Ala to acylate transpeptidase Ser) with the β-lactamase suicide inhibitor clavulanic acid.",
+              "simplified": "פרוטאז ה-HIV האספרטילי משתמש ב-2 שיירי Asp להפעלת מים ללא תוצר ביניים קוולנטי; בהקסוקינאז הסוכר Xylose משרה סגירת אונות ומגביר הידרוליזת ATP; באנולאז פועלים 2 Mg²⁺, Lys345 ו-Glu211; ובאוגמנטין משולב Amoxicillin (מחקה D-Ala–D-Ala בטרנספפטידאז) עם מעכב ההתאבדות Clavulanic acid המשבית β-lactamase."
+            }
+          ]
+        },
+        {
+          "type": "concept",
+          "conceptNum": 5,
+          "totalConcepts": 5,
+          "title": "אנזימי בקרה — אלוסטריה (ATCase), זרחון הפיך והיררכי, זימוגנים ומפל קרישת הדם",
+          "diagramId": "biochem_ch06_unit5_allostery_coagulation",
+          "diagramCaption": "איור 5: קינטיקה סיגמואידית של ATCase (6C + 6R, K₀.₅, שפעול ב-ATP ועיכוב ב-CTP), זרחון גליקוגן פוספורילאז (Ser14 b ↔ a) וזרחון היררכי של גליקוגן סינתאז (Casein kinase II ← GSK3), ומפל קרישת הדם המלא (TF–VIIa, מסלול פנימי XIIa→XIa→IXa+VIIIa, תרומבין ו-Factor XIIIa, ובלימה על ידי Thrombomodulin/Protein C, ATIII, וורפרין והפרין) (Lehninger 8e Figs. 6-36..6-45, PDF pp. 855–885).",
+          "sentences": [
+            "האנזים האלוסטרי ATCase (6C + 6R) מציג עקומה סיגמואידית המאופיינת ב-K₀.₅ ([S]₀.₅), משופעל על ידי ATP ומעוכב בהיזון-חוזר על ידי CTP; בשינוי קוולנטי הפיך, זרחון Ser14 מפעיל את גליקוגן פוספורילאז (b → a), ואילו זרחון גליקוגן סינתאז משבית אותו ודורש זרחון מקדים (Priming) על ידי Casein kinase II לפני פעולת GSK3.",
+            "שפעול פרוטאוליטי של זימוגנים מרוסן על ידי מעכבים (α₁-antiproteinase, שחסרונו גורם לאמפיזמה); במפל קרישת הדם המסלול החיצוני (TF–VIIa) והפנימי (XIIa → XIa → IXa + VIIIa) מפעילים את Xa + Va להמרת פרותרומבין לתרומבין (החותך פפטידים A/B מפיברינוגן Aα₂Bβ₂γ₂ לפני קישור צלב ב-Factor XIIIa), והמערכת נבלמת על ידי Thrombomodulin + Protein C/S, ATIII (הפרין) ווורפרין (המעכב קרבוקסילציה תלוית-ויטמין K ל-Gla, בעוד חסר בפקטור IX גורם להמופיליה B)."
+          ],
+          "originalMapping": [
+            {
+              "original": "Allosteric ATCase (6C + 6R) displays sigmoid kinetics parameterized by K0.5 ([S]0.5), activated by ATP and feedback-inhibited by CTP; in reversible covalent modification, Ser14 phosphorylation activates glycogen phosphorylase (b → a), whereas glycogen synthase is inactivated by hierarchical phosphorylation requiring priming by casein kinase II before GSK3.",
+              "simplified": "האנזים האלוסטרי ATCase (6C + 6R) מציג עקומה סיגמואידית המאופיינת ב-K₀.₅ ([S]₀.₅), משופעל על ידי ATP ומעוכב בהיזון-חוזר על ידי CTP; בשינוי קוולנטי הפיך, זרחון Ser14 מפעיל את גליקוגן פוספורילאז (b → a), ואילו זרחון גליקוגן סינתאז משבית אותו ודורש זרחון מקדים (Priming) על ידי Casein kinase II לפני פעולת GSK3."
+            },
+            {
+              "original": "Zymogen activation is checked by inhibitors (α1-antiproteinase deficiency causes emphysema); in blood coagulation, extrinsic (TF–VIIa) and intrinsic (XIIa → XIa → IXa + VIIIa) pathways activate Xa + Va to generate thrombin (cleaving A and B peptides from fibrinogen Aα2Bβ2γ2 before Factor XIIIa transglutaminase cross-linking), terminated by thrombomodulin + protein C/S and ATIII (heparin), while warfarin blocks vitamin K-dependent Gla carboxylation and Factor IX deficiency causes hemophilia B.",
+              "simplified": "שפעול פרוטאוליטי של זימוגנים מרוסן על ידי מעכבים (α₁-antiproteinase, שחסרונו גורם לאמפיזמה); במפל קרישת הדם המסלול החיצוני (TF–VIIa) והפנימי (XIIa → XIa → IXa + VIIIa) מפעילים את Xa + Va להמרת פרותרומבין לתרומבין (החותך פפטידים A/B מפיברינוגן Aα₂Bβ₂γ₂ לפני קישור צלב ב-Factor XIIIa), והמערכת נבלמת על ידי Thrombomodulin + Protein C/S, ATIII (הפרין) ווורפרין (המעכב קרבוקסילציה תלוית-ויטמין K ל-Gla, בעוד חסר בפקטור IX גורם להמופיליה B)."
+            }
+          ]
+        },
+        {
+          "type": "mini_quiz",
+          "quizNum": 3,
+          "totalQuizzes": 3,
+          "coversSteps": "שלבים 4–5",
+          "question": "מדוע האנזים GSK3 (glycogen synthase kinase 3) אינו מסוגל לזרחן את glycogen synthase באופן ישיר לפני פעולתו של casein kinase II (Fig. 6-41), וכיצד משפיע הזרחון על פעילות glycogen synthase?",
+          "options": [
+            "הזרחון משבית את glycogen synthase, והוא היררכי: casein kinase II חייב לבצע זרחון מקדים בשייר Ser סמוך כדי ליצור את אתר העגינה הטעון שלילית הדרוש לקישור הסובסטרט באתר הפעיל של GSK3",
+            "הזרחון מפעיל את glycogen synthase, ו-casein kinase II נדרש כדי להסיר פפטיד מעכב מהקצה האמיני של GSK3, תוך התעלמות מהאילוצים התרמודינמיים והסטריאוכימיים של המערכת התאית.",
+            "הזרחון אינו משנה את פעילות glycogen synthase, ו-casein kinase II מספק את מולקולת ה-ATP עבור GSK3, דבר הסותר את ממצאי הניסויים הקלאסיים ואת נתוני המבנה המולקולרי.",
+            "הזרחון משבית את glycogen synthase, ו-casein kinase II מבצע קרבוקסילציה תלוית-ויטמין K של שיירי Glu ל-Gla ב-GSK3, בניגוד לנתוני הפרק ומנגנוניו המולקולריים."
+          ],
+          "correctIndex": 0,
+          "simpleReteach": "לפי Lehninger 8e Fig. 6-41 (PDF pp. 872–873), זרחון glycogen synthase משבית את האנזים ומתבצע באופן היררכי: casein kinase II מבצע זרחון מקדים (Priming) היוצר את המטען השלילי הדרוש לקישור הסובסטרט בכיס החיובי של GSK3.",
+          "correctExplanation": "מצוין! לפי Lehninger 8e Fig. 6-41 (PDF pp. 872–873), זרחון glycogen synthase משבית את האנזים ומתבצע באופן היררכי: casein kinase II מבצע זרחון מקדים (Priming) היוצר את המטען השלילי הדרוש לקישור הסובסטרט בכיס החיובי של GSK3."
+        }
+      ]
+    },
+    "lesson_biochemistry-ch-07": {
+      "lessonId": "lesson_biochemistry-ch-07",
+      "chapterId": "biochemistry-ch-07",
+      "title": "פחמימות וגליקוביולוגיה — חד-סוכרים, רב-סוכרים, גליקוקוניוגטים וקוד הסוכר",
+      "needsVerification": [],
+      "steps": [
+        {
+          "type": "concept",
+          "conceptNum": 1,
+          "totalConcepts": 5,
+          "title": "חד-סוכרים ודו-סוכרים — אלדוזות וקטוזות, אפימרים, מוטרוטציה, HbA1c והקשר הגליקוזידי",
+          "diagramId": "biochem_ch07_unit1_monosaccharides_disaccharides",
+          "diagramCaption": "איור 1: אלדוזות מול קטוזות ואפימרים ל-D-glucose (C-2 D-mannose ו-C-4 D-galactose), סגירת טבעת להמיאצטל ומוטרוטציה (⅓ α מול ⅔ β-D-glucopyranose בקונפורמציית כיסא), גליקציה לא-אנזימטית ל-HbA1c (5% מול 13%), והשוואת דו-סוכרים מחזרים (מלטוז ולקטוז) מול לא-מחזרים (סוכרוז וטרהלוז) (Lehninger 8e Figs. 7-4..7-11, Box 7-2, PDF pp. 921–950).",
+          "sentences": [
+            "חד-סוכרים נחלקים לאלדוזות וקטוזות (Dihydroxyacetone הוא היחיד ללא פחמן כיראלי); לאלדוהקסוזות 2⁴ = 16 סטריאואיזומרים (כשביחס ל-D-glucose, D-mannose הוא אפימר ב-C-2 ו-D-galactose ב-C-4), וסגירת הטבעת להמיאצטל/המיקטל יוצרת את הפחמן האנומרי (α ו-β) העובר מוטרוטציה (~⅓ α ו-~⅔ β-D-glucopyranose בשיווי משקל).",
+            "חמצון C-1 יוצר חומצה אלדונית (Gluconic acid), חמצון C-6 יוצר חומצה אורונית (Glucuronic acid), וגליקציה לא-אנזימטית של המוגלובין יוצרת HbA1c (~5% תקין ועד 13% בסוכרת) ו-AGEs; בדו-סוכרים, מלטוז (Glc(α1→4)Glc) ולקטוז (Gal(β1→4)Glc) הם מחזרים, ואילו סוכרוז (Glc(α1↔2β)Fru) וטרהלוז (Glc(α1↔1α)Glc) הם לא-מחזרים כי שני הפחמנים האנומריים נעולים בקשר."
+          ],
+          "originalMapping": [
+            {
+              "original": "Monosaccharides are aldoses or ketoses (dihydroxyacetone is the only achiral monosaccharide); aldohexoses have 2⁴ = 16 stereoisomers (relative to D-glucose, D-mannose is the C-2 epimer and D-galactose is the C-4 epimer), and ring closure to a hemiacetal/hemiketal creates the anomeric carbon (α and β) undergoing mutarotation (~1/3 α and ~2/3 β-D-glucopyranose at equilibrium).",
+              "simplified": "חד-סוכרים נחלקים לאלדוזות וקטוזות (Dihydroxyacetone הוא היחיד ללא פחמן כיראלי); לאלדוהקסוזות 2⁴ = 16 סטריאואיזומרים (כשביחס ל-D-glucose, D-mannose הוא אפימר ב-C-2 ו-D-galactose ב-C-4), וסגירת הטבעת להמיאצטל/המיקטל יוצרת את הפחמן האנומרי (α ו-β) העובר מוטרוטציה (~⅓ α ו-~⅔ β-D-glucopyranose בשיווי משקל)."
+            },
+            {
+              "original": "Oxidation at C-1 yields aldonic acid (gluconic acid) and at C-6 yields uronic acid (glucuronic acid), while nonenzymatic glycation of hemoglobin forms HbA1c (~5% normal up to 13% in untreated diabetes) and AGEs; among disaccharides, maltose (Glc(α1→4)Glc) and lactose (Gal(β1→4)Glc) are reducing, whereas sucrose (Glc(α1↔2β)Fru) and trehalose (Glc(α1↔1α)Glc) are nonreducing because both anomeric carbons are locked in the glycosidic bond.",
+              "simplified": "חמצון C-1 יוצר חומצה אלדונית (Gluconic acid), חמצון C-6 יוצר חומצה אורונית (Glucuronic acid), וגליקציה לא-אנזימטית של המוגלובין יוצרת HbA1c (~5% תקין ועד 13% בסוכרת) ו-AGEs; בדו-סוכרים, מלטוז (Glc(α1→4)Glc) ולקטוז (Gal(β1→4)Glc) הם מחזרים, ואילו סוכרוז (Glc(α1↔2β)Fru) וטרהלוז (Glc(α1↔1α)Glc) הם לא-מחזרים כי שני הפחמנים האנומריים נעולים בקשר."
+            }
+          ]
+        },
+        {
+          "type": "concept",
+          "conceptNum": 2,
+          "totalConcepts": 5,
+          "title": "רב-סוכרים (גליקנים) — עמילן, גליקוגן, תאית, כיטין, פפטידוגליקן וגליקוזאמינוגליקנים",
+          "diagramId": "biochem_ch07_unit2_polysaccharides_gags",
+          "diagramCaption": "איור 2: השוואת עמילופקטין (הסתעפות (α1→6) כל 24–30 שיירים) מול גליקוגן (כל 8–12 שיירים, n+1 קצוות לא-מחזרים ואוסמולריות 0.01 µM מול 0.4 M), הגיאומטריה התלת-ממדית של סליל עמילוז (60°, 6 שיירים לסיבוב) מול סיב תאית ישר (180°, (β1→4)Glc) וכיטין ((β1→4)GlcNAc), ומשפחת ה-GAGs (Hyaluronan הלא-מסולפט מול Keratan sulfate ו-Heparin) (Lehninger 8e Figs. 7-12..7-19, Table 7-2, PDF pp. 953–968).",
+          "sentences": [
+            "רב-סוכרים מסונתזים ללא תבנית: עמילופקטין מסועף ב-(α1→6) כל 24–30 שיירים ואילו גליקוגן מסועף כל 8–12 שיירים (n + 1 קצוות לא-מחזרים לפירוק בו-זמני, וריכוז 0.01 µM האוגר 0.4 M גלוקוז למניעת התפוצצות אוסמוטית); קשרי (α1→4) בעמילוז יוצרים סיבוב 60° וסליל בן 6 שיירים לסיבוב, בעוד קשרי (β1→4) בתאית ובכיטין ((β1→4)GlcNAc) יוצרים סיבוב 180° לשרשראות ישרות.",
+            "בדופן החיידק Lysozyme מבקע את הקשר (β1→4) בין GlcNAc ל-Mur2Ac בפפטידוגליקן; במשתית החוץ-תאית של בעלי חיים ה-GAGs בנויים מדו-סוכר חוזר של סוכר אמיני וחומצה אורונית (למעט Keratan sulfate המכיל גלקטוז), כש-Hyaluronan (50,000 דו-סוכרים) הוא היחיד שאינו מסולפט ואינו קשור קוולנטית לחלבון ול-Heparin צפיפות המטען השלילי הגבוהה ביותר."
+          ],
+          "originalMapping": [
+            {
+              "original": "Polysaccharides are synthesized without a template: amylopectin branches via (α1→6) every 24–30 residues whereas glycogen branches every 8–12 residues (yielding n + 1 nonreducing ends and storing 0.4 M glucose as 0.01 µM polymer to prevent osmotic lysis); (α1→4) linkages in amylose turn 60° per residue into a 6-residue/turn helix, while (β1→4) linkages in cellulose and chitin ((β1→4)GlcNAc) rotate 180° into extended chains.",
+              "simplified": "רב-סוכרים מסונתזים ללא תבנית: עמילופקטין מסועף ב-(α1→6) כל 24–30 שיירים ואילו גליקוגן מסועף כל 8–12 שיירים (n + 1 קצוות לא-מחזרים לפירוק בו-זמני, וריכוז 0.01 µM האוגר 0.4 M גלוקוז למניעת התפוצצות אוסמוטית); קשרי (α1→4) בעמילוז יוצרים סיבוב 60° וסליל בן 6 שיירים לסיבוב, בעוד קשרי (β1→4) בתאית ובכיטין ((β1→4)GlcNAc) יוצרים סיבוב 180° לשרשראות ישרות."
+            },
+            {
+              "original": "In bacterial peptidoglycan, lysozyme hydrolyzes the (β1→4) bond between GlcNAc and Mur2Ac; in animal ECM, GAGs repeat an amino sugar and uronic acid (except keratan sulfate, which contains galactose), with hyaluronan (up to 50,000 disaccharides) being uniquely unsulfated and noncovalently bound while heparin has the highest negative charge density.",
+              "simplified": "בדופן החיידק Lysozyme מבקע את הקשר (β1→4) בין GlcNAc ל-Mur2Ac בפפטידוגליקן; במשתית החוץ-תאית של בעלי חיים ה-GAGs בנויים מדו-סוכר חוזר של סוכר אמיני וחומצה אורונית (למעט Keratan sulfate המכיל גלקטוז), כש-Hyaluronan (50,000 דו-סוכרים) הוא היחיד שאינו מסולפט ואינו קשור קוולנטית לחלבון ול-Heparin צפיפות המטען השלילי הגבוהה ביותר."
+            }
+          ]
+        },
+        {
+          "type": "mini_quiz",
+          "quizNum": 1,
+          "totalQuizzes": 3,
+          "coversSteps": "שלבים 1–2",
+          "question": "מהם שני היתרונות הפיזיולוגיים המרכזיים של אגירת גלוקוז בהפטוציטים כפולימר גליקוגן מסועף בצפיפות ((α1→6) כל 8–12 שיירים) במקום כגלוקוז מונומרי חופשי (PDF pp. 954–956)?",
+          "options": [
+            "יצירת n + 1 קצוות מחזרים לפירוק על ידי עמילאז, והעלאת האוסמולריות הציטוזולית ל-0.4 M, בניגוד למדידות הפיזיקליות והביוכימיות המדויקות המוצגות בפרק, בניגוד לנתוני הפרק ומנגנוניו המולקולריים.",
+            "יצירת n + 1 קצוות לא-מחזרים המאפשרים שחרור מהיר ובו-זמני של גלוקוז על ידי glycogen phosphorylase, והורדת הריכוז האוסמוטי מ-0.4 M (גלוקוז חופשי) ל-0.01 µM גליקוגן בלתי-מסיס למניעת התפוצצות אוסמוטית של התא",
+            "הפיכת הקשרים ל-(β1→4) העמידים לפירוק, ואגירת הגליקוגן בתוך גרעין התא, דבר הסותר את ממצאי הניסויים הקלאסיים ואת נתוני המבנה המולקולרי, אף שתהליך כזה אינו מתרחש בתנאי מצב עמיד פיזיולוגיים בתא החי.",
+            "מניעת מוטרוטציה של פחמן C-6, והפיכת כל שיירי הגלוקוז לחומצה גלוקורונית טעונה שלילית, אף שתהליך כזה אינו מתרחש בתנאי מצב עמיד פיזיולוגיים בתא החי, בניגוד לנתוני הפרק ומנגנוניו המולקולריים."
+          ],
+          "correctIndex": 1,
+          "simpleReteach": "לפי Lehninger 8e Ch. 7.2 (PDF pp. 954–956), ההסתעפויות בגליקוגן יוצרות n + 1 קצוות לא-מחזרים לפירוק אנזימטי מהיר, ואגירתו ב-0.01 µM מונעת את הלחץ האוסמוטי הקטלני של 0.4 M גלוקוז מונומרי חופשי.",
+          "correctExplanation": "מצוין! לפי Lehninger 8e Ch. 7.2 (PDF pp. 954–956), ההסתעפויות בגליקוגן יוצרות n + 1 קצוות לא-מחזרים לפירוק אנזימטי מהיר, ואגירתו ב-0.01 µM מונעת את הלחץ האוסמוטי הקטלני של 0.4 M גלוקוז מונומרי חופשי."
+        },
+        {
+          "type": "concept",
+          "conceptNum": 3,
+          "totalConcepts": 5,
+          "title": "גליקוקוניוגטים — פרוטאוגליקנים, גליקופרוטאינים (O/N-linked) וגליקוליפידים (LPS)",
+          "diagramId": "biochem_ch07_unit3_glycoconjugates_ecm",
+          "diagramCaption": "איור 3: הגשר הטטרסכרידי (GlcA–Gal–Gal–Xyl–Ser) בפרוטאוגליקנים, השוואת Syndecans (טרנס-ממברנלי) מול Glypicans (עוגן GPI), מתחם ה-NS בהפרין המגביר פי 2,000 את קישור Antithrombin לתרומבין ו-Xa, אגרגט Aggrecan–Hyaluronan ורצף RGD בפיברונקטין, גליקופרוטאינים (O-linked ל-Ser/Thr מול N-linked ל-Asn) ומבנה ה-LPS (Lipid A endotoxin) (Lehninger 8e Figs. 7-21..7-28, PDF pp. 971–984).",
+          "sentences": [
+            "בפרוטאוגליקנים שרשראות GAG מחוברות לשייר Ser (–Ser–Gly–X–Gly–) דרך הגשר הטטרסכרידי GlcA–Gal–Gal–Xyl, בממברנה Syndecans הם חלבונים טרנס-ממברנליים ו-Glypicans מעוגני-GPI, מתחמי ה-NS ב-Heparan sulfate / Heparin מגבירים פי 2,000 את זיקת Antithrombin לתרומבין ול-Xa, ובסחוס ~100 מונומרי Aggrecan נקשרים ל-Hyaluronan לצד פיברונקטין הקושר אינטגרינים דרך הרצף RGD (Arg–Gly–Asp).",
+            "בגליקופרוטאינים אוליגוסכרידים מסוג O-linked מחוברים ל-—OH של Ser או Thr (לרוב דרך GalNAc, נפוצים במוצינים) ומסוג N-linked לחנקן האמיד של Asn (תמיד דרך GlcNAc) ברצף –Asn–X–Ser/Thr–; בגליקוליפידים, בחיידקי גראם-שליליים LPS מכיל את Lipid A (6 חומצות שומן על שני שיירי גלוקוזאמין מזורחנים) המהווה את האנדוטוקסין הגורם להלם רעלי."
+          ],
+          "originalMapping": [
+            {
+              "original": "In proteoglycans, GAG chains attach to Ser (–Ser–Gly–X–Gly–) via the tetrasaccharide bridge GlcA–Gal–Gal–Xyl; membrane syndecans are transmembrane whereas glypicans are GPI-anchored; NS domains in heparan sulfate/heparin enhance antithrombin binding to thrombin and Factor Xa 2,000-fold; and cartilage aggrecan aggregates on hyaluronan while fibronectin binds integrins via RGD (Arg–Gly–Asp).",
+              "simplified": "בפרוטאוגליקנים שרשראות GAG מחוברות לשייר Ser (–Ser–Gly–X–Gly–) דרך הגשר הטטרסכרידי GlcA–Gal–Gal–Xyl, בממברנה Syndecans הם חלבונים טרנס-ממברנליים ו-Glypicans מעוגני-GPI, מתחמי ה-NS ב-Heparan sulfate / Heparin מגבירים פי 2,000 את זיקת Antithrombin לתרומבין ול-Xa, ובסחוס ~100 מונומרי Aggrecan נקשרים ל-Hyaluronan לצד פיברונקטין הקושר אינטגרינים דרך הרצף RGD (Arg–Gly–Asp)."
+            },
+            {
+              "original": "In glycoproteins, O-linked oligosaccharides attach to Ser or Thr —OH (typically via GalNAc, abundant in mucins) and N-linked attach to Asn amide nitrogen (via GlcNAc) at –Asn–X–Ser/Thr–; in gram-negative bacterial LPS, Lipid A (six fatty acids on two phosphorylated glucosamines) is the endotoxin causing toxic shock syndrome.",
+              "simplified": "בגליקופרוטאינים אוליגוסכרידים מסוג O-linked מחוברים ל-—OH של Ser או Thr (לרוב דרך GalNAc, נפוצים במוצינים) ומסוג N-linked לחנקן האמיד של Asn (תמיד דרך GlcNAc) ברצף –Asn–X–Ser/Thr–; בגליקוליפידים, בחיידקי גראם-שליליים LPS מכיל את Lipid A (6 חומצות שומן על שני שיירי גלוקוזאמין מזורחנים) המהווה את האנדוטוקסין הגורם להלם רעלי."
+            }
+          ]
+        },
+        {
+          "type": "mini_quiz",
+          "quizNum": 2,
+          "totalQuizzes": 3,
+          "coversSteps": "שלב 3",
+          "question": "כיצד מגבירות שרשראות Heparan sulfate / Heparin את עיכוב קרישת הדם על ידי Antithrombin (AT) (Fig. 7-24), ומהו ההבדל בעיגון הממברנלי בין Syndecans ל-Glypicans (Fig. 7-22)?",
+          "options": [
+            "מתחמי ה-NS עתירי הסולפט קושרים את Antithrombin ומגבירים את זיקתו לתרומבין ולפקטור Xa פי 2,000; Syndecans הם חלבונים טרנס-ממברנליים ואילו Glypicans מעוגנים בעוגן ליפידי GPI",
+            "מתחמי ה-NA הלא-מסולפטים מבקעים ישירות את פיברינוגן; Syndecans מעוגנים ב-GPI ואילו Glypicans חוצים את הממברנה 7 פעמים, בניגוד לנתוני הפרק ומנגנוניו המולקולריים.",
+            "הפרין מעכב את הסינתזה של ויטמין K בכבד; ושתי המשפחות מעוגנות לממברנה דרך הרצף RGD בלבד, דבר הסותר את ממצאי הניסויים הקלאסיים ואת נתוני המבנה המולקולרי.",
+            "מתחמי ה-NS קושרים יוני Ca²⁺ ומשפעלים את פקטור XIIIa; ושתי המשפחות הן גליקוליפידים מסוג Lipid A, אף שתהליך כזה אינו מתרחש בתנאי מצב עמיד פיזיולוגיים בתא החי."
+          ],
+          "correctIndex": 0,
+          "simpleReteach": "לפי Lehninger 8e Figs. 7-22, 7-24, מתחמי ה-NS ב-Heparan sulfate / Heparin נקשרים אלקטרוסטטית ל-Antithrombin ומגבירים פי 2,000 את זיקתו לתרומבין ולפקטור Xa; בממברנה Syndecans חוצים בסליל טרנס-ממברנלי ואילו Glypicans מעוגנים בעוגן ליפידי GPI.",
+          "correctExplanation": "מצוין! לפי Lehninger 8e Figs. 7-22, 7-24, מתחמי ה-NS ב-Heparan sulfate / Heparin נקשרים אלקטרוסטטית ל-Antithrombin ומגבירים פי 2,000 את זיקתו לתרומבין ולפקטור Xa; בממברנה Syndecans חוצים בסליל טרנס-ממברנלי ואילו Glypicans מעוגנים בעוגן ליפידי GPI."
+        },
+        {
+          "type": "concept",
+          "conceptNum": 4,
+          "totalConcepts": 5,
+          "title": "פחמימות כמולקולות מידע — קוד הסוכר, לקטינים, סלקטינים ונגיף השפעת",
+          "diagramId": "biochem_ch07_unit4_sugar_code_lectins",
+          "diagramCaption": "איור 4: פינוי גליקופרוטאינים מזדקנים בכבד (הסרת Neu5Ac וחשיפת Gal לקולטן Asialoglycoprotein), גלגול נויטרופילים על P/E-selectin דרך Sialyl Lewis x ועצירה באינטגרינים, מנגנון נגיף השפעת (Hemagglutinin מול Neuraminidase ועיכוב תחרותי על ידי Oseltamivir/Zanamivir), ומיקוד אנזימים לליזוזום דרך קולטן Mannose 6-phosphate (Mn²⁺) (Lehninger 8e Figs. 7-29..7-33, PDF pp. 995–1005).",
+          "sentences": [
+            "הלקטינים קוראים את קוד הסוכר: בכבד קולטני Asialoglycoprotein מפנים גליקופרוטאינים מבוגרים (Ceruloplasmin) שאיבדו חומצה סיאלית (Neu5Ac), בדופן הנימים P-selectin ו-E-selectin קושרים Sialyl Lewis x לגלגול לויקוציטים לאתר דלקת, ובגולג׳י קולטן התלוי ב-Mn²⁺ מזהה Mannose 6-phosphate (M6P) למיקוד אנזימים לליזוזום.",
+            "נגיף השפעת נקשר לתא דרך Hemagglutinin (HA) הקושר Neu5Ac ומשתחרר בעזרת האנזים הנגיפי Neuraminidase, המעוכב תחרותית על ידי האנלוגים של חומצה סיאלית Oseltamivir (Tamiflu) ו-Zanamivir (Relenza)."
+          ],
+          "originalMapping": [
+            {
+              "original": "Lectins read the sugar code: hepatic asialoglycoprotein receptors clear aged plasma glycoproteins (ceruloplasmin) lacking terminal Neu5Ac, endothelial P- and E-selectins bind sialyl Lewis x to mediate leukocyte rolling at inflammation sites, and a Mn²⁺-dependent Golgi receptor recognizes mannose 6-phosphate (M6P) to target enzymes to lysosomes.",
+              "simplified": "הלקטינים קוראים את קוד הסוכר: בכבד קולטני Asialoglycoprotein מפנים גליקופרוטאינים מבוגרים (Ceruloplasmin) שאיבדו חומצה סיאלית (Neu5Ac), בדופן הנימים P-selectin ו-E-selectin קושרים Sialyl Lewis x לגלגול לויקוציטים לאתר דלקת, ובגולג׳י קולטן התלוי ב-Mn²⁺ מזהה Mannose 6-phosphate (M6P) למיקוד אנזימים לליזוזום."
+            },
+            {
+              "original": "Influenza virus attaches to host cells via hemagglutinin (HA) binding Neu5Ac and releases budding virions via viral neuraminidase, which is competitively inhibited by the sialic acid analogs oseltamivir (Tamiflu) and zanamivir (Relenza).",
+              "simplified": "נגיף השפעת נקשר לתא דרך Hemagglutinin (HA) הקושר Neu5Ac ומשתחרר בעזרת האנזים הנגיפי Neuraminidase, המעוכב תחרותית על ידי האנלוגים של חומצה סיאלית Oseltamivir (Tamiflu) ו-Zanamivir (Relenza)."
+            }
+          ]
+        },
+        {
+          "type": "concept",
+          "conceptNum": 5,
+          "totalConcepts": 5,
+          "title": "שיטות עבודה וניתוח פחמימות — מתילציה ממצה, גליקוזידאזות, MS ו-NMR",
+          "diagramId": "biochem_ch07_unit5_glycan_analysis_methylation",
+          "diagramCaption": "איור 5: תרשים זרימה לפענוח מבנה אוליגוסכריד (Lehninger 8e Fig. 7-34, PDF p. 1007): שחרור ב-PNGase F / Hydrazine ← כרומטוגרפיית זיקה עם לקטינים ← מתילציה ממצה ב-CH₃I והידרוליזה חומצית (זיהוי עמדות הקשר וההסתעפות לפי ה-OH החופשיים: 2,3,6-tri-O-methyl מול 2,3-di-O-methyl) ← עיכול באקסוגליקוזידאזות ספציפיות, MS/MS ו-NMR.",
+          "sentences": [
+            "לניתוח מבנה גליקנים, משחררים אוליגוסכרידים מסוג N-linked באנזים PNGase F, מסוג O-linked ב-Hydrazine וגליקוליפידים ב-Lipases, ומבודדים אותם בכרומטוגרפיית זיקה עם לקטינים מקובעים.",
+            "במתילציה ממצה (Exhaustive methylation ב-CH₃I) כל קבוצות ה-—OH החופשיות מומרות לאתרי מתיל (—OCH₃) עמידים לחומצה, כך שלאחר הידרוליזת הקשרים הגליקוזידיים הפחמנים נושאי ה-—OH החופשי חושפים את עמדות הקשר וההסתעפות (כגון 2,3-di-O-methyl-D-glucose בנקודת הסתעפות 1→4, 1→6), ואקסוגליקוזידאזות ספציפיות בשילוב MS/MS ו-NMR קובעות את הרצף והאנומריות (α/β)."
+          ],
+          "originalMapping": [
+            {
+              "original": "For glycan structural analysis, N-linked oligosaccharides are released by PNGase F, O-linked by hydrazine, and glycolipid head groups by lipases, then fractionated by lectin affinity chromatography.",
+              "simplified": "לניתוח מבנה גליקנים, משחררים אוליגוסכרידים מסוג N-linked באנזים PNGase F, מסוג O-linked ב-Hydrazine וגליקוליפידים ב-Lipases, ומבודדים אותם בכרומטוגרפיית זיקה עם לקטינים מקובעים."
+            },
+            {
+              "original": "In exhaustive methylation with CH3I, all free —OH groups become acid-stable methyl ethers (—OCH3), so after acid hydrolysis the remaining free —OH positions reveal glycosidic linkage and branch points (e.g., 2,3-di-O-methyl-D-glucose at a 1→4, 1→6 branch), while stereospecific exoglycosidases with MS/MS and NMR determine sequence and α/β configuration.",
+              "simplified": "במתילציה ממצה (Exhaustive methylation ב-CH₃I) כל קבוצות ה-—OH החופשיות מומרות לאתרי מתיל (—OCH₃) עמידים לחומצה, כך שלאחר הידרוליזת הקשרים הגליקוזידיים הפחמנים נושאי ה-—OH החופשי חושפים את עמדות הקשר וההסתעפות (כגון 2,3-di-O-methyl-D-glucose בנקודת הסתעפות 1→4, 1→6), ואקסוגליקוזידאזות ספציפיות בשילוב MS/MS ו-NMR קובעות את הרצף והאנומריות (α/β)."
+            }
+          ]
+        },
+        {
+          "type": "mini_quiz",
+          "quizNum": 3,
+          "totalQuizzes": 3,
+          "coversSteps": "שלבים 4–5",
+          "question": "מהי המטרה המדויקת של שלב המתילציה הממצה (Exhaustive methylation ב-CH₃I) לפני ההידרוליזה החומצית בניתוח מבנה של פוליסכריד (Fig. 7-34)?",
+          "options": [
+            "לבקע באופן סלקטיבי רק קשרים אנומריים מסוג α ולהותיר קשרים מסוג β שלמים, בניגוד למדידות הפיזיקליות והביוכימיות המדויקות המוצגות בפרק, תוך התעלמות מהאילוצים התרמודינמיים והסטריאוכימיים של המערכת התאית.",
+            "לסמן רדיואקטיבית את שייר ה-Asn שאליו היה קשור הפוליסכריד בחלבון הליבה, תוך התעלמות מהאילוצים התרמודינמיים והסטריאוכימיים של המערכת התאית, דבר הסותר את ממצאי הניסויים הקלאסיים ואת נתוני המבנה המולקולרי.",
+            "להמיר את כל קבוצות ה-—OH החופשיות בפוליסכריד לאתרי מתיל (—OCH₃) העמידים לחומצה, כך שלאחר הידרוליזת הקשרים הגליקוזידיים קבוצות ה-—OH החופשיות היחידות במונוסכרידים יסמנו בדיוק את הפחמנים שהשתתפו בקשר גליקוזידי או בנקודת הסתעפות",
+            "להפוך סוכרים לא-מחזרים כמו סוכרוז וטרהלוז לסוכרים מחזרים לפני כרומטוגרפיית לקטינים, אף שתהליך כזה אינו מתרחש בתנאי מצב עמיד פיזיולוגיים בתא החי, בניגוד למדידות הפיזיקליות והביוכימיות המדויקות המוצגות בפרק."
+          ],
+          "correctIndex": 2,
+          "simpleReteach": "לפי Lehninger 8e Fig. 7-34 (PDF pp. 1007–1008), מתילציה ממצה ב-CH₃I נועלת את כל קבוצות ה-—OH החופשיות כאתרי מתיל עמידים לחומצה, כך שלאחר ההידרוליזה החומצית רק הפחמנים שהיו קשורים בקשר גליקוזידי (או בהסתעפות) נושאים —OH חופשי.",
+          "correctExplanation": "מצוין! לפי Lehninger 8e Fig. 7-34 (PDF pp. 1007–1008), מתילציה ממצה ב-CH₃I נועלת את כל קבוצות ה-—OH החופשיות כאתרי מתיל עמידים לחומצה, כך שלאחר ההידרוליזה החומצית רק הפחמנים שהיו קשורים בקשר גליקוזידי (או בהסתעפות) נושאים —OH חופשי."
+        }
+      ]
     }
   },
   "taughtQuestions": {
@@ -4774,6 +5936,440 @@
         "qId": "q_molbio_ch09_new_12",
         "cardIdx": 4,
         "kpIdx": 3
+      }
+    ],
+    "lesson_biochemistry-ch-01": [
+      {
+        "qId": "q_biochem_ch01_new_01",
+        "cardIdx": 0,
+        "kpIdx": 0
+      },
+      {
+        "qId": "q_biochem_ch01_new_02",
+        "cardIdx": 0,
+        "kpIdx": 1
+      },
+      {
+        "qId": "q_biochem_ch01_new_03",
+        "cardIdx": 1,
+        "kpIdx": 1
+      },
+      {
+        "qId": "q_biochem_ch01_new_04",
+        "cardIdx": 1,
+        "kpIdx": 3
+      },
+      {
+        "qId": "q_biochem_ch01_new_05",
+        "cardIdx": 2,
+        "kpIdx": 2
+      },
+      {
+        "qId": "q_biochem_ch01_new_06",
+        "cardIdx": 2,
+        "kpIdx": 3
+      },
+      {
+        "qId": "q_biochem_ch01_new_07",
+        "cardIdx": 3,
+        "kpIdx": 0
+      },
+      {
+        "qId": "q_biochem_ch01_new_08",
+        "cardIdx": 3,
+        "kpIdx": 1
+      },
+      {
+        "qId": "q_biochem_ch01_new_09",
+        "cardIdx": 4,
+        "kpIdx": 0
+      },
+      {
+        "qId": "q_biochem_ch01_new_10",
+        "cardIdx": 4,
+        "kpIdx": 1
+      },
+      {
+        "qId": "q_biochem_ch01_new_11",
+        "cardIdx": 4,
+        "kpIdx": 2
+      },
+      {
+        "qId": "q_biochem_ch01_new_12",
+        "cardIdx": 4,
+        "kpIdx": 3
+      }
+    ],
+    "lesson_biochemistry-ch-02": [
+      {
+        "qId": "q_biochem_ch02_new_01",
+        "cardIdx": 0,
+        "kpIdx": 0
+      },
+      {
+        "qId": "q_biochem_ch02_new_02",
+        "cardIdx": 0,
+        "kpIdx": 2
+      },
+      {
+        "qId": "q_biochem_ch02_new_03",
+        "cardIdx": 1,
+        "kpIdx": 0
+      },
+      {
+        "qId": "q_biochem_ch02_new_04",
+        "cardIdx": 1,
+        "kpIdx": 1
+      },
+      {
+        "qId": "q_biochem_ch02_new_05",
+        "cardIdx": 2,
+        "kpIdx": 1
+      },
+      {
+        "qId": "q_biochem_ch02_new_06",
+        "cardIdx": 2,
+        "kpIdx": 2
+      },
+      {
+        "qId": "q_biochem_ch02_new_07",
+        "cardIdx": 3,
+        "kpIdx": 1
+      },
+      {
+        "qId": "q_biochem_ch02_new_08",
+        "cardIdx": 2,
+        "kpIdx": 3
+      },
+      {
+        "qId": "q_biochem_ch02_new_09",
+        "cardIdx": 4,
+        "kpIdx": 0
+      },
+      {
+        "qId": "q_biochem_ch02_new_10",
+        "cardIdx": 4,
+        "kpIdx": 0
+      },
+      {
+        "qId": "q_biochem_ch02_new_11",
+        "cardIdx": 4,
+        "kpIdx": 3
+      },
+      {
+        "qId": "q_biochem_ch02_new_12",
+        "cardIdx": 4,
+        "kpIdx": 2
+      }
+    ],
+    "lesson_biochemistry-ch-03": [
+      {
+        "qId": "q_biochem_ch03_new_01",
+        "cardIdx": 0,
+        "kpIdx": 0
+      },
+      {
+        "qId": "q_biochem_ch03_new_02",
+        "cardIdx": 0,
+        "kpIdx": 2
+      },
+      {
+        "qId": "q_biochem_ch03_new_03",
+        "cardIdx": 0,
+        "kpIdx": 3
+      },
+      {
+        "qId": "q_biochem_ch03_new_04",
+        "cardIdx": 1,
+        "kpIdx": 0
+      },
+      {
+        "qId": "q_biochem_ch03_new_05",
+        "cardIdx": 2,
+        "kpIdx": 2
+      },
+      {
+        "qId": "q_biochem_ch03_new_06",
+        "cardIdx": 2,
+        "kpIdx": 0
+      },
+      {
+        "qId": "q_biochem_ch03_new_07",
+        "cardIdx": 2,
+        "kpIdx": 3
+      },
+      {
+        "qId": "q_biochem_ch03_new_08",
+        "cardIdx": 3,
+        "kpIdx": 3
+      },
+      {
+        "qId": "q_biochem_ch03_new_09",
+        "cardIdx": 3,
+        "kpIdx": 1
+      },
+      {
+        "qId": "q_biochem_ch03_new_10",
+        "cardIdx": 4,
+        "kpIdx": 0
+      },
+      {
+        "qId": "q_biochem_ch03_new_11",
+        "cardIdx": 4,
+        "kpIdx": 1
+      },
+      {
+        "qId": "q_biochem_ch03_new_12",
+        "cardIdx": 4,
+        "kpIdx": 3
+      }
+    ],
+    "lesson_biochemistry-ch-04": [
+      {
+        "qId": "q_biochem_ch04_new_01",
+        "cardIdx": 0,
+        "kpIdx": 0
+      },
+      {
+        "qId": "q_biochem_ch04_new_02",
+        "cardIdx": 0,
+        "kpIdx": 2
+      },
+      {
+        "qId": "q_biochem_ch04_new_03",
+        "cardIdx": 1,
+        "kpIdx": 0
+      },
+      {
+        "qId": "q_biochem_ch04_new_04",
+        "cardIdx": 1,
+        "kpIdx": 2
+      },
+      {
+        "qId": "q_biochem_ch04_new_05",
+        "cardIdx": 2,
+        "kpIdx": 0
+      },
+      {
+        "qId": "q_biochem_ch04_new_06",
+        "cardIdx": 2,
+        "kpIdx": 2
+      },
+      {
+        "qId": "q_biochem_ch04_new_07",
+        "cardIdx": 2,
+        "kpIdx": 3
+      },
+      {
+        "qId": "q_biochem_ch04_new_08",
+        "cardIdx": 3,
+        "kpIdx": 0
+      },
+      {
+        "qId": "q_biochem_ch04_new_09",
+        "cardIdx": 3,
+        "kpIdx": 1
+      },
+      {
+        "qId": "q_biochem_ch04_new_10",
+        "cardIdx": 3,
+        "kpIdx": 2
+      },
+      {
+        "qId": "q_biochem_ch04_new_11",
+        "cardIdx": 3,
+        "kpIdx": 3
+      },
+      {
+        "qId": "q_biochem_ch04_new_12",
+        "cardIdx": 4,
+        "kpIdx": 1
+      }
+    ],
+    "lesson_biochemistry-ch-05": [
+      {
+        "qId": "q_biochem_ch05_new_01",
+        "cardIdx": 0,
+        "kpIdx": 0
+      },
+      {
+        "qId": "q_biochem_ch05_new_02",
+        "cardIdx": 0,
+        "kpIdx": 1
+      },
+      {
+        "qId": "q_biochem_ch05_new_03",
+        "cardIdx": 0,
+        "kpIdx": 2
+      },
+      {
+        "qId": "q_biochem_ch05_new_04",
+        "cardIdx": 1,
+        "kpIdx": 1
+      },
+      {
+        "qId": "q_biochem_ch05_new_05",
+        "cardIdx": 1,
+        "kpIdx": 2
+      },
+      {
+        "qId": "q_biochem_ch05_new_06",
+        "cardIdx": 2,
+        "kpIdx": 0
+      },
+      {
+        "qId": "q_biochem_ch05_new_07",
+        "cardIdx": 2,
+        "kpIdx": 1
+      },
+      {
+        "qId": "q_biochem_ch05_new_08",
+        "cardIdx": 3,
+        "kpIdx": 1
+      },
+      {
+        "qId": "q_biochem_ch05_new_09",
+        "cardIdx": 3,
+        "kpIdx": 2
+      },
+      {
+        "qId": "q_biochem_ch05_new_10",
+        "cardIdx": 4,
+        "kpIdx": 0
+      },
+      {
+        "qId": "q_biochem_ch05_new_11",
+        "cardIdx": 4,
+        "kpIdx": 2
+      },
+      {
+        "qId": "q_biochem_ch05_new_12",
+        "cardIdx": 4,
+        "kpIdx": 3
+      }
+    ],
+    "lesson_biochemistry-ch-06": [
+      {
+        "qId": "q_biochem_ch06_new_01",
+        "cardIdx": 0,
+        "kpIdx": 0
+      },
+      {
+        "qId": "q_biochem_ch06_new_02",
+        "cardIdx": 0,
+        "kpIdx": 2
+      },
+      {
+        "qId": "q_biochem_ch06_new_03",
+        "cardIdx": 1,
+        "kpIdx": 1
+      },
+      {
+        "qId": "q_biochem_ch06_new_04",
+        "cardIdx": 1,
+        "kpIdx": 2
+      },
+      {
+        "qId": "q_biochem_ch06_new_05",
+        "cardIdx": 2,
+        "kpIdx": 0
+      },
+      {
+        "qId": "q_biochem_ch06_new_06",
+        "cardIdx": 2,
+        "kpIdx": 2
+      },
+      {
+        "qId": "q_biochem_ch06_new_07",
+        "cardIdx": 2,
+        "kpIdx": 3
+      },
+      {
+        "qId": "q_biochem_ch06_new_08",
+        "cardIdx": 3,
+        "kpIdx": 0
+      },
+      {
+        "qId": "q_biochem_ch06_new_09",
+        "cardIdx": 3,
+        "kpIdx": 2
+      },
+      {
+        "qId": "q_biochem_ch06_new_10",
+        "cardIdx": 4,
+        "kpIdx": 0
+      },
+      {
+        "qId": "q_biochem_ch06_new_11",
+        "cardIdx": 4,
+        "kpIdx": 1
+      },
+      {
+        "qId": "q_biochem_ch06_new_12",
+        "cardIdx": 4,
+        "kpIdx": 3
+      }
+    ],
+    "lesson_biochemistry-ch-07": [
+      {
+        "qId": "q_biochem_ch07_new_01",
+        "cardIdx": 0,
+        "kpIdx": 0
+      },
+      {
+        "qId": "q_biochem_ch07_new_02",
+        "cardIdx": 0,
+        "kpIdx": 3
+      },
+      {
+        "qId": "q_biochem_ch07_new_03",
+        "cardIdx": 0,
+        "kpIdx": 2
+      },
+      {
+        "qId": "q_biochem_ch07_new_04",
+        "cardIdx": 1,
+        "kpIdx": 0
+      },
+      {
+        "qId": "q_biochem_ch07_new_05",
+        "cardIdx": 1,
+        "kpIdx": 1
+      },
+      {
+        "qId": "q_biochem_ch07_new_06",
+        "cardIdx": 1,
+        "kpIdx": 3
+      },
+      {
+        "qId": "q_biochem_ch07_new_07",
+        "cardIdx": 2,
+        "kpIdx": 0
+      },
+      {
+        "qId": "q_biochem_ch07_new_08",
+        "cardIdx": 2,
+        "kpIdx": 3
+      },
+      {
+        "qId": "q_biochem_ch07_new_09",
+        "cardIdx": 3,
+        "kpIdx": 0
+      },
+      {
+        "qId": "q_biochem_ch07_new_10",
+        "cardIdx": 3,
+        "kpIdx": 2
+      },
+      {
+        "qId": "q_biochem_ch07_new_11",
+        "cardIdx": 4,
+        "kpIdx": 2
+      },
+      {
+        "qId": "q_biochem_ch07_new_12",
+        "cardIdx": 4,
+        "kpIdx": 0
       }
     ]
   }
