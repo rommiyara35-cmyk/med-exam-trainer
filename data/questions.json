@@ -8574,1702 +8574,6 @@
     "areaId": "molecular-biology"
   },
   {
-    "difficulty": 2,
-    "question": "מהו המנגנון הפיזיקלי-כימי המניע ליפידים אמפיפיליים ליצור דו-שכבה במים?",
-    "options": [
-      "האפקט ההידרופובי (hydrophobic effect) של שרשראות הפחמימנים הממזער מגע עם המים ומגדיל את האנטרופיה של הממס",
-      "קשרים דיסולפידיים בין ראשי הפוספאט",
-      "קשר קוולנטי בין חומצות השומן למים",
-      "קיום קבוצות אמיניות חומציות בשרשרת"
-    ],
-    "correctIndex": 0,
-    "explanation": "האפקט ההידרופובי (hydrophobic effect) גורם לשרשראות הפחמימניות להתכנס זו אל זו בפנים הדו-שכבה כדי למזער מגע עם מולקולות המים, ובכך משחרר מולקולות מים מסודרות ומגדיל את אנטרופיית המערכת. הראשים הפולריים יוצרים קשרי מימן ואינטראקציות אלקטרוסטטיות עם המים בחוץ.",
-    "tags": [
-      "מבנה",
-      "אמפיפיליות"
-    ],
-    "id": "q_cell-biology-ch-10-the-lipid-bilayer_1_1791345490",
-    "subtopicId": "cell-biology-ch-10-the-lipid-bilayer",
-    "chapterId": "cell-biology-ch-10",
-    "areaId": "cell-biology"
-  },
-  {
-    "difficulty": 3,
-    "question": "איזו השפעה יש לכולסטרול (cholesterol) על דינמיקת הדו-שכבה הליפידית?",
-    "options": [
-      "מגביר את הסדר של הליפידים בטמפרטורות גבוהות",
-      "מגדיל את נזילות (fluidity) הליפידים בטמפרטורות נמוכות ומונע קיפאון",
-      "יוצר קולטורים ספציפיים לחלבונים ממברניים",
-      "מפחית את קצב הפלואידיות באופן קבוע"
-    ],
-    "correctIndex": 0,
-    "explanation": "כולסטרול (cholesterol) מתפקד כחוצץ נזילות (fluidity buffer): בטמפרטורות פיזיולוגיות גבוהות המבנה הטבעתי הקשיח שלו מגביל את תנועת שרשראות השומן ומגביר את הסדר (מפחית נזילות), ואילו בטמפרטורות נמוכות הוא מונע אריזה צפופה והתגבשות של הפוספוליפידים (שומר על נזילות).",
-    "tags": [
-      "cholesterol",
-      "fluidity"
-    ],
-    "id": "q_cell-biology-ch-10-the-lipid-bilayer_2_1791345490",
-    "subtopicId": "cell-biology-ch-10-the-lipid-bilayer",
-    "chapterId": "cell-biology-ch-10",
-    "areaId": "cell-biology"
-  },
-  {
-    "difficulty": 3,
-    "question": "איזו מהקביעות הבאות נכונה לגבי חדירות של מולקולות קטנות בלתי-טעונות (uncharged polar molecules) דרך הדו-שכבה הליפידית?",
-    "options": [
-      "מולקולות קטנות בלתי-קוטביות או קוטביות בלתי-טעונות (כגון מים, אתנול, גזים) חודרות בפעפוע פשוט (simple diffusion)",
-      "מולקולות טעונות חודרות בקלות דרך הליפידים",
-      "חלבונים גדולים חודרים ללא צורך במעביר",
-      "כל המולקולות חודרות באותו קצב, ללא תלות בגודל או קוטביות"
-    ],
-    "correctIndex": 0,
-    "explanation": "הדו-שכבה הליפידית חדירה בקלות לגזים בלתי-קוטביים (O₂, CO₂) ולמולקולות קטנות בלתי-טעונות (כגון מים, אוריאה ואתנול) דרך פעפוע פשוט. לעומת זאת, יונים וחלקיקים טעונים נתקלים במחסום הידרופובי אטום ומחייבים תעלות או משאבות חלבוניות.",
-    "tags": [
-      "permeability",
-      "גודל מולקול"
-    ],
-    "id": "q_cell-biology-ch-10-the-lipid-bilayer_3_1791345490",
-    "subtopicId": "cell-biology-ch-10-the-lipid-bilayer",
-    "chapterId": "cell-biology-ch-10",
-    "areaId": "cell-biology"
-  },
-  {
-    "difficulty": 4,
-    "question": "שמירה ובקרה על האסימטריה של הפוספוליפידים בין שני עלי הממברנה מתבצעות בעיקר באמצעות:",
-    "options": [
-      "אנזימי flippase, floppase ו-scramblase",
-      "פוספוליפידאזים חודרים לממברנה",
-      "קשרים קוולנטיים של חלבונים לממברנה",
-      "סינתזת פוספוליפידים ישירות בממברנה"
-    ],
-    "correctIndex": 0,
-    "explanation": "האסימטריה הליפידית מנוהלת על ידי טרנסלוקאזות ייעודיות: flippases מעבירים פוספוליפידים (כגון פוספטידילסרין) מהעלה החיצוני לעלה הציטוזולי תוך צריכת ATP, floppases מעבירים ליפידים בכיוון ההפוך (החוצה), ו-scramblases מערבלים ליפידים לשני הכיוונים ללא תלות ב-ATP (תלוי סידן).",
-    "tags": [
-      "asymmetry",
-      "אנזימים"
-    ],
-    "id": "q_cell-biology-ch-10-the-lipid-bilayer_4_1791345490",
-    "subtopicId": "cell-biology-ch-10-the-lipid-bilayer",
-    "chapterId": "cell-biology-ch-10",
-    "areaId": "cell-biology"
-  },
-  {
-    "difficulty": 2,
-    "question": "איזו מההצהרות הבאות מתארת במדויק חלבון חבית-בטא (β-barrel) בממברנה החיצונית של חיידקים גרם-שליליים?",
-    "options": [
-      "חלבון המורכב בעיקר מסלילי α (אלפא-הליקס) החוצים את הממברנה.",
-      "חלבון המורכב מגדילי β אנטי-מקבילים (antiparallel β-strands) היוצרים מבנה גלילי (barrel).",
-      "חלבון המעוגן באמצעות עוגן GPI (GPI anchor).",
-      "חלבון מכיל אות סיגנל המפולס על-ידי mitochondrial processing peptidase."
-    ],
-    "correctIndex": 1,
-    "explanation": "חלבונים בממברנה החיצונית של חיידקים גרם-שליליים (כגון פורינים - porins) ובממברנה החיצונית של מיטוכונדריה וכלורופלסטים בנויים מיריעות β אנטי-מקבילות (antiparallel β-sheets) הנסגרות למבנה גלילי דמוי חבית (β-barrel). פנים החבית הידרופילי ומהווה תעלה לחדירת מומסים, בעוד שפני השטח החיצוניים הידרופוביים.",
-    "tags": [
-      "מבנה",
-      "β‑barrel",
-      "חלבון חיצוני"
-    ],
-    "id": "q_cell-biology-ch-10-membrane-proteins_1_1791346020",
-    "subtopicId": "cell-biology-ch-10-membrane-proteins",
-    "chapterId": "cell-biology-ch-10",
-    "areaId": "cell-biology"
-  },
-  {
-    "difficulty": 2,
-    "question": "איזה שינוי שלאחר תרגום (post-translational modification) נדרש לצימוד שייר פרנילי (farnesyl או geranylgeranyl) למוטיב ה-C-טרמינלי CAAX של חלבון ממברנלי היקפי?",
-    "options": [
-      "N-myristoylation",
-      "S-palmitoylation",
-      "Prenylation (farnesylation/geranylgeranylation)",
-      "עיגון GPI"
-    ],
-    "correctIndex": 2,
-    "explanation": "פרנילציה (prenylation) מבוצעת על ידי אנזימי prenyltransferase המזהים את מוטיב ה-CAAX בקצה ה-C-טרמינלי (שבו C הוא ציסטאין, A חומצה אמינית אליפטית, ו-X חומצה אמינית סופית), ומצמדים קבוצת farnesyl (15 פחמנים) או geranylgeranyl (20 פחמנים) בקשר תיו-אתרי לציסטאין. לאחר מכן נחתכות 3 החומצות האמיניות AAX והקצה מתמתל.",
-    "tags": [
-      "שינוי פוסט‑תרגומי",
-      "פרנילציה",
-      "CAAX"
-    ],
-    "id": "q_cell-biology-ch-10-membrane-proteins_2_1791346020",
-    "subtopicId": "cell-biology-ch-10-membrane-proteins",
-    "chapterId": "cell-biology-ch-10",
-    "areaId": "cell-biology"
-  },
-  {
-    "difficulty": 3,
-    "question": "חלבון בעל 7 סלילי α חוצי-ממברנה (transmembrane α-helices) ומוטיב DRY שמור בלולאה הציטופלזמית השנייה, משתייך לאיזו משפחה תפקודית?",
-    "options": [
-      "ABC transporter",
-      "G protein-coupled receptor (GPCR)",
-      "Aquaporin",
-      "Voltage-gated potassium channel"
-    ],
-    "correctIndex": 1,
-    "explanation": "נוכחות של 7 מקטעים טרנס-ממברנליים אלפא-הליקליים (7-TM) יחד עם מוטיב DRY (Asp-Arg-Tyr) שמור בלולאה התוך-תאית היא המאפיין המובהק ביותר של קולטנים מצומדי חלבוני G ‏(GPCRs, משפחת רצפטורי שבעת המעברים).",
-    "tags": [
-      "תפקוד",
-      "GPCR",
-      "TM"
-    ],
-    "id": "q_cell-biology-ch-10-membrane-proteins_3_1791346020",
-    "subtopicId": "cell-biology-ch-10-membrane-proteins",
-    "chapterId": "cell-biology-ch-10",
-    "areaId": "cell-biology"
-  },
-  {
-    "difficulty": 3,
-    "question": "איזו שיטה ניסויית מאפשרת לקבוע במדויק את האוריינטציה הטופולוגית (N-terminus ציטוזולי או חוץ-תאי) של חלבון ממברנה חד-חוצה מסוג I בתאים שלמים?",
-    "options": [
-      "מבחן הגנה מפני פרוטאזות (Protease protection assay) בשילוב תג אפיטופ (epitope tag)",
-      "SDS-PAGE בתנאים מצמצמים",
-      "Blue native PAGE",
-      "Surface plasmon resonance"
-    ],
-    "correctIndex": 0,
-    "explanation": "במבחן הגנה מפני פרוטאזות (protease protection assay), פרוטאז חיצוני (כגון טריפסין או proteinase K) שאינו חודר ממברנה מעכל רק דומיינים החשופים לצד החוץ-תאי. אם תג האפיטופ שהוצמד ל-N-terminus נחתך ללא דטרגנט, הקצה הוא חוץ-תאי (מאפיין של חלבון Type I); אם הוא מוגן ומתעכל רק לאחר הוספת דטרגנט המפרק ממברנות, הקצה הוא ציטוזולי.",
-    "tags": [
-      "שיטה",
-      "אוריינטציה",
-      "טיפוס I"
-    ],
-    "id": "q_cell-biology-ch-10-membrane-proteins_4_1791346020",
-    "subtopicId": "cell-biology-ch-10-membrane-proteins",
-    "chapterId": "cell-biology-ch-10",
-    "areaId": "cell-biology"
-  },
-  {
-    "difficulty": 3,
-    "question": "איזה מהתהליכים הבא מתאר במדויק את הדרך שבה חלבון בעל **signal peptide** N-terminal מגיע למרחב הלומיר של ה-ER?",
-    "options": [
-      "התרגום מתחיל בריבוזומים חופשיים בציטוזול; פפטיד האיתות (Signal peptide) מזוהה על ידי SRP, אשר מכוון את הריבוזום לממברנת ה-ER לביצוע תרגום משולב-העברה (Co-translational translocation) אל תוך חלל ה-ER",
-      "החלבון מתורגם בציטופלזמה, וה-signal peptide משמש כ-NLS המכוון אותו לגרעין",
-      "החלבון מתורגם בציטופלזמה, וה-signal peptide מזוהה על-ידי קולטן בממברנת הפלזמה שמפנה אותו למערכת הליזוזומלית",
-      "החלבון מתורגם בציטופלזמה, וה-signal peptide אינו משפיע על המיקום שלו"
-    ],
-    "correctIndex": 0,
-    "explanation": "חלקיק ה-SRP מזהה את פפטיד האיתות ה-N-טרמינלי כשהוא בוקע מהריבוזום בציטוזול, משהה את התארכות השרשרת, ומכוון את הקומפלקס לקולטן ה-SRP בממברנת ה-ER, שם התרגום מתחדש אל תוך הלומן דרך הטרנסלוקון Sec61.",
-    "tags": [
-      "signal peptide",
-      "SRP",
-      "ER targeting"
-    ],
-    "id": "q_cell-biology-ch-12-the-compartmentalization-of-cells_1_1791346573",
-    "subtopicId": "cell-biology-ch-12-the-compartmentalization-of-cells",
-    "chapterId": "cell-biology-ch-12",
-    "areaId": "cell-biology"
-  },
-  {
-    "difficulty": 3,
-    "question": "באיזה מדור תאי שוכן חלבון הנושא את אות ה-KDEL, ומהו תפקידו העיקרי?",
-    "options": [
-      "חלבון ממוקם במיטוכונדריה; משמש לאיתור של חלבונים בממברנת המיטוכונדריה",
-      "חלבון השוכן בחלל ה-ER; מוחזר ל-ER ממנגנון גולג'י באמצעות קולטן KDEL (KDEL receptor)",
-      "חלבון ממוקם בליזוזום; מסמן לתהליך פגימה (degradation) של החלבון",
-      "חלבון ממוקם בנוקלאוס; משמש כסיגנל ל-export של RNA"
-    ],
-    "correctIndex": 1,
-    "explanation": "KDEL הוא אות C-טרמינלי (Lys-Asp-Glu-Leu) של חלבונים מסיסים בחלל (lumen) ה-ER. אם חלבון כזה נסחף בשלפוחיתיות לגולג'י, קולטן KDEL במנגנון גולג'י קושר אותו ומחזיר אותו ל-ER בשלפוחיתיות מצופות COPI במסלול הרטרוגרדי.",
-    "tags": [
-      "KDEL",
-      "ER retention",
-      "protein sorting"
-    ],
-    "id": "q_cell-biology-ch-12-the-compartmentalization-of-cells_2_1791346573",
-    "subtopicId": "cell-biology-ch-12-the-compartmentalization-of-cells",
-    "chapterId": "cell-biology-ch-12",
-    "areaId": "cell-biology"
-  },
-  {
-    "difficulty": 3,
-    "question": "איזה חלבון משמש כ-GTPase קטן המאתחל את הרכבת מעטפת COPII (COPII coat) על ממברנת ה-ER?",
-    "options": [
-      "Sar1",
-      "Arf1",
-      "Clathrin heavy chain",
-      "Sec23"
-    ],
-    "correctIndex": 0,
-    "explanation": "Sar1 הוא GTPase ממשפחת Ras. כאשר הוא מוחלף ל-GTP על ידי GEF ממברנלי (Sec12), הוא חושף סליל אמפיפילי הננעץ בממברנת ה-ER ומגייס את תת-היחידות Sec23/Sec24 ואחריהן Sec13/Sec31 להרכבת מעטפת COPII. החלבון Arf1 מאתחל מעטפות COPI וקלתרין.",
-    "tags": [
-      "COPII",
-      "Sar1",
-      "vesicle formation"
-    ],
-    "id": "q_cell-biology-ch-12-the-compartmentalization-of-cells_3_1791346573",
-    "subtopicId": "cell-biology-ch-12-the-compartmentalization-of-cells",
-    "chapterId": "cell-biology-ch-12",
-    "areaId": "cell-biology"
-  },
-  {
-    "difficulty": 3,
-    "question": "חלבון המיועד למטריקס המיטוכונדריאלי נושא רצף קדם (presequence) ב-N-terminus. איזו סדרת אירועים מתרחשת לייבואו?",
-    "options": [
-      "ה-presequence מזוהה על-ידי קולטן KDEL, החלבון מועבר דרך Golgi ל-mitochondria",
-      "ה-presequence מזוהה על-ידי קולטן בממברנת הפלזמה, החלבון נכנס דרך פוספוליפידז",
-      "ה-presequence מזוהה על ידי קולטן TOM, החלבון עובר דרך קומפלקס TOM ו-TIM23, ונמשך פנימה על ידי mtHsp70",
-      "ה-presequence משמש כ-NLS, והחלבון מוּבָא דרך נוקלאופורין לגרעין"
-    ],
-    "correctIndex": 2,
-    "explanation": "רצף הקדם המיטוכונדריאלי (presequence) מזוהה על ידי קולטני TOM (Tom20/Tom22) בממברנה החיצונית, עובר דרך נקבובית Tom40, נקשר לקומפלקס TIM23 בממברנה הפנימית (בתיווך מפל המתח Δψ), ונמשך לתוך המטריקס על ידי השפרון mtHsp70 בתהליך תלוי ATP.",
-    "tags": [
-      "mitochondrial targeting",
-      "TOM",
-      "TIM23",
-      "presequence"
-    ],
-    "id": "q_cell-biology-ch-12-the-compartmentalization-of-cells_4_1791346573",
-    "subtopicId": "cell-biology-ch-12-the-compartmentalization-of-cells",
-    "chapterId": "cell-biology-ch-12",
-    "areaId": "cell-biology"
-  },
-  {
-    "difficulty": 2,
-    "question": "איזה מהמאפיינים הבאים אינו מייחד את הרשתית האנדופלזמית החלקה (Smooth ER, SER) ביחס לרשתית המחוספסת (Rough ER, RER)?",
-    "options": [
-      "חוסר ריבוזומים על פני הממברנה החיצונית",
-      "השתתפות בתהליך סינתזת חומצות שומן",
-      "אחסון Ca²⁺ בתאי שריר חלק",
-      "נוכחות אתרי קישור לטרנסלוקציה של חלבונים בעלי פפטיד אות (signal peptide)"
-    ],
-    "correctIndex": 3,
-    "explanation": "ה-Signal peptide מזוהה על-ידי ריבוזום, ולכן תהליך הקישור מתרחש בריבוזומים של ה-Rough ER, לא ב-SER. שאר האופציות נכונות ומתארות תכונות של SER.",
-    "tags": [
-      "מבנה",
-      "פונקציה",
-      "SER"
-    ],
-    "id": "q_cell-biology-ch-12-the-endoplasmic-reticulum_1_1791347107",
-    "subtopicId": "cell-biology-ch-12-the-endoplasmic-reticulum",
-    "chapterId": "cell-biology-ch-12",
-    "areaId": "cell-biology"
-  },
-  {
-    "difficulty": 3,
-    "question": "במהלך טרנסלוקציה קו-תרגומית (co-translational translocation) של חלבון, איזו מההצהרות הבאות נכונה לגבי ה-SRP והטרנסלוקון Sec61?",
-    "options": [
-      "SRP משחרר את ה-signal peptide לפני שהחלבון נכנס ל-Sec61",
-      "SRP משהה זמנית את התרגום בריבוזום (translational pause) עד שהריבוזום מעוגן ל-Sec61",
-      "Sec61 משמש כ-ATP-dependent helicase לפתיחת הממברנה",
-      "ה-signal peptide נחתך על-ידי Signal Peptidase רק לאחר סיום הסינתזה"
-    ],
-    "correctIndex": 1,
-    "explanation": "חלקיק ה-SRP נקשר לפפטיד האות המבצבץ מהריבוזום וחוסם את אתר קישור הפקטורים (אלונגציה), ובכך משהה זמנית את התרגום (translational pause). השהיה זו מאפשרת לקומפלקס לעגון ברצפטור ה-SRP על ממברנת ה-ER ולהעביר את השרשרת לתעלת Sec61 לפני שהחלבון יתקפל בציטוזול.",
-    "tags": [
-      "תרגום",
-      "SRP",
-      "Sec61",
-      "קולטרנסלוקציה"
-    ],
-    "id": "q_cell-biology-ch-12-the-endoplasmic-reticulum_2_1791347107",
-    "subtopicId": "cell-biology-ch-12-the-endoplasmic-reticulum",
-    "chapterId": "cell-biology-ch-12",
-    "areaId": "cell-biology"
-  },
-  {
-    "difficulty": 4,
-    "question": "במערכת פירוק חלבונים הקשורה ל-ER ‏(ERAD, ER-Associated Degradation), איזה שלב מתאר את תהליך הטרנסלוקציה לאחור (\"retrotranslocation\") של חלבון שקופל שגוי?",
-    "options": [
-      "החלבון מזוהה על-ידי חלבון chaperone כמו BiP ומסומן ב-ubiquitin",
-      "החלבון מועבר דרך תעלת טרנסלוקציה ממברנלית (כגון קומפלקס Hrd1 או Derlin) חזרה אל הציטוזול",
-      "ה-ubiquitin משמש כסימן ל-proteasome לצורך פגיעה בחלבון",
-      "החלבון מתפצל לשני חצאים לפני פגיעה"
-    ],
-    "correctIndex": 1,
-    "explanation": "במסלול ה-ERAD, חלבונים שקיפולם נכשל מיוצאים מחלל ה-ER חזרה אל הציטוזול (תהליך המכונה retrotranslocation או dislocation) דרך תעלות ממברנליות (כגון קומפלקס ה-E3 ubiquitin ligase Hrd1 ו-Derlin). בציטוזול הם עוברים פולי-יוביקוויטינציה ומפורקים על ידי הפרוטאזום (26S proteasome).",
-    "tags": [
-      "ERAD",
-      "retrotranslocation",
-      "Derlin-1",
-      "ubiquitination"
-    ],
-    "id": "q_cell-biology-ch-12-the-endoplasmic-reticulum_3_1791347107",
-    "subtopicId": "cell-biology-ch-12-the-endoplasmic-reticulum",
-    "chapterId": "cell-biology-ch-12",
-    "areaId": "cell-biology"
-  },
-  {
-    "difficulty": 4,
-    "question": "אחד ממסלולי תגובת החלבונים הבלתי-מקופלים (Unfolded Protein Response, UPR) מתווך על ידי החלבון IRE1. איזו מההצהרות הבאות מתארת את פעילותו המולקולרית במדויק?",
-    "options": [
-      "ה-IRE1 פועל כ-kinase ו-phosphatase המשחרר Ca²⁺ מה-ER",
-      "ה-IRE1 מתפצל לשני חלבונים – אחד משמש כ-transcription factor והשני כ-RNA endonuclease",
-      "חלבון IRE1 מופעל כאנדונוקלאז ומבצע שחבור (splicing) ציטופלזמי ל-mRNA של XBP1, מה שמוביל לתרגום גורם שעתוק פעיל",
-      "ה-IRE1 משמש כ-chaperone שמקפל חלבונים מחדש בתוך ה-lumen"
-    ],
-    "correctIndex": 2,
-    "explanation": "ב-UPR, IRE1 הוא חלבון רגיש למתח עם פעילות RNase. כאשר הוא מופעל, הוא מבצע splicing של mRNA של XBP1, מה שמייצר את XBP1s – transcription factor שמעלה ביטוי של גנים המגנים על ER. IRE1 אינו kinases/phosphatases המשחררים Ca²⁺, ולא מתפצל לשני חלבונים, ולא משמש כ-chaperone.",
-    "tags": [
-      "UPR",
-      "IRE1",
-      "XBP1",
-      "RNA splicing"
-    ],
-    "id": "q_cell-biology-ch-12-the-endoplasmic-reticulum_4_1791347107",
-    "subtopicId": "cell-biology-ch-12-the-endoplasmic-reticulum",
-    "chapterId": "cell-biology-ch-12",
-    "areaId": "cell-biology"
-  },
-  {
-    "difficulty": 3,
-    "question": "איזה אנזים ייחודי לפרוקסיזומים ומשתתף בחמצון בטא (β-oxidation) של חומצות שומן ארוכות מאוד (VLCFA)?",
-    "options": [
-      "Acyl-CoA oxidase",
-      "Carnitine palmitoyltransferase I",
-      "HMG-CoA reductase",
-      "Glucose-6-phosphatase"
-    ],
-    "correctIndex": 0,
-    "explanation": "האנזים Acyl-CoA oxidase מזרז את השלב הראשון של חמצון בטא של חומצות שומן ארוכות מאוד (VLCFA, מעל 22 פחמנים) בפרוקסיזומים, תוך העברת אלקטרונים ישירות לחמצן ויצירת מי חמצן (H₂O₂). לעומת זאת, במיטוכונדריה השלב הראשון מבוצע על ידי acyl-CoA dehydrogenase.",
-    "tags": [
-      "Enzyme",
-      "β‑oxidation",
-      "Peroxisome"
-    ],
-    "id": "q_cell-biology-ch-12-peroxisomes_1_1791347647",
-    "subtopicId": "cell-biology-ch-12-peroxisomes",
-    "chapterId": "cell-biology-ch-12",
-    "areaId": "cell-biology"
-  },
-  {
-    "difficulty": 3,
-    "question": "איזה רצף פפטידי משמש כאות הכוונה (targeting signal) למטריקס הפרוקסיזום בקצה ה-C-טרמינלי?",
-    "options": [
-      "SKL (PTS1)",
-      "RLX5HL (PTS2)",
-      "KDEL",
-      "NLS"
-    ],
-    "correctIndex": 0,
-    "explanation": "ה-PTS1 הוא רצף של שלושה חומצות אמינו (Ser-Lys-Leu) במיקום C-terminal, שמזוהה על-ידי חלבוני PEX וגורם ליבוא החלבון לפרוקסיזום. RLX5HL הוא סימן PTS2 במיקום N-terminal, KDEL משמש לשמירת חלבונים ב-ER, ו-NLS הוא סימן ל-Nucleus.",
-    "tags": [
-      "Targeting signal",
-      "PTS1",
-      "Peroxisomal matrix"
-    ],
-    "id": "q_cell-biology-ch-12-peroxisomes_2_1791347647",
-    "subtopicId": "cell-biology-ch-12-peroxisomes",
-    "chapterId": "cell-biology-ch-12",
-    "areaId": "cell-biology"
-  },
-  {
-    "difficulty": 3,
-    "question": "פגם באיזה חלבון פרוקסיזומלי גורם למחלה התורשתית X-ALD ‏(X-linked adrenoleukodystrophy)?",
-    "options": [
-      "ABCD1 transporter",
-      "Catalase",
-      "D-bifunctional enzyme",
-      "Acyl-CoA oxidase"
-    ],
-    "correctIndex": 0,
-    "explanation": "X-ALD נגרמת במוטציה ב-ABCD1, חלבון ממברנה של פרוקסיזום האחראי על ייבוא VLCFA לתוך האורגנלה. חוסר ב-Catalase גורם ל-acatalasemia, D-bifunctional enzyme קשור ל-D-bifunctional protein deficiency, ו-Acyl-CoA oxidase קשור ל-Acyl-CoA oxidase deficiency, אך לא ל-X-ALD.",
-    "tags": [
-      "Genetic disease",
-      "ABCD1",
-      "Peroxisomal transporter"
-    ],
-    "id": "q_cell-biology-ch-12-peroxisomes_3_1791347647",
-    "subtopicId": "cell-biology-ch-12-peroxisomes",
-    "chapterId": "cell-biology-ch-12",
-    "areaId": "cell-biology"
-  },
-  {
-    "difficulty": 3,
-    "question": "איזו מהקביעות הבאות לגבי ביוגנזה של פרוקסיזומים שגויה?",
-    "options": [
-      "פרוקסיזומים יכולים להיוולד de novo מממברנת ה-ER",
-      "פרוקסיזומים מתרבים על-ידי גדילה ופיסון",
-      "פרוקסיזומים מכילים DNA משלהם",
-      "יבוא חלבונים מתווך על-ידי חלבוני PEX"
-    ],
-    "correctIndex": 2,
-    "explanation": "פרוקסיזומים אינם מכילים DNA; כל החלבונים שלהם מיובאים מהציטופלזמה. יתר האמירות נכונות: הם יכולים להיוולד de novo, מתרבים על-ידי פיסון, והיבוא מתווך על-ידי חלבוני PEX. הטעות הנפוצה היא לחשוב שלפרוקסיזומים יש גנטיקה משלהם כמו למיטוכונדריה.",
-    "tags": [
-      "Biogenesis",
-      "DNA",
-      "Peroxisome"
-    ],
-    "id": "q_cell-biology-ch-12-peroxisomes_4_1791347647",
-    "subtopicId": "cell-biology-ch-12-peroxisomes",
-    "chapterId": "cell-biology-ch-12",
-    "areaId": "cell-biology"
-  },
-  {
-    "difficulty": 3,
-    "question": "איזה מהמאפיינים הבאים ייחודי לרצף הקדם (presequence) של חלבוני מיטוכונדריה בהשוואה לרצף המעבר (transit peptide) בכלורופלסט?",
-    "options": [
-      "עשיר ב-Arg, Ser, Thr וחסר חומצות אמינו חומציות",
-      "עשיר ב-Ser, Thr, Ala ופחות Arg",
-      "מכיל רצף KDEL בסיום",
-      "מכיל אות סיגנל סודורית קלאסי עם ה-hydrophobic core"
-    ],
-    "correctIndex": 0,
-    "explanation": "ה-presequence של חלבוני מיטוכונדריה הוא קטע N-terminal קצר (15-70 חומצות) העשיר ב-Arg, Ser ו-Thr וחסר כמעט לחלוטין חומצות אמינו חומציות. זהו ההבדל המרכזי מול ה-transit peptide של כלורופלסטים, שמכיל יותר Ser/Thr/Ala ופחות Arg. KDEL הוא סיגנל לשימור ב-ER, וה-signal peptide הסודורית שונה במבנה ובפונקציה.",
-    "tags": [
-      "מיטוכונדריה",
-      "presequence",
-      "סיגנל קידוד"
-    ],
-    "id": "q_cell-biology-ch-12-the-transport-of-proteins-into-mitochondria-and-chloroplasts_1_1791348197",
-    "subtopicId": "cell-biology-ch-12-the-transport-of-proteins-into-mitochondria-and-chloroplasts",
-    "chapterId": "cell-biology-ch-12",
-    "areaId": "cell-biology"
-  },
-  {
-    "difficulty": 3,
-    "question": "איזו תת-יחידה של קומפלקס TOM מהווה את תעלת הטרנסלוקציה בממברנה החיצונית של המיטוכונדריה?",
-    "options": [
-      "Tom40",
-      "Tom20",
-      "Tom70",
-      "Tom22"
-    ],
-    "correctIndex": 0,
-    "explanation": "Tom40 הוא חלבון β-barrel שמרכיב את תעלת הממברנה החיצונית של המיטוכונדריה. Tom20 ו-Tom70 משמשים כרצפטורים של קטעי ה-presequence, ו-Tom22 משמש כ-scaffold וקולט את החלבון לפני העבר ל-Tom40. לכן רק Tom40 יוצר את התעלה בפועל.",
-    "tags": [
-      "TOM",
-      "Tom40",
-      "ייבוא חלבונים"
-    ],
-    "id": "q_cell-biology-ch-12-the-transport-of-proteins-into-mitochondria-and-chloroplasts_2_1791348197",
-    "subtopicId": "cell-biology-ch-12-the-transport-of-proteins-into-mitochondria-and-chloroplasts",
-    "chapterId": "cell-biology-ch-12",
-    "areaId": "cell-biology"
-  },
-  {
-    "difficulty": 3,
-    "question": "ייבוא חלבון למטריקס המיטוכונדריאלי דורש אילו מקורות אנרגיה?",
-    "options": [
-      "מפל מתח חשמלי על פני הממברנה הפנימית (Δψ) יחד עם הידרוליזת ATP על ידי mtHsp70",
-      "GTP של Ran בלבד",
-      "ATP בלבד ללא צורך ב-Δψ",
-      "אין צורך באנרגיה – היבוא פאסיבי"
-    ],
-    "correctIndex": 0,
-    "explanation": "העברת חלבון דרך הממברנה הפנימית למטריצה דורשת שני מרכיבים: פוטנציאל חשמלי (Δψ) המניע את החלק המיועד למטריצה דרך TIM23, ו-ATP של מערכת mtHsp70 (חלק ממערכת PAM) שמסייעת ב-קיפול וב-שחרור החלבון במטריצה. Ran משמש במערכת גרעינית, ולא במיטוכונדריה. ולכן האופציה הראשונה היא הנכונה.",
-    "tags": [
-      "מטריצה",
-      "ATP",
-      "Δψ",
-      "TIM23"
-    ],
-    "id": "q_cell-biology-ch-12-the-transport-of-proteins-into-mitochondria-and-chloroplasts_3_1791348197",
-    "subtopicId": "cell-biology-ch-12-the-transport-of-proteins-into-mitochondria-and-chloroplasts",
-    "chapterId": "cell-biology-ch-12",
-    "areaId": "cell-biology"
-  },
-  {
-    "difficulty": 3,
-    "question": "איזה קומפלקס אחראי על מעבר חלבונים דרך הממברנה הפנימית של הכלורופלסט?",
-    "options": [
-      "TIC",
-      "TOC",
-      "SecY",
-      "YidC"
-    ],
-    "correctIndex": 0,
-    "explanation": "הקומפלקס האחראי על מעבר חלבונים דרך הממברנה הפנימית של כלורופלסט הוא ה-**TIC** (Translocon at the Inner Chloroplast membrane). ה-TOC (Translocon at the Outer Chloroplast membrane) אחראי על הממברנה החיצונית בלבד. SecY ו-YidC הם מערכות חיידקיות ולא רלוונטיות לכלורופלסטים.",
-    "tags": [
-      "כלורופלסט",
-      "TIC",
-      "ייבוא חלבונים"
-    ],
-    "id": "q_cell-biology-ch-12-the-transport-of-proteins-into-mitochondria-and-chloroplasts_4_1791348197",
-    "subtopicId": "cell-biology-ch-12-the-transport-of-proteins-into-mitochondria-and-chloroplasts",
-    "chapterId": "cell-biology-ch-12",
-    "areaId": "cell-biology"
-  },
-  {
-    "difficulty": 2,
-    "question": "איזו מההצהרות הבאות לגבי דיפוזיה פסיבית של מולקולות דרך קומפלקס נקבובית הגרעין (NPC) נכונה?",
-    "options": [
-      "מולקולות עד כ-40 kDa יכולות לעבור בחופשיות ללא צורך באותות NLS או NES.",
-      "רק יונים קטנים יכולים לעבור באופן פאסיבי, חלבונים גדולים אינם חוצים כלל.",
-      "כל המולקולות חייבות לעבור דרך קאריופרינים, גם אם משקלן קטן.",
-      "החצייה הפאסיבית תלויה ברמת ATP בציטוזול."
-    ],
-    "correctIndex": 0,
-    "explanation": "ה-NPC מאפשר חצייה פאסיבית של חלבונים וקבוצות קטנות עד כ-40-60 kDa. מעבר זה אינו דורש NLS, NES או ATP. האופציות האחרות משקפות טעויות נפוצות – יונים אינם היחידים, קאריופרינים נדרשים רק לחצייה פעילה, ו-ATP אינו גורם ישיר לחצייה הפאסיבית.",
-    "tags": [
-      "NPC",
-      "פאסיבית",
-      "גודל מולקולה"
-    ],
-    "id": "q_cell-biology-ch-12-the-transport-of-molecules-between-the-nucleus-and-the-cytosol_1_1791348704",
-    "subtopicId": "cell-biology-ch-12-the-transport-of-molecules-between-the-nucleus-and-the-cytosol",
-    "chapterId": "cell-biology-ch-12",
-    "areaId": "cell-biology"
-  },
-  {
-    "difficulty": 3,
-    "question": "הכיווניות של ייצוא חלבונים דרך אקספורטין-1 (CRM1 / Exportin-1) מונעת על ידי איזה מפל ריכוזים?",
-    "options": [
-      "מפל ריכוזים של RanGTP גבוה בגרעין לעומת RanGDP בציטוזול.",
-      "גרדיאנט גבוה של RanGDP בגרעין מול RanGTP בציטוזול.",
-      "ריכוז גבוה של ATP בציטוזול מול גרעין.",
-      "ריכוז גבוה של Ca²⁺ בגרעין מול ציטוזול."
-    ],
-    "correctIndex": 0,
-    "explanation": "CRM1 יוצר קומפלקס עם חלבון בעל NES ו-RanGTP בגרעין. לאחר היציאה לציטוזול, RanGTP מתמרמר ל-RanGDP, מה שמאפשר שחרור של המטען. לכן גרדיאנט RanGTP גבוה בגרעין הוא המניע העיקרי של ה-export. שאר האופציות אינן רלוונטיות לתהליך.",
-    "tags": [
-      "CRM1",
-      "RanGTP",
-      "Export"
-    ],
-    "id": "q_cell-biology-ch-12-the-transport-of-molecules-between-the-nucleus-and-the-cytosol_2_1791348704",
-    "subtopicId": "cell-biology-ch-12-the-transport-of-molecules-between-the-nucleus-and-the-cytosol",
-    "chapterId": "cell-biology-ch-12",
-    "areaId": "cell-biology"
-  },
-  {
-    "difficulty": 4,
-    "question": "חלבון חסר אות NLS נקשר לחלבון אחר הנושא NLS, ומשקל הקומפלקס הוא ~70 kDa. באיזה מנגנון יכול החלבון להיכנס לגרעין?",
-    "options": [
-      "פאסיבית דרך NPC ללא צורך באותות.",
-      "יבוא פעיל באמצעות Importin-α/β של החלבון המחובר.",
-      "ייבוא עקיף (\"piggyback import\") דרך קישור לחלבון הנושא את ה-NLS.",
-      "העברה ישירה דרך קרום גרעיני ללא NPC."
-    ],
-    "correctIndex": 2,
-    "explanation": "מולקולה ללא NLS אינה מזוהה על-ידי Importin-α/β, ולכן אינה יכולה להיכנס באופן פעיל. עם זאת, אם היא קשורה לחלבון בעל NLS, היא יכולה לעלות לגרעין באמצעות **piggyback import** – תהליך שבו הקומפלקס כולו מזוהה כ-cargo עם NLS. הפאסיבית אינה אפשרית עקב המשקל (>40 kDa) והאפשרות של העברה ישירה אינה קיימת במציאות.",
-    "tags": [
-      "NLS",
-      "piggyback",
-      "Importin",
-      "גודל חלבון"
-    ],
-    "id": "q_cell-biology-ch-12-the-transport-of-molecules-between-the-nucleus-and-the-cytosol_3_1791348704",
-    "subtopicId": "cell-biology-ch-12-the-transport-of-molecules-between-the-nucleus-and-the-cytosol",
-    "chapterId": "cell-biology-ch-12",
-    "areaId": "cell-biology"
-  },
-  {
-    "difficulty": 5,
-    "question": "בניסוי בתאים מחוררים (permeabilized cells), הוספת GTPγS (אנלוג של GTP שאינו עובר הידרוליזה) לציטוזול גורמת לאיזו השפעה על ייבוא חלבונים מתווך-NLS?",
-    "options": [
-      "היבוא מוגבר עקב ריכוז גבוה של RanGTP בציטוזול.",
-      "הייבוא נחסם מכיוון שאי-הידרוליזה של RanGTP בציטוזול מונעת את שחרור ומיחזור הקריופרינים (קולטני הייבוא).",
-      "אין שינוי בתהליך, מכיוון שה-GTPγS אינו משפיע על Ran.",
-      "הייצוא של חלבונים עם NES מתגבר, אך היבוא נשאר ללא שינוי."
-    ],
-    "correctIndex": 1,
-    "explanation": "Ran-cycle דורשת הידרוליזה של RanGTP ל-RanGDP בציטוזול כדי לשחרר את Importin-β ולחדש את מחזור ה-import. GTPγS אינו מתפרק, ולכן Ran נשאר במצב GTP ב-cytosol, מה שמונע את שחרור הקאריופרינים ומחסום את ה-import. האופציה הראשונה מתעלמת מהצורך ב-hydrolysis, והאחרונה משקפת חוסר הבנה של תהליך ה-export.",
-    "tags": [
-      "RanGTP",
-      "GTPγS",
-      "Importin",
-      "יבוא פעיל"
-    ],
-    "id": "q_cell-biology-ch-12-the-transport-of-molecules-between-the-nucleus-and-the-cytosol_4_1791348704",
-    "subtopicId": "cell-biology-ch-12-the-transport-of-molecules-between-the-nucleus-and-the-cytosol",
-    "chapterId": "cell-biology-ch-12",
-    "areaId": "cell-biology"
-  },
-  {
-    "difficulty": 3,
-    "question": "איזה מהמשפטים הבאים מתאר נכונה את ההבדל העיקרי בין משאבת Na⁺/K⁺-ATPase לנשא המצומד Na⁺/glucose symporter?",
-    "options": [
-      "משאבת Na⁺/K⁺-ATPase מנצלת הידרוליזת ATP ישירה (הובלה פעילה ראשונית), בעוד שה-symporter מנצל את מפל הריכוזים של Na⁺ לייבוא גלוקוז (הובלה פעילה משנית)",
-      "משאבת Na⁺/K⁺-ATPase פועלת כתעלה, בעוד שה-symporter הוא נשא",
-      "ה-symporter מעביר יונים בכיוון הפוך לגרדיאנט, בעוד שה-ATPase מעביר יונים בכיוון הגרדיאנט",
-      "שניהם דורשים ATP אך באותו מנגנון של פוסְפוֹרילציה"
-    ],
-    "correctIndex": 0,
-    "explanation": "משאבת Na⁺/K⁺-ATPase היא משאבת P-type המבצעת אוטופוספורילציה על שייר אספרטאט תוך הידרוליזת ATP ישירה, ומעבירה 3 יוני Na⁺ החוצה ו-2 יוני K⁺ פנימה כנגד מפלי הריכוזים (הובלה פעילה ראשונית). לעומתה, נשא Na⁺/glucose symporter (כגון SGLT1) מנצל את האנרגיה האצורה במפל האלקטרוכימי של יוני הנתרן להחדרת גלוקוז לתא כנגד מפלו ללא הידרוליזת ATP ישירה (הובלה פעילה משנית).",
-    "tags": [
-      "הובלה פעילה ראשונית",
-      "הובלה פעילה משנית",
-      "Na⁺/K⁺‑ATPase",
-      "Na⁺/glucose symporter"
-    ],
-    "id": "q_cell-biology-ch-13-mechanisms-of-membrane-transport-and-compartment-identity_1_1791349190",
-    "subtopicId": "cell-biology-ch-13-mechanisms-of-membrane-transport-and-compartment-identity",
-    "chapterId": "cell-biology-ch-13",
-    "areaId": "cell-biology"
-  },
-  {
-    "difficulty": 3,
-    "question": "במהלך אנדוציטוזה מתווכת-קלתרין (clathrin-mediated endocytosis), איזה פוספואינוזיטיד (phosphoinositide) קריטי לזיהוי האתר בממברנת הפלזמה?",
-    "options": [
-      "הימצאות PI3P בממברנת הפלזמה",
-      "הימצאות PI(4,5)P₂ בעלה הציטוזולי של ממברנת הפלזמה",
-      "הימצאות PI4P בממברנת Golgi",
-      "הימצאות PI(3,4,5)P₃ בממברנת האנדופלזמה"
-    ],
-    "correctIndex": 1,
-    "explanation": "באנדוציטוזה מתווכת-קלתרין, קומפלקס המתאם AP-2 נקשר בו-זמנית לפוספואינוזיטיד הייחודי לממברנת הפלזמה PI(4,5)P₂ ולמוטיבי האנדוציטוזה בקולטני המטען, דבר המעורר שינוי קונפורמציה המאפשר הרכבת סריג קלתרין. לעומת זאת, PI3P אופייני לאנדוזומים מוקדמים, ו-PI4P אופייני למנגנון גולג'י.",
-    "tags": [
-      "phosphoinositides",
-      "clathrin",
-      "endocytosis",
-      "AP‑2"
-    ],
-    "id": "q_cell-biology-ch-13-mechanisms-of-membrane-transport-and-compartment-identity_2_1791349190",
-    "subtopicId": "cell-biology-ch-13-mechanisms-of-membrane-transport-and-compartment-identity",
-    "chapterId": "cell-biology-ch-13",
-    "areaId": "cell-biology"
-  },
-  {
-    "difficulty": 3,
-    "question": "איזה חלבון משמש כסמן זהות ראשי לאנדוזום מוקדם ומתווך איחוי של שלפוחיתיות אנדוציטיות?",
-    "options": [
-      "Rab5",
-      "Rab7",
-      "Rab11",
-      "Rab1"
-    ],
-    "correctIndex": 0,
-    "explanation": "Rab5-GTP מגייס אפקטורים (כגון PI3-kinase המייצר PI3P וגורמי עיגון כמו EEA1) ומגייס קומפלקסי SNARE לאיחוי הומוטיפי והטרוטיפי של אנדוזומים מוקדמים. Rab7 מאפיין אנדוזומים מאוחרים וליזוזומים, Rab11 מאפיין אנדוזום מחזור (recycling endosome), ו-Rab1 מאפיין תעבורה בין ה-ER לגולג'י.",
-    "tags": [
-      "Rab‑GTPases",
-      "אינדוזום מוקדם",
-      "SNARE",
-      "זיהוי מדור"
-    ],
-    "id": "q_cell-biology-ch-13-mechanisms-of-membrane-transport-and-compartment-identity_3_1791349190",
-    "subtopicId": "cell-biology-ch-13-mechanisms-of-membrane-transport-and-compartment-identity",
-    "chapterId": "cell-biology-ch-13",
-    "areaId": "cell-biology"
-  },
-  {
-    "difficulty": 3,
-    "question": "במהלך תהליך פינוציטוזה (pinocytosis, שתייה תאית), איזה מנגנון מאפשר קליטה של מולקולות הגדולות מסף המעבר של תעלות ונשאים?",
-    "options": [
-      "הקיום של תעלות פתוחות (open pores) עם קוטר קבוע",
-      "התעקלות והנצה של ממברנת הפלזמה ליצירת שלפוחיתיות אנדוציטיות קטנות המכילות נוזל חוץ-תאי",
-      "הקפאת הממברנה סביב המולקולה (membrane freezing)",
-      "הקיום של משאבות ATP-dependent בתוך הקְרוֹמָטִין"
-    ],
-    "correctIndex": 1,
-    "explanation": "ב-pinocytosis, קְרוֹמָטִין (או carrier) אינו משמש; במקום זאת, הממברנה מתעוותת ויוצרת פיקצייה שמאפשרת כניסה של נוזלים ומולקולות גדולות. היכולת לשנות קונפורמציה של הממברנה וליצור פיקצייה רחבה זמנית היא המאפשרת זאת. תעלות פתוחות קבועות אינן מאפשרות מעבר של מולקולות גדולות מעבר ל-cut-off, והקפאת הממברנה אינה תהליך פיזיולוגי, וה-ATP-dependent pumps אינם קשורים ישירות ל-pinocytosis.",
-    "tags": [
-      "pinocytosis",
-      "membrane dynamics",
-      "קְרוֹמָטִין",
-      "פיזור פסיבי"
-    ],
-    "id": "q_cell-biology-ch-13-mechanisms-of-membrane-transport-and-compartment-identity_4_1791349190",
-    "subtopicId": "cell-biology-ch-13-mechanisms-of-membrane-transport-and-compartment-identity",
-    "chapterId": "cell-biology-ch-13",
-    "areaId": "cell-biology"
-  },
-  {
-    "difficulty": 2,
-    "question": "איזה חלבון משמש כמתג המאתחל את תהליך יצירת שלפוחיתיות COPII ברשתית האנדופלזמית?",
-    "options": [
-      "Sar1-GTP",
-      "Arf1-GTP",
-      "Clathrin heavy chain",
-      "Sec31"
-    ],
-    "correctIndex": 0,
-    "explanation": "Sar1-GTP הוא ה-small GTPase שמתחיל את היווצרות vesicle-ים של COPII על-גבי רשת ER. Arf1-GTP קשור ל-COPI, Clathrin heavy chain משמש ל-clathrin-coated vesicles, ו-Sec31 הוא חלק מה-coat אך אינו מפעיל ראשוני.",
-    "tags": [
-      "COPII",
-      "Sar1",
-      "vesicle formation"
-    ],
-    "id": "q_cell-biology-ch-13-transport-from-the-endoplasmic-reticulum-through-the-golgi-apparatus_1_1791349734",
-    "subtopicId": "cell-biology-ch-13-transport-from-the-endoplasmic-reticulum-through-the-golgi-apparatus",
-    "chapterId": "cell-biology-ch-13",
-    "areaId": "cell-biology"
-  },
-  {
-    "difficulty": 3,
-    "question": "במודל הבשלת הציסטרנות (cisternal maturation model) של הגולג'י, מה קורה לציסטרנת ה-cis-Golgi כאשר היא מתקדמת לעבר ה-trans-Golgi?",
-    "options": [
-      "הקיסטרולה מתמזגת עם vesicles retrograde ומקבלת חלבונים חדשים",
-      "הציסטרנה עצמה מתקדמת ומבשילה על ידי קבלת אנזימים מציסטרנות מאוחרות, בעוד שאנזימי ה-cis מוחזרים לאחור בשלפוחיתיות COPI",
-      "הקיסטרולה נשארת קבועה והחלבונים עוברים vesicles anterograde בלבד",
-      "הקיסטרולה מתפצלת לשתי קיסטרולות חדשות, אחת cis ואחת trans"
-    ],
-    "correctIndex": 1,
-    "explanation": "ב-cisternal maturation, הקיסטרולה המקורית של cis-Golgi מתחדשת על-ידי קבלת חלבונים חדשים מ-ER, בעוד שהחלבונים שהושלמו עוברים חזרה ל-Golgi ב-COPI vesicles (retrograde). אפשרות א מתארת מודל vesicular transport, ג מתעלמת מה-retrograde, ד אינו קיים במודל זה.",
-    "tags": [
-      "Golgi maturation",
-      "cis‑to‑trans",
-      "COPI"
-    ],
-    "id": "q_cell-biology-ch-13-transport-from-the-endoplasmic-reticulum-through-the-golgi-apparatus_2_1791349734",
-    "subtopicId": "cell-biology-ch-13-transport-from-the-endoplasmic-reticulum-through-the-golgi-apparatus",
-    "chapterId": "cell-biology-ch-13",
-    "areaId": "cell-biology"
-  },
-  {
-    "difficulty": 3,
-    "question": "איזה שלב של גליקוזילציה מתרחש בדרך כלל בציסטרנות ה-cis-Golgi ולא ב-ER?",
-    "options": [
-      "הוספת **GlcNAc** על-ידי **GlcNAc-transferase I**",
-      "הסרת **mannose** על-ידי **α-mannosidase I**",
-      "הוספת **O-linked GalNAc** ל-serine/threonine",
-      "הוספת **sialic acid** על-ידי **sialyltransferase**"
-    ],
-    "correctIndex": 0,
-    "explanation": "ב-cis-Golgi מתחילה הוספת **GlcNAc** ל-core ה-N-glycan על-ידי **GlcNAc-transferase I**. הסרת mannose על-ידי α-mannosidase I גם מתרחשת ב-cis-Golgi, אך היא תהליך המשך של trimming שכבר החל ב-ER. O-linked GalNAc מתחיל ב-Golgi (ב-trans-cis), וה-sialylation מתרחשת ב-trans-Golgi/TGN. לכן האופציה הראשונה היא הנכונה.",
-    "tags": [
-      "N‑glycosylation",
-      "GlcNAc‑transferase I",
-      "cis‑Golgi"
-    ],
-    "id": "q_cell-biology-ch-13-transport-from-the-endoplasmic-reticulum-through-the-golgi-apparatus_3_1791349734",
-    "subtopicId": "cell-biology-ch-13-transport-from-the-endoplasmic-reticulum-through-the-golgi-apparatus",
-    "chapterId": "cell-biology-ch-13",
-    "areaId": "cell-biology"
-  },
-  {
-    "difficulty": 2,
-    "question": "חלבון מסיס השוכן בחלל ה-ER נושא רצף KDEL בקצה ה-C-טרמינלי. כיצד הוא מוחזר ל-ER אם נסחף בטעות למנגנון גולג'י?",
-    "options": [
-      "הוא מזוהה על ידי קולטן KDEL (KDELR) במנגנון גולג'י ומוחזר ל-ER בשלפוחיתיות מצופות COPI",
-      "הוא מתפצל מה-Golgi לתוך vesicle-ים coated ב-COPII",
-      "הוא נשאר ב-Golgi עד לפירוק על-ידי proteasome",
-      "הקוד **KDEL** מתורגם ל-KKXX ולכן הוא נלקח בחזרה על-ידי Arf1-GTP"
-    ],
-    "correctIndex": 0,
-    "explanation": "רצף **KDEL** מזוהה על-ידי הקולט **KDELR** בממברנת cis-Golgi, שמפעיל משיכת vesicle-ים מסוג **COPI** שמחזירים את החלבון ל-ER. אופציה ב מתארת תהליך יצירת vesicle-ים מ-ER, לא החזרה. אופציה ג אינה נכונה – החלבון אינו מפורק. אופציה ד משולבת בין שני סימנים שונים (KDEL ו-KKXX) ולכן שגויה.",
-    "tags": [
-      "KDEL retrieval",
-      "COPI",
-      "ER‑Golgi retrograde"
-    ],
-    "id": "q_cell-biology-ch-13-transport-from-the-endoplasmic-reticulum-through-the-golgi-apparatus_4_1791349734",
-    "subtopicId": "cell-biology-ch-13-transport-from-the-endoplasmic-reticulum-through-the-golgi-apparatus",
-    "chapterId": "cell-biology-ch-13",
-    "areaId": "cell-biology"
-  },
-  {
-    "difficulty": 2,
-    "question": "איזה קומפלקס של חלבוני מתאם (Adaptor Protein, AP) מתווך מיון חלבונים עם מוטיב YXXΦ ברשת ה-TGN המיועדים לאנדוזומים?",
-    "options": [
-      "AP-1",
-      "AP-2",
-      "AP-3",
-      "AP-4"
-    ],
-    "correctIndex": 0,
-    "explanation": "AP-1 מתמקד במעבר של חלבונים עם מוטיב YXXΦ מרשת TGN אל אנדוזומים מוקדיים. AP-2 משמש בעיקר באנדוציטוזה של קרום הפלזמה, AP-3 מעביר לחלבונים לליזוזומים, ו-AP-4 קשור לסידור בתאים אפיתליים אך אינו משמש במעבר זה.",
-    "tags": [
-      "Adaptor Protein",
-      "YXXΦ",
-      "TGN‑Endosome"
-    ],
-    "id": "q_cell-biology-ch-13-transport-from-the-trans-golgi-network-to-the-cell-exterior-and-endosomes_1_1791350324",
-    "subtopicId": "cell-biology-ch-13-transport-from-the-trans-golgi-network-to-the-cell-exterior-and-endosomes",
-    "chapterId": "cell-biology-ch-13",
-    "areaId": "cell-biology"
-  },
-  {
-    "difficulty": 3,
-    "question": "איזה חלבון Rab GTPase משמש מתווך מרכזי באקסוציטוזה של שלפוחיתיות מרשת ה-TGN אל ממברנת הפלזמה?",
-    "options": [
-      "Rab6",
-      "Rab8",
-      "Rab11",
-      "Rab5"
-    ],
-    "correctIndex": 1,
-    "explanation": "Rab8 מקושר באופן ספציפי לתנועה של וסתיקולות TGN-to-plasma membrane ומעורב ברגולציית SNARE ו-exocyst. Rab6 משמש בעיקר במעבר פנימי ברשת Golgi, Rab11 באנדוזום-to-plasma membrane recycling, ו-Rab5 באנדוזום-early.",
-    "tags": [
-      "Rab GTPase",
-      "Exocytosis",
-      "TGN"
-    ],
-    "id": "q_cell-biology-ch-13-transport-from-the-trans-golgi-network-to-the-cell-exterior-and-endosomes_2_1791350324",
-    "subtopicId": "cell-biology-ch-13-transport-from-the-trans-golgi-network-to-the-cell-exterior-and-endosomes",
-    "chapterId": "cell-biology-ch-13",
-    "areaId": "cell-biology"
-  },
-  {
-    "difficulty": 3,
-    "question": "איזה זוג חלבוני SNARE משתתף באיחוי שלפוחיתיות אקסוציטיות מה-TGN עם ממברנת הפלזמה?",
-    "options": [
-      "Syntaxin-6 & VAMP2",
-      "Syntaxin-4 & VAMP3",
-      "SNAP23 & VAMP8",
-      "Syntaxin-16 & VAMP4"
-    ],
-    "correctIndex": 1,
-    "explanation": "הצמד Syntaxin-4 (t-SNARE) ו-VAMP3 (v-SNARE) הוא הצמד הקלאסי למיזוג וסתיקולות exocytic שמקורן ב-TGN עם קרום הפלזמה. שאר הצמדים קשורים למיזוגים אחרים: Syntaxin-6/VAMP2 במערכת Golgi-endosome, SNAP23/VAMP8 בתהליכים של פוספוריליזציה, ו-Syntaxin-16/VAMP4 במעברים פנימיים ב-Golgi.",
-    "tags": [
-      "SNARE",
-      "Exocytosis",
-      "TGN"
-    ],
-    "id": "q_cell-biology-ch-13-transport-from-the-trans-golgi-network-to-the-cell-exterior-and-endosomes_3_1791350324",
-    "subtopicId": "cell-biology-ch-13-transport-from-the-trans-golgi-network-to-the-cell-exterior-and-endosomes",
-    "chapterId": "cell-biology-ch-13",
-    "areaId": "cell-biology"
-  },
-  {
-    "difficulty": 2,
-    "question": "לאחר שקולטן מנוז-6-פוספט (M6PR, Mannose-6-Phosphate Receptor) משחרר הידרולאזות ליזוזומליות באנדוזום, באמצעות איזה קומפלקס הוא מוחזר ל-TGN?",
-    "options": [
-      "Clathrin coat",
-      "קומפלקס הרטרומר (Retromer complex, הכולל את Vps35)",
-      "COPI coat",
-      "Dynamin"
-    ],
-    "correctIndex": 1,
-    "explanation": "ה-Retromer, ובמיוחד החלבון Vps35, מזהה את M6PR באנדוזום ומוביל אותו חזרה ל-TGN במנגנון retrograde. Clathrin משמש באנדוציטוזה, COPI במעברים Golgi-ER, ו-Dynamin במפצלים של וסתיקולות, אך אינם מעורבים בחזרה של M6PR ל-TGN.",
-    "tags": [
-      "M6PR",
-      "Retromer",
-      "Retrograde Transport"
-    ],
-    "id": "q_cell-biology-ch-13-transport-from-the-trans-golgi-network-to-the-cell-exterior-and-endosomes_4_1791350324",
-    "subtopicId": "cell-biology-ch-13-transport-from-the-trans-golgi-network-to-the-cell-exterior-and-endosomes",
-    "chapterId": "cell-biology-ch-13",
-    "areaId": "cell-biology"
-  },
-  {
-    "difficulty": 2,
-    "question": "על פי המודל הכימיאוסמוטי (chemiosmotic hypothesis) של פיטר מיטשל (Peter Mitchell), איזה יון מהווה את הזרם העיקרי המניע את ATP synthase במיטוכונדריה?",
-    "options": [
-      "פרוטון (H⁺)",
-      "יוני נתרן (Na⁺)",
-      "יוני פוטסיום (K⁺)",
-      "יוני סידן (Ca²⁺)"
-    ],
-    "correctIndex": 0,
-    "explanation": "ה-ATP synthase מנוצל על-ידי זרם הפרוטונים שנוצר במרחב הבין-ממברנה. יוני Na⁺, K⁺ או Ca²⁺ אינם תורמים לגרדיאנט המשמש ל-phosphorylation של ADP.",
-    "tags": [
-      "Chemiosmosis",
-      "ATP synthase"
-    ],
-    "id": "q_cell-biology-ch-14-the-mitochondrion_1_1791351935",
-    "subtopicId": "cell-biology-ch-14-the-mitochondrion",
-    "chapterId": "cell-biology-ch-14",
-    "areaId": "cell-biology"
-  },
-  {
-    "difficulty": 3,
-    "question": "איזו תת-יחידה של Complex I (NADH:ubiquinone oxidoreductase) מכילה את קבוצת הפרוסטטית הקושרת NADH?",
-    "options": [
-      "NuoF",
-      "NuoD",
-      "NuoB",
-      "NuoL"
-    ],
-    "correctIndex": 0,
-    "explanation": "תת-יחידת NuoF (או NQO1) היא זו שמקבלת אלקטרונים מ-NADH ומכילה את קבוצת ה-FAD. שאר התת-יחידות משמשות להעברת אלקטרונים לממברנה או למבנה של Proton-pumping.",
-    "tags": [
-      "Complex I",
-      "FAD"
-    ],
-    "id": "q_cell-biology-ch-14-the-mitochondrion_2_1791351935",
-    "subtopicId": "cell-biology-ch-14-the-mitochondrion",
-    "chapterId": "cell-biology-ch-14",
-    "areaId": "cell-biology"
-  },
-  {
-    "difficulty": 2,
-    "question": "מהו אחד ההבדלים המרכזיים בין ה-DNA המיטוכונדריאלי (mtDNA) ל-DNA הגרעיני בבני אדם?",
-    "options": [
-      "קודון תחילת תרגום שונה",
-      "היעדר אינטרונים (רצף גנטי רציף)",
-      "קיום חלבוני-היסטון",
-      "קיום DNA-polymerase B במקום γ"
-    ],
-    "correctIndex": 1,
-    "explanation": "mtDNA הוא רצף רציף ללא אינטרונים, בעוד ש-nuclear DNA מכיל אינטרונים רבים. קודון ההתחלה (AUG) זהה, חלבוני-היסטון אינם מצויים ב-mtDNA, וה-polymerase המוטורי הוא γ ולא B.",
-    "tags": [
-      "mtDNA",
-      "genomics"
-    ],
-    "id": "q_cell-biology-ch-14-the-mitochondrion_3_1791351935",
-    "subtopicId": "cell-biology-ch-14-the-mitochondrion",
-    "chapterId": "cell-biology-ch-14",
-    "areaId": "cell-biology"
-  },
-  {
-    "difficulty": 4,
-    "question": "איזה אנזים במיטוכונדריה מסוגל לייצר NADPH במטריקס לצורך הגנה נוגדת חמצון?",
-    "options": [
-      "איזוקיטרט דהידרוגינאז (NADP⁺)",
-      "גלוקוז-6-פוספט דהידרוגינאז",
-      "פירובט דהידרוגינאז",
-      "סיטרוליק חמצון"
-    ],
-    "correctIndex": 0,
-    "explanation": "במטריצה המיטוכונדריאלית, איזוקיטרט דהידרוגינאז (NADP⁺) ממיר איזוקיטרט ל-α-קיטוגלוטרט ומייצר NADPH, המשמש למניעת חמצון ול-biosynthesis. שאר האנזימים אינם מייצרים NADPH במיטוכונדריה.",
-    "tags": [
-      "NADPH",
-      "malate‑aspartate shuttle"
-    ],
-    "id": "q_cell-biology-ch-14-the-mitochondrion_4_1791351935",
-    "subtopicId": "cell-biology-ch-14-the-mitochondrion",
-    "chapterId": "cell-biology-ch-14",
-    "areaId": "cell-biology"
-  },
-  {
-    "difficulty": 2,
-    "question": "איזה קומפלקס בשרשרת העברת האלקטרונים משתמש ב-NADH כמקור אלקטרונים ומזרים פרוטונים למרחב הבין-ממברנלי (IMS)?",
-    "options": [
-      "Complex I (NADH:ubiquinone oxidoreductase)",
-      "Complex II (succinate dehydrogenase)",
-      "Complex III (cytochrome bc1)",
-      "Complex IV (cytochrome c oxidase)"
-    ],
-    "correctIndex": 0,
-    "explanation": "Complex I הוא הקומפלקס הראשון ב-ETC, מקבל אלקטרונים מ-NADH, מעביר אותם ל-ubiquinone (Q) ומעביר 4 פרוטונים מה-matrix אל-IMS. Complex II אינו משאבת פרוטונים, ולכן אינו מתאים. Complex III ו-IV מקבלים אלקטרונים משלב קודמת אך אינם משתמשים ב-NADH ישירות.",
-    "tags": [
-      "Complex I",
-      "Proton Pump",
-      "NADH"
-    ],
-    "id": "q_cell-biology-ch-14-the-proton-pumps-of-the-electron-transport-chain_1_1791352567",
-    "subtopicId": "cell-biology-ch-14-the-proton-pumps-of-the-electron-transport-chain",
-    "chapterId": "cell-biology-ch-14",
-    "areaId": "cell-biology"
-  },
-  {
-    "difficulty": 3,
-    "question": "במעגל ה-Q (Q-cycle) של Complex III, איזה שלב מביא לשחרור של שני פרוטונים אל המרחב הבין-ממברנלי (IMS)?",
-    "options": [
-      "חמצון יוביקווינול (ubiquinol, QH₂) באתר ה-Qo",
-      "הפחתת cytochrome c1",
-      "הפחתת cytochrome bL",
-      "העברת אלקטרון ל-cytochrome bH"
-    ],
-    "correctIndex": 0,
-    "explanation": "ב-Qo site (outer quinone binding site) מתרחשת אוקסידציית ubiquinol (QH2) לשחרור שני פרוטונים אל-IMS וליצירת Q-semiquinone. שאר השלבים מעבירים אלקטרונים למרכזי heme/Fe-S אך אינם משחררים פרוטונים ישירות. זהו מקור השגיאה הנפוץ – לחשוב שהפחתת cytochrome c1 גם משחררת פרוטונים, אך היא רק מעבירה אלקטרון.",
-    "tags": [
-      "Complex III",
-      "Q‑cycle",
-      "Proton Translocation"
-    ],
-    "id": "q_cell-biology-ch-14-the-proton-pumps-of-the-electron-transport-chain_2_1791352567",
-    "subtopicId": "cell-biology-ch-14-the-proton-pumps-of-the-electron-transport-chain",
-    "chapterId": "cell-biology-ch-14",
-    "areaId": "cell-biology"
-  },
-  {
-    "difficulty": 4,
-    "question": "באיזה נתיב פרוטונים של Complex IV (ציטוכרום c אוקסידאז) משמש שייר גלוטמאט שמור (Glu242) כמתווך בהעברת פרוטונים מהמטריקס?",
-    "options": [
-      "Asp124 – Asp-Asp pathway",
-      "נתיב ה-D (D-channel, שבו מצוי Glu242)",
-      "Lys319 – K-channel",
-      "His290 – H-channel"
-    ],
-    "correctIndex": 1,
-    "explanation": "ב-Complex IV יש שני ערוצים עיקריים: D-channel (המאופיין ב-Glu242) ו-K-channel (המאופיין ב-Lys319). Glu242 משמש כמתווך ראשי להעברת פרוטונים מה-matrix אל-IMS. Asp124 אינו חלק ממסלול פרוטונים משמעותי, וה-His290 משמש במנגנון חמצון אך לא בערוץ פרוטונים. השיבוש הנפוץ הוא לבלבל בין D-channel ל-K-channel.",
-    "tags": [
-      "Complex IV",
-      "D‑channel",
-      "Proton Pump"
-    ],
-    "id": "q_cell-biology-ch-14-the-proton-pumps-of-the-electron-transport-chain_3_1791352567",
-    "subtopicId": "cell-biology-ch-14-the-proton-pumps-of-the-electron-transport-chain",
-    "chapterId": "cell-biology-ch-14",
-    "areaId": "cell-biology"
-  },
-  {
-    "difficulty": 3,
-    "question": "איזו מההצהרות הבאות לגבי ATP synthase (Complex V) איננה נכונה?",
-    "options": [
-      "הוא מסנתז ATP כאשר פרוטונים זורמים מ-IMS אל-matrix",
-      "הוא יכול לעבוד הפוך ולחזור ATP כדי לשאוב פרוטונים ל-IMS",
-      "הפרוטונים עוברים דרך תת-יחידת F0 במנגנון סיבובי",
-      "הוא מזרחן ADP ללא צורך בזרחה אי-אורגנית (Pi)"
-    ],
-    "correctIndex": 3,
-    "explanation": "הפוספורילציה של ADP ל-ATP דורשת שני גורמים: ADP ו-Pi. ATP synthase אינו יכול לבצע phosphorylase של ADP ללא Pi; הוא משתמש באנרגיית הפרוטון כדי להניע את subunit F1 ולחבר Pi ל-ADP. כל שלוש ההצהרות האחרות נכונות – המנגנון הרוטרי של F0/F1, היכולת לעבוד הפוך (ATPase), והסינתזה כאשר הפרוטונים זורמים חזרה למטריצה.",
-    "tags": [
-      "Complex V",
-      "ATP synthase",
-      "Chemiosmotic"
-    ],
-    "id": "q_cell-biology-ch-14-the-proton-pumps-of-the-electron-transport-chain_4_1791352567",
-    "subtopicId": "cell-biology-ch-14-the-proton-pumps-of-the-electron-transport-chain",
-    "chapterId": "cell-biology-ch-14",
-    "areaId": "cell-biology"
-  },
-  {
-    "difficulty": 2,
-    "question": "מהו היחס הממוצע (P/O ratio) של מולקולות ATP הנוצרות לכל מולקולת NADH המחומצנת בשרשרת הנשימה בתאי אדם?",
-    "options": [
-      "2.5 ATP per NADH",
-      "3 ATP per NADH",
-      "1.5 ATP per NADH",
-      "2 ATP per NADH"
-    ],
-    "correctIndex": 0,
-    "explanation": "ה-P/O ratio של NADH הוא כ-2.5 ATP, משום שהאלקטרונים עוברים דרך Complex I-IV ויוצרים כ-10 פרוטונים, כאשר 4 פרוטונים נדרשים ל-synthesis של ATP אחד (כולל 1 פרוטון ל-ADP/ATP translocase). שאר האפשרויות משקפות טעויות נפוצות: 3 ATP הוא ערך היסטורי לפני חישוב מדויק של ה-proton/ATP stoichiometry; 1.5 ו-2 ATP הם ערכים של FADH₂ או של מערכות חיידקיות שונות.",
-    "tags": [
-      "P/O ratio",
-      "NADH",
-      "oxidative phosphorylation"
-    ],
-    "id": "q_cell-biology-ch-14-atp-production-in-mitochondria_1_1791353082",
-    "subtopicId": "cell-biology-ch-14-atp-production-in-mitochondria",
-    "chapterId": "cell-biology-ch-14",
-    "areaId": "cell-biology"
-  },
-  {
-    "difficulty": 3,
-    "question": "איזה שינוי צפוי בקצב צריכת החמצן של תאים לאחר טיפול באוליגומיצין (oligomycin), מעכב ספציפי של ATP synthase?",
-    "options": [
-      "הצריכה תעלה משמעותית",
-      "הצריכה תקטן משמעותית",
-      "הצריכה תישאר ללא שינוי",
-      "הצריכה תעלה במקביל לעלייה ב-ROS"
-    ],
-    "correctIndex": 1,
-    "explanation": "oligomycin חוסם את ערוץ ה-proton של Complex V, מה שמונע את סינתזת ATP. כתוצאה מכך, הפרוטונים מצטברים בממברנה הפנימית, זרימת האלקטרונים ב-ETC מתמתנת והצריכה של O₂ פוחתת. האפשרות הראשונה מתארת תופעה של uncouplers, לא של מעכבי ATP synthase. האפשרות הרביעית משולבת עם תופעה של חוסר איזון במערכת אך אינה מתארת את ההשפעה הישירה של oligomycin.",
-    "tags": [
-      "oligomycin",
-      "ATP synthase",
-      "oxygen consumption"
-    ],
-    "id": "q_cell-biology-ch-14-atp-production-in-mitochondria_2_1791353082",
-    "subtopicId": "cell-biology-ch-14-atp-production-in-mitochondria",
-    "chapterId": "cell-biology-ch-14",
-    "areaId": "cell-biology"
-  },
-  {
-    "difficulty": 4,
-    "question": "איזו מתת-היחידות הבאות של Complex I אינה מקודדת על ידי ה-DNA המיטוכונדריאלי אלא מקודדת בגנום הגרעיני?",
-    "options": [
-      "ND1",
-      "ND4",
-      "NDUFS1",
-      "ND6"
-    ],
-    "correctIndex": 2,
-    "explanation": "תת-יחידות ND1, ND4 ו-ND6 הן חלק מה-ND (NADH dehydrogenase) המשפחתיות ומקודדות ב-mtDNA. NDUFS1 הוא תת-יחידה גדולה של ה-peripheral arm של Complex I ומקודד ב-DNA הגרעיני, ולכן הוא המסיח הנכון. טעויות נפוצות כוללות בלבול בין תתי-יחידות גרעיניות למיטוכונדריאליות או חוסר ידיעה על המיקום של תתי-יחידות גדולות יותר של Complex I.",
-    "tags": [
-      "Complex I",
-      "mtDNA",
-      "NDUFS1"
-    ],
-    "id": "q_cell-biology-ch-14-atp-production-in-mitochondria_3_1791353082",
-    "subtopicId": "cell-biology-ch-14-atp-production-in-mitochondria",
-    "chapterId": "cell-biology-ch-14",
-    "areaId": "cell-biology"
-  },
-  {
-    "difficulty": 4,
-    "question": "איזה מנגנון מסביר את פעולתו של מפר הצימוד 2,4-DNP ‏(2,4-dinitrophenol) במיטוכונדריה?",
-    "options": [
-      "הגברת חדירות הממברנה הפנימית לפרוטונים (uncoupling) ופיזור מפל הפרוטונים כחום",
-      "עיכוב Complex IV (cytochrome c oxidase)",
-      "חסימת ADP/ATP translocase",
-      "הגברת קצב גליקוליזה בתא"
-    ],
-    "correctIndex": 0,
-    "explanation": "DNP פועל כ-uncoupler: הוא משחרר פרוטונים מה-intermembrane space חזרה למטריצה, מה שמפחית את ה-proton motive force ולכן מפחית את ייצור ה-ATP למרות שה-ETC פועל במלואו. אפשרות 2 מתארת מעכב של Complex IV (כמו cyanide), אפשרות 3 מתארת חסימה של ADP/ATP translocase (כמו atractyloside), ואפשרות 4 מתארת השפעה מטבולית שאינה קשורה ישירות ל-uncoupling.",
-    "tags": [
-      "uncoupling",
-      "DNP",
-      "proton leak"
-    ],
-    "id": "q_cell-biology-ch-14-atp-production-in-mitochondria_4_1791353082",
-    "subtopicId": "cell-biology-ch-14-atp-production-in-mitochondria",
-    "chapterId": "cell-biology-ch-14",
-    "areaId": "cell-biology"
-  },
-  {
-    "difficulty": 2,
-    "question": "איזה מרכיב במרכז הריאקציה של Photosystem II הוא קולט האור הראשי שמעורר ומניע את פוטוליזת המים?",
-    "options": [
-      "P680",
-      "P700",
-      "Cytochrome b6f",
-      "Rubisco"
-    ],
-    "correctIndex": 0,
-    "explanation": "P680 הוא ה-chlorophyll הממוקם במרכז ה-Reaction Center של Photosystem II, והוא נושא את האנרגיה מהאור הראשון ומעביר אלקטרון ל-pheophytin, תהליך שמוביל לפוטוליזה של מים. P700 הוא מרכז ה-Photosystem I, Cytochrome b6f הוא קומפלקס העובר בין PSII ל-PSI, ו-Rubisco הוא האנזים במחזור Calvin-Benson ולא קשור לתהליך האור.",
-    "tags": [
-      "Photosystem II",
-      "P680",
-      "פוטוסינתזה"
-    ],
-    "id": "q_cell-biology-ch-14-chloroplasts-and-photosynthesis_1_1791353673",
-    "subtopicId": "cell-biology-ch-14-chloroplasts-and-photosynthesis",
-    "chapterId": "cell-biology-ch-14",
-    "areaId": "cell-biology"
-  },
-  {
-    "difficulty": 3,
-    "question": "איזה אנזים במחזור קלווין (Calvin-Benson cycle) מהווה שלב מווסת ומופעל על ידי תיו-רדוקסין (thioredoxin) מחוזר באור?",
-    "options": [
-      "RuBisCO",
-      "Fructose-1,6-bisphosphatase",
-      "Phosphoribulokinase",
-      "Glyceraldehyde-3-phosphate dehydrogenase"
-    ],
-    "correctIndex": 1,
-    "explanation": "**Fructose-1,6-bisphosphatase (FBPase)** הוא האנזים המהיר במחזור Calvin-Benson, והפעילות שלו מוגברת על-ידי חלבון thioredoxin במצב מצומצם, שמופעל על-ידי זרם האלקטרונים מה-Photosystem I. RuBisCO הוא האנזים הקולט CO₂, Phosphoribulokinase מוסיף פוספט ל-RuBP, ו-GAPDH משמש בשלב אחר של המחזור.",
-    "tags": [
-      "Calvin‑Benson",
-      "FBPase",
-      "thioredoxin"
-    ],
-    "id": "q_cell-biology-ch-14-chloroplasts-and-photosynthesis_2_1791353673",
-    "subtopicId": "cell-biology-ch-14-chloroplasts-and-photosynthesis",
-    "chapterId": "cell-biology-ch-14",
-    "areaId": "cell-biology"
-  },
-  {
-    "difficulty": 2,
-    "question": "בצמחי C4, היכן מתבצע קיבוע הפחמן הראשוני של CO₂ ועל ידי איזה אנזים?",
-    "options": [
-      "בציטוזול של תאי המזופיל (mesophyll) על ידי PEP carboxylase",
-      "ב-bundle-sheath על-ידי **RuBisCO**",
-      "ב-stroma של הכלורופלסט על-ידי **NADP-MDH**",
-      "ב-lumen של thylakoid על-ידי **plastocyanin**"
-    ],
-    "correctIndex": 0,
-    "explanation": "בצמחים C4, ה-CO₂ נקשר בתחילה ב-cytosol של תאי המזל (mesophyll) על-ידי האנזים **PEP carboxylase**, שמקבל CO₂ ללא חמצון של O₂. רק לאחר מכן מועבר כמולקולת ארבע-פחמנית ל-bundle-sheath, שם הוא משוחרר ל-RuBisCO. האפשרויות האחרות מתארות שלבים שונים של פוטוסינתזה אך אינן קשורות לקיבוע ראשוני של CO₂ בצמחים C4.",
-    "tags": [
-      "C4",
-      "PEP carboxylase",
-      "קיבוע CO₂"
-    ],
-    "id": "q_cell-biology-ch-14-chloroplasts-and-photosynthesis_3_1791353673",
-    "subtopicId": "cell-biology-ch-14-chloroplasts-and-photosynthesis",
-    "chapterId": "cell-biology-ch-14",
-    "areaId": "cell-biology"
-  },
-  {
-    "difficulty": 3,
-    "question": "איזה מהגנים הבאים מקודד בגנום הגרעיני ולא ב-DNA של הכלורופלסט (cpDNA)?",
-    "options": [
-      "rbcL",
-      "psaA",
-      "atpB",
-      "LHCII"
-    ],
-    "correctIndex": 3,
-    "explanation": "**LHCII** (Light-Harvesting Complex II) הוא חלבון קולט אור שמקודד ב-DNA הגרעיני של הצמח, ולא ב-DNA של הכלורופלסט. השאר – rbcL (תת-יחידת large של RuBisCO), psaA (תת-יחידת של Photosystem I) ו-atpB (תת-יחידת של ATP-synthase) – כולם מקודדים על-ידי הגנום של הכלורופלסט.",
-    "tags": [
-      "כלורופלסט",
-      "DNA",
-      "גנים"
-    ],
-    "id": "q_cell-biology-ch-14-chloroplasts-and-photosynthesis_4_1791353673",
-    "subtopicId": "cell-biology-ch-14-chloroplasts-and-photosynthesis",
-    "chapterId": "cell-biology-ch-14",
-    "areaId": "cell-biology"
-  },
-  {
-    "difficulty": 3,
-    "question": "איזה מהמשפטים הבאים מתאר במדויק את דפוס ההורשה של ה-DNA המיטוכונדריאלי (mtDNA) בבני אדם?",
-    "options": [
-      "הורשה דו-הורית (maternal and paternal)",
-      "הורשה פטרנית בלבד",
-      "הורשה אימהית בלבד (maternal inheritance)",
-      "הורשה אקראית בהתאם למצב התא"
-    ],
-    "correctIndex": 2,
-    "explanation": "בבני אדם ה-mtDNA מועבר כמעט באופן בלעדי מהאם, מכיוון שהזרע מכיל מעט מאוד מיטוכונדריות והן אינן משמרות את ה-DNA שלהן לאחר ההפריה. אפשרות \"הורשה דו-הורית\" מתבססת על טעות נפוצה של בלבול עם DNA גרעיני, בעוד שהאפשרות \"פטרנית בלבד\" אינה קיימת.",
-    "tags": [
-      "הורשה",
-      "mtDNA",
-      "מטבוליזם"
-    ],
-    "id": "q_cell-biology-ch-14-the-genetic-systems-of-mitochondria-and-chloroplasts_1_1791354184",
-    "subtopicId": "cell-biology-ch-14-the-genetic-systems-of-mitochondria-and-chloroplasts",
-    "chapterId": "cell-biology-ch-14",
-    "areaId": "cell-biology"
-  },
-  {
-    "difficulty": 3,
-    "question": "כמה גנים המקודדים לחלבונים (protein-coding genes) מצויים ב-mtDNA האנושי, וכמה ב-cpDNA של צמח עילאי טיפוסי?",
-    "options": [
-      "13 גנים במיטוכונדריה, 120-130 גנים בכלורופלסט",
-      "37 גנים במיטוכונדריה, 80-120 גנים בכלורופלסט",
-      "13 גנים מקודדי-חלבון במיטוכונדריה, 80–120 בכלורופלסט",
-      "37 גנים במיטוכונדריה, 150-200 גנים בכלורופלסט"
-    ],
-    "correctIndex": 2,
-    "explanation": "ה-mtDNA האנושי מכיל 13 חלבוני-קודון של מסלול הנשימה, בעוד שה-cpDNA של צמחים גבוהים מכיל בין 80 ל-120 חלבוני-קודון, כולל רכיבי פוטוסינתזה. המספר הכולל של גנים במיטוכונדריה (37) כולל tRNA ו-rRNA ולכן אינו מתאים לשאלת \"protein-coding\" בלבד.",
-    "tags": [
-      "גנים",
-      "mtDNA",
-      "cpDNA"
-    ],
-    "id": "q_cell-biology-ch-14-the-genetic-systems-of-mitochondria-and-chloroplasts_2_1791354184",
-    "subtopicId": "cell-biology-ch-14-the-genetic-systems-of-mitochondria-and-chloroplasts",
-    "chapterId": "cell-biology-ch-14",
-    "areaId": "cell-biology"
-  },
-  {
-    "difficulty": 4,
-    "question": "אילו מהמאפיינים הבאים נכונים לגבי תהליך השעתוק (transcription) במיטוכונדריה ובכלורופלסט?",
-    "options": [
-      "שתי האורגניזמים משתמשים ב-RNA polymerase מסוג σ70",
-      "ה-mtDNA מתורגם למספר mRNA חד-גני (monocistronic) בעוד ה-cpDNA מייצר פוליציסטרוני (polycistronic) transcripts",
-      "שתי המערכות מייצרות תעתיקים פוליציסטרוניים (polycistronic transcripts) ללא אינטרונים משמעותיים",
-      "ה-mtDNA מתורגם ישירות ל-protein ללא שלב mRNA"
-    ],
-    "correctIndex": 2,
-    "explanation": "במיטוכונדריה ובכלורופלסט מתרחשת transcription פוליציסטרונית, וה-RNA שנוצר כולל כמה גנים בקורדון אחד. אינטרונים כמעט ואינם קיימים במערכת המיטוכונדריאלית והכלורופלסטית, ולכן העיבוד הפוסט-טרנסקריפציוני מינימלי. האפשרות הראשונה שגויה כי ה-RNA polymerase של האורגניזמים הוא שונה מ-σ70 של חיידקים. האפשרות השנייה מתעלמת מהעובדה שה-mtDNA גם מייצר פוליציסטרוני transcripts. האפשרות הרביעית שגויה כי תהליך התרגום דורש mRNA.",
-    "tags": [
-      "transcription",
-      "polycistronic",
-      "mitochondria",
-      "chloroplast"
-    ],
-    "id": "q_cell-biology-ch-14-the-genetic-systems-of-mitochondria-and-chloroplasts_3_1791354184",
-    "subtopicId": "cell-biology-ch-14-the-genetic-systems-of-mitochondria-and-chloroplasts",
-    "chapterId": "cell-biology-ch-14",
-    "areaId": "cell-biology"
-  },
-  {
-    "difficulty": 4,
-    "question": "איזה מודל משמש להסבר המנגנון העיקרי של שכפול mtDNA בבני אדם?",
-    "options": [
-      "מודל ה-rolling-circle",
-      "מודל ה-RITOLS (RNA intermediate in the lagging-strand)",
-      "מודל דחיקת הגדיל (strand-displacement model)",
-      "מודל ה-theta-replication"
-    ],
-    "correctIndex": 2,
-    "explanation": "ה-strand-displacement הוא המודל המקובל להסברת העתקת ה-mtDNA: ההולכה המובילה נפתחת, והשלוחה מתרחבת תוך יצירת קו-מוביל חד-גדילי שמחליף את המחרוזת השנייה. מודל ה-RITOLS הוצע אך נחשב למנגנון משני ולא דומיננטי. מודל ה-rolling-circle מתאר בעיקר cpDNA של חיידקים ו-plasmids, וה-theta-replication מתאר חיידקים גרעיניים.",
-    "tags": [
-      "replication",
-      "mtDNA",
-      "strand‑displacement"
-    ],
-    "id": "q_cell-biology-ch-14-the-genetic-systems-of-mitochondria-and-chloroplasts_4_1791354184",
-    "subtopicId": "cell-biology-ch-14-the-genetic-systems-of-mitochondria-and-chloroplasts",
-    "chapterId": "cell-biology-ch-14",
-    "areaId": "cell-biology"
-  },
-  {
-    "difficulty": 2,
-    "question": "איזה מהתיאורים הבאים מדויק לגבי איתות אוטוקריני (autocrine signaling)?",
-    "options": [
-      "האות מופרש על ידי התא ופועל על קולטנים של אותו התא עצמו",
-      "האות משוחרר על ידי תא ומשפיע על תאים מרוחקים דרך זרם הדם",
-      "האות משוחרר על ידי תא ומשפיע על תאים סמוכים בלבד",
-      "האות משוחרר על ידי תא ומשפיע על תאים של רקמת המוח בלבד"
-    ],
-    "correctIndex": 0,
-    "explanation": "באות אוטוקריני, התא המשחרר את הליגנד הוא גם היעד של האות – כלומר, האות פועל על אותו התא שמייצר אותה. אפשר לבלבל עם פרקריני (תאים סמוכים) או אנדוקריני (תאים מרוחקים), אך רק אפשרות א' מתארת נכון את האוטוקריני.",
-    "tags": [
-      "אוטוקריני",
-      "סוגי איתות"
-    ],
-    "id": "q_cell-biology-ch-15-principles-of-cell-signaling_1_1791354771",
-    "subtopicId": "cell-biology-ch-15-principles-of-cell-signaling",
-    "chapterId": "cell-biology-ch-15",
-    "areaId": "cell-biology"
-  },
-  {
-    "difficulty": 3,
-    "question": "בקולטן מסוג Receptor Tyrosine Kinase (RTK), מהו הצעד הראשון המוביל לשפעול המסלול?",
-    "options": [
-      "קישור הליגנד משרה דימריזציה (dimerization) של הקולטן",
-      "פוטוסינתזה של ATP בממברנה",
-      "הפעלה של G-protein βγ subunit",
-      "שחרור Ca²⁺ מרשת האנדופלזמטית"
-    ],
-    "correctIndex": 0,
-    "explanation": "הקשר של הליגנד ל-RTK גורם לדימריזציה (יצירת דימר) של הקולטן, מה שמאפשר את פעילות הקינז של קבוצות ה-Tyrosine על-עצמן ועל חלבונים ממוקמים במרחק. שאר האפשרויות מתארות מנגנונים של קולטנים אחרים (GPCR, תעלות יוניות).",
-    "tags": [
-      "RTK",
-      "דימריזציה",
-      "פוספורילציה"
-    ],
-    "id": "q_cell-biology-ch-15-principles-of-cell-signaling_2_1791354771",
-    "subtopicId": "cell-biology-ch-15-principles-of-cell-signaling",
-    "chapterId": "cell-biology-ch-15",
-    "areaId": "cell-biology"
-  },
-  {
-    "difficulty": 3,
-    "question": "שפעול של קולטן מצומד חלבון G מסוג Gs ‏(Gs-coupled GPCR) מוביל ישירות ל-:",
-    "options": [
-      "הפחתת פעילות adenylate cyclase ולירידה ברמות cAMP",
-      "הפעלה של phospholipase Cβ וייצור IP₃ ו-DAG",
-      "שפעול של adenylyl cyclase ועלייה ברמות ה-cAMP התוך-תאי",
-      "פתיחת תעלות Cl⁻ בממברנה"
-    ],
-    "correctIndex": 2,
-    "explanation": "חלבון G-protein מסוג Gs (stimulatory) מפעיל את adenylate cyclase, מה שמוביל לייצור cAMP. אפשר לבלבל עם Gi (מעכב) או עם GPCR שמקשרים ל-Gq (מפעיל PLC). האפשרות ג' היא הנכונה.",
-    "tags": [
-      "GPCR",
-      "Gs",
-      "cAMP"
-    ],
-    "id": "q_cell-biology-ch-15-principles-of-cell-signaling_3_1791354771",
-    "subtopicId": "cell-biology-ch-15-principles-of-cell-signaling",
-    "chapterId": "cell-biology-ch-15",
-    "areaId": "cell-biology"
-  },
-  {
-    "difficulty": 4,
-    "question": "במפל ה-MAPK (MAPK cascade), מהו תפקידו של חלבון פיגום (scaffold protein)?",
-    "options": [
-      "לארגן את קינאזות המסלול (Raf, MEK, ERK) בקומפלקס אחד להגברת היעילות והספציפיות",
-      "להשבית את ה-Ras על ידי חיסול GTP",
-      "לשחרר Ca²⁺ מה-ER",
-      "להפחית את ה-ATP הזמין בתא"
-    ],
-    "correctIndex": 0,
-    "explanation": "Scaffold proteins (כגון KSR) מחברים את Raf, MEK ו-ERK במורכבות אחת, מה שמאפשר העברה יעילה ומהירה של הפוספורילציה ומגביר את האמפליפיקציה של האות. האפשרויות האחרות אינן משקפות תפקיד של scaffold במערכת MAPK.",
-    "tags": [
-      "MAPK",
-      "scaffold protein",
-      "הגברה"
-    ],
-    "id": "q_cell-biology-ch-15-principles-of-cell-signaling_4_1791354771",
-    "subtopicId": "cell-biology-ch-15-principles-of-cell-signaling",
-    "chapterId": "cell-biology-ch-15",
-    "areaId": "cell-biology"
-  },
-  {
-    "difficulty": 3,
-    "question": "כאשר ליגנד אגוניסט נקשר ל-GPCR, מהו האירוע המיידי המתרחש בתת-יחידת Gα של חלבון ה-G?",
-    "options": [
-      "שחרור GDP, קשירת GTP והתנתקות מתת-היחידות Gβγ",
-      "פירוק ה-βγ מה-α",
-      "הפיכת α ל-GDP-bound ללא פעילות",
-      "הפיכת α ל-GTP-bound ללא שינוי במבנה"
-    ],
-    "correctIndex": 0,
-    "explanation": "קישור הליגנד גורם ל-GPCR לתמרן את ה-Gα, מה שמאפשר חילופי GDP ל-GTP. לאחר החלפת ה-nucleotide, ה-α מתנתק מה-βγ ומתחיל אינטראקציה עם אפקטורים. אפשרויות אחרות מתארות שלבים מאוחרים או שגויים (ה-βγ מתנתק רק אחרי החלפת ה-GDP).",
-    "tags": [
-      "GPCR",
-      "G protein activation",
-      "GDP/GTP exchange"
-    ],
-    "id": "q_cell-biology-ch-15-signaling-through-g-protein-coupled-receptors_1_1791355441",
-    "subtopicId": "cell-biology-ch-15-signaling-through-g-protein-coupled-receptors",
-    "chapterId": "cell-biology-ch-15",
-    "areaId": "cell-biology"
-  },
-  {
-    "difficulty": 3,
-    "question": "איזה מהאפקטורים הבאים אינו אפקטור ישיר של תת-היחידה המשופעלת Gαs?",
-    "options": [
-      "adenylyl cyclase",
-      "פוספוליפאז C-בטא (phospholipase C-β, אפקטור של Gαq)",
-      "protein kinase A (PKA)",
-      "cAMP-dependent transcription factors"
-    ],
-    "correctIndex": 1,
-    "explanation": "תת-יחידת α-Gαs מקשרת ומפעילה **adenylyl cyclase**, מה שמעלה רמות cAMP ומפעיל PKA וגורמי תעתוק תלויי cAMP. **Phospholipase C-β** מופעל בדרך-כלל על-ידי Gαq, ולכן אינה אפקטור של Gαs. שאר האפשרויות הן תוצאות של המסלול של Gαs.",
-    "tags": [
-      "Gαs",
-      "adenylyl cyclase",
-      "cAMP"
-    ],
-    "id": "q_cell-biology-ch-15-signaling-through-g-protein-coupled-receptors_2_1791355441",
-    "subtopicId": "cell-biology-ch-15-signaling-through-g-protein-coupled-receptors",
-    "chapterId": "cell-biology-ch-15",
-    "areaId": "cell-biology"
-  },
-  {
-    "difficulty": 4,
-    "question": "במהלך דסנסיטיזציה (desensitization) של GPCR, איזה אנזים מזרחן את הקולטן, ומהו תפקידו של בטא-ארסטין (β-arrestin)?",
-    "options": [
-      "קינאז GRK מזרחן את הקולטן; בטא-ארסטין חוסם צימוד לחלבוני G ומתווך אנדוציטוזה",
-      "PKA phosphorylates the receptor; β-arrestin enhances G protein coupling",
-      "GRK dephosphorylates the receptor; β-arrestin recruits phosphodiesterase",
-      "PKC phosphorylates the receptor; β-arrestin activates MAPK cascade"
-    ],
-    "correctIndex": 0,
-    "explanation": "ב-desensitization, **G protein-coupled receptor kinases (GRKs)** מוסיפים פוספט ל-serine/threonine ברצפטור. ה-β-arrestin נקשר לאתר הפוספורילציה, חוסם את הקישור ל-G protein ומוביל לאנדוציטוזה של הרצפטור. אפשרויות אחרות משוות בין אנזימים לא נכונים או משנות את תפקיד ה-β-arrestin.",
-    "tags": [
-      "desensitization",
-      "GRK",
-      "β‑arrestin"
-    ],
-    "id": "q_cell-biology-ch-15-signaling-through-g-protein-coupled-receptors_3_1791355441",
-    "subtopicId": "cell-biology-ch-15-signaling-through-g-protein-coupled-receptors",
-    "chapterId": "cell-biology-ch-15",
-    "areaId": "cell-biology"
-  },
-  {
-    "difficulty": 4,
-    "question": "איזה מהמשפטים הבאים מתאר נכונה את המושג \"biased agonism\" (אגוניזם מוטה) בקולטני GPCR?",
-    "options": [
-      "אגוניסט המפעיל באופן מועדף מסלול חלבון G תוך גיוס מינימלי של בטא-ארסטין (או להפך)",
-      "Agonist activates both G protein and β-arrestin pathways equally",
-      "Antagonist that blocks only the G protein pathway",
-      "Allosteric modulator that decreases ligand affinity without affecting signaling"
-    ],
-    "correctIndex": 0,
-    "explanation": "**Biased agonism** מתייחס לליגנד שמעדיף מסלול אותות מסוים – לדוגמה, מקדם את פעילות ה-G protein אך מגביל את ריכוז ה-β-arrestin, או להפך. אפשרות ב'מתארת' שיווי משקל ולכן אינה מוטה. אפשרות ג' מתארת אנטגוניסט ולא אגוניסט מוטה, ואפשרות ד' מתארת מודולטור אלוסטרי שאינו קשור למוטיבציה של מסלול.",
-    "tags": [
-      "biased agonism",
-      "GPCR signaling bias",
-      "pharmacology"
-    ],
-    "id": "q_cell-biology-ch-15-signaling-through-g-protein-coupled-receptors_4_1791355441",
-    "subtopicId": "cell-biology-ch-15-signaling-through-g-protein-coupled-receptors",
-    "chapterId": "cell-biology-ch-15",
-    "areaId": "cell-biology"
-  },
-  {
-    "difficulty": 2,
-    "question": "איזה מהבאים מתאר במדויק את האירוע הראשוני המתרחש בעקבות קישור ליגנד לקולטן טירוזין קינאז (RTK)?",
-    "options": [
-      "דימריזציה של הקולטן ושפעול הדדי של פעילות הטירוזין קינאז (trans-autophosphorylation)",
-      "הפעלה של G-protein βγ-subunit ללא שינוי במבנה הקולטן",
-      "שחרור של second messenger cAMP מה-ATP",
-      "הפעלה של חלבון G-protein-coupled receptor (GPCR) על-ידי פוספורילציה"
-    ],
-    "correctIndex": 0,
-    "explanation": "קישור ליגנד ל-RTK גורם לדימריזציה של שני מונומרים של הקולטן, מה שמקרב את דומייני ה-Kinase הציטופלזמיים ומוביל ל-**trans-autophosphorylation** (זרחון עצמי הדדי) של שיירי טירוזין (Tyrosine). האפשרויות (ב) ו-(ד) מתייחסות ל-GPCR, ו-(ג) מתארת יצירת cAMP על-ידי adenylyl cyclase.",
-    "tags": [
-      "RTK",
-      "דימריזציה",
-      "Autophosphorylation"
-    ],
-    "id": "q_cell-biology-ch-15-signaling-through-enzyme-coupled-receptors_1_1791355951",
-    "subtopicId": "cell-biology-ch-15-signaling-through-enzyme-coupled-receptors",
-    "chapterId": "cell-biology-ch-15",
-    "areaId": "cell-biology"
-  },
-  {
-    "difficulty": 3,
-    "question": "במסלול ה-MAPK המופעל על ידי RTK, איזה חלבון משמש כמתאם (adaptor) המקשר בין אתרי הפוספוטירוזין בקולטן לשפעול של Ras?",
-    "options": [
-      "Grb2 (Growth factor receptor-bound protein 2, המכיל דומייני SH2 ו-SH3)",
-      "Gαs (Stimulatory G-protein α-subunit)",
-      "PLCγ (Phospholipase C gamma)",
-      "PKA (Protein Kinase A)"
-    ],
-    "correctIndex": 0,
-    "explanation": "Grb2 מכיל תחום **SH2** שמקשר את עצמו לאתרי הפוספורילציה של RTK, ובעל שני תחומי **SH3** שמקשרים את SOS (guanine nucleotide exchange factor) ל-Ras, מה שמוביל להחלפת GDP ל-GTP ב-Ras. Gαs, PLCγ ו-PKA אינם משמשים כ-adaptor במערכת זו.",
-    "tags": [
-      "Adaptor",
-      "Grb2",
-      "Ras",
-      "MAPK"
-    ],
-    "id": "q_cell-biology-ch-15-signaling-through-enzyme-coupled-receptors_2_1791355951",
-    "subtopicId": "cell-biology-ch-15-signaling-through-enzyme-coupled-receptors",
-    "chapterId": "cell-biology-ch-15",
-    "areaId": "cell-biology"
-  },
-  {
-    "difficulty": 3,
-    "question": "קולטן ה-EGFR עשוי להימצא כדימר אינאקטיבי על פני הממברנה גם ללא ליגנד. מהו המנגנון המולקולרי המפעיל אותו בעקבות קישור הליגנד?",
-    "options": [
-      "קישור הליגנד משרה שינוי קונפורמציה אלוסטרי בדימר המפעיל את דומייני הקינאז באופן א-סימטרי",
-      "ב-EGFR הפוספורילציה מתרחשת רק לאחר חיבור של ATP למקומות האוליגומריים, בעוד בקולטנים אחרים ATP אינו נדרש",
-      "ב-EGFR יש צורך בפוספורילציה של סרין (Ser) ולא של טירוזין (Tyr) כדי להפעיל את המסלול",
-      "ב-EGFR ההפעלה מתבצעת על-ידי חלבון G-protein פנימי ולא על-ידי פעילות Kinase"
-    ],
-    "correctIndex": 0,
-    "explanation": "קולטנים כמו EGFR קיימים במצב דימרי קבוע, אך הם במצב אינאקטיבי עד שהליגנד גורם לשינוי קונפורמציה שמאפשר את ה-autophosphorylation. קולטנים אחרים (לדוגמה, PDGFR) אינם דימרים עד לקישור הליגנד; הדימריזציה עצמה היא הצעד המפעיל. האפשרויות (ב-) ו-(ג) אינן נכונות – ATP נדרש בכל RTK והפוספורילציה היא של Tyrosine, לא Serine. אפשרות (ד) מתארת מנגנון של GPCR ולא של RTK.",
-    "tags": [
-      "EGFR",
-      "דימריזציה",
-      "קונפורמציה",
-      "RTK"
-    ],
-    "id": "q_cell-biology-ch-15-signaling-through-enzyme-coupled-receptors_3_1791355951",
-    "subtopicId": "cell-biology-ch-15-signaling-through-enzyme-coupled-receptors",
-    "chapterId": "cell-biology-ch-15",
-    "areaId": "cell-biology"
-  },
-  {
-    "difficulty": 4,
-    "question": "במנגנון משוב שלילי, פוספטאזות מגוייסות לקולטן RTK. איזה פוספטאז בעל דומיין SH2 מסיר שיירי פוספט מטירוזינים בקולטן ובכך מחליש את האות?",
-    "options": [
-      "גיוס הפוספטאז SHP-2 (המכיל דומיין SH2) המבצע דה-פוספורילציה לשיירי טירוזין בקולטן",
-      "הפוספורילציה גורמת לשחרור של **cAMP**, שמפעיל PKA שמפחית את פעילות ה-Kinase של RTK",
-      "הפוספורילציה של MAPK מייצרת שינוי קונפורציונלי שמונע את קישור ה-Ligand",
-      "הפוספורילציה משמשת כ-ubiquitin-like tag שמסמן את הקולטן לפגיעה בפרוטוזום"
-    ],
-    "correctIndex": 0,
-    "explanation": "זרחון שיירי טירוזין ב-RTK יוצר אתרי עגינה לדומיין ה-SH2 של הפוספטאז **SHP-2** (ו-SHP-1). הפוספטאז מסיר קבוצות פוספט משיירי הטירוזין בקולטן ובכך מחליש ומסיים את האות (משוב שלילי). אפשרות (ב) מתייחסת למסלול cAMP/PKA, אפשרות (ג) שגויה, ואפשרות (ד) מתארת אוביקוויטינציה ופירוק ולא דה-פוספורילציה ישירה על-ידי SHP-2.",
-    "tags": [
-      "Feedback",
-      "MAPK",
-      "SHP‑2",
-      "Phosphatase"
-    ],
-    "id": "q_cell-biology-ch-15-signaling-through-enzyme-coupled-receptors_4_1791355951",
-    "subtopicId": "cell-biology-ch-15-signaling-through-enzyme-coupled-receptors",
-    "chapterId": "cell-biology-ch-15",
-    "areaId": "cell-biology"
-  },
-  {
-    "difficulty": 3,
-    "question": "כיצד משפיע שפעול מסלול ה-PI3K-Akt על גורם השעתוק FOXO?",
-    "options": [
-      "זרחון FOXO על ידי Akt יוצר אתר קישור לחלבון 14-3-3 ומוביל לייצוא גרעיני של FOXO לציטוזול",
-      "פוספורילציה של FOXO על ידי Akt גורמת לשינוי קונפורציוני שמאפשר חיבור ל-DNA במרכז התא",
-      "Akt חוסם את פעילות ה-mTOR, מה שמוביל לעלייה ברמת FOXO ב-cytoplasm",
-      "Akt מווסת את רמת ה-cAMP, ובכך משפע את FOXO באופן עקיף"
-    ],
-    "correctIndex": 0,
-    "explanation": "Akt פוספוריל את אתרי ה-Ser/Thr של FOXO, מה שמאפשר לחלבון 14-3-3 להיקשר ולגרום לייצוא של FOXO מהגרעין. אפשרות ב' מתארת חיבור ישיר ל-DNA – שגוי, FOXO נשלף מהגרעין. אפשרות ג' מתבלבלת עם מסלול mTOR, שאינו קשור ישירות ל-FOXO. אפשרות ד' מתייחסת ל-cAMP, מסלול שאינו חלק מה-PI3K-Akt-FOXO.",
-    "tags": [
-      "PI3K",
-      "Akt",
-      "FOXO",
-      "14‑3‑3",
-      "phosphorylation"
-    ],
-    "id": "q_cell-biology-ch-15-alternative-signaling-routes-in-gene-regulation_1_1791356543",
-    "subtopicId": "cell-biology-ch-15-alternative-signaling-routes-in-gene-regulation",
-    "chapterId": "cell-biology-ch-15",
-    "areaId": "cell-biology"
-  },
-  {
-    "difficulty": 4,
-    "question": "באיתות המתווך על ידי cAMP, מהו ההבדל המרכזי בין שפעול של PKA לשפעול של החלבון EPAC?",
-    "options": [
-      "האנזים PKA מזרחן חלבוני מטרה כגון CREB, בעוד EPAC פועל כ-GEF המשפעל את ה-GTPase הקטן Rap1 באופן בלתי תלוי ב-PKA",
-      "PKA פועל רק במרקם גרעיני, בעוד EPAC פועל רק בציטופלזמה",
-      "EPAC מייצר cGMP במקום cAMP, ולכן הוא פועל במקביל ל-PKA",
-      "PKA ו-EPAC פוספורילים את אותו ה-kinase, אך EPAC עושה זאת בתנאי חמצון גבוה"
-    ],
-    "correctIndex": 0,
-    "explanation": "cAMP משמש שני אפקטורים עיקריים: PKA (protein kinase A) שמפוספוריל את CREB ישירות, ו-EPAC (Exchange Protein directly Activated by cAMP) שהוא GEF ל-Rap1 ומפעיל MAPK/ERK באופן בלתי-תלוי ב-PKA. אפשרות ב' שגויה – שני המנגנונים פועלים גם בציטופלזמה וגם בגרעין. אפשרות ג' מבלבלת cAMP עם cGMP. אפשרות ד' מציגה תנאי חמצון שלא קיים במנגנון זה.",
-    "tags": [
-      "cAMP",
-      "PKA",
-      "EPAC",
-      "Rap1",
-      "CREB"
-    ],
-    "id": "q_cell-biology-ch-15-alternative-signaling-routes-in-gene-regulation_2_1791356543",
-    "subtopicId": "cell-biology-ch-15-alternative-signaling-routes-in-gene-regulation",
-    "chapterId": "cell-biology-ch-15",
-    "areaId": "cell-biology"
-  },
-  {
-    "difficulty": 4,
-    "question": "במסלול Notch, כיצד משפיע שחרור הדומיין התוך-תאי (NICD) על מסלול Wnt/β-catenin?",
-    "options": [
-      "הדומיין התוך-תאי NICD יכול לפעול כקו-אקטיבטור יחד עם בטא-קטנין בקומפלקס השעתוק TCF/LEF",
-      "ה-NICD חוסם את פוספורילציית β-catenin על ידי איניביטור של GSK-3β, מה שמוביל לדיכוי של Wnt target genes",
-      "Notch מווסת את רמת ה-c-Myc על-ידי פוספורילציה של Dishevelled (Dvl)",
-      "ה-NICD משחרר את Axin מה-destruction complex, מה שמאפשר ל-β-catenin לנדוד לגרעין באופן עצמאי"
-    ],
-    "correctIndex": 0,
-    "explanation": "במגע צולב, NICD יכול להיקשר ל-β-catenin ולפעול כ-co-activator של ה-TCF/LEF complex, מה שמעצים את הביטוי של גנים המופעלים על-ידי Wnt. אפשרות ב' מתארת מנגנון הפוך – Notch אינו חוסם פוספורילציה של β-catenin. אפשרות ג' משולבת עם Dishevelled, אך Notch אינו פוספוריל ישירות את Dvl. אפשרות ד' מתארת שחרור Axin, אך זה אינו המנגנון העיקרי של אינטראקציית Notch-Wnt.",
-    "tags": [
-      "Notch",
-      "NICD",
-      "Wnt",
-      "β‑catenin",
-      "TCF/LEF"
-    ],
-    "id": "q_cell-biology-ch-15-alternative-signaling-routes-in-gene-regulation_3_1791356543",
-    "subtopicId": "cell-biology-ch-15-alternative-signaling-routes-in-gene-regulation",
-    "chapterId": "cell-biology-ch-15",
-    "areaId": "cell-biology"
-  },
-  {
-    "difficulty": 3,
-    "question": "איזה מהתיאורים הבאים מדויק לגבי איתות לא-גנומי (non-genomic signaling) של קולטני סטרואידים בממברנה?",
-    "options": [
-      "קולטן ממברנלי של אסטרוגן (כגון GPER) משפעל מסלולי קינאזות מהירים (כגון Src ו-MAPK) ללא צורך ישיר בקשירה לאתרי תגובה ב-DNA",
-      "קולטני סטרואידים ממברנתיים פועלים רק על ידי העלאת רמת ה-Ca²⁺, ללא השפעה על קינזות אחרות",
-      "הקולטנים משחררים cAMP שמפעיל PKA, וה-PKA פוספוריל את ה-estrogen receptor הקלאסי ב-nucleus",
-      "הקולטנים ממברנתיים פוספורילים את DNA-directly, מה שמאפשר שינוי מיידי בביטוי גנים"
-    ],
-    "correctIndex": 0,
-    "explanation": "GPER (G-protein coupled estrogen receptor) מקושר ל-Src, שמפעיל את MAPK/ERK, מה שמוביל לפוספורילציה של גורמי תעתוק כגון ELK-1 ללא צורך במקבל גרעיני. אפשרות ב' מציגה מנגנון חד-ממדי של Ca²⁺ – חלקי, אך אינו כולל את Src-MAPK. אפשרות ג' מתארת פוספורילציה של קולטן גרעיני, שאינה חלק מה-non-genomic pathway. אפשרות ד' שגויה לחלוטין – קולטנים אינם פוספורילים DNA.",
-    "tags": [
-      "steroid receptors",
-      "non‑genomic",
-      "GPER",
-      "Src",
-      "MAPK"
-    ],
-    "id": "q_cell-biology-ch-15-alternative-signaling-routes-in-gene-regulation_4_1791356543",
-    "subtopicId": "cell-biology-ch-15-alternative-signaling-routes-in-gene-regulation",
-    "chapterId": "cell-biology-ch-15",
-    "areaId": "cell-biology"
-  },
-  {
-    "difficulty": 3,
-    "question": "איזה מהבאים מתאר נכונה את מנגנון ההובלה הקוטבית (polar auxin transport) של ההורמון אוקסין בצמחים?",
-    "options": [
-      "תנועה פסיבית דרך פוספוליפידים בממברנה",
-      "הובלה כיוונית דרך נשאי יציאה (PIN proteins) הממוקמים בצד הבזאלי של התא",
-      "תנועה דרך חלבוני ABCB בתלות ATP",
-      "תנועה דרך חלבוני aquaporin"
-    ],
-    "correctIndex": 1,
-    "explanation": "ההעברה הפולרית של האוקסין מתבצעת בעיקר באמצעות חלבוני PIN הממוקמים אסימטרית בקצה התא, מה שמאפשר זרימה חד-כיוונית של ההורמון. חלבוני ABCB תורמים אך אינם קובעים את הפולריות, והמעבר הפסיבי או דרך aquaporin אינו רלוונטי.",
-    "tags": [
-      "auxin",
-      "PIN",
-      "polar transport"
-    ],
-    "id": "q_cell-biology-ch-15-signaling-in-plants_1_1791357058",
-    "subtopicId": "cell-biology-ch-15-signaling-in-plants",
-    "chapterId": "cell-biology-ch-15",
-    "areaId": "cell-biology"
-  },
-  {
-    "difficulty": 3,
-    "question": "כאשר צמח מזהה דפוס מולקולרי פתוגני (PAMP) באמצעות קולטן PRR, איזה תהליך ראשוני מביא לעלייה ברמות ה-Ca²⁺ בציטוזול?",
-    "options": [
-      "פתיחה של תעלות קאלציום תלויות וולט (Voltage-gated Ca2+ channels)",
-      "שחרור Ca2+ ממאגר האנדופלזמה דרך תעלות IP3R",
-      "שחרור Ca2+ ממאגר הווליום (vacuole) דרך תעלות TPC1",
-      "פתיחת תעלות יונים (כגון תעלות CNGC) המאפשרות כניסת סידן לציטוזול"
-    ],
-    "correctIndex": 3,
-    "explanation": "הקולטן PRR מפעיל תעלות CNGC (Cyclic Nucleotide-Gated Channels) בממברנת הפלזמה, מה שמאפשר כניסת Ca2+ מהחלל החיצוני לתוך הציטופלזמה. תעלות וולט-תלויות אינן מרכזיות במערכת הצמחים, ו-IP3R אינם נפוצים בצמחים כמו בבעלי-חוליות.",
-    "tags": [
-      "PAMP",
-      "Ca2+",
-      "CNGC",
-      "PRR"
-    ],
-    "id": "q_cell-biology-ch-15-signaling-in-plants_2_1791357058",
-    "subtopicId": "cell-biology-ch-15-signaling-in-plants",
-    "chapterId": "cell-biology-ch-15",
-    "areaId": "cell-biology"
-  },
-  {
-    "difficulty": 3,
-    "question": "במנגנון האיתות של פיטוכרום (phytochrome), איזו צורה היא הצורה הפעילה ביולוגית המעבירה אותות לתא?",
-    "options": [
-      "Pr",
-      "Pfr (הצורה הבולעת אור אדום רחוק, far-red)",
-      "שתי הצורות פעילות באופן שווה",
-      "אף אחת מהן אינה פעילה"
-    ],
-    "correctIndex": 1,
-    "explanation": "הצורה הפעילה של פיטוכרום היא Pfr (far-red-absorbing). היא נוצרה כאשר Pr (red-absorbing) סופג אור אדום ומתמרת ל-Pfr, והצורה הזו מתקשרת עם גורמי תעתוק (כגון PIF) ומעבירה את האות לתא. Pr הוא הצורה ה-inactive, והמרה חזרה ל-Pr מתרחשת תחת אור רחוק-אדום.",
-    "tags": [
-      "phytochrome",
-      "Pr",
-      "Pfr",
-      "light signaling"
-    ],
-    "id": "q_cell-biology-ch-15-signaling-in-plants_3_1791357058",
-    "subtopicId": "cell-biology-ch-15-signaling-in-plants",
-    "chapterId": "cell-biology-ch-15",
-    "areaId": "cell-biology"
-  },
-  {
-    "difficulty": 3,
-    "question": "איזו מולקולה משמשת כאות נייד מרכזי במערכת החיסון הנרכשת המערכתית (Systemic Acquired Resistance, SAR) בצמחים?",
-    "options": [
-      "jasmonic acid",
-      "ethylene",
-      "מתיל סליצילט (methyl salicylate, MeSA)",
-      "abscisic acid"
-    ],
-    "correctIndex": 2,
-    "explanation": "methyl salicylate (MeSA) משמש כ-signal mobile מרכזי במערכת SAR, והוא מועבר דרך ה-phloem אל חלקים מרוחקים של הצמח כדי להפעיל הגנה רחבה. jasmonic acid ו-ethylene קשורים לתגובות מקומיות (ISR, wound response), בעוד ש-abscisic acid קשור לתגובות למתח מים ולא ל-SAR.",
-    "tags": [
-      "SAR",
-      "methyl salicylate",
-      "systemic signaling"
-    ],
-    "id": "q_cell-biology-ch-15-signaling-in-plants_4_1791357058",
-    "subtopicId": "cell-biology-ch-15-signaling-in-plants",
-    "chapterId": "cell-biology-ch-15",
-    "areaId": "cell-biology"
-  },
-  {
     "difficulty": 3,
     "question": "מהו התפקיד המרכזי של כיפת ה-GTP ‏(GTP-cap) במיקרוטובול במהלך אי-יציבות דינמית (Dynamic Instability)?",
     "options": [
@@ -10984,170 +9288,6 @@
     "id": "q_cell-biology-ch-17-s-phase_4_1791362299",
     "subtopicId": "cell-biology-ch-17-s-phase",
     "chapterId": "cell-biology-ch-17",
-    "areaId": "cell-biology"
-  },
-  {
-    "difficulty": 1,
-    "question": "מהו תהליך האנדוציטוזה (endocytosis)?",
-    "options": [
-      "קבלת חומרים חיצוניים על-ידי יצירת וסתיקולה ממברנה פלזמתית",
-      "שחרור חומרים פנימיים אל מחוץ לתא",
-      "העברת חומרים דרך תעלות יוניות ללא צורך באנרגיה",
-      "פיזור חלבונים בממברנה ללא שינוי מבני"
-    ],
-    "correctIndex": 0,
-    "explanation": "אנדוציטוזיס הוא תהליך אקטיבי שבו התא קולט חומרים חיצוניים בעזרת קיפול של הממברנה ליצירת וסתיקולה.",
-    "tags": [
-      "הגדרה",
-      "אנדוציטוזיס"
-    ],
-    "id": "q_cell-biology-ch-13-transport-into-the-cell-from-the-plasma-membrane-endocytosis_1_1791363051",
-    "subtopicId": "cell-biology-ch-13-transport-into-the-cell-from-the-plasma-membrane-endocytosis",
-    "chapterId": "cell-biology-ch-13",
-    "areaId": "cell-biology"
-  },
-  {
-    "difficulty": 2,
-    "question": "אילו חלבונים נדרשים ליצירת שלפוחיתיות באנדוציטוזה מתווכת-קלתרין (clathrin-mediated endocytosis)?",
-    "options": [
-      "Clathrin ו-Adaptor Protein 2 (AP-2)",
-      "Caveolin-1 בלבד",
-      "Actin בלבד",
-      "Na⁺/K⁺-ATPase"
-    ],
-    "correctIndex": 0,
-    "explanation": "ב-clathrin-mediated endocytosis חלבון הקלאתרין יוצר רשת סביב הקופסה, וה-AP-2 משמש כמקשר לקולטנים ול-clathrin. שאר האפשרויות אינן קשורות לתהליך זה.",
-    "tags": [
-      "clathrin",
-      "AP‑2",
-      "אנדוציטוזיס"
-    ],
-    "id": "q_cell-biology-ch-13-transport-into-the-cell-from-the-plasma-membrane-endocytosis_2_1791363051",
-    "subtopicId": "cell-biology-ch-13-transport-into-the-cell-from-the-plasma-membrane-endocytosis",
-    "chapterId": "cell-biology-ch-13",
-    "areaId": "cell-biology"
-  },
-  {
-    "difficulty": 2,
-    "question": "איזה מההבדלים הבאים נכון בין פגוציטוזה (phagocytosis) לאנדוציטוזה מתווכת-קולטנים (receptor-mediated endocytosis)?",
-    "options": [
-      "Phagocytosis קולט חלקיקים גדולים (>0.5 µm) ללא חלבון קווט, בעוד receptor-mediated endocytosis קולט מולקולות קטנות (<200 nm) בעזרת קווט של clathrin.",
-      "Phagocytosis מתבצע רק בתאי עצב, בעוד receptor-mediated endocytosis מתרחש רק בתאי שריר.",
-      "שני התהליכים משתמשים באותו חלבון coat – caveolin.",
-      "Receptor-mediated endocytosis דורש חלבון dynamin, בעוד phagocytosis אינו דורש חלבונים כלל."
-    ],
-    "correctIndex": 0,
-    "explanation": "Phagocytosis מתמקד בחלקיקים גדולים (בקרב תאי חיסון) ואין צורך בחלבון coat, בעוד receptor-mediated endocytosis מתמקד במולקולות קטנות וכולל קווט של clathrin. שאר הטענות שגויות.",
-    "tags": [
-      "phagocytosis",
-      "receptor‑mediated",
-      "clathrin"
-    ],
-    "id": "q_cell-biology-ch-13-transport-into-the-cell-from-the-plasma-membrane-endocytosis_3_1791363051",
-    "subtopicId": "cell-biology-ch-13-transport-into-the-cell-from-the-plasma-membrane-endocytosis",
-    "chapterId": "cell-biology-ch-13",
-    "areaId": "cell-biology"
-  },
-  {
-    "difficulty": 3,
-    "question": "מטופל עם היפרכולסטרולמיה משפחתית (Familial Hypercholesterolemia) סובל ממוטציה בקולטן ל-LDL (LDL receptor). באיזה שלב של אנדוציטוזה מתווכת-קולטנים מתרחשת הפגיעה העיקרית?",
-    "options": [
-      "קישור של LDL ל-LDL receptor בממברנה וביצירת קופסה מצופה clathrin",
-      "יצירת קווט של caveolin סביב LDL",
-      "פיצול ה-vesicle על-ידי dynamin",
-      "מיחזור של transferrin receptor לאחר השחרור"
-    ],
-    "correctIndex": 0,
-    "explanation": "ב-familial hypercholesterolemia עם חוסר תפקוד של LDL-R, הפגיעה היא בקישור של LDL לרצפטור ובקיבוע הקווט של clathrin, ולכן ה-vesicle אינו נוצר כראוי. האפשרות (ב) מתייחסת ל-caveolin, שאינו קשור ל-LDL uptake. האפשרות (ג) מתארת שלב אחרי הקווט, והאפשרות (ד) מתייחסת למנגנון שונה לגמרי.",
-    "tags": [
-      "LDL receptor",
-      "receptor‑mediated endocytosis",
-      "פיזיולוגיה קלינית"
-    ],
-    "id": "q_cell-biology-ch-13-transport-into-the-cell-from-the-plasma-membrane-endocytosis_4_1791363051",
-    "subtopicId": "cell-biology-ch-13-transport-into-the-cell-from-the-plasma-membrane-endocytosis",
-    "chapterId": "cell-biology-ch-13",
-    "areaId": "cell-biology"
-  },
-  {
-    "difficulty": 1,
-    "question": "מהו התפקיד העיקרי של אנזימי הליזוזום (הידרולאזות חומציות)?",
-    "options": [
-      "פירוק של מקרומולקולות למרכיביהן הבסיסיים",
-      "סינתזת חלבונים חדשים",
-      "העברת יונים דרך ממברנת התא",
-      "ייצור ATP במיטוכונדריה"
-    ],
-    "correctIndex": 0,
-    "explanation": "האנזימים הליזוזומליים הם הידרולאזות חומציות שמפרקות חלבונים, ליפידים, נוקלאידים ופוליסכרידים למרכיבים קטנים יותר לשימוש מטבולי.",
-    "tags": [
-      "ליזוזום",
-      "הידרולאזות"
-    ],
-    "id": "q_cell-biology-ch-13-the-degradation-and-recycling-of-macromolecules-in-lysosomes_1_1791363883",
-    "subtopicId": "cell-biology-ch-13-the-degradation-and-recycling-of-macromolecules-in-lysosomes",
-    "chapterId": "cell-biology-ch-13",
-    "areaId": "cell-biology"
-  },
-  {
-    "difficulty": 2,
-    "question": "איזו סדרת אירועים מתארת נכונה את מסלול קליטתו של חומר חיצוני באנדוציטוזה עד לפירוקו בליזוזום?",
-    "options": [
-      "קיבוע לקולטור על פני הממברנה → פוספורילציה של קולטור → פגיעה בממברנה → פיזור במיטוכונדריה",
-      "קיבוע לקולטור → היווצרות פוקטולית → מיזוג עם אנדוסום → מיזוג עם ליזוזום → פגיעה של חומצות הליזוזום",
-      "קיבוע לקולטור → היווצרות פוקטולית → מיזוג עם ליזוזום ישירות → פירוק המקרומולקולה",
-      "קיבוע לקולטור → פוספורילציה → הובלה דרך Golgi → פיזור בליזוזום"
-    ],
-    "correctIndex": 2,
-    "explanation": "החומר נקשר לקולטור, נלקח פנימה בפוקטולית (endocytic vesicle), מתמזג ישירות עם ליזוזום (או דרך early endosome) והחומצות הליזוזומליות מפרקות אותו.",
-    "tags": [
-      "אנדוציטוזה",
-      "ליזוזום"
-    ],
-    "id": "q_cell-biology-ch-13-the-degradation-and-recycling-of-macromolecules-in-lysosomes_2_1791363883",
-    "subtopicId": "cell-biology-ch-13-the-degradation-and-recycling-of-macromolecules-in-lysosomes",
-    "chapterId": "cell-biology-ch-13",
-    "areaId": "cell-biology"
-  },
-  {
-    "difficulty": 2,
-    "question": "איזה מהמשפטים הבאים נכון לגבי הקשר בין מקרו-אוטופגיה (macroautophagy) למחזור בליזוזום?",
-    "options": [
-      "מאקרו-אוטופגיה מסירה חלבונים ישירות למרכז התא ללא צורך בליזוזום",
-      "במהלך מאקרו-אוטופגיה, האוטופאגוס מתמזג עם ליזוזום ליצירת אוטוליזוזום שבו מתרחשת הפירוק",
-      "המאקרו-אוטופגיה מתרחשת רק במיקרו-אורגנלות אחרות כמו פרוקריוטים",
-      "הפירוק בליזוזום מתבצע לפני היווצרות האוטופאגוס"
-    ],
-    "correctIndex": 1,
-    "explanation": "במאקרו-אוטופגיה, חלקי ציטופלזמה מוקפים בממברנה ליצירת אוטופאגוס, שמאוחר יותר מתמזג עם ליזוזום ליצירת אוטוליזוזום שבו מתבצע הפירוק של הרכיבים.",
-    "tags": [
-      "מאקרו-אוטופגיה",
-      "אוטוליזוזום"
-    ],
-    "id": "q_cell-biology-ch-13-the-degradation-and-recycling-of-macromolecules-in-lysosomes_3_1791363883",
-    "subtopicId": "cell-biology-ch-13-the-degradation-and-recycling-of-macromolecules-in-lysosomes",
-    "chapterId": "cell-biology-ch-13",
-    "areaId": "cell-biology"
-  },
-  {
-    "difficulty": 3,
-    "question": "חולה בן 12 עם קרדיומיופתיה סובל מפגם בחלבון הממברנלי LAMP2 ומהצטברות וקואולות אוטופגיות בתאי שריר (Danon disease). איזה תהליך ליזוזומלי נפגע בעיקר במצב זה?",
-    "options": [
-      "פירוק חלבונים באמצעות חומצת חלבון (proteasome)",
-      "הזרמת חומצות שומן למיטוכונדריה ל-β-oxidation",
-      "זרימת מאקרו-אוטופגיה (autophagic flux) עד לליזוזום",
-      "העברת גלוקוז דרך GLUT4 לממברנת התא"
-    ],
-    "correctIndex": 2,
-    "explanation": "הפגם ב-LAMP2 פוגע ב-fusion של האוטופאגוס עם הליזוזום, ולכן זרימת המאקרו-אוטופגיה (autophagic flux) נפסקת, מה שמוביל לצבירת וקומות בתאים. שאר האפשרויות אינן קשורות ישירות ל-LAMP2 או לליזוזום.",
-    "tags": [
-      "LAMP2",
-      "מאקרו‑אוטופגיה",
-      "ליזוזום"
-    ],
-    "id": "q_cell-biology-ch-13-the-degradation-and-recycling-of-macromolecules-in-lysosomes_4_1791363883",
-    "subtopicId": "cell-biology-ch-13-the-degradation-and-recycling-of-macromolecules-in-lysosomes",
-    "chapterId": "cell-biology-ch-13",
     "areaId": "cell-biology"
   },
   {
@@ -13395,6 +11535,1326 @@
       "Physiology",
       "Skeletal Muscle",
       "Biophysical Properties Of Skeletal Muscle"
+    ]
+  },
+  {
+    "id": "q_cell_ch10_new_01",
+    "subtopicId": "cell-biology-ch-10-the-lipid-bilayer",
+    "chapterId": "cell-biology-ch-10",
+    "areaId": "cell-biology",
+    "difficulty": 3,
+    "question": "מהי התכונה החשמלית המשותפת לשלושת הפוספוליפידים Phosphatidylcholine (PC), Phosphatidylethanolamine (PE) ו-Sphingomyelin לעומת Phosphatidylserine (PS) ב-pH פיזיולוגי, וכיצד נגרם חוסר המסיסות של מולקולות הידרופוביות במים?",
+    "options": [
+      "PC ו-PE טעונים חיובית נטו ורק Sphingomyelin שלילית ב-pH פיזיולוגי; חומרים הידרופוביים מבטלים את קשרי המימן במים ומגדילים אנטרופיה חופשית.",
+      "ל-PC, PE ו-Sphingomyelin מטען נטו אפס ב-pH פיזיולוגי (בעוד רק ל-PS מטען שלילי נטו); מולקולות הידרופוביות מאלצות מים ליצור כלוב מסודר דמוי-קרח המוריד אנטרופיה.",
+      "כל ארבעת הפוספוליפידים נושאים מטען -2 בראשים הקוטביים ב-pH התאי; זנבות שומן נמסים תחילה במים כגלילים ולאחר מכן מתפרקים למטאבוליטים פשוטים.",
+      "ל-Sphingomyelin שלד גליצרול ומטען חיובי עודף לעומת PS הניטרלית; מולקולות הידרופוביות יוצרות קשרי מימן חזקים עם מים הממיסים כל דו-שכבה."
+    ],
+    "correctIndex": 1,
+    "explanation": "לפי PDF pp. 644, 646, 673 (Fig. 10–3, Problem 10–2 ו-10–8), כל ארבעת הפוספוליפידים העיקריים נושאים קבוצה חיובית, אך ב-PC, PE ו-Sphingomyelin המטען החיובי מתקזז בדיוק עם קבוצת הפוספט השלילית (Net charge = 0); רק ל-**PS** יש קבוצת קרבוקסיל שלילית נוספת (Net negative). הכלוב דמוי-הקרח מסודר יותר ממים נוזליים ולכן יקר אנטרופית (ΔS שלילי, ΔG חיובי).",
+    "simpleReteach": "**PS** הוא היחיד מבין ארבעת הפוספוליפידים העיקריים עם **מטען שלילי נטו**; האפקט ההידרופובי נובע מירידת האנטרופיה של מולקולות המים בכלובי-הקרח המסודרים סביב שרשראות שומן.",
+    "tags": [
+      "Cell Biology",
+      "Membrane Structure",
+      "The Lipid Bilayer"
+    ]
+  },
+  {
+    "id": "q_cell_ch10_new_02",
+    "subtopicId": "cell-biology-ch-10-the-lipid-bilayer",
+    "chapterId": "cell-biology-ch-10",
+    "areaId": "cell-biology",
+    "difficulty": 3,
+    "question": "בניגוד לתפיסה הרווחת שהקשחת קרומים תמיד מקפיאה אותם, כיצד משפיע שילוב של **כולסטרול** לתוך דו-שכבת פוספוליפידים על (1) החדירות למולקולות קטנות מסיסות-מים, (2) נזילות הדו-שכבה, ו-(3) קצב ה-Flip-flop של הכולסטרול עצמו לעומת פוספוליפידים?",
+    "options": [
+      "כולסטרול הופך את הדו-שכבה לחדירה יותר ליונים קטנים, מקטין נזילות פי עשרה ע״י קשירת הזנבות, ואינו מסוגל לעבור Flip-flop בשל טבעותיו הקשיחות.",
+      "כולסטרול מקשיח אך ורק את קצות ה-CH₃ במרכז הליבה ההידרופובית, אינו משנה חדירות למים, ומתהפך תוך ימים ספורים בגלל ראשו הקוטבי הענק והמסורבל.",
+      "כולסטרול מצוי ב-E. coli בשיעור 50% כדי למנוע נזילות יתר בקור, וחוצה בין העלונים רק בקומפלקס טרנסממברנלי התלוי בהידרוליזת ATP.",
+      "כולסטרול מקשיח את ה-CH₂ הסמוכים לראשים ומקטין חדירות למולקולות קטנות בלי לפגוע בנזילות (מונע התגבשות), ומתהפך מהר ב-Flip-flop בזכות OH יחיד."
+    ],
+    "correctIndex": 3,
+    "explanation": "לפי PDF pp. 647–649 (Figs. 10–4, 10–5, Table 10–1), טבעות הסטרואיד של הכולסטרול מצמידות ומקשיחות את ה-CH₂ העליונים (גמישות ↓, חדירות ↓), אך מרווחות את השרשראות מתחת להן ו**מונעות מהן להתאגד לגביש קפוא**. בעוד פוספוליפידים תקועים בעלון שלהם במשך שעות ללא אנזים, הכולסטרול בעל OH יחיד מתהפך בחופשיות; ב-E. coli יש 0% כולסטרול.",
+    "simpleReteach": "כולסטרול **אוטם דליפות** (CH₂ ראשונים מוקשחים) + **מונע קיפאון/התגבשות** (שומר על נזילות), ובעל **Flip-flop מהיר** בזכות ראש ה-OH היחיד.",
+    "tags": [
+      "Cell Biology",
+      "Membrane Structure",
+      "The Lipid Bilayer"
+    ]
+  },
+  {
+    "id": "q_cell_ch10_new_03",
+    "subtopicId": "cell-biology-ch-10-the-lipid-bilayer",
+    "chapterId": "cell-biology-ch-10",
+    "areaId": "cell-biology",
+    "difficulty": 3,
+    "question": "מדוע תרביות של חיידקים ושמרים שמועברות לטמפרטורת סביבה קרה יותר עוברות להרכב חומצות שומן עשיר יותר בקשרים כפולים בתצורת *cis*, ומדוע ליפוזומים אינם מתאחים מאליהם בתמיסה מימית למרות התנועה הלטרלית של 10⁷ החלפות לשנייה?",
+    "options": [
+      "קשרי *cis* יוצרים כיפופים המורידים את טמפרטורת מעבר הפאזה (מונעים קפיאה); והאיחוי נמנע בגלל מעטפת הידרציה של מים ויונים שדורשת חלבוני איחוי לדחיקתה.",
+      "קשרי *cis* מיישרים את השרשראות ומעלים את טמפרטורת ההתגבשות כגביש נוקשה; ליפוזומים מתאחים ספונטנית תוך שנייה אחת בלי שום מעטפת מגן.",
+      "קשרי *cis* מכפילים פי מאה את קצב ה-Flip-flop הספונטני בשמרים, והכולסטרול המוגבר בחיידקים ממיס את מעטפת המים שסביב הראשים.",
+      "בקור השמרים מאריכים את הזנבות ל-24 פחמנים רוויים בלבד כדי לצופף את הדו-שכבה, וליפוזומים אינם מתאחים כי הם חסרי חלבוני GPI בעלון הציטוזולי."
+    ],
+    "correctIndex": 0,
+    "explanation": "לפי PDF pp. 647–648 (Fig. 10–11), כיפופי *cis* (וכן זנבות קצרים) מונעים הצמדות הדוקה ומורידים את נקודת הקפיאה לשמירת נזילות בקור (לכן במרגרינה המייצרים מוצק משמן צמחי, הופכים חומצות בלתי-רוויות לרוויות!). מעטפת ההידרציה מגנה על מדורים תאיים מאיחוי בלתי-מבוקר.",
+    "simpleReteach": "**קשרי *cis* כפולים ושרשראות קצרות ← נזילות גבוהה ונקודת קפיאה נמוכה**; איחוי ממברנות נבלם ספונטנית בידי **מעטפת ההידרציה (Hydration shell)** עד ש-Tethers וחלבוני איחוי דוחקים אותה.",
+    "tags": [
+      "Cell Biology",
+      "Membrane Structure",
+      "The Lipid Bilayer"
+    ]
+  },
+  {
+    "id": "q_cell_ch10_new_04",
+    "subtopicId": "cell-biology-ch-10-the-lipid-bilayer",
+    "chapterId": "cell-biology-ch-10",
+    "areaId": "cell-biology",
+    "difficulty": 3,
+    "question": "באיזו תכונה מבנית חריגה נבדלת **טיפת שומן (Lipid droplet)** מכל שאר האברונים התאיים (כגון ליזוזום, מיטוכונדריון או רשת אנדופלזמטית), ומה תפקיד החלבון **Seipin** ביצירתה?",
+    "options": [
+      "היא עטופה בקרום כפול עתיר כולסטרול (4 שכבות שומן); טבעת Seipin מפרקת גליקוגן ופוספוליפידים בגרעין כדי למנוע אגירת טריגליצרידים.",
+      "היא חסרה פוספוליפידים לגמרי ובנויה מחלבון טהור כמיצלה הידרופילית; Seipin מחמצן את אסטרי הכולסטרול לפני שחרורם מלומן הגולג׳י לציטוזול.",
+      "היא עטופה בחד-שכבה (Monolayer) פוספוליפידית אחת סביב ליבה של שומנים ניטרליים; טבעת Seipin ב-ER מתווכת יצירת עדשת שומן והנצתה החוצה.",
+      "היא נסגרת על עצמה אך ורק באמצעות קולטן הכולרה GM1 בעלון החיצוני; Seipin פועל כגנגליוזיד טעון שלילית השומר על הליבה בתוך האנדוזום."
+    ],
+    "correctIndex": 2,
+    "explanation": "לפי PDF pp. 650–651 (Fig. 10–14), טריאצילגליצרידים ואסטרי כולסטרול נעדרים ראש קוטבי ולכן מתגודדים לכדור שומני תלת-ממדי בין עלוני ה-ER במקום ליצור דו-שכבה; קומפלקס **Seipin** מנץ את הטיפה מצופה ב**מונולאייר (Monolayer)** אחת בלבד הפונה בחלקה ההידרופילי לציטוזול.",
+    "simpleReteach": "**טיפת שומן = ליבה ניטרלית תלת-ממדית (TAG + CE) ← עטיפת Monolayer פוספוליפידית אחת בלבד** (הנצה מ-ER בתיווך טבעת Seipin).",
+    "tags": [
+      "Cell Biology",
+      "Membrane Structure",
+      "The Lipid Bilayer"
+    ]
+  },
+  {
+    "id": "q_cell_ch10_new_05",
+    "subtopicId": "cell-biology-ch-10-the-lipid-bilayer",
+    "chapterId": "cell-biology-ch-10",
+    "areaId": "cell-biology",
+    "difficulty": 3,
+    "question": "חוקר משווה תאי דם אדומים בריאים לתא שעובר **אפופטוזיס (Apoptosis)**, ומאתר חשיפה מהירה של **פוספוליפיד מסוים** על גבי העלון החיצוני של ממברנת הפלזמה המושכת מקרופאגים לבליעה. מהו אותו פוספוליפיד, היכן הוא שוכן בתא בריא (לעומת PC ו-Sphingomyelin), ומדוע הוא מופיע בחוץ בעת אפופטוזיס?",
+    "options": [
+      "זהו Sphingomyelin, שבתא בריא כלוא בעלון הפנימי בלבד לצד PC, ובאפופטוזיס נודד החוצה בדיפוזיה לטרלית דרך פקק ה-Tight junction.",
+      "זהו Phosphatidylserine (PS, הטעון שלילית), שבתא בריא שמור בעלון הציטוזולי (מול PC ו-SM בחוץ); באפופטוזיס אובדן האסימטריה מעביר PS החוצה.",
+      "זהו Cholesterol ניטרלי, שלעולם אינו נמצא בעלון הפנימי בתא בריא ומסתובב החוצה באפופטוזיס כדי להיקשר ל-Protein kinase C בממברנת הפלזמה.",
+      "זהו Glycolipid מורכב, המסונתז בעלון הציטוזולי של לומן המיטוכונדריה ועובר הפיכה מהירה החוצה רק לאחר חיתוך אמידי של עוגן GPI."
+    ],
+    "correctIndex": 1,
+    "explanation": "לפי PDF pp. 651–652 (Fig. 10–15), אסימטריית ממברנת התא הבריא (PC + SM עם כולין בחוץ; PE + PS(-) עם אמינו ראשוני בפנים; Cholesterol שווה בשניהם) נשמרת בצורה אקטיבית. באפופטוזיס אובדן האסימטריה מעביר PS כלפי חוץ כסיגנל פגוציטוזה למקרופאגים.",
+    "simpleReteach": "**PS(-) בפנים = בריא (ותנאי לפעילות PKC)**; **PS(-) מתהפך החוצה = אות מוות (אפופטוזיס) לבליעה ע״י מקרופאגים**.",
+    "tags": [
+      "Cell Biology",
+      "Membrane Structure",
+      "The Lipid Bilayer"
+    ]
+  },
+  {
+    "id": "q_cell_ch10_new_06",
+    "subtopicId": "cell-biology-ch-10-the-lipid-bilayer",
+    "chapterId": "cell-biology-ch-10",
+    "areaId": "cell-biology",
+    "difficulty": 3,
+    "question": "חוקר טוען בטעות כי \"מחצית מן הגליקוליפידים פונים לציטוזול בממברנות תוך-תאיות, כיוון שכל האברונים זהים בכיוונם\". מדוע טענה זו שגויה מיסודה לפי הביוסינתזה שלהם, ומה מאפיין מבנית וקלינית את קבוצת ה**גנגליוזידים (Gangliosides)**?",
+    "options": [
+      "הגליקוליפידים מיוצרים בציטוזול ומוכנסים תמיד לעלון הפנימי של כל ממברנה באיקריוטים; גנגליוזידים הם אוליגומרים ניטרליים המשמשים אנטגוניסט לחומצה סיאלית.",
+      "גנגליוזידים הם חלבוני שריר טעונים חיובית הקשורים לכולסטרול דרך קשר גופרתי ומופיעים רק בלומן שלפוחית פנימי המנותק תמיד מהעלון החיצוני.",
+      "סוכריהם מוספים בלומן גולג׳י המקביל טופולוגית לחוץ התא ולכן אינם פונים לציטוזול; גנגליוזידים נושאים חומצה סיאלית (NANA) שלילית, ו-GM1 קושר רעלן כולרה.",
+      "באפיתל המעי הגליקוליפידים מצטברים רק בצד הבזולטרלי וחסרים לגמרי בממברנה האפיקלית, ולכן רעלן הכולרה אינו מסוגל להיקשר אליהם מהמעי."
+    ],
+    "correctIndex": 2,
+    "explanation": "לפי PDF pp. 652–654, 673 (Problem 10–4, Fig. 10–16), הן בממברנת הפלזמה (פנים החוץ) והן באברוני הפרשה/אנדוציטוזה (פנים הלומן), הגליקוליפידים שוכנים בלעדית בעלון ה**לא-ציטוזולי**. חומצה סיאלית (NANA) מקנה לגנגליוזידים (5–10% מליפידי נוירונים) מטען שלילי, וקישור רעלן כולרה ל-GM1 מעלה cAMP וגורם שלשול מימי חריף.",
+    "simpleReteach": "**לומן ER/גולג׳י ≡ חוץ התא** $\\rightarrow$ כל הגליקוליפידים והגליקופרוטאינים נמצאים תמיד ב**עלון הלא-ציטוזולי**; גנגליוזידים נושאים **NANA שלילית** ו-GM1 הוא הקולטן לרעלן הכולרה.",
+    "tags": [
+      "Cell Biology",
+      "Membrane Structure",
+      "The Lipid Bilayer"
+    ]
+  },
+  {
+    "id": "q_cell_ch10_new_07",
+    "subtopicId": "cell-biology-ch-10-membrane-proteins",
+    "chapterId": "cell-biology-ch-10",
+    "areaId": "cell-biology",
+    "difficulty": 3,
+    "question": "מה מאפשר לחלבון אינטגרלי מסוג **Multipass α-helix** (כגון תעלת יונים) לפתוח נתיב מסיס-מים לחציית מרכז הליבה ההידרופובית של הממברנה, ומדוע **Hydropathy plot** רגיל (Fig. 10–20) יחמיץ חלבון **β-barrel** או חצי-הליקס של **אקוופורין**?",
+    "options": [
+      "סלילי α נארזים כך ששרשראות קוטביות פונות פנימה ליצירת הנקב והפן החיצוני הידרופובי; ב-β-barrel די ב-≤10 ש״א שרק כל שנייה הידרופובית, וחצי-הליקס אינו חוצה שומן.",
+      "חלבון Multipass מצופה בגליקוליפידים החוצים את הדו-שכבה כשרשרת סוכרית שלילית; ב-β-barrel נדרשות 45 ש״א הידרופוביות רצופות ולכן השיא יוצא מהגרף.",
+      "ב-α-הליקס אין קשרי מימן פנימיים בין קשרי הפפטיד ולכן כל סליל נפרם בליבה ההידרופובית; עקומת הידרופתיה מפספסת β-barrel רק כי אינה כוללת שיירי ציסטאין.",
+      "לולאות Porin סוגרות לחלוטין כל גליל של β-barrel והופכות אותו לאטום למים, בעוד שחצאי-ההליקס באקוופורין פונים אך ורק אל חומצות השומן שבחוץ."
+    ],
+    "correctIndex": 0,
+    "explanation": "לפי PDF pp. 656–659 (Figs. 10–20 עד 10–23), חיפוש של חלון רצוף בן ~20 ש״א הידרופוביות (α-הליקס) מפספס גדילי β מתוחים קצרים (≤10 ש״א) שבהם צדדיות הש״א מתחלפות (חוצה למים מול החוצה לשומן), וכן מקטעים חלקיים כהליקסי האקוופורין (Fig. 10–21) המוקפים חלבון ולא שומן.",
+    "simpleReteach": "**Hydropathy plot** מזהה פיקים ארוכים רצופים של α-הליקס (~20–30 ש״א הידרופוביות), אך עיוור ל-**β-barrel** (קצר ומתחלף כל ש״א שנייה) ולחצאי-הליקסים בתוך נקבוביות.",
+    "tags": [
+      "Cell Biology",
+      "Membrane Structure",
+      "Membrane Proteins"
+    ]
+  },
+  {
+    "id": "q_cell_ch10_new_08",
+    "subtopicId": "cell-biology-ch-10-membrane-proteins",
+    "chapterId": "cell-biology-ch-10",
+    "areaId": "cell-biology",
+    "difficulty": 3,
+    "question": "אילו מבין העוגנים/קשרים הבאים מחבר חלבון בצורה בלעדית לצד **החוץ-תאי (הלא-ציטוזולי)** של ממברנת הפלזמה (ולא לציטוזול), ואיזו פעולת תמיסה תשחרר ביעילות חלבון ממברנה **היקפי (Peripheral)** מבלי להמיס את הדו-שכבה עצמה?",
+    "options": [
+      "עוגן Farnesyl (15C) מחובר בלעדית לצד החיצוני של הגליקוקליקס בקשר תיו-אסתר; לשחרור חלבון היקפי (Peripheral) חובה להוסיף דטרגנט יוני חזק כגון SDS.",
+      "עוגן Myristoyl (14C) מצומד ל-Gly בראש סליל חוץ-תאי בלבד בתיווך מערכת גולג׳י; חלבון היקפי משתחרר בקלות רק בהוספת מים מזוקקים קרים או טיפות שמן.",
+      "עוגן Palmitoyl (16C) מחובר לחלבונים אך ורק בסביבה החוץ-תאית כדי למנוע חזרתם לציטוזול; חלבון היקפי קשור בקוולנטיות לשומנים ואינו משתחרר באף תמיסה.",
+      "עוגן GPI קושר חלבונים בלעדית לצד הלא-ציטוזולי (בניגוד ל-Myristoyl/Palmitoyl/Prenyl הציטוזוליים), וחלבון היקפי משתחרר בחוזק יוני או pH קיצוני בלי להמיס ממברנה."
+    ],
+    "correctIndex": 3,
+    "explanation": "לפי PDF pp. 655–656, 673 (Figs. 10–17, 10–18, Problem 10–11), עוגן GPI מודבק בלומן ה-ER ויוצא לפני השטח החיצוניים של התא; שלושת העוגנים השומניים הציטוזוליים הם Myristoyl (14C, אמיד ב-N-term), Palmitoyl (16C, תיו-אסתר הפיך) ו-Prenyl (Farnesyl/Geranylgeranyl ב-C-term). חלבונים היקפיים אינם טבולים בליבת השומן ולכן אינם דורשים דטרגנטים.",
+    "simpleReteach": "**GPI = עוגן חיצוני בלבד**; **Myristoyl / Palmitoyl / Prenyl = עוגנים ציטוזוליים**; **חלבונים היקפיים (Peripheral) נשטפים במלח/pH** (בעוד טרנסממברנליים ועוגנים שומניים דורשים דטרגנט).",
+    "tags": [
+      "Cell Biology",
+      "Membrane Structure",
+      "Membrane Proteins"
+    ]
+  },
+  {
+    "id": "q_cell_ch10_new_09",
+    "subtopicId": "cell-biology-ch-10-membrane-proteins",
+    "chapterId": "cell-biology-ch-10",
+    "areaId": "cell-biology",
+    "difficulty": 3,
+    "question": "חוקרת מעוניינת לשחזר פעילות אנזימטית של תעלת ממברנה מטוהרת בתוך ממברנה סינתטית, וגם לבחון את קשירת הליגנד משני צדי התעלה ב-Cryo-EM ברזולוציה גבוהה מבלי לגבשה. באיזה **סוג דטרגנט** תבחר (מעל ה-CMC), ומה יתרונן של **Nanodiscs** בשלב האנליזה המבנית?",
+    "options": [
+      "דטרגנט לא-יוני עדין (Triton X-100 / β-octylglucoside) שומר מבנה ופעילות, ולאחר מכן חגורת HDL מרכיבה Nanodisc מסיס הנגיש משני צדדים ל-Cryo-EM ללא צורך בגיבוש.",
+      "היא תבחר ב-SDS מפני שזהו דטרגנט עדין שאינו מבצע דנטורציה לחלבון, ולאחר מכן תשמר את המונומר כחלבון גבישי יבש שאינו דורש ליפידים כלל לצפייה ב-Cryo-EM.",
+      "היא תעבוד במכוון מתחת ל-CMC כדי שמיצלות ענק יעטפו כל חלבון היקפי בלבד, ו-Nanodiscs אוטמים לחלוטין צד אחד של הדו-שכבה כגרגר שומן חד-צדדי.",
+      "היא תשרה יצירת קשרי די-סולפיד בצד הציטוזולי כדי שיישמרו מוסתרים בממס הידרופובי, ותנצל Nanodiscs שנוצרו ממיאלין כגביש דו-ממדי נוקשה לכיפוף קרני X."
+    ],
+    "correctIndex": 0,
+    "explanation": "לפי PDF pp. 661–665 (Figs. 10–26 עד 10–29), מעל ה-CMC נוצרות מיצלות וריכוז המונומר נשאר קבוע. SDS יוני חזק גורם דנטורציה (שימושי לאלקטרופורזה ב-SDS-PAGE אך משבית פעילות). דטרגנט עדין מאפשר שחזור לליפוזום (כפי שהוכח עבור ATP synthase) או ל-**Nanodiscs** עם חגורת חלבון נגזרת-HDL החושפת שתי פנים ומאפשרת פתרון מבנים ב-Cryo-EM ללא גיבוש.",
+    "simpleReteach": "**SDS (יוני) = דנטורציה**; **Triton X-100 / β-octylglucoside (לא-יוני עדין) = שימור פעילות**; **Nanodisc (HDL belt) = דוגמית דו-שכבה מסיסה הנגישה משני צדדים ל-Cryo-EM**.",
+    "tags": [
+      "Cell Biology",
+      "Membrane Structure",
+      "Membrane Proteins"
+    ]
+  },
+  {
+    "id": "q_cell_ch10_new_10",
+    "subtopicId": "cell-biology-ch-10-membrane-proteins",
+    "chapterId": "cell-biology-ch-10",
+    "areaId": "cell-biology",
+    "difficulty": 3,
+    "question": "בניסוי **FRAP**, קרן לייזר מלבינה חלבון ממברנה מסומן ב-GFP, ולאורך הדקות הבאות ההארה אינה מתאוששת כלל באזור המולבן. כיצד משלימה טכניקת **מעקב חלקיק בודד (Single-particle tracking)** פער מידע קריטי של FRAP, ומה גילתה על גודל הדומיין הציטוזולי של קולטני איתות?",
+    "options": [
+      "FRAP עוקב אחר מולקולה בודדת בווידאו מהיר, בעוד מעקב חלקיק בודד בוחן רק ממוצע של תאים מתים ולכן מחמיץ התכנסות של שומני הגליקוקליקס בקרן הלייזר.",
+      "FRAP מודד אוכלוסייה ואינו מבדיל קיבוע מתנועה בתוך \"מכלאה\" (Corral); מעקב חלקיק בודד מגלה תנועה חופשית במכלאה ושדומיין ציטוזולי גדול מאריך כליאה ומאיץ איתות.",
+      "חלבוני ממברנה מבצעים Flip-flop בתדירות של 10⁷ פעמים בשנייה בין העלון החיצוני לפנימי בשיטת Frye–Edidin, ולכן הלייזר מלבין רק חצאי פוספוליפידים בגולג׳י.",
+      "האטה בדיפוזיית הקולטן נגרמת בלעדית מביקוע חומצה סיאלית ע״י Ankyrin, בעוד שדומיין ציטוזולי מוגדל מפרק מיד את ה-Corrals וגורם לתנועה מואצת על פני כל התא."
+    ],
+    "correctIndex": 1,
+    "explanation": "לפי PDF pp. 667–668, 671 (Figs. 10–33, 10–39), ב-FRAP היעדר חזרה לכתם גדול (~1–2 µm) נראה כקיבוע מלא, גם אם המולקולות קופצות במהירות בתוך Corrals קטנים משלד התא. ב-Single-particle tracking מתועדת קפיצה נדירה בין מכלאות כשהקורים מתנתקים תרמית לרגע — וגדילת הדומיין הציטוזולי מקשה חציית המחסום וכך מרכזת מתחמי איתות.",
+    "simpleReteach": "**FRAP = ממוצע אוכלוסייה**; **Single-particle tracking = תנועה חופשית בתוך Corrals ציטוסקלטליות** (ככל שזנב הציטוזול גדל — הקולטן נכלא יותר).",
+    "tags": [
+      "Cell Biology",
+      "Membrane Structure",
+      "Membrane Proteins"
+    ]
+  },
+  {
+    "id": "q_cell_ch10_new_11",
+    "subtopicId": "cell-biology-ch-10-membrane-proteins",
+    "chapterId": "cell-biology-ch-10",
+    "areaId": "cell-biology",
+    "difficulty": 3,
+    "question": "מה מסביר שאנשים עם פגם תורשתי בחלבון **Spectrin** לוקים בתאי דם אדומים כדוריים, שבירים ובאנמיה, וכיצד מחוברת רשת ה-Spectrin אל שתי תחנות העיגון בממברנת האריתרוציט (Band 3 ו-Glycophorin)?",
+    "options": [
+      "ספקטרין חוצה את ממברנת ה-RBC כחלבון β-barrel של 16 גדילים ומונע חדירת חמצן, כך שחסר בו גורם לתאים להתנפח עקב הצטברות כולסטרול בלומן האריתרוציט.",
+      "Band 3 הוא הומודימר ציטוזולי בלבד, ואקטין ב-RBC יוצר שלוחות כפולות של 5,000 מונומרים המושכות כלפי חוץ את Tropomyosin אל מעבר לשכבת המיאלין.",
+      "טטרמרי Spectrin וצמתי 13 אקטין (Band 4.1, Adducin) מעוגנים ל-Band 3 (Ankyrin/4.1) ול-Glycophorin (4.1), ומקנים גמישות שבחסרונה התא כדורי ושביר.",
+      "קומפלקסים של Tight junctions בתוך האריתרוציט מדביקים טטרמרי ספקטרין אל העלון החיצוני של הממברנה כדי למנוע תנועת Band 3 לריאות בחסר אנזימי Flippase."
+    ],
+    "correctIndex": 2,
+    "explanation": "לפי PDF pp. 669–671 (Figs. 10–37, 10–38), באריתרוציט חסר גרעין ואברונים ממברנת הפלזמה היא הקרום היחיד, והרשת הקורטיקלית של Spectrin (α/β עם חזרתיות 106 ח״א) + קומפלקס הצומת (13 אקטין קבוע-אורך) + Ankyrin + Band 4.1 שומרת על הצורה הדו-קעורה ועל החוסן במעבר בכלי דם צרים.",
+    "simpleReteach": "באריתרוציט: טטרמרי **Spectrin** מחוברים ב-Junctional complex (13 אקטין + Band 4.1 + Adducin + Tropomyosin) ל-**Band 3** (Ankyrin / 4.1) ול-**Glycophorin** (4.1).",
+    "tags": [
+      "Cell Biology",
+      "Membrane Structure",
+      "Membrane Proteins"
+    ]
+  },
+  {
+    "id": "q_cell_ch10_new_12",
+    "subtopicId": "cell-biology-ch-10-membrane-proteins",
+    "chapterId": "cell-biology-ch-10",
+    "areaId": "cell-biology",
+    "difficulty": 3,
+    "question": "אילו מבין המנגנונים הבאים גורמים ל**חלבונים מכופפי-ממברנה (Membrane-bending proteins)** לעצב שלפוחיות וצינוריות ER (Fig. 10–40), ואיזו הפרדה נשמרת באפיתל באמצעות **צמתים הדוקים (Tight junctions)** בין השכבות השונות?",
+    "options": [
+      "כיפוף מתבצע רק בנוכחות דטרגנט Triton X-100; צמתים הדוקים חוסמים מעבר שומני העלון הציטוזולי אך משאירים מעבר לטרלי פתוח לחלבונים ולליפידי העלון החיצוני.",
+      "צינוריות ה-ER מתכופפות רק בזכות הוספת גליצרול ציטוזולי; בעלון החיצוני של אפיתל פוספוליפידים וחלבוני GPI מדפזים בחופשיות מעל צומת הדוק בין הצד האפיקלי לבזולטרלי.",
+      "חלבוני כיפוף חוצים תמיד דרך שני העלונים יחד כגביש דו-ממדי של בקטריורודופסין; צמתים הדוקים מאחדים את שני העלונים לדו-שכבה סימטרית אחת ללא דומיינים נפרדים.",
+      "כיפוף נגרם מטריז בעלון יחיד (ER), פיגום קשיח מעוקל או ליפידים קוניים (PIPs/פוספוליפאזות); Tight junctions עוצרים חלבונים ושומני העלון החיצוני בלבד."
+    ],
+    "correctIndex": 3,
+    "explanation": "לפי PDF pp. 668, 671–672 (Figs. 10–34, 10–40), שילוב של הרחבת עלון יחיד (טריז/סליל אמפיפילי או ליפיד רחב-ראש) ופיגומים חלבוניים מעוקלים מעניק את עקמומיות הקרום. ב-Fig. 10–34 הצומת ההדוק עוצר חלבונים ושומני העלון **החיצוני**, בעוד שומני העלון **הציטוזולי** מסוגלים לחלוף מתחת למחסום החיצוני!",
+    "simpleReteach": "3 מנגנוני כיפוף (Fig. 10–40): **טריז בעלון אחד** + **פיגום מעוקל** + **ליפידים קוניים (PIPs / פוספוליפאזות)**; ו-**Tight junction** עוצר מעבר שומנים ב**עלון החיצוני** בלבד (לא בציטוזולי).",
+    "tags": [
+      "Cell Biology",
+      "Membrane Structure",
+      "Membrane Proteins"
+    ]
+  },
+  {
+    "id": "q_cell_ch12_new_01",
+    "subtopicId": "cell-biology-ch-12-the-compartmentalization-of-cells",
+    "chapterId": "cell-biology-ch-12",
+    "areaId": "cell-biology",
+    "difficulty": 3,
+    "question": "אילו מבין האברונים/המבנים הבאים מסוגלים להיווצר **דה נובו (de novo)** מהוראות הגנום בתא בת לאחר חלוקת התא, ומדוע טופולוגיית התא מסבירה שהפרשה החוצה מחייבת רק שלפוחיות בלי חציית ממברנה נוספת מה-ER?",
+    "options": [
+      "ה-ER, המיטוכונדריה והכלורופלסטים נוצרים דה נובו מהוראות ה-mRNA הציטוזולי, בעוד שמעבים ביומולקולריים דורשים תבנית קרום קיימת; חלבון מלומן ה-ER עובר בטרנסלוקטורים חיצוניים של ממברנת הפלזמה.",
+      "מעבים ביומולקולריים (כגון הגרעינון) נוצרים דה נובו בהרכבה עצמית של פיגומים ולקוחות; לעומתם ER, מיטוכונדריה ופלסטידות חייבים לרשת ממברנה עם טרנסלוקטורים קיימים, ולומן ה-ER מקביל טופולוגית לחוץ התא.",
+      "כל האברונים העטופים בממברנה כפולה מסתעפים דה נובו מתוך טיפות שומן ציטוזוליות, בעוד שלפוחיות הגולג׳י מעבירות חלבונים באמצעות פרישה מלאה דרך נקבוביות המכילות חזרות FG לכיוון ממברנת הפלזמה.",
+      "הגרעין מקביל טופולוגית ללומן ה-ER וללומן המיטוכונדריה, ולכן שלפוחיות מצופות נעות ביניהם בקביעות; הרכבת מיטוכונדריה חדשה מתבצעת ספונטנית מציטוכרום c וחומצות שומן חופשיות לאחר חלוקת הציטופלזמה."
+    ],
+    "correctIndex": 1,
+    "explanation": "לפי PDF pp. 725–727, 736, ה-ER, המיטוכונדריה והכלורופלסטים אינם מסוגלים להיווצר דה נובו משום שהשתלת טרנסלוקטור חדש דורשת טרנסלוקטור קיים מראש; מנגד, **מעבים ביומולקולריים** (וכן ליזוזומים הנבנים בהובלה וזיקולרית) מתגבשים מהחלבונים/RNAs המקודדים בלבד. ה-ER/גולג׳י מקבילים טופולוגית לסביבה החוץ-תאית.",
+    "simpleReteach": "**ER, מיטוכונדריה ופלסטידות אינם נוצרים *de novo*** (חייבים טרנסלוקטורים בירושה); **מעבים ביומולקולריים (Condensates)** כן מתגבשים *de novo* בהרכבה עצמית.",
+    "tags": [
+      "Cell Biology",
+      "Protein Sorting & Organelles",
+      "The Compartmentalization Of Cells"
+    ]
+  },
+  {
+    "id": "q_cell_ch12_new_02",
+    "subtopicId": "cell-biology-ch-12-the-compartmentalization-of-cells",
+    "chapterId": "cell-biology-ch-12",
+    "areaId": "cell-biology",
+    "difficulty": 3,
+    "question": "חוקרת יוצרת שני חלבונים מהונדסים: חלבון א׳ הוא חלבון ציטוזולי רגיל שלו הוצמד רצף **N-terminal ER signal** (קטע הידרופובי) בקצה ה-N ו-**-KDEL** בקצה ה-C; וחלבון ב׳ אינו מכיל שום אות מיון. היכן יצטברו שני החלבונים בסיום המסלול, וכיצד פועל מעבה ה**פירנואיד באצות**?",
+    "options": [
+      "חלבון א׳ ייכנס ל-ER (האות מספיק להכוונה) ויוחזר מהגולג׳י להישאר תושב ה-ER בזכות -KDEL, בעוד חלבון ב׳ יישאר בציטוזול; ובאצות מעבה הפירנואיד מרכז Rubisco סביב צינוריות עם Carbonic anhydrase לריכוז $CO_2$.",
+      "חלבון א׳ יוכוון לגרעין דרך ה-NPC בגלל רצף האות ה-N-טרמינלי ואילו חלבון ב׳ יופרש החוצה מהתא בהיעדר אות מעכב; הפירנואיד באצות אוגר גליקוגן ציטוזולי ומנטרל רדיקלי מי חמצן בתיווך קטלאז.",
+      "שני החלבונים ייארזו לתוך הפרוקסיזומים כיוון שרצף -KDEL זהה לתג ה--Ser-Lys-Leu-C המוכר ע״י Pex5; הפירנואיד בצמחים עילאיים מפרק חומצות שומן ארוכות לסוכרים במחזור הגליאוקסילאט.",
+      "חלבון א׳ יושתל בממברנת המיטוכונדריה דרך TIM22 וחלבון ב׳ יישאב לפרוקסיזומים; הפירנואיד הוא אברון כפול-ממברנה בזרעים נובטים המחמצן אתנול וממיר את עודפי החמצן למים מחוץ לתילקואיד."
+    ],
+    "correctIndex": 0,
+    "explanation": "לפי PDF pp. 730–731, 735 (Figs. 12–8, 12–13), אותות המיון **נחוצים ומספיקים**: N-term ER שולח ל-ER (KDEL מחזיר מהגולג׳י כחלבון ER תושב), והיעדר אות משאיר את החלבון בציטוזול. הפירנואיד מזרז קיבוע פחמן באצות באמצעות קרבת Carbonic anhydrase ל-Rubisco.",
+    "simpleReteach": "**ללא אות מיון ← ציטוזול**; **ER signal + -KDEL-C ← תושב לומן ה-ER**; **פירנואיד** (Algae) הוא מעבה ביומולקולרי של **Rubisco** המנצל $CO_2$ מקומי מ-Carbonic anhydrase.",
+    "tags": [
+      "Cell Biology",
+      "Protein Sorting & Organelles",
+      "The Compartmentalization Of Cells"
+    ]
+  },
+  {
+    "id": "q_cell_ch12_new_03",
+    "subtopicId": "cell-biology-ch-12-the-endoplasmic-reticulum",
+    "chapterId": "cell-biology-ch-12",
+    "areaId": "cell-biology",
+    "difficulty": 3,
+    "question": "בהשוואת שלוש שיטות להחדרת חלבונים לתוך ממברנת ה-ER או דרכה, מדוע חלבון **Tail-anchored (דוגמת חלבוני SNARE)** אינו מזוהה ע״י SRP, ומה ההבדל בין הכוח המניע של טרנסלוקציה פוסט-טרנסלציונית ב-ER איקריוטי מול חיידקי?",
+    "options": [
+      "חלבוני Tail-anchored מתורגמים בריבוזומי המיטוכונדריה ואינם פוגשים ציטוזול; בטרנסלוקציה פוסט-טרנסלציונית רגילה, חיידקים ואיקריוטים מנצלים יחדיו זרימת יוני סידן מלומן ה-ER כדי לדחוף את השרשרת דרך Sec61.",
+      "בשני המקרים SRP קושר את הקצה ה-N ההידרופובי של ה-SNAREs ומשהה תרגום ב-GTP; לאחר התרגום, BiP דוחף מהציטוזול החוצה באיקריוטים בעוד בחיידקים Get3 קולף את ה-mRNA בעזרת הליקאז תלוי-ATP.",
+      "איקריוטים מפעילים בוכנת SecA ATPase בציטוזול לדחיפה דרך Sec61, בעוד בחיידקים השפרון הלומנלי BiP מושך במנגנון מחגר; ה-SNAREs מוכנסים לממברנת ה-ER עוד בשלב הימצאותם בלומן הגולג׳י ע״י טרנסאמידאז.",
+      "סגמנט ה-C-טרמינלי של Tail-anchored נותר בתוך תעלת הריבוזום בסיום התרגום ולכן נמלט מ-SRP ומוכנס פוסט-טרנסלציונית ע״י Get3 (ATP) ו-Get1–2; בפוסט-טרנסלציונית רגילה איקריוטים מושכים ב-Sec62–63 + BiP וחיידקים דוחפים ב-SecA."
+    ],
+    "correctIndex": 3,
+    "explanation": "לפי PDF pp. 746–748, 750–751 (Figs. 12–25, 12–29), קדמת סגמנט ה-C-term (SNARE) יוצאת רק לאחר סיום הקריאה בקודון הסיום. לכן **Get3** (כיס מתיוניני כפול-תפקוד כמו SRP, אך תלוי **ATP** במקום GTP!) לוכד ומכניסו ב-Get1–2. בחיידקים אין ATP בחוץ, ולכן **SecA** פועל מבפנים.",
+    "simpleReteach": "**SRP (GTP) = קו-טרנסלציוני** (מואט זמנית עד עגינה ב-Sec61); **Get3 (ATP) → Get1–2 = פוסט-טרנסלציוני לחלבוני Tail-anchored**; **Sec62–63 + BiP** מושכים בלומן באיקריוטים מול **SecA** בציטוזול של חיידקים.",
+    "tags": [
+      "Cell Biology",
+      "Protein Sorting & Organelles",
+      "The Endoplasmic Reticulum"
+    ]
+  },
+  {
+    "id": "q_cell_ch12_new_04",
+    "subtopicId": "cell-biology-ch-12-the-endoplasmic-reticulum",
+    "chapterId": "cell-biology-ch-12",
+    "areaId": "cell-biology",
+    "difficulty": 3,
+    "question": "חלבון ממברנלי תקוע זמן ממושך מדי במחזור הקיפול של **Calnexin / Calreticulin** בלומן ה-ER. איזה שלב משאיר אותו במחזור שוב ושוב ואיזה **טיימר אנזימטי** מעביר אותו בסופו של דבר למסלול פירוק בציטוזול (ERAD)?",
+    "options": [
+      "מנוזידאזות בציטוזול מוסיפות שיירי גלוקוז ל-Calnexin לצורך עיגון ב-ER, ולאחר שהייה ממושכת מבקעת Signal peptidase את האוליגוסכריד בעזרת תורם Dolichol ומשאירה את החלבון להתפרק בליזוזום.",
+      "Glucosyl transferase מדביק גלוקוזה בודדת מ-UDP-glucose לחלבון לא-מקופל להשבתו ל-Calnexin; בהשתהות ממושכת, טיימר Mannosidase קוצץ מנוז ומסמן לייצוא ERAD (E3 + AAA-ATPase + N-glycanase ← פרוטאוזום).",
+      "Oligosaccharyl transferase מעבירה בבת אחת שלם בן 14 סוכרים אל רצף Asn-X-Pro כדי לשחרר את החלבון מ-Calreticulin, בעוד PERK מזרחן קשרי די-סולפיד ומסיט את השרשרת לציטוזול דרך תעלת Sec62.",
+      "הגליקופרוטאין עובר הוספת זרחני גליצין בלומן הגולג׳י ע״י PDI ונשמר כבועת ג׳ל, עד שקינאזות תלויות-כולסטרול של קרום הגרעין מפרקות את מעטפת הסוכר בלומן ללא מעורבות AAA-ATPase או פרוטאוזומים."
+    ],
+    "correctIndex": 1,
+    "explanation": "לפי PDF pp. 754–756 (Figs. 12–34, 12–35), קיצוץ הגלוקוזות מחזורי: Glucosyl transferase מדביק גלוקוזה בודדת רק אם החלבון טרם התקפל; טיימר **Mannosidase** חותך מנוז ומפנה ל-ERAD. שימו לב גם למלכודת המסיח (2): רצף המטרה ל-N-glycosylation הוא Asn-X-Ser/Thr, **כאשר X אינו Proline**!",
+    "simpleReteach": "**Glucosyl transferase = סיכוי נוסף לקיפול (Calnexin)**; **Mannosidase (טיימר) ← ERAD**: שבירת S–S (PDI) ← E3 ligase ← שליפת AAA-ATPase ← **N-glycanase** ← פרוטאוזום.",
+    "tags": [
+      "Cell Biology",
+      "Protein Sorting & Organelles",
+      "The Endoplasmic Reticulum"
+    ]
+  },
+  {
+    "id": "q_cell_ch12_new_05",
+    "subtopicId": "cell-biology-ch-12-the-endoplasmic-reticulum",
+    "chapterId": "cell-biology-ch-12",
+    "areaId": "cell-biology",
+    "difficulty": 3,
+    "question": "אילו **שלושה** מסלולי **UPR** מופעלים כאשר חלבונים לא-מקופלים מצטברים בלומן ה-ER, ואיזו פעולה **חריגה לכלל השחבור הגרעיני** מבצע האנזים **IRE1** לעומת **PERK** ו-**ATF6**?",
+    "options": [
+      "IRE1 נודד לממברנת הגולג׳י לביקוע פרוטאוליטי מווסת; PERK מפעיל את הספלייסוזום הגרעיני לחיתוך אינטרון מתוך mRNA של שפרונים; ו-ATF6 מזרחן חלבוני אתחול תרגום בציטוזול ומגביר זרימה ל-ER.",
+      "IRE1 עובר אוליגומריזציה וחתך האנדוריבונוקלאז שלו משחבר mRNA ישירות בציטוזול (חריג לשחבור גרעיני); PERK מזרחן חלבון אתחול תרגום (מאט תרגום כללי וממריץ פקטור UPR/אפופטוזיס); ו-ATF6 נחתך בפרוטאוליזה בגולג׳י.",
+      "שלושת חיישני ה-ER יוצרים יחד קומפלקס טרנסלוקציה חלופי המייצא חלבונים פגומים לפרוקסיזומים, שם אנזימי קטלאז קולפים שיירי מנוז ופוספט ומפעילים תגובת אתחול של ייצור Ceramide בציטוזול.",
+      "IRE1 פותח את תעלת הסידן של Sec61 כדי להזרים Ca²⁺ להפעלת Calcineurin, בעוד PERK קושר את SRP לריבוזום ו-ATF6 מדביק קבוצת גליקוזיל ל-Dolichol בצד הלומנלי לשם עיכוב כללי של חלבונים בגולג׳י."
+    ],
+    "correctIndex": 1,
+    "explanation": "לפי PDF pp. 756–758 (Figs. 12–36, 12–37), הפעלת **IRE1** בציטוזול מבצעת שחבור mRNA חריג של פקטור שעתוק לשפרונים (פתרון עומס בלי תלות בספלייסוזום הגרעיני), **PERK** מקטין תרגום כללי וממריץ פקטור שעתוק UPR (ובעקה מתמדת מפעיל אפופטוזיס), ו-**ATF6** נודד לגולג׳י לביקוע פרוטאוליטי.",
+    "simpleReteach": "**IRE1 = שחבור mRNA ציטוזולי**; **PERK = זרחון והאטת תרגום כללי** (+ פקטור שעתוק/אפופטוזיס); **ATF6 = מעבר לגולג׳י + ביקוע פרוטאוליטי**.",
+    "tags": [
+      "Cell Biology",
+      "Protein Sorting & Organelles",
+      "The Endoplasmic Reticulum"
+    ]
+  },
+  {
+    "id": "q_cell_ch12_new_06",
+    "subtopicId": "cell-biology-ch-12-the-endoplasmic-reticulum",
+    "chapterId": "cell-biology-ch-12",
+    "areaId": "cell-biology",
+    "difficulty": 3,
+    "question": "כל הפוספוליפידים החדשים נבנים בעלון הציטוזולי בלבד של ממברנת ה-ER — ובכל זאת שתי שכבות ה-ER סימטריות, בעוד ממברנות הגולג׳י והפלזמה אסימטריות; וכיצד מגיעים פוספוליפידים מה-ER אל ה**מיטוכונדריה** שאינה מקבלת שלפוחיות?",
+    "options": [
+      "שלפוחיות מצופות COPII מתנתקות מה-ER החלק ומתאחות עם הממברנה הפנימית של המיטוכונדריה בעזרת TIM22, בעוד Scramblase תלוית-ATP בלומן ה-ER מרכזת את כל הפוספטידילסרין בעלון אחד בלבד.",
+      "אסימטריית ממברנת הפלזמה נוצרת ע״י Scramblase הצורכת ATP ומעבירה באקראי שומנים מהחלק החיצוני פנימה, ואילו סינתזת Ceramide בגולג׳י מתרחשת בעלון הציטוזולי כדי שיעבור מיד ל-ER.",
+      "ב-ER Scramblase פסיבית מאזנת באקראי שומנים לסימטריה; בגולג׳י/פלזמה Flippases תלויי-ATP מבססים אסימטריה (וגם ייצור ספינגומיאלין מ-Ceramide מוגבל ללומן הגולג׳י); ולמיטוכונדריה שומן מועבר ב-Lipid transfer proteins באתרי מגע (10–30 nm).",
+      "אנזימי P450 ב-ER החלק מסונתזים עם כולסטרול ויוצרים נקבוביות איחוי ישירות אל לומן הכלורופלסט והמיטוכונדריה, כך ששני העלונים מחליפים פוספוליפידים בקצב חצי-תאי ללא מתווכים חלבוניים."
+    ],
+    "correctIndex": 2,
+    "explanation": "לפי PDF pp. 759–762 (Figs. 12–38 עד 12–42, Problem 12–11), ב-ER ה-**Scramblase** אינו בררן ואינו דורש ATP; בגולג׳י/PM ה-**Flippases** ספציפיים ואקטיביים (ATP); והמיטוכונדריה מקבלות PC ו-PS דרך נשאי **Lipid transfer proteins** בסינפסות הקרום הצפופות (10–30 nm) עם ה-ER.",
+    "simpleReteach": "**ER = Scramblase (אקראית, פסיבית $\\rightarrow$ סימטרית)**; **גולג׳י/PM = Flippases (ATP, חד-כיווני $\\rightarrow$ אסימטרית)**; **ER ↔ מיטוכונדריה = Lipid transfer proteins באתרי מגע (10–30 nm)**.",
+    "tags": [
+      "Cell Biology",
+      "Protein Sorting & Organelles",
+      "The Endoplasmic Reticulum"
+    ]
+  },
+  {
+    "id": "q_cell_ch12_new_07",
+    "subtopicId": "cell-biology-ch-12-peroxisomes",
+    "chapterId": "cell-biology-ch-12",
+    "areaId": "cell-biology",
+    "difficulty": 3,
+    "question": "באיזה הבדל מכניסטי חד נבדל ייבוא האנזימים לפרוקסיזומים מן הייבוא ל-ER ולמיטוכונדריה, ומדוע פגם באנזים הציטוזולי **Pex1** (בתסמונת **זלווגר**) גורם להפרעה נוירולוגית חמורה עוד בילודים לצד הצטברות חומצות שומן ארוכות מאוד?",
+    "options": [
+      "הטרנסלוקטור הפרוקסיזומלי מייבא חלבונים ואוליגומרים מקופלים במלואם, ו-Pex5 ממוחזר ב-ATP ע״י Pex1–Pex6; פגם ב-Pex1 יוצר \"פרוקסיזומים ריקים\" המשתקים $\\beta$-חמצון VLCFA וייצור Plasmalogens (80–90% מליפידי המיאלין).",
+      "פרוקסיזומים מייבאים חלבונים רק דרך קומפלקס NPC בגרעין במנגנון תלוי-Ran-GTP, וחסר Pex1 מונע אספקת H₂O₂ הדרוש לכבד ליצירת ליפידי מיאלין בתיווך ציטוכרום P450.",
+      "ה-ER והמיטוכונדריה מייבאים בדרך כלל קומפלקסים מקופלים דרך Sec61, בעוד הפרוקסיזום מחייב פריסה מוקדמת ע״י mtHsp70; בהעדר Pex1, מצטבר כולסטרול באברון ופורץ את קרום הגרעין.",
+      "חסר Pex1 ביונקים משבית את מחזור הגליאוקסילאט (Glyoxylate cycle) בכבד, וכך מונע המרת חומצות שומן ארוכות לגלוקוז החיוני לאנרגיית התפתחות המיאלין ולפירוק אתנול על גבי קרום המיטוכונדריה החיצוני."
+    ],
+    "correctIndex": 0,
+    "explanation": "לפי PDF pp. 763–765 (Figs. 12–44, 12–46), פרוקסיזומים ייחודיים ביכולתם להכניס חלבונים ואוליגומרים מקופלים; **Pex1–Pex6** ממחזרים את Pex5 בעזרת יוביקוויטין ו-ATP. מסיח 3 מטעה בכוונה: בבעלי חיים חסר לחלוטין מחזור הגליאוקסילאט (Glyoxysomes קיימים בזרעי צמחים נובטים!).",
+    "simpleReteach": "פרוקסיזומים מיוחדים בייבוא **חלבונים מקופלים/אוליגומריים** (Pex5, מיחזור ע״י Pex1–Pex6); בתסמונת **זלווגר** (Pex1 פגום) חסרים פלזמלוגנים (80–90% מליפידי המיאלין) ומצטברות VLCFA.",
+    "tags": [
+      "Cell Biology",
+      "Protein Sorting & Organelles",
+      "Peroxisomes"
+    ]
+  },
+  {
+    "id": "q_cell_ch12_new_08",
+    "subtopicId": "cell-biology-ch-12-the-transport-of-proteins-into-mitochondria-and-chloroplasts",
+    "chapterId": "cell-biology-ch-12",
+    "areaId": "cell-biology",
+    "difficulty": 3,
+    "question": "מהו המסלול המדויק של שני סוגי החלבונים הבאים לתוך המיטוכונדריון: (א) חלבון **פורין (β-barrel)** של הממברנה החיצונית, ו-(ב) חלבון ממברנה פנימית המקודד בגרעין ונשתל ע״י קומפלקס **OXA**?",
+    "options": [
+      "פורין מוזרק הצידה ישירות מן השער הליפופילי של TOM אל תוך הממברנה החיצונית, ואילו חלבון OXA נשתל מבחוץ ללומן הבין-ממברנלי בעזרת TIM22 מבלי לחצות אי פעם את TIM23 לכיוון המטריצה.",
+      "שני החלבונים נכנסים קו-טרנסלציונית דרך תעלת Sec61 ו-Get3 אל תוך רשת ה-ER, ומשם נארזים בשלפוחיות COPII המתחברות אל השער הבין-ממברנלי Mia40 בליבת המיטוכונדריון החיצונית.",
+      "פורין עובר דרך TOM כשרשרת פרושה אל החלל הבין-ממברנלי ומוחדר לממברנה החיצונית ע״י SAM; ואילו חלבון גרעיני המיועד ל-OXA חוצה את TOM ו-TIM23 אל המטריצה, שם חיתוך האות חושף אות שני המוחדר מבפנים דרך OXA.",
+      "קומפלקס TIM22 דוחף פורינים מתוך המטריצה כלפי חוץ אל הממברנה החיצונית בהיפוך קוטביות Δψ, בעוד SAM מקפל סלילי α מסיסים בצד הציטוזולי והופך אותם לתושבי רשת הגולג׳י האיקריוטית."
+    ],
+    "correctIndex": 2,
+    "explanation": "לפי PDF pp. 770–772 (Figs. 12–51, 12–52), TOM מפנה הצידה רק סלילי α, ולכן β-barrels תלויים ב-**SAM** (BAM בחיידקים); **OXA** נגיש **רק מצד המטריצה** (לשימוש תוצרי ריבוזומי המיטוכונדריה או חלבונים גרעיניים שהוכנסו תחילה למטריצה ב-TIM23!).",
+    "simpleReteach": "**β-barrel חיצוני = TOM ← בין-ממברנלי ← SAM**; **OXA** נגיש אך ורק מצד ה**מטריצה** (מה שמחייב מסלול גרעיני לחצות TOM + TIM23 לפני שילוב ב-OXA).",
+    "tags": [
+      "Cell Biology",
+      "Protein Sorting & Organelles",
+      "The Transport Of Proteins Into Mitochondria And Chloroplasts"
+    ]
+  },
+  {
+    "id": "q_cell_ch12_new_09",
+    "subtopicId": "cell-biology-ch-12-the-transport-of-proteins-into-mitochondria-and-chloroplasts",
+    "chapterId": "cell-biology-ch-12",
+    "areaId": "cell-biology",
+    "difficulty": 3,
+    "question": "בהשוואת האנרגטיקה והדרישות המבניות של הייבוא למיטוכונדריון (למשל כשמהנדסים אנזים ציטוזולי DHFR עם אות מיטונדריאלי N-טרמינלי ומדגירים אותו מראש עם **Methotrexate**, הנצמד בחוזקה לאתר הפעיל ונועל אותו מקופל; וייבוא עתירי-ציסטאין דרך **Mia40**) מול הייבוא לסטרומה ולתילקואיד בכלורופלסט (TOC/TIC, TAT), איזה משפט נכון?",
+    "options": [
+      "DHFR הנעול מקופל ע״י Methotrexate נותר בציטוזול כי TOM מעביר רק חלבון פרוש; חלבוני Mia40 נלכדים ברדוקס שרשרת הנשימה; ובכלורופלסט TOC/TIC מונעים ע״י GTP + ATP (ללא Δψ בקרום הפנימי) ו-TAT ע״י מפל H⁺ בתילקואיד.",
+      "Methotrexate מאיץ ייבוא של DHFR מפני שתעלת TOM מעדיפה חלבונים כדוריים מקופלים במלואם ואף קומפלקסים אוליגומריים; במקביל, TOC/TIC בכלורופלסט מופעלים אך ורק ממפל Δψ החשמלי החזק בקרום הכלורופלסט הפנימי.",
+      "חלבון Mia40 פועל בסטרומת הכלורופלסט באמצעות הידרוליזת Ran-GTP, בעוד שבמיטוכונדריה הקרום הפנימי נעדר מפל פרוטונים ולכן TIM23 תלוי במולקולות NADPH שמייצבת הקשירה ההדוקה של Methotrexate.",
+      "כל שלושת מסלולי ההשתלה לתילקואיד (Sec, OXA/cpSRP, TAT) פועלים ציטוזולית מבלי שיצטרכו קודם אות דו-שלבי שנחתך בסטרומה, ו-cpSRP משאיל שלד RNA מריבוזום ה-ER של תא הצמח."
+    ],
+    "correctIndex": 0,
+    "explanation": "לפי PDF pp. 769–773, 786 (Figs. 12–50, 12–53, Problem 12–14), קשירת Methotrexate לאתר הפעיל של DHFR מונעת פריסה (Unfolding), ולכן TOM נחסם. **Mia40** מנצל אלקטרונים של שרשרת הנשימה. ובכלורופלסט, בניגוד למיטוכונדריה (Δψ ב-IMM), הממברנה הפנימית אינה מקוטבת ולכן TOC/TIC דורשים **GTP + ATP**, ואילו מסלול ה-TAT משתמש ב-H⁺ של התילקואיד.",
+    "simpleReteach": "**DHFR+Methotrexate = נעול מקופל $\\leftarrow$ אין ייבוא ב-TOM**; **Mia40 = פוטנציאל רדוקס**; **כלורופלסט TOC/TIC = GTP + ATP (אין $\\Delta\\psi$ בממברנה פנימית!)**, ורק התילקואיד נושא מפל H⁺ (Sec, OXA/cpSRP, TAT).",
+    "tags": [
+      "Cell Biology",
+      "Protein Sorting & Organelles",
+      "The Transport Of Proteins Into Mitochondria And Chloroplasts"
+    ]
+  },
+  {
+    "id": "q_cell_ch12_new_10",
+    "subtopicId": "cell-biology-ch-12-the-transport-of-molecules-between-the-nucleus-and-the-cytosol",
+    "chapterId": "cell-biology-ch-12",
+    "areaId": "cell-biology",
+    "difficulty": 3,
+    "question": "מה מאפשר לחלבוני הענק **RNA פולימראז** (100–200 kDa) ולכדוריות זהב מצופות-NLS לחצות במהירות דרך תעלת ה-NPC (~40 nm) בעוד שתת-יחידות ריבוזומים שלמים (~30 nm) ומולקולות אינרטיות מעל ~40 kDa נבלמות?",
+    "options": [
+      "קומפלקס ה-ERAD שולף תחילה את פולימראז ה-RNA לציטוזול בעזרת AAA-ATPase, פורש אותו לשרשרת קווית, ומשחיל אותו לגרעין דרך תעלת Sec61 הקשורה למעטפת הגרעין החיצונית.",
+      "נקבוביות הגרעין פועלות כשסתומים חד-כיווניים נוקשים: מחצית מ-3,000 הנקבוביות מייבאות בלבד (NLS) והמחצית השנייה מייצאת בלבד (NES), תוך היפוך סיבובי בסימטרית 8-צדדית בכל פעימת ATP.",
+      "תעלת ה-NPC חתומה במנוחה ע״י סליל פקק (Plug) הידרופובי זהה לזה של Sec61, הנפתח רק כאשר חלבונים אינרטיים מגיעים לעובי ~5 nm והופכים מומסי-שומן בסמוך לפוספואינוזיטידים שבגולג׳י.",
+      "מרכז ה-NPC מלא ג׳ל של חזרות FG החוסם פסיבית מולקולות מעל ~40 kDa; אך קולטני Karyopherins קושרים בזיקה חלשה את ה-FG, ממיסים מקומית את הג׳ל ומעבירים מטענים מקופלים בדו-כיווניות בו-זמנית פי יותר מ-1,000."
+    ],
+    "correctIndex": 3,
+    "explanation": "לפי PDF pp. 775–778 (Figs. 12–55, 12–59, Problem 12–6), כל NPC בודד עובד בשני הכיוונים במקביל. חזרות FG יוצרות מסננת שלפחות מולקולות ≤5 kDa חולפות דרכה; אינטראקציות ה-FG של ה-Karyopherins מאפשרות חדירת חלבונים מקופלים וקומפלקסים שלמים בלי פריסה!",
+    "simpleReteach": "**רשת ה-FG repeats = המסננת הפסיבית (עד 5 kDa חופשי, מעל 40 kDa חסום)**; **Karyopherins ממסים מקומית את ה-FG** ומעבירים מטענים **מקופלים** בשני הכיוונים במקביל.",
+    "tags": [
+      "Cell Biology",
+      "Protein Sorting & Organelles",
+      "The Transport Of Molecules Between The Nucleus And The Cytosol"
+    ]
+  },
+  {
+    "id": "q_cell_ch12_new_11",
+    "subtopicId": "cell-biology-ch-12-the-transport-of-molecules-between-the-nucleus-and-the-cytosol",
+    "chapterId": "cell-biology-ch-12",
+    "areaId": "cell-biology",
+    "difficulty": 3,
+    "question": "מוטציה הורסת לחלוטין את פעילותו הקטליטית של האנזים **Ran-GAP** בציטוזול (כך ש-Ran-GTP מצטבר גם בציטוזול!). איזה שיבוש צפוי **מידית** בהובלת חלבוני NLS ובייצוא מולקולות RNA (בהשוואת tRNA/miRNA מול mRNA)?",
+    "options": [
+      "ייבוא NLS וייצוא tRNA יואצו פי עשרה מכיוון שעודף Ran-GTP בציטוזול מספק דלק ישיר ל-Karyopherins, ורק ייצוא mRNA ייעצר כי ההליקאז הציטוזולי מחייב ריכוז גבוה של Ran-GDP לצידו.",
+      "רק ייצוא mRNA ייפגע מיידית משום שקומפלקס ה-mRNP חייב להיקשר תחילה ל-Ran-GTP בגרעין ולאחר מכן להתנתק מ-Ran-GAP בתוך שלד הגרעין לפני המעבר דרך הג׳ל המרושת.",
+      "הצטברות Ran-GTP בציטוזול מונעת מקולטני הייבוא לקשור NLS ומונעת מקולטני הייצוא (tRNA/miRNA) לשחרר מטען בציטוזול — ולכן שניהם נחסמים; מנגד, ייצוא mRNA (mRNP) אינו תלוי ב-Ran ומונע בהליקאז ATP ציטוזולי.",
+      "חלבוני הגרעין יעברו חיתוך בלתי-הפיך של אות ה-NLS במעברם בגרעין כדי שיוכלו לדפז חופשית דרך נקבוביות המיטוכונדריה (TOM) ולחזור לתרגום חדש בציטוזול במקביל להשבתת Ran-GEF."
+    ],
+    "correctIndex": 2,
+    "explanation": "לפי PDF pp. 779–781 (Figs. 12–60, 12–61), בייבוא Ran-GTP מפריע לקולטן להחזיק מטען (Mutually exclusive), ולכן אם Ran-GTP קיים בציטוזול הקולטן אינו יכול לאסוף חלבון NLS! בייצוא קולטני tRNA/miRNA חייבים Ran-GAP בציטוזול לשחרור המטען. רק ייצוא **mRNA** עצמאי לחלוטין מ-Ran!",
+    "simpleReteach": "**Ran-GTP גבוה בגרעין (Ran-GEF), Ran-GDP גבוה בציטוזול (Ran-GAP)**: משחרר מטעני **ייבוא** (NLS) בגרעין, ומניע איסוף **ייצוא** (tRNA/miRNA) ושחרורו בציטוזול; **mRNA עצמאי מ-Ran (מונע ב-ATP-הליקאז ציטוזולי)**.",
+    "tags": [
+      "Cell Biology",
+      "Protein Sorting & Organelles",
+      "The Transport Of Molecules Between The Nucleus And The Cytosol"
+    ]
+  },
+  {
+    "id": "q_cell_ch12_new_12",
+    "subtopicId": "cell-biology-ch-12-the-transport-of-molecules-between-the-nucleus-and-the-cytosol",
+    "chapterId": "cell-biology-ch-12",
+    "areaId": "cell-biology",
+    "difficulty": 3,
+    "question": "מהו המנגנון המשותף לבקרת התרופה המדכאת-חיסון **Cyclosporin A** על NF-AT, לבקרת **SREBP** במחסור כולסטרול, ולשימוש החוזר ב-NLS בעת שיקום מעטפת הגרעין בסיום המיטוזה?",
+    "options": [
+      "Cyclosporin A מפרקת את הלמינים הגרעיניים בתאי T באמצעות Cdk; וחלבוני הגרעין עוברים חיתוך של ה-NLS מיד בכניסה ולכן דורשים סינתזה חדשה לחלוטין מהריבוזומים בתום כל מיטוזה.",
+      "במחסור כולסטרול, החלבון SREBP נחתך בפרוקסיזומים ע״י קטלאז ומוחזר ל-ER דרך KDEL; במקביל, מנוע Dynein מכנס שלפוחיות גולג׳י סביב הכרומוזומים במקום ענן Ran-GTP המיטוטי.",
+      "Cdk מזרחן את Calcineurin כדי לפתוח קשרי די-סולפיד של NF-AT בתוך הגרעין, ואילו INSIG מעגנת את מעטפת הגרעין לקורטקס הספקטרין כדי למנוע חלוקה סימטרית של למינים בשמרים.",
+      "Cyclosporin A מעכבת Calcineurin המופעל ב-Ca²⁺ (מונעת חשיפת NLS ב-NF-AT); במחסור כולסטרול SREBP–SCAP עוזב את INSIG ונבקע בגולג׳י; ובשיקום מזרחון Cdk, ענן Ran-GTP וה-NLS השלם מחזירים חלבוני גרעין."
+    ],
+    "correctIndex": 3,
+    "explanation": "לפי PDF pp. 781–784 (Figs. 12–63, 12–64, 12–65), כל התופעות ממחישות ויסות כניסה לגרעין: (1) דה-פוספורילציית NF-AT ע״י Calcineurin מסיטה אותו לגרעין; (2) ביקוע SREBP בגולג׳י (Site 1/2 protease, זהה ברוחו ל-ATF6); (3) **אות ה-NLS אינו נחתך לעולם**, כדי שכל חלבוני הגרעין המתערבבים בציטוזול במיטוזה (Cdk פוספורילציה) יוכלו להיבלע ולהישאב מחדש לגרעין הבת סביב **ענן ה-Ran-GTP**!",
+    "simpleReteach": "**Cyclosporin A/FK506 ← חסימת Calcineurin ← אין יבוא NF-AT**; **SREBP–SCAP ← ניתוק מ-INSIG ← חיתוך בגולג׳י**; **בסוף מיטוזה: ענן Ran-GTP (Ran-GEF על כרומטין) + אי-חיתוך ה-NLS משחזרים את הגרעין**.",
+    "tags": [
+      "Cell Biology",
+      "Protein Sorting & Organelles",
+      "The Transport Of Molecules Between The Nucleus And The Cytosol"
+    ]
+  },
+  {
+    "id": "q_cell_ch13_new_01",
+    "subtopicId": "cell-biology-ch-13-mechanisms-of-membrane-transport-and-compartment-identity",
+    "chapterId": "cell-biology-ch-13",
+    "areaId": "cell-biology",
+    "difficulty": 3,
+    "question": "אילו מארבע עטיפות השלפוחיות מופעלת לקראת הובלת מטען **מן האנדוזום חזרה אל הגולג׳י**, וכיצד שומרות כל שלפוחיות ההובלה על האסימטריה התלת-ממדית של ממברנות התא?",
+    "options": [
+      "מעטפת COPII יוצאת מן האנדוזום המאוחר לעבר הגולג׳י, ותוך כדי חיתוך הצוואר ב-Dynamin העלונים מתהפכים כך שהצד הלומנלי של החלבון פונה מעתה לציטוזול.",
+      "מעטפת COPI מובילה מטענים מהמיטוכונדריה ללומן הגולג׳י, ואילו כל שלפוחית הנפרדת משלד התא הופכת זמנית את חלבוני הקרום כדי שסוכרי הגליקוזיל יפנו פנימה לציטוזול.",
+      "מעטפת Retromer (עם Rab7 ו-PI(3)P) מחזירה מטען מאנדוזום לגולג׳י, מול COPII (מה-ER), COPI ו-Clathrin; בכל הנצה ואיחוי העלון הציטוזולי נותר ציטוזולי והלומנלי לומנלי.",
+      "קומפלקס Dynamin יוצר בעצמו את כלוב ה-COPII על מעטפת הגרעין החיצונית ופורש את חלבוני הממברנה הלומנליים דרך תעלות פורין בעת איחוי השלפוחית לגולג׳י."
+    ],
+    "correctIndex": 2,
+    "explanation": "לפי PDF pp. 790, 800–801 (Fig. 13–4), ארבע העטיפות נבדלות במוצאן וכיוונן (Retromer באנדוזום עם Rab7 ו-PI(3)P להשבה לגולג׳י). מאחר שנצנוץ ואיחוי משמרים המשכיות דו-שכבתית, הטופולוגיה אינה מתהפכת לעולם (Ch. 12 & Ch. 13).",
+    "simpleReteach": "**COPII = מה-ER**; **COPI = גולג׳י↔ER**; **Clathrin = PM/TGN/אנדוזומים**; **Retromer (Rab7 + PI(3)P) = מאנדוזום אל הגולג׳י** — תוך שימור קפדני של אוריינטציית העלונים.",
+    "tags": [
+      "Cell Biology",
+      "Vesicular Traffic",
+      "Mechanisms Of Membrane Transport And Compartment Identity"
+    ]
+  },
+  {
+    "id": "q_cell_ch13_new_02",
+    "subtopicId": "cell-biology-ch-13-mechanisms-of-membrane-transport-and-compartment-identity",
+    "chapterId": "cell-biology-ch-13",
+    "areaId": "cell-biology",
+    "difficulty": 3,
+    "question": "בהשוואת שלוש מערכות ה-GTPases בציר התוך-תאי — מוטנט **shibire (Dynamin)**, מוטנט בגורם ה-**ARF GAP** של COPI, ואינאקטיבציית **Rab5 ע״י רצף אפקטורים של Rab7** — מה יתרחש בכל אחד משלושת התהליכים?",
+    "options": [
+      "ב-shibire (Dynamin פגום) נבלם חיתוך שלפוחיות קלתרין בסינפסות (שיתוק); עיכוב ARF GAP חוסם הסרת מעיל COPI (שהעקמומיות מזרזת); ומפל Rab5 → Rab7 מסיים זהות מוקדמת למאוחרת.",
+      "ב-shibire שלפוחיות Clathrin מתנתקות מהר מדי ומאיצות שחרור גלוטמט; מוטציה ב-ARF GAP מפרקת את מעטפת ה-COPII כבר לפני ההנצה מן ה-ER עקב חשיפת PI(3)P.",
+      "חלבון Sar1-GTP מדביק קבוצות סולפט למתאם AP2 ומונע מ-PI(4,5)P2 להיספח לממברנת הפלזמה, בעוד ש-Rab7 הופך במפל חזרה ל-Rab5 ליצירת ליזוזום שלם.",
+      "כל שלוש מערכות ה-GTPase בציר האנדוציטוטי מופעלות רק ע״י NSF הצורך ATP בציטוזול בלי תלות ב-GEF קרומי או בחישת עקמומיות צפיפות הליפידים בשלפוחית."
+    ],
+    "correctIndex": 0,
+    "explanation": "לפי PDF pp. 794–801, 809 (Figs. 13–14..13–19, Problem 13–12), Dynamin (ספירלת GTPase) חותכת את הצוואר בצורה חיונית למחזור שלפוחיות סינפטיות; Arf1/Sar1 מקרינים סליל אמפיפילי בהידוק GTP והסרתם דורשת הידרוליזת GTP (מופעלת ע״י תחושת עקמומיות ב-COPI); ומפל Rab5 → Rab7 משנה את זהות המדור!",
+    "simpleReteach": "**Dynamin (shibire) = חיתוך צוואר בקלתרין**; **ARF GAP = הסרת מעיל COPI אחרי חישת עקמומיות**; **Rab5 → Rab7 = החלפת זהות בהבשלת האנדוזום**.",
+    "tags": [
+      "Cell Biology",
+      "Vesicular Traffic",
+      "Mechanisms Of Membrane Transport And Compartment Identity"
+    ]
+  },
+  {
+    "id": "q_cell_ch13_new_03",
+    "subtopicId": "cell-biology-ch-13-mechanisms-of-membrane-transport-and-compartment-identity",
+    "chapterId": "cell-biology-ch-13",
+    "areaId": "cell-biology",
+    "difficulty": 3,
+    "question": "מה מאפשר זוג הסלילים של **v-SNARE ו-t-SNARE** להתגבר על מחסום האיחוי בין שתי דו-שכבות הידרופיליות מימיות, במה נבדל איחוי נגיפי מכך, ומדוע פגיעה בחלבון **NSF** תעצור בהדרגה כל תנועה וזיקולרית בתא?",
+    "options": [
+      "NSF מתפקד כחכת עגינה התופסת שלפוחיות ממרחק 200 nm לפני קישור Rab, וללא ATP הוא מפרק את כל קשרי ה-S–S ומתיך שתי דו-שכבות ע״י שחרור כולסטרול ללומן.",
+      "trans-SNARE סוחט מים בצרור 4-סלילים למיזוג קרומים (מול חלבון איחוי נגיפי בצד הנגיף בלבד); לאחר האיחוי נותר cis-SNARE, ובלעדי NSF (ATP + חלבוני עזר) אוזלים SNAREs חופשיים.",
+      "לנגיפים עטופים יש זוג מלא של v-SNARE ו-t-SNARE על שתי הממברנות המזווגות מראש, בעוד שלתאים איקריוטיים יש חלבון איחוי ממברנלי בודד שמבצע בעצמו מיחזור ספונטני.",
+      "הפוספוליפיד PI(4,5)P2 מדלל את חוטי ה-Golgins ומניע מיזוג קרומים ספונטני לחלוטין על ידי הפחתת מעטפת ההידרציה, ואילו NSF נועד רק לחיתוך שלפוחיות קלתרין בצוואר."
+    ],
+    "correctIndex": 1,
+    "explanation": "לפי PDF pp. 799–803 (Problem 13–7..13–9), התכנסות ארבעת סלילי ה-trans-SNARE מפיקה אנרגיה חופשית הסוחטת את מעטפת ההידרציה של ראשי הפוספוליפידים. לנגיפים אין t-SNARE משלים אצל הנדבק, ולכן יש להם חלבון איחוי משלהם (Problem 13–9). ו-**NSF + ATP + חלבוני עזר** הכרחיים לפרימת ה-cis-SNAREs אחרי האיחוי!",
+    "simpleReteach": "**Trans-SNARE (4-סלילים) = סוחט מים וממזג קרומים** (לנגיף יש חלבון איחוי בודד); **NSF + ATP** מפריד **cis-SNARE** לאחר האיחוי לשימוש חוזר.",
+    "tags": [
+      "Cell Biology",
+      "Vesicular Traffic",
+      "Mechanisms Of Membrane Transport And Compartment Identity"
+    ]
+  },
+  {
+    "id": "q_cell_ch13_new_04",
+    "subtopicId": "cell-biology-ch-13-transport-from-the-endoplasmic-reticulum-through-the-golgi-apparatus",
+    "chapterId": "cell-biology-ch-13",
+    "areaId": "cell-biology",
+    "difficulty": 3,
+    "question": "חוקר מסיר גנטית את רצף ה-**KDEL** מן השפרון הלומנלי **BiP** שבתוך ה-ER, ובמקביל מתקלקל בקולטן הלקטיני של **COPII** האחראי על פקטורי הקרישה **Factor V & VIII**. מה יקרה לשני החלבונים?",
+    "options": [
+      "BiP ייארז ב-ERAD לפרוטאוזום הציטוזולי בגלל היעדר KKXX בקצהו, ואילו פקטור V יהפוך עמיד ל-Endo H כבר בתוך ה-ER ויצטבר כחלבון ממברנלי בממברנת הפלזמה.",
+      "BiP יוחזר ישירות לגרעין דרך ה-NPC בעזרת Ran-GTP, ופקטורי הקרישה V ו-VIII יופרשו ללא סוכרים מבעד לתעלת נשא ה-Cl⁻ בקצב מואץ פי עשרה אל הדם.",
+      "קולטן ה-KDEL יחזיר את BiP הפגום ביעילות גבוהה אף יותר דווקא בגלל הפרש ה-pH שב-TGN, משום שהגולג׳י בסיסי יותר מן ה-ER ומבצע דה-פרוטונציה של היסטידין.",
+      "BiP חסר KDEL יופרש בהדרגה החוצה (קולטן KDEL לוכד ב-pH הנמוך יחסית בגולג׳י בפרוטונציית His ומשחרר ב-ER דרך COPI); ופגיעה בקולטן הלקטיני תפגע באריזת פקטורים V/VIII ל-COPII."
+    ],
+    "correctIndex": 3,
+    "explanation": "לפי PDF pp. 805–808 (Fig. 13–27, Problem 13–10, 13–11), ב-ER קיים שימור ראשוני בלתי-תלוי KDEL, אך כל מה שנמלט (Escaped BiP/PDI) מוחזר ב-COPI ע״י קולטן ה-KDEL (המווסת ע״י ההבדל ב-**pH הנמוך יותר בגולג׳י** המפרוטן היסטידין קריטי בקולטן). אובדן הקולטן הלקטיני של פקטורי V/VIII גורם לחסר משולב בפקטורי הקרישה.",
+    "simpleReteach": "**ללא KDEL ← חלבון ER לומנלי שבורח יופרש החוצה** (KDEL receptor קושר ב-pH הנמוך של גולג׳י ומשחרר ב-ER דרך COPI); **Factor V & VIII** דורשים **קולטן לקטין** לכניסה ל-COPII.",
+    "tags": [
+      "Cell Biology",
+      "Vesicular Traffic",
+      "Transport From The Endoplasmic Reticulum Through The Golgi Apparatus"
+    ]
+  },
+  {
+    "id": "q_cell_ch13_new_05",
+    "subtopicId": "cell-biology-ch-13-transport-from-the-endoplasmic-reticulum-through-the-golgi-apparatus",
+    "chapterId": "cell-biology-ch-13",
+    "areaId": "cell-biology",
+    "difficulty": 3,
+    "question": "בבדיקת שלבי הגעה של גליקופרוטאין חדש מן ה-ER דרך הגולג׳י (Fig. 13–32), מתי נרכשת עמידות לאנזים החיתוך **Endo H**, ואיזה יתרון תפקודי מובהק יש לעיבוד סוכרי **Complex oligosaccharides** ומולקולת **PAPS** ללא תבנית (Template)?",
+    "options": [
+      "Endo H חותך אך ורק שרשראות O-linked של פרוקולגן בתוך הגרעין ברגע שמוצמד אליו Dolichol ב-pH 7, בעוד High-mannose עמיד ל-Endo H כבר מרגע הסינתזה ב-ER.",
+      "סולפציה מתבצעת בציטוזול בלבד באמצעות תורם ה-PAPS ומפרקת חומצות אמינו בשלפוחיות הפרשה, ואילו העמידות ל-Endo H מתפתחת רק לאחר שהחלבון מועבר לליזוזום דרך תג M6P.",
+      "High-mannose רגיש ל-Endo H; אחרי הוספת GlcNAc (GlcNAc transferase I) וקיצוץ 2 מנוזות ב-Golgi mannosidase II (שלב 4) הקשר עמיד ל-Endo H, ואנזימי גולג׳י ללא תבנית (עם PAPS) יוצרים מגוון גליקנים.",
+      "הגליקנים בגולג׳י מועתקים ישירות מתבנית mRNA מקומית על ריבוזומים הקשורים לציסטרנות ה-trans-גולג׳י, כך שמבנה הסוכר של כל חלבון נקבע בקידוד גרעיני ישיר בלי תלות במנוזידאזות."
+    ],
+    "correctIndex": 2,
+    "explanation": "לפי PDF pp. 810–813 (Figs. 13–30..13–34), עמידות ל-Endo H נרכשת בשלב 4 (Fig. 13–32), מיד לאחר ש-**GlcNAc transferase I** (שלב 3) הוסיף GlcNAc ו-**Golgi mannosidase II** (שלב 4) הסיר עוד שתי מנוזות והותיר ליבת 3 מנוזות; שרשראות **High-mannose** שלא עוברות זאת נותרות רגישות ל-Endo H! הרכבת פחמימות אינה נעשית לפי תבנית אלא ברצף אנזימים בכל ציסטרנה.",
+    "simpleReteach": "**High-mannose = רגיש ל-Endo H**; **שלב 4 בגולג׳י (GlcNAc transferase I ← Golgi mannosidase II) = עמיד ל-Endo H (Complex)**; **PAPS** תורם סולפט ב-TGN, ואין תבנית לעיבוד הגליקנים.",
+    "tags": [
+      "Cell Biology",
+      "Vesicular Traffic",
+      "Transport From The Endoplasmic Reticulum Through The Golgi Apparatus"
+    ]
+  },
+  {
+    "id": "q_cell_ch13_new_06",
+    "subtopicId": "cell-biology-ch-13-transport-from-the-endoplasmic-reticulum-through-the-golgi-apparatus",
+    "chapterId": "cell-biology-ch-13",
+    "areaId": "cell-biology",
+    "difficulty": 3,
+    "question": "איזה מנגנון מרכזי בגולג׳י מסביר את מעברם של מוטות **פרוקולגן ענקיים** דרך הערמה בלי להידחס לשלפוחיות קרומיות קטנות (50–80 nm), ואיזה זוג משפחות חלבונים דואג להחזקת הערמה ולכידת הווזיקולות הנכנסות ממרחק?",
+    "options": [
+      "שלפוחיות COPII מתנפחות פי חמישים במעבר ה-VTCs ודוהרות קדימה דרך הציסטרנות של הגולג׳י מבלי שיידרש איחוי ממברנות או שתישמר החזרה כלשהי של אנזימים תושבים.",
+      "בCisternal maturation, הציסטרנה עצמה עם מטענה מתקדמת (*cis → trans*) כשאנזימי גולג׳י מוחזרים ב-COPI; פיגומי GRASPs מאחדים את הערמה ו-Golgins (100–400 nm) קולטים שלפוחיות Rab.",
+      "חלבוני Retromer בולעים ומפרקים מוטות פרוקולגן לפפטידים בודדים בין ציסטרנות ה-medial, וקספזות מזרחנות GRASPs כדי להרכיב גולג׳י צפוף בזמן אפופטוזיס מואץ.",
+      "נשא ה-Cl⁻ הפגום בסיסטיק פיברוזיס דוחף מוטות פרוקולגן אל תוך הפיגום הסטטי של Caveolae, שם חלבוני Caveolin מעבירים אותם ישירות לתוך הליבה הליפידית של הגולג׳י."
+    ],
+    "correctIndex": 1,
+    "explanation": "לפי PDF pp. 814–815 (Figs. 13–36, 13–37), בעוד שלפוחיות COPI (~50–80 nm) אינן יכולות לארוז מוטות פרוקולגן של ~300 nm, מודל **Cisternal maturation** פותר זאת ע״י תנועת הציסטרנה קדימה והשבת האנזימים אחורה ב-COPI. **GRASPs** מגשרים בין ציסטרנות ו-**Golgins** יוצרים שטיחי לכידה לפי Rab.",
+    "simpleReteach": "**הבשלת ציסטרנות (Cisternal maturation)**: המטען מתקדם עם הציסטרנה ואנזימים חוזרים אחורה ב-**COPI**; **GRASPs** עורמים ציסטרנות ו-**Golgins** (100–400 nm) תופסים שלפוחיות Rab (נחתכים באפופטוזיס).",
+    "tags": [
+      "Cell Biology",
+      "Vesicular Traffic",
+      "Transport From The Endoplasmic Reticulum Through The Golgi Apparatus"
+    ]
+  },
+  {
+    "id": "q_cell_ch13_new_07",
+    "subtopicId": "cell-biology-ch-13-transport-from-the-trans-golgi-network-to-the-cell-exterior-and-endosomes",
+    "chapterId": "cell-biology-ch-13",
+    "areaId": "cell-biology",
+    "difficulty": 3,
+    "question": "אצל חולה עם חסר תורשתי רצסיבי ב-**GlcNAc phosphotransferase (מחלת I-cell)**, מדוע **הידרולאזות ליזוזומיות מסיסות** מופרשות בהמוניהן אל זרם הדם בעוד שפיברובלסטים אוגרים תכלילים לא-מעוכלים — אך מדוע דווקא **תאי הכבד** שלו שומרים עדיין על רמות תקינות יחסית של אנזימים ליזוזומיים?",
+    "options": [
+      "ללא GlcNAc phosphotransferase לא נוצר תג M6P (Signal patch), והידרולאזות מופרשות לדם בברירת המחדל; אולם לתאי כבד יש קולטני מיון חלופיים בלתי-תלויי M6P (וממברנת הליזוזום מנותבת בנפרד).",
+      "בהיעדר GlcNAc phosphotransferase, תגי M6P מצטברים על חלבוני הממברנה של הגרעין והם נשלפים ב-ESCRT אל תוך מיטוכונדריית הכבד לתגבור מעגל האוריאה בציטוזול.",
+      "GlcNAc phosphotransferase מפרק כולסטרול בתוך ה-TGN, ובהעדרו עולה ה-pH באנדוזום ל-9.0 וכופה על קולטני M6P להזריק את כל חלבוני הממברנה הליזוזומליים ישירות לשלפוחיות סינפטיות.",
+      "מערכת ERAD מוציאה את כל ההידרולאזות מן ה-ER כבר בזמן הסינתזה ללא קשר ל-M6P, בעוד שתאי כבד מקבלים את האנזימים שלהן מהשתן דרך טרנסציטוזה קוטבית של LDL."
+    ],
+    "correctIndex": 0,
+    "explanation": "לפי PDF pp. 817–819, 827 (Fig. 13–41), תיוג ה-M6P תלוי ב-**GlcNAc phosphotransferase** (המזהה Signal patch תלת-ממדי על ההידרולאז). בלעדיו, ההידרולאזות יוצאות מהתא אל הדם בברירת המחדל הקונסטיטוטיבית (ולא לליזוזום!). ואילו חלבוני **הממברנה** של הליזוזום וקצת מן המסיסים בכבד מועברים בנתיבים בלתי-תלויי M6P!",
+    "simpleReteach": "**I-Cell disease** = חסר **GlcNAc phosphotransferase** (ללא M6P על Signal patch) ← **בריחת הידרולאזות מסיסות לדם**; אך **חלבוני ממברנת הליזוזום** ומסלולים חלופיים (כמו בכבד) אינם תלויים ב-M6P.",
+    "tags": [
+      "Cell Biology",
+      "Vesicular Traffic",
+      "Transport From The Trans Golgi Network To The Cell Exterior And Endosomes"
+    ]
+  },
+  {
+    "id": "q_cell_ch13_new_08",
+    "subtopicId": "cell-biology-ch-13-transport-from-the-trans-golgi-network-to-the-cell-exterior-and-endosomes",
+    "chapterId": "cell-biology-ch-13",
+    "areaId": "cell-biology",
+    "difficulty": 3,
+    "question": "בהפרשה מווסתת בסינפסה (Synaptic vesicle, ~50 nm), כיצד מוחזקת דריכות השלפוחית לפני פוטנציאל הפעולה ומה תפקיד **Ca²⁺**, ובאיזה אופן מפריד תא אפיתל מקוטב חלבוני **GPI** לעומת תיווך עקיף בתא הכבד?",
+    "options": [
+      "סינפסות נעצרות ב-Complexin בגלל היעדר Synaptobrevin ו-V-ATPase על הקרום הסינפטי; בתאי אפיתל ובתאי כבד חלבוני GPI נשלחים כולם ישירות ב-COPI אל הדומיין הבזולטרלי.",
+      "מנוע NSF חותך את שלפוחית הסינפסה כבר ב-50 nm בתגובה ליציאת Ca²⁺, ומגייס את Complexin להפקת 1,800 מולקולות M6P; בהפטוציטים אין אנדוציטוזה או טרנסציטוזה של GPI.",
+      "חלבוני GPI עוברים O-glycosylation בציטוזול ונשארים נעוצים בממברנת המיטוכונדריה החיצונית; בסינפסה, Synaptotagmin בולם את ה-SNAREs ומונע איחוי גם כשנכנס Ca²⁺.",
+      "שלפוחית דרוכה (70 Synaptobrevin, 1–2 V-ATPase, גלוטמט) מוקפאת ב-Complexin עד Ca²⁺ על Synaptotagmin (ופציעת קרום מזניקה טלאי ליזוזומים); GPI עוגן ב-Lipid rafts לאפיקל (או בעקיפות בבזולטרל בכבד)."
+    ],
+    "correctIndex": 3,
+    "explanation": "לפי PDF pp. 822–826 (Figs. 13–45..13–49), השילוב של דריכה (Complexin + זיווג חלקי), גירוי מילישנייה של **Synaptotagmin–Ca²⁺**, ו**טלאי ליזוזומלי בהרס קרום** מרכזים את האקסוציטוזה המווסתת; ב-TGN, **GPI** מוצמד ל-Lipid rafts בדרך ישירה לאפיקל, אך בתאי כבד הוא משונע עקיפות דרך הבזולטרלי באנדוזומים (טרנסציטוזה).",
+    "simpleReteach": "**Complexin** נועל שלפוחית דרוכה; **Ca²⁺ + Synaptotagmin** משחרר איחוי (וכן Ca²⁺ מעורר **טלאי ליזוזום לפצעי פלזמה**); **GPI = Lipid rafts לאפיקל** (או טרנסציטוזה בבזולטרל בכבד).",
+    "tags": [
+      "Cell Biology",
+      "Vesicular Traffic",
+      "Transport From The Trans Golgi Network To The Cell Exterior And Endosomes"
+    ]
+  },
+  {
+    "id": "q_cell_ch13_new_09",
+    "subtopicId": "cell-biology-ch-13-transport-into-the-cell-from-the-plasma-membrane-endocytosis",
+    "chapterId": "cell-biology-ch-13",
+    "areaId": "cell-biology",
+    "difficulty": 3,
+    "question": "השוו את גורל הקולטן והליגנד בארבע הדוגמאות הבאות מן האנדוציטוזה: **LDL**, **Transferrin**, **Fc receptor (נוגדני חלב במעי)** ו-**EGF receptor**:",
+    "options": [
+      "Transferrin ושליח הברזל מתעכלים יחד בליזוזום בכל סבב, בעוד LDL משתחרר כחלבון שלם חזרה לדם עם קולטנו ב-pH הנייטרלי, ו-EGFR חוזר מיד לפלזמה כדי להמשיך אותות גדילה.",
+      "LDL נפרד ב-pH החומצי באנדוזום (קולטנו ממוחזר); ב-Transferrin הברזל נופל ו-Apotransferrin דבוק לקולטן משתחרר ב-pH נייטרלי; Fc עובר טרנסציטוזה מחומצי לנייטרלי; ו-EGFR עם Ub מתפרק בליזוזום.",
+      "קולטן EGF מצויד ב-KDEL ונשאר לנצח על Caveolae של עורקים בלי כניסה לבורות קלתרין, ואילו Fc receptor קושר נוגדנים רק ב-pH בסיסי של לומן הדם ומשגרם החוצה למעי.",
+      "קולטן ה-Fc וקולטן ה-Transferrin מתפרקים יחד בפרוטאוזום הציטוזולי לאחר יוביקוויטינציה כפולה עוד לפני הימצאות ליגנד כלשהו, ורק חלקיק ה-LDL נארז בשלפוחית Clathrin חזרה אל הגולג׳י."
+    ],
+    "correctIndex": 1,
+    "explanation": "לפי PDF pp. 831–835 (Figs. 13–54, 13–56), ארבע הדוגמאות הן מופת להבדלי זיקה תלויי-pH ומיון באנדוזום: LDL נפרד ונאכל; Apotransferrin מנצל pH נייטרלי חיצוני לניתוק אחרי מסירת הברזל; Fc receptor מנצל הפרש pH בין חלל מעי חומצי לנוזל חוץ-תאי נייטרלי ל**טרנסציטוזה**; ו-EGFR עובר השתקה יזומה ב-MVB ← ליזוזום.",
+    "simpleReteach": "**LDL**: ליגנד לליזוזום, קולטן ממוחזר; **Transferrin**: ברזל משתחרר באנדוזום, **Apotransferrin + קולטן חוזרים ל-PM נייטרלי**; **Fc**: טרנסציטוזה מצד אחד לאחר; **EGFR**: Ubiquitin ← MVB ← ליזוזום (Down-regulation).",
+    "tags": [
+      "Cell Biology",
+      "Vesicular Traffic",
+      "Transport Into The Cell From The Plasma Membrane Endocytosis"
+    ]
+  },
+  {
+    "id": "q_cell_ch13_new_10",
+    "subtopicId": "cell-biology-ch-13-transport-into-the-cell-from-the-plasma-membrane-endocytosis",
+    "chapterId": "cell-biology-ch-13",
+    "areaId": "cell-biology",
+    "difficulty": 3,
+    "question": "אילו תגי יוביקוויטין וקומפלקסי חלבונים גורמים לקולטן EGF מופעל **לא להתמחזר**, ומה הסכנה הראשית של **מוטציית חסר ב-ESCRT** מעבר להישארותו באנדוזום?",
+    "options": [
+      "שרשרת Polyubiquitin שולחת אותו לתעלת Sec61 במיטוכונדריה, ומוטציה ב-ESCRT הופכת את כל ה-EGFR לפלזמלוגן מיאליני המצטבר בפרוקסיזומים וגורם לתסמונת זלווגר.",
+      "קומפלקס ESCRT שואב חלקיקי Caveolin מממברנת הפלזמה וממיר אותם ל**נשאי גלוקוז (Glucose transporters)** המוקפצים בעזרת Sar1-GTP רק בתגובה לפולס של אינסולין.",
+      "ללא ESCRT-III, השלפוחית התוך-לומנלית נובטת החוצה אל תוך הציטוזול בדומה לפגוציטוזה של מוטות פרוקולגן, וכך הזנב הקטליטי של EGFR מעוכל במהירות בפרוטאוזום ונפסק האיתות.",
+      "Monoubiquitylation / Multiubiquitylation + PI(3)P מגייסים ESCRT-0 → III להנצת ILV ב-MVB הרחק מהציטוזול (ומחלצים Ub לפני סגירה); בלי ESCRT, הקולטן ממשיך לאותת בעודף סרטני."
+    ],
+    "correctIndex": 3,
+    "explanation": "לפי PDF pp. 834–837 (Figs. 13–59..13–61), בלי השתקת הממברנה פנימה לתוך **ILV (שלפוחית תוך-לומנלית בתוך MVB)**, הזנב הקטליטי הציטוזולי של EGFR היה נשאר פונה החוצה אל הציטוזול — הן ממשיך לאותת ללא הפסק (סיכון לסרטן!) והן בלתי-נגיש להידרולאזות הליזוזום (Fig. 13–59)! ואותה הנצה הרחק מן הציטוזול מנוצלת גם בציטוקינזיס והנצת HIV.",
+    "simpleReteach": "**Monoubiquitin + PI(3)P** ← **ESCRT-0..III** ← הנצת **ILV** ב-MVB **הרחק מן הציטוזול**; מנתק איתות אל הציטוזול ומאפשר עיכול מלא (פגם ב-ESCRT = איתות מתמשך וסרטן!).",
+    "tags": [
+      "Cell Biology",
+      "Vesicular Traffic",
+      "Transport Into The Cell From The Plasma Membrane Endocytosis"
+    ]
+  },
+  {
+    "id": "q_cell_ch13_new_11",
+    "subtopicId": "cell-biology-ch-13-the-degradation-and-recycling-of-macromolecules-in-lysosomes",
+    "chapterId": "cell-biology-ch-13",
+    "areaId": "cell-biology",
+    "difficulty": 3,
+    "question": "בהשוואת תאי גידול עם **Ras** מופעל כרונית מול מקרופאג בולע חיידק מצופה נוגדנים (Phagocytosis), איזה שילוב של דחיפת אקטין ומנגנוני עיכוב פגוציטוזה פעיל?",
+    "options": [
+      "Ras מופעל מאיץ מקרופינוציטוזה עד פי 10; בפגוציטוזה PI(4,5)P2 בונה אקטין לפסאודופוד ו-PI(3,4,5)P3 מפרקו לסגירה; תא חי מוגן ב-\"don't-eat-me\", ו-Legionella משנה Rab לבלימת איחוי.",
+      "בפגוציטוזה, PI(3,4,5)P3 מזרז בניה של אקטין לפסאודופוד קדמי ו-PI(4,5)P2 מפרק אותו לסגירת הכוסית; מוטציית Ras סרטנית משתקת לחלוטין מקרופינוציטוזה ומעבירה את האספקה לנשאי גלוקוז.",
+      "הפוספוליפיד Phosphatidylserine בעלון הציטוזולי הפנימי הוא האות הגלוי החיצוני המזמין מקרופאגים לבלוע תאי דם אדומים בריאים בכל יום במקום אותות של רצפי \"don't-eat-me\" מן הקולטן.",
+      "מוטנט Ras הופך את משאבת V-type ATPase שבממברנת הליזוזום לפעולה קדימה בלבד כדי לייצר ATP מפירוק חלבונים, בעוד ש-Legionella מגייסת ESCRT-II להצמיח את האקטין בציטוזול."
+    ],
+    "correctIndex": 0,
+    "explanation": "לפי PDF pp. 841–843 (Fig. 13–70), הסדר הליפידי בפגוציטוזה קריטי והפוך למסיח 1: **PI(4,5)P2 מארכב אקטין** (התפשטות סביב החיידק), ואז **PI 3-kinase** הופך אותו ל-**PI(3,4,5)P3** הדרוש לדה-פולימריזציית האקטין ולסגירה. שימו לב גם למנגנוני ההגנה (Don't-eat-me vs PS באפופטוזיס; Legionella המשנה Rab).",
+    "simpleReteach": "**סרטן (Ras) = מקרופינוציטוזה ×10**; **פגוציטוזה**: PI(4,5)P2 בונה אקטין ← **PI 3-kinase → PI(3,4,5)P3** מפרק וסוגר; תא חי = \"don't-eat-me\" (אפופטוטי = **Phosphatidylserine** בחוץ); **Legionella = שינוי Rab**.",
+    "tags": [
+      "Cell Biology",
+      "Vesicular Traffic",
+      "The Degradation And Recycling Of Macromolecules In Lysosomes"
+    ]
+  },
+  {
+    "id": "q_cell_ch13_new_12",
+    "subtopicId": "cell-biology-ch-13-the-degradation-and-recycling-of-macromolecules-in-lysosomes",
+    "chapterId": "cell-biology-ch-13",
+    "areaId": "cell-biology",
+    "difficulty": 3,
+    "question": "מה קורה בתוך התא במחסור פתאומי בחומצות אמינו (כמו שעות ראשונות **אחרי הלידה**), וכיצד מוטציות בקינאז **Pink1** או ב-**Parkin** פוגעות בנוירונים במחלת פרקינסון מוקדמת?",
+    "options": [
+      "במחסור תזונתי חריף לאחר הלידה עולה פעילות mTORC1, מזרזת את קומפלקס ATG1, ומביאה לפירוק ישיר של ממברנות המיטוכונדריה מבפנים ע״י אנזימי פרוטאוזום של מלנוזומי AP3.",
+      "Pink1 נכנס במהירות לתוך מטריצה של מיטוכונדריון מאבד-מתח בלי להיתקע מבחוץ, ושם הוא מבקע את Parkin ומחבר קולטן ATG8 לשלפוחית יחידה מסוג COPII ליצירת ליזוזום ריק.",
+      "ברעב סר דיכוי mTORC1 על ATG1 ונבנה אוטופגוזום דו-ממברנלי (ATG8–PE); במיטופגיה אובדן מתח תוקע Pink1 בחוץ לגייס Parkin (Ub) להרס מיטוכונדריה פגומות (פגום בפרקינסון).",
+      "כל אוטופגוזום בתא האיקריוטי עטוף בשכבת ליפיד אחת בלבד (Monolayer) המורכבת מ-COPII ושומני Seipin, ובעלי חיים מנטרלים מיטוכונדריה רעילות ע״י השמדת הגן המיטוכונדריאלי בחיתוך M6P."
+    ],
+    "correctIndex": 2,
+    "explanation": "לפי PDF pp. 844–847 (Figs. 13–71, 13–72), האוטופגוזום הוא ייחודי בהיותו **דו-ממברנלי** (שתי שכבות דו-ליפידיות, רק החיצונית מתאחה לליזוזום!). מנגנון המיטופגיה ממחיש קשר מפתיע בין טרנסלוקציית מיטוכונדריה (Ch. 12) לביואנרגטיקה (Ch. 14): **הירידה במתח החשמלי** היא שמלכדת את Pink1 בחוץ ומתריעה למערכת הפירוק!",
+    "simpleReteach": "**רעב ← ירידת mTORC1 ← הפעלת ATG1 (PI(3)P + ATG8–PE) ← אוטופגוזום דו-קרומי**; **מיטופגיה (Pink1–Parkin)**: אובדן מתח עוצר ייבוא Pink1 ← מגייס Parkin (Ub) ← פינוי (מונע פרקינסון!).",
+    "tags": [
+      "Cell Biology",
+      "Vesicular Traffic",
+      "The Degradation And Recycling Of Macromolecules In Lysosomes"
+    ]
+  },
+  {
+    "id": "q_cell_ch14_new_01",
+    "subtopicId": "cell-biology-ch-14-the-mitochondrion",
+    "chapterId": "cell-biology-ch-14",
+    "areaId": "cell-biology",
+    "difficulty": 3,
+    "question": "אילו תכונות מפרידות בין הקרום החיצוני לקרום הפנימי של המיטוכונדריון, ומדוע מחסור ביכולת המיטוכונדריה לבנות **צבירים ברזל–גופרית (Fe–S)** עלול להזיק אפילו לתא המפיק די ATP מגליקוליזה?",
+    "options": [
+      "הקרום הפנימי חדיר בחופשיות ל-NADH ציטוזולי ללא נשאים, הקרום החיצוני מכיל ATP synthase, ומחסור ב-Fe–S משבית גליקוליזה אך אינו משפיע על הגנום הגרעיני.",
+      "הקרום החיצוני חדיר למולקולות עד 5,000 Da דרך Porins (ולכן חסר מפל מתח), הפנימי (75% חלבון, Cardiolipin) אטום ומופרד בקריסטות; ו-Fe–S clusters חיוניים ליציבות הגנום ולתיקון DNA.",
+      "Cardiolipin מיוצר רק בריבוזומי הכלורופלסט ואינו מייצב קריסטות, בעוד צבירי Fe–S מזרזים אך ורק פירוק חומצות אמינו במעגל האוריאה בציטוזול.",
+      "ללא Porins בממברנה הפנימית, פירובט אינו עובר לקריסטות ונשלח לפרוטאוזום, בעוד Fe–S clusters מועברים בשלפוחיות COPII לתיקון קרום הגולג׳י."
+    ],
+    "correctIndex": 1,
+    "explanation": "לפי PDF pp. 853–859 (Figs. 14–6, 14–11, Table 14–2), הפורינים משווים את ההרכב היוני וה-pH של המרווח הבין-ממברנלי לציטוזול. סינתזת Fe–S clusters היא מתפקודי הברזל החיוניים ביותר לקיום התא (Ch. 14: \"nuclear genome instability... proposed that iron–sulfur cluster synthesis is the mitochondrial function most essential for viability\")!",
+    "simpleReteach": "**קרום חיצוני = Porins (≤5,000 Da) ללא מפל מתח**; **קרום פנימי (75% חלבון, Cardiolipin) = אטום (נדרשים Shuttles ל-NADH)**; ו-**Fe–S clusters** נחוצים ל**יציבות הגנום הגרעיני** גם בתאים גליקוליטיים!",
+    "tags": [
+      "Cell Biology",
+      "Mitochondria & Chloroplasts",
+      "The Mitochondrion"
+    ]
+  },
+  {
+    "id": "q_cell_ch14_new_02",
+    "subtopicId": "cell-biology-ch-14-the-mitochondrion",
+    "chapterId": "cell-biology-ch-14",
+    "areaId": "cell-biology",
+    "difficulty": 3,
+    "question": "במיטוכונדריון שעובר רה-מודלינג מתמיד ברשת התא, איזה פער מבני ואנרגטי מבדיל את **ביקוע** המיטוכונדריון מ**איחויו**, ומה מוביל להכחדת מיטוכונדריון מאבד-מפל ב**מיטופגיה**?",
+    "options": [
+      "ביקוע מבוצע בידי טבעת FtsZ מתוך המטריצה ללא צריכת GTP, בעוד איחוי הממברנות מתרחש ספונטנית בנוכחות Cardiolipin בלבד ואינו תלוי כלל במתח ממברנה או באתרי מגע.",
+      "אובדן מפל המיטוכונדריה מאיץ את האיחוי הרציף לתוך הרשת התקינה, בעוד Pink1 חודר בקלות למטריצה ומפרק את Parkin כדי לעכב מיטופגיה ולהגן מפני עקה חמצונית.",
+      "אותה מכונת Dynamin בודדת מבצעת הן את ביקוע הקרום החיצוני והן את איחוי הקרום הפנימי ללא תלות במפל הפרוטונים, בתורשה או במגעים הצפופים עם רשת ה-ER.",
+      "ביקוע מונע מבחוץ ב-Dynamin-GTPases במגעי ER לחיתוך שני הקרומים; איחוי מבוצע בשתי מכונות ומחייב GTP + מפל H⁺/Δψ, ולכן אובדן מפל עוצר איחוי ו-Pink1 נתקע לגייס Parkin למיטופגיה."
+    ],
+    "correctIndex": 3,
+    "explanation": "לפי PDF pp. 855–856 (Figs. 14–7..14–9), מיטוכונדריון משותק מאבד יכולת איחוי (התלויה במפל H⁺/ΔV פנימי!) אך ממשיך להיתלש בביקוע. מנגנון כפול-הגנה זה (Pink1/Parkin + אי-איחוי) מונע ערבוב של פסולת פגומה לתוך הרטיקולום התקין!",
+    "simpleReteach": "**ביקוע = Dynamin (GTP, מבחוץ ב-ER)**; **איחוי = 2 מכונות נפרדות (GTP + מפל פנימי)**; אובדן מפל ← פרגמנטציה + **Pink1/Parkin ← מיטופגיה** (קשור לפרקינסון).",
+    "tags": [
+      "Cell Biology",
+      "Mitochondria & Chloroplasts",
+      "The Mitochondrion"
+    ]
+  },
+  {
+    "id": "q_cell_ch14_new_03",
+    "subtopicId": "cell-biology-ch-14-the-mitochondrion",
+    "chapterId": "cell-biology-ch-14",
+    "areaId": "cell-biology",
+    "difficulty": 3,
+    "question": "מהם שני המרכיבים של כוח מניע-הפרוטונים (~180 mV) על גבי הקרום הפנימי של מיטוכונדריון נושם, ואיזה מדור מכיל את הריכוז הגבוה יותר של **H⁺ (pH נמוך יותר)**?",
+    "options": [
+      "מתח חשמלי ΔV ≈ 150 mV (מטריצה שלילית מול המרווח הבין-ממברנלי) + מפל כימי ΔpH ≈ 0.5–0.6 (~60 mV ליחידה), כך שהמטריצה בסיסית יותר (pH ~7.9) וה-H⁺ מרוכז בצד הקריסטה והבין-ממברנלי (~7.2).",
+      "מתח המטריצה חיובי מול הציטוזול וריכוז ה-H⁺ במטריצה גבוה בהרבה (pH 5.0), בעוד ΔV תורם פחות מ-10 mV ומפל הפרוטונים המרכזי שוכן על הקרום החיצוני.",
+      "מפל ΔV פועל על הממברנה החיצונית והמרווח הבין-ממברנלי בסיסי יותר (pH 8.5) מהמטריצה, כך שכל אחד משני המרכיבים דוחף פרוטונים לכיוון הפוך דרך הפורינים.",
+      "הפוטנציאל ~180 mV מבוסס ביונקים כמעט בלעדית על ΔpH גדול (3.0 יחידות) ללא תרומת מתח ממברנלי, ובשני הצדדים מתקיים מפל Na⁺ שווה ערך המאזן את ה-H⁺."
+    ],
+    "correctIndex": 0,
+    "explanation": "לפי PDF pp. 861–862 (Fig. 14–14), חשוב לזכור שאף ששני הכוחות פועלים באותו כיוון למשוך H⁺ למטריצה, במיטוכונדריה המרכיב החשמלי (ΔV ≈ 150 mV) הוא הדומיננטי (~80% מהכוח) וה-ΔpH קטן יחסית (0.5–0.6), הפוך מהתילקואיד בכלורופלסט!",
+    "simpleReteach": "**מיטוכונדריה ~180 mV = בעיקר ΔV (~150 mV, מטריצה שלילית)** + **ΔpH (~0.5–0.6, מטריצה 7.9 בסיסית מול בין-ממברנלי 7.2)**.",
+    "tags": [
+      "Cell Biology",
+      "Mitochondria & Chloroplasts",
+      "The Mitochondrion"
+    ]
+  },
+  {
+    "id": "q_cell_ch14_new_04",
+    "subtopicId": "cell-biology-ch-14-the-proton-pumps-of-the-electron-transport-chain",
+    "chapterId": "cell-biology-ch-14",
+    "areaId": "cell-biology",
+    "difficulty": 3,
+    "question": "בהשוואת **Complex I, II, III, IV** בשרשרת הנשימה, איזה צמד אינטראקציות ותכונות מדויק עבור **Complex II**, אופן השאיבה המכאני של **Complex I** והעבודה המכופלת של **Q-cycle (Complex III)**?",
+    "options": [
+      "קומפלקס II שואב 6 H⁺ יותר מקומפלקס I למרווח, ואילו קומפלקס I חוצה את הממברנה כספירלה יחידה ומעביר אלקטרונים ישירות לציטוכרום c מסיס במרווח הבין-ממברנלי.",
+      "יוביקינון אינו נושא פרוטונים כלל בשומן, וקומפלקס III דוחף יוני Na⁺ לתוך גבישי הגולג׳י באמצעות זרחון ישיר של תת-היחידה הקטליטית של FAD ושל שיירי קרדיוליפין.",
+      "קומפלקס I (L) מעביר e⁻ (FMN → Fe–S) לשאיבת 4 H⁺ דרך הליקס 6 nm; קומפלקס II (Succinate/FAD) מוסר ל-Q *ללא שאיבת H⁺*; וקומפלקס III מכפיל שאיבה ב-Q-cycle (Rieske, bL/bH).",
+      "סופרקומפלקסים מפוזרים בכוונה ללא Cardiolipin כדי להאיט דיפוזיה ממברנלית, וכיווניות הרדוקס בשרשרת הנשימה נעה ספונטנית מחמצן (+820 mV) לעבר NADH (-320 mV)."
+    ],
+    "correctIndex": 2,
+    "explanation": "לפי PDF pp. 865–873 (Figs. 14–18..14–26), האלקטרונים של סוקצינאט ושל חמצון שומן (FADH₂) עוקפים את קומפלקס I ולכן מניבים רק ~1.5 ATP (ולא 2.5!). הליקס 6 nm כטלטל מכני ב-Complex I ומחזור Q ב-Complex III הם ממנגנוני האנרגיה המרכזיים בספר.",
+    "simpleReteach": "**I (FMN → Fe–S → Q, הליקס 6 nm) שואב 4 H⁺**; **II (Succinate/FAD → Q) אפס H⁺**; **III (Q cycle, Rieske + bL/bH) מכפיל שאיבה ל-Cyt c**.",
+    "tags": [
+      "Cell Biology",
+      "Mitochondria & Chloroplasts",
+      "The Proton Pumps Of The Electron Transport Chain"
+    ]
+  },
+  {
+    "id": "q_cell_ch14_new_05",
+    "subtopicId": "cell-biology-ch-14-the-proton-pumps-of-the-electron-transport-chain",
+    "chapterId": "cell-biology-ch-14",
+    "areaId": "cell-biology",
+    "difficulty": 3,
+    "question": "מדוע הנשימה שלנו אינה מציפה את התא ברדיקלי **O₂•–** קטלניים בעת חיזור חמצן למים ב-**Complex IV**, מדוע הרעלת **ציאניד (Cyanide)** משתקת כ-90% מצריכת החמצן, וכיצד נעים פרוטונים בתוך חלבון מהר פי 40 ממים?",
+    "options": [
+      "ציאניד מפעיל יתר על המידה את קומפלקס II ומזריק מולקולות חמצן בחזרה לתעלות Porin, בעוד Proton wires עשויים משומנים אטומים המעכבים את מעבר ה-H⁺ במטריצה.",
+      "קומפלקס IV נועל O₂ במרכז heme a₃ Fe–Cu עד 4 e⁻ + 4 H⁺ (שני H₂O); ציאניד נקשר לההם חזק מ-O₂ ומשתק; והפרוטונים טסים בתוכו ב-Proton wires (Asp/Glu/Ser/Thr ומים) פי 40.",
+      "רדיקל O₂•– משתחרר במתכוון למרווח הבין-ממברנלי כדלק ההכרחי להזנת קומפלקס I, וציאניד הורס ישירות את אתרי הקישור של ATP בראש F₁ של הסינטאז במטריצה.",
+      "מרכז Mn₄Ca בקומפלקס IV משחרר O₂•– חופשי כדי לחזר מים לפרוטונים, ו-Proton wires מסתמכים על שיירי פרולין וליפידים בלתי-רוויים להאטת הדיפוזיה החופשית בתמיסה."
+    ],
+    "correctIndex": 1,
+    "explanation": "לפי PDF pp. 871–874 (Figs. 14–24, 14–25, 14–28), הכליאה הדוקה ב-heme a₃–Cu מונעת מ-O₂•– להימלט ולשחוק את תאי התא; סתימה בציאניד מכבה מיד 90% מצריכת ה-O₂ בתא האירובי! ו\"חוטי הפרוטונים\" (Asp/Glu/Ser/Thr) מקפיצים מטען במהירות פי 40 מדיפוזיית H₂O חופשית.",
+    "simpleReteach": "**Complex IV**: מרכז **heme a₃ + Cu** אוחז ב-O₂ עד 4 e⁻ למניעת **O₂•–** (נחסם ב**ציאניד**); בתוך משאבות פועלים **Proton wires (×40 מהר ממים)**.",
+    "tags": [
+      "Cell Biology",
+      "Mitochondria & Chloroplasts",
+      "The Proton Pumps Of The Electron Transport Chain"
+    ]
+  },
+  {
+    "id": "q_cell_ch14_new_06",
+    "subtopicId": "cell-biology-ch-14-atp-production-in-mitochondria",
+    "chapterId": "cell-biology-ch-14",
+    "areaId": "cell-biology",
+    "difficulty": 3,
+    "question": "מה מסביר שבתא פעיל עומד ה-$\\Delta G$ להידרוליזת ATP על **-46..-54 kJ/mole** למרות שערך התקן הוא רק -30.5, ומה מתרחש ברוטור הסיבובי של **F₁F₀ ATP synthase** כשתת-יחידות **c עולות מ-8 (ביונקים) ל-14 (בכלורופלסטים)**?",
+    "options": [
+      "כאשר [ADP] עולה פי אלף על [ATP], הידרוליזת ה-ATP נעשית שלילית יותר (-54 kJ/mole) לפי שיווי משקל, וריבוי יחידות c מקטין את כמות הפרוטונים הדרושה לכל סיבוב של ציר γ.",
+      "ראש F₁ (α₃β₃) מסתובב בעצמו ב-8,000 rpm בעוד טבעת c וציר γ נותרים דוממים בגבעול, ויחס 14/3 ב-c-ring מנטרל את שתי חצאי-התעלות בתת-היחידה a שבממברנה הפנימית.",
+      "יחס [ATP]/[ADP][Pᵢ] גבוה מרחיק משיווי משקל ($\\Delta G=\\Delta G_0+RT\\ln\\frac{[\\text{ADP}][\\text{P}_i]}{[\\text{ATP}]}$) ל--46..-54; ועליית c מ-8 ביונק (~3 H⁺/ATP) ל-14 בכלורופלסט (~5) בונה יחס [ATP]/[ADP] חזק יותר.",
+      "ערך $\\Delta G_0$ משתנה אוטומטית במיטוכונדריה ל--50 kJ/mole בלי תלות בריכוזים, והגדלת טבעת c מ-8 ל-14 מבטלת לחלוטין את היכולת של הסינטאז להתהפך כמשאבת פרוטונים צורכת-ATP."
+    ],
+    "correctIndex": 2,
+    "explanation": "לפי PDF pp. 875–879 (Figs. 14–30..14–32), הסינתזה ב-F₁F₀ (3 ATP לסיבוב של ציר γ בתוך ראש α₃β₃ נייח) קובעת יחס הילוכים c / 3: **ביונקים 8/3 ≈ 3 H⁺/ATP**, **בכלורופלסט 14/3 ≈ 5 H⁺/ATP**. כמו בהילוך אופניים, ריבוי שיניים נותן מומנט שיא (כדי לבנות [ATP]/[ADP] גבוה אף מול מחיר של 5 H⁺/ATP)!",
+    "simpleReteach": "**ריחוק משיווי משקל (High [ATP]/[ADP]) נותן ΔG ≈ -50 kJ/mole**; **יחס הילוכים c-ring**: 8 ביונקים (~3 H⁺/ATP), 14 בכלורופלסט (~5 H⁺/ATP), וציר γ מסתובב בראש F₁ הנייח.",
+    "tags": [
+      "Cell Biology",
+      "Mitochondria & Chloroplasts",
+      "Atp Production In Mitochondria"
+    ]
+  },
+  {
+    "id": "q_cell_ch14_new_07",
+    "subtopicId": "cell-biology-ch-14-atp-production-in-mitochondria",
+    "chapterId": "cell-biology-ch-14",
+    "areaId": "cell-biology",
+    "difficulty": 3,
+    "question": "מוטנט שמרים איבד את תת-היחידות המייחדות **דימרים של ATP synthase**, ולכן הסינטאז מופיע אצלו אך ורק כמונומר תקין קטליטית — אך המיטוכונדריה שלו **נטולת קריסטות** ונשימתו נחתכת לחצי! מהי הסיבה, וכיצד שואב הנשא **ADP/ATP carrier** אנרגיה מהמפל החשמלי?",
+    "options": [
+      "מונומרים של ATP synthase הופכים לתעלות ציטוזוליות פסיביות התוקפות את Cyt c, ונשא ADP/ATP מזרים ATP⁴⁻ פנימה למטריצה בתמורה לשאיבת חלבוני UCP לחלל הבין-ממברנלי.",
+      "מחסור בקריסטות מונע את קשירת הקרדיוליפין לציר γ וגורם לקומפלקס II להתהפך, בעוד נשא ADP/ATP מנצל רק מפל ΔpH נייטרלי שאינו מושפע ממתח המטריצה או מסימן המטענים.",
+      "רק דימרים מסוגלים לסובב את טבעת c בקטליזה עצמה, ואילו מונומר חופשי חסר פעילות לחלוטין ואינו יכול להשתמש במפל הפרוטונים להידרוליזת ATP במבחנה מבודדת.",
+      "שורות דימרי ATP synthase מייצבות עקמומיות קריסטות כ-\"בור פרוטונים\" (Proton sink) הלוכד H⁺ בקרום חרף ΔpH נמוך; והמתח השלילי במטריצה (ΔV) דוחף ב-ADP/ATP carrier את ATP⁴⁻ החוצה ומושך ADP³⁻ פנימה."
+    ],
+    "correctIndex": 3,
+    "explanation": "לפי PDF pp. 879–881 (Figs. 14–33..14–35), מלבד הקטליזה עצמה, מבנה **דימרי ATP סינטאז** הוא שבונה את המורפולוגיה של הקריסטות! ללא ATP⁴⁻ מול ADP³⁻ שההפרש החשמלי (ΔV) מאיץ, היצוא נבלם.",
+    "simpleReteach": "**שורות דימרים של ATP סינטאז = עקמומיות הקריסטות + Proton sink**; **ADP³⁻/ATP⁴⁻ carrier** מנצל את **המטען השלילי במטריצה (ΔV)** לדחיפת ATP⁴⁻ החוצה!",
+    "tags": [
+      "Cell Biology",
+      "Mitochondria & Chloroplasts",
+      "Atp Production In Mitochondria"
+    ]
+  },
+  {
+    "id": "q_cell_ch14_new_08",
+    "subtopicId": "cell-biology-ch-14-atp-production-in-mitochondria",
+    "chapterId": "cell-biology-ch-14",
+    "areaId": "cell-biology",
+    "difficulty": 3,
+    "question": "מה משותף בין **תאי שומן חום ביילודים (Brown fat)** לבין **הרעל 2,4-DNP (Dinitrophenol)**, ואיזו מסקנה יסודית עולה מהימצאות חיידקים בסביבות אלקליות קיצוניות המשתמשים ב-**Na⁺** בשרשרת הנשימה, בסימפורטרים וב-ATP סינטאז?",
+    "options": [
+      "UCP והמפריד 2,4-DNP יוצרים \"קצר\" פרוטוני עוקף-ATP synthase הממיר שריפת שומן לחום (הגנת קור מבוקרת ביילוד מול רעילות הרזיה קטלנית ב-DNP); ואלקליפילים מוכיחים שכימיוסמוזה פועלת גם על מפל Na⁺.",
+      "שניהם נועלים את החמצן במרכז heme a₃–Cu של קומפלקס IV ומפסיקים צריכת חמצן ושריפת דלקים לחלוטין כדי להגן על תאי השומן החום מפני התחממות מסוכנת ובלי לייצר ATP או חום כלל.",
+      "בשומן חום של יילודים פועל UCP רק כמשאבה אלקליפילית חוצת גולג׳י, ואילו חיידקים בסיסיים מנצלים בתסיסה את כוח ה-H⁺ ללא תלות בשרשרת ממברנלית או ביצירת פוטנציאל חשמלי.",
+      "מפריד 2,4-DNP מעכב את דימרי הסינטאז מבלי לפרוק את מפל הפרוטונים או להעלות את קצב שריפת החמצן, בעוד אלקליפילים אינם מסוגלים לייצר ATP מהפרש יוני ולוכדים רק NADH חופשי."
+    ],
+    "correctIndex": 0,
+    "explanation": "לפי PDF pp. 881–882, 909 (Problem 14–11), מפירוק הצימוד (Uncoupling), שרשרת הנשימה ממשיכה לצרוך דלק (O₂ ושומן) במלוא הקיטור בלי לבנות ATP — ולכן **2,4-DNP** גורם להתחממות יתר מסכנת-חיים וחסר ATP (Problem 14–11), בעוד **UCP** המבוקר ביונקים מפיץ חום בטוח. ומפל **Na⁺** באלקליפילים מדגים את אוניברסליות התיאוריה של מיטשל!",
+    "simpleReteach": "**התרה (UCP בשומן חום / 2,4-DNP) = דליפת H⁺ עוקפת-סינטאז ← צריכת שומן וייצור חום ללא ATP**; **חיידקים אלקליפילים** מוכיחים שכימיוסמוזה עובדת גם עם **Na⁺**.",
+    "tags": [
+      "Cell Biology",
+      "Mitochondria & Chloroplasts",
+      "Atp Production In Mitochondria"
+    ]
+  },
+  {
+    "id": "q_cell_ch14_new_09",
+    "subtopicId": "cell-biology-ch-14-chloroplasts-and-photosynthesis",
+    "chapterId": "cell-biology-ch-14",
+    "areaId": "cell-biology",
+    "difficulty": 3,
+    "question": "בהשוואת הארכיטקטורה של הכלורופלסט למיטוכונדריון (מעבר תוצרים ומפל הפרוטונים), והשוואת קיבוע הפחמן ב**צמחי C₃ מול C₄ (כגון תירס)** — מה מדויק?",
+    "options": [
+      "המעטפת הפנימית של הכלורופלסט נושאת קריסטות צפופות ומייצאת ATP ו-NADPH ישירות לציטוזול דרך נשא ADP/ATP, בעוד תילקואידי הגרנה חסרים מפל H⁺ יציב ונוטים לנטרל פוטוסינתזה.",
+      "בצמחי C₄, Rubisco מתרכז בתאי המזופיל החשופים לאוויר ומאיץ פוטורספירציה, בעוד מעגל קלווין מייצא סוכרוז דרך צריכת 3 ATP + 12 NADPH לכל שלוש מולקולות פחמן דו-חמצני בחום.",
+      "מעטפת הכלורופלסט הפנימית *אטומה* ל-ATP ו-NADPH (הנשארים בסטרומה לקלווין: 9 ATP + 6 NADPH → G3P על 3 CO₂, מול תילקואיד עם ΔpH של 2–3 יחידות); וב-C₄, מזופיל מזין Rubisco ב-CO₂ מרוכז ב-Bundle-sheath.",
+      "תגובות החושך מתרחשות בחלל התילקואיד החומצי (pH 5) כדי לפרק H₂O ו-O₂ בפוטורספירציה יצרנית הכופלת את מלאי הסטרומה של ATP, NADPH ושל חומצות האמינו המיוצאות לגרעין."
+    ],
+    "correctIndex": 2,
+    "explanation": "לפי PDF pp. 883–889, 895 (Figs. 14–38..14–43), ההבדל במעטפת הפנימית הוא מוקד מבלבל נפוץ: בניגוד למיטוכונדריון (המייצא ATP), **כלורופלסט מניע את תגובות החושך בתוך הסטרומה בלבד ומייצא החוצה סוכרים (G3P → סוכרוז)** (Fig. 14–43)! ב-C₄, השקעת ATP במזופיל מכפילה יעילות מים/פחמן בתנאי חום ויובש.",
+    "simpleReteach": "**מעטפת כלורופלסט אטומה ל-ATP/NADPH** (תילקואיד נפרד, מפל מבוסס-**ΔpH** ולא ΔV!); **Calvin (3 CO₂ + 9 ATP + 6 NADPH → G3P)**; **C₄** מרכז CO₂ ל-Bundle-sheath למניעת פוטורספירציה.",
+    "tags": [
+      "Cell Biology",
+      "Mitochondria & Chloroplasts",
+      "Chloroplasts And Photosynthesis"
+    ]
+  },
+  {
+    "id": "q_cell_ch14_new_10",
+    "subtopicId": "cell-biology-ch-14-chloroplasts-and-photosynthesis",
+    "chapterId": "cell-biology-ch-14",
+    "areaId": "cell-biology",
+    "difficulty": 3,
+    "question": "איזה רצף תנועה פועל ב-**Z-scheme**, מהו תפקיד **הזרימה המעגלית (Cyclic electron flow)** דרך PSI ו-Cyt b6-f, ומה ההבדל בין תנועת האנרגיה ב**אנטנה** לבין ה**היסטוריה האבולוציונית של חמצן וברזל ימי**?",
+    "options": [
+      "באנטנות עוברת אנרגיית *תהודה* ל-Special pair (+ קרוטנואידים); ב-Z-scheme: PSII(Mn₄Ca) → PQ → b6-f → pC → PSI(A₀) → Fd → FNR, זרימה מעגלית נותנת *ATP בלבד*, וציאנובקטריה חמצנו Fe²⁺ לפני O₂ (~2 מיליארד).",
+      "באנטנות זורמים אלקטרונים חופשיים מכלורופיל אחד לבא אחריו אל ה-Special pair; PSI מבקע מים ואחריו PSII מפחית ישירות NADP⁺ לסטרומה ללא תיווך של Ferredoxin, פלסטוקינון או אנזים ה-FNR.",
+      "כלורופיל A₀ (+1,270 mV) הוא מחמצן חזק הלוקח אלקטרונים מציאניד ואינו קיים ב-PSI, וזרימה מעגלית דרך PSII בלבד פולטת חמצן מוגבר ללא שאיבת פרוטונים לתוך חלל התילקואיד בכלורופלסטים.",
+      "לחיידקי גופרית ירוקים (H₂S) שלוש מערכות אור דומות לפירוק H₂O, וכך פליטת O₂ מציאנובקטריה לפני 3 מיליארד שנה מילאה מידית את האטמוספירה בחמצן חופשי מבלי לחמצן ברזל מומס בים."
+    ],
+    "correctIndex": 0,
+    "explanation": "לפי PDF pp. 889–899 (Figs. 14–46..14–56), חשוב להבדיל חד משמעית: **באנטנה עובר רק העירור (תהודה), ולא אלקטרונים!** הפרדת המטען קורה רק ב-**Special pair** של P680/P700. זרימה מעגלית מאזנת צורכי ATP גבוהים (9 ATP vs 6 NADPH בקלווין + סיוע ל-C4!). והעדות הגאולוגית של הברזל הימי (Fe²⁺ → Fe³⁺) מסבירה את הפער בן מעל מיליארד השנה בין פליטת ה-O₂ לעלייתו באוויר (Fig. 14–54).",
+    "simpleReteach": "**אנטנה = אנרגיית תהודה ללא אלקטרונים**; **Z-scheme: PSII (Mn₄Ca) → PQ → b6-f → pC → PSI (A₀ -1000 mV) → Fd → FNR (NADPH)**; **מעגלית (Fd → b6-f) = רק ATP**; ציאנובקטריה ← חמצון **Fe²⁺** ימי ← אטמוספירה מחמצנת.",
+    "tags": [
+      "Cell Biology",
+      "Mitochondria & Chloroplasts",
+      "Chloroplasts And Photosynthesis"
+    ]
+  },
+  {
+    "id": "q_cell_ch14_new_11",
+    "subtopicId": "cell-biology-ch-14-the-genetic-systems-of-mitochondria-and-chloroplasts",
+    "chapterId": "cell-biology-ch-14",
+    "areaId": "cell-biology",
+    "difficulty": 3,
+    "question": "מה מאפיין באופן ייחודי את **גנום ה-mtDNA האנושי (16,569 bp)** לעומת ה-**cpDNA של הכלורופלסט** — ביחס לקוד הגנטי, כמות ה-tRNAs, צפיפות הגנים, ומנגנון החלוקה של שני האברונים?",
+    "options": [
+      "ה-mtDNA האנושי עשיר באינטרונים ארוכים ומורכב מ-80% רצף לא-מקודד, והכלורופלסטים מחלקים את ממברנות המעטפת באמצעות טבעת Dynamin חיצונית המגויסת מהסטרומה ומגרעין התא הצמחי.",
+      "הכלורופלסטים חסרי עריכת RNA לחלוטין ומשתמשים רק ב-22 tRNAs עם קוד שונה (UGA=Trp), בעוד mtDNA מתרגם את כל החלבונים בעזרת fMet חיידקי ומתכווץ מבפנים דרך טבעת החלוקה של FtsZ.",
+      "כל חלבוני הכלורופלסט מקודדים בעותק הגנומי הפנימי ללא ייבוא מהגרעין, וה-mtDNA מייצא Cytochrome c לציטוזול רק לאחר ביצוע עריכת C → U בריבוזומים הדחוסים של המטריצה המיטוכונדריאלית.",
+      "mtDNA דחוס ללא רווחים, עם 22 tRNAs (\"2/3\" wobble; טריפנוזומים 0), קוד שונה (UGA=Trp, AGA/AGG=STOP) וחלוקת Dynamin מבחוץ; cpDNA (~80–90 חלבונים, ≥37 tRNAs, fMet) מתחלק ב-FtsZ מבפנים ועורך C → U."
+    ],
+    "correctIndex": 3,
+    "explanation": "לפי PDF pp. 901–905 (Figs. 14–58..14–61, Table 14–4), הגנום של הכלורופלסט נותר שמרני-פרוקריוטי בהרבה (בפרומוטרים, בריבוזום, ב-fMet, ב-FtsZ), אך קלט מן הפונדקאי **עריכת C → U**! ה-mtDNA איבד כמעט כל מרווח ובחר 2 out of 3 + קוד חלופי (Table 14–4).",
+    "simpleReteach": "**mtDNA (16.6 kb) = דחוס, 22 tRNA (\"2/3 wobble\"; טריפנוזום 0), UGA=Trp, חלוקת Dynamin מבחוץ**; **כלורופלסט = fMet, ≥37 tRNA, חלוקת FtsZ מבפנים + עריכת C → U**.",
+    "tags": [
+      "Cell Biology",
+      "Mitochondria & Chloroplasts",
+      "The Genetic Systems Of Mitochondria And Chloroplasts"
+    ]
+  },
+  {
+    "id": "q_cell_ch14_new_12",
+    "subtopicId": "cell-biology-ch-14-the-genetic-systems-of-mitochondria-and-chloroplasts",
+    "chapterId": "cell-biology-ch-14",
+    "areaId": "cell-biology",
+    "difficulty": 3,
+    "question": "לאישה מחלה מיטוכונדריאלית כתוצאה ממוטציית **mtDNA** (והיא הטרופלזמית), בעוד לאחיה גן פגום ב-Complex I שמקודד **בגנום הגרעיני** (Mendelian). איזה דפוס הורשה וביטוי קליני צפוי במשפחה, ומדוע מחלת ה-mtDNA אינה עוברת מהזרע לעובר?",
+    "options": [
+      "מוטציית ה-mtDNA תעבור מן הבנים לנכדיהם כיוון שתאי הזרע תורמים את רוב המיטוכונדריות לזיגוטה בזמן ההפריה, בעוד מוטציית Complex I הגרעינית אינה עוברת בהורשה מנדליאנית כלל אל הדור הבא.",
+      "mtDNA (×100 מוטציות) מורש אמהית לבנים ולבנות, אך *רק בנות* מורישות הלאה — בעוצמה משתנה מהטרופלזמיה והפרדה מיטוטית בשריר ומוח (mtDNA זרע מושמד באוטופגיה); והגן הגרעיני מורש מנדליאנית.",
+      "ביצית האם מכילה רק חמישה עותקי mtDNA ושיעור המוטציות במטריצה נמוך פי אלף מבגרעין בזכות תיקון קפדני, ולכן שני אחים מאותה משפחה יראו תמיד ביטוי קליני זהה ומאוזן לחלוטין.",
+      "הביצית הורסת באוטופגיה מתויגת-Ub את כל ה-mtDNA האימהי שלה מיד בהפריה כדי למנוע הטרופלזמיה וסיכון לשריר, וכך שני הליקויים בגן Complex I פועלים אך ורק בתורשה אימהית זהה."
+    ],
+    "correctIndex": 1,
+    "explanation": "לפי PDF pp. 905–907 (Figs. 14–62, 14–63), שילוב ה-ROS (פי 100 מוטציות), השמדת ה-mtDNA של הזרע (דיגרדציה בהבשלה + **אוטופגיה עם Ub** בביצית!), וההפרדה המיטוטית האקראית מסביר הן עקביות שושלת (\"רק בנות מורישות\") והן שונות קלינית גדולה בין אחים (Fig. 14–63) ומיקוד לשרירים ומוח!",
+    "simpleReteach": "**mtDNA (100× מוטציות) = הורשה אמהית בלבד (זרע נהרס ומושמד באוטופגיה)** ← **עובר לבנים ולבנות, רק בנות מורישות**, מגוון קליני לפי **הפרדה מיטוטית** (פוגע בעיקר ב**שריר ומוח**); **גן גרעיני = מנדליאני רגיל**.",
+    "tags": [
+      "Cell Biology",
+      "Mitochondria & Chloroplasts",
+      "The Genetic Systems Of Mitochondria And Chloroplasts"
+    ]
+  },
+  {
+    "id": "q_cell_ch15_new_01",
+    "subtopicId": "cell-biology-ch-15-principles-of-cell-signaling",
+    "chapterId": "cell-biology-ch-15",
+    "areaId": "cell-biology",
+    "difficulty": 3,
+    "question": "אצטילכולין (Acetylcholine) פועל על שריר לב (מאט דופק), על תאי בלוטת רוק (מגביר הפרשה), ועל שריר שלד (מכווץ), ומתחבר בכל תא לחלבוני בקרה מוגדרים. מה מסביר את השוני בשלוש התגובות, ואיזו הכללה נכונה לגבי תחומי המודולים המוכרים בגיוס האות?",
+    "options": [
+      "אצטילכולין נקשר בשלושת התאים לקולטני גרעין הומולוגיים ומשנה את קצב השעתוק דרך פוספטאזות של תחומי PH קושרי-פרולין, כשבשמרים כל הקינאזות הן טירוזין קינאזות.",
+      "קוצב הלב מגייס אך ורק קולטני RTK המזרחנים שיירי סרין בקרום, כיוון שתחומי SH2 מזהים פוספוסרינים ואינם נעזרים בתעלות יונים סינפטיות או באפקטורים תוך-תאיים.",
+      "קוצב לב ורוק מבטאים אותו GPCR בדיוק אך בעלי אפקטורים שונים (תלות בתא המטרה), ובשלד פועל קולטן יונוטרופי; SH2/PTB קושרים pTyr (אין Tyr-קינאזות בשמרים), SH3 פרולין, ו-PH פוספואינוזיטידים.",
+      "כל שלושת התאים מציגים תגובה אנדוקרינית איטית של שעות, מפני שאצטילכולין חוצה ממברנות כדי להפעיל ליגאזות גרעיניות תלויות-פרולין ותחומי PTB בתוך מעטפת הגרעין והנוקלאולוס."
+    ],
+    "correctIndex": 2,
+    "explanation": "לפי PDF pp. 916–922 (Figs. 15–5, 15–11, 15–47), התגובה תלויה במערך התוך-תאי של התא המקבל (קוצב לב vs בלוטת רוק חולקים אותה מולקולת קולטן GPCR; שריר השלד נושא קולטן יונוטרופי ניקוטיני!). השמרים חסרים טירוזין קינאזות (PDF p. 919), ותפקידם של SH2/PTB, SH3 ו-PH משויך במדויק.",
+    "simpleReteach": "**קוצב לב + רוק = אותו GPCR עם אפקטורים שונים**; **שלד = תעלת יונים אחרת**; **טירוזין קינאזות חסרות בשמרים**; **SH2/PTB = pTyr**, **SH3 = Pro-rich**, **PH = פוספואינוזיטידים**.",
+    "tags": [
+      "Cell Biology",
+      "Cell Signaling",
+      "Principles Of Cell Signaling"
+    ]
+  },
+  {
+    "id": "q_cell_ch15_new_02",
+    "subtopicId": "cell-biology-ch-15-principles-of-cell-signaling",
+    "chapterId": "cell-biology-ch-15",
+    "areaId": "cell-biology",
+    "difficulty": 3,
+    "question": "בניסוי על חלבוני אות X (t½ = 100 s) ו-Y (t½ = 10 s) ששניהם בריכוז יציב זהה לפני הגירוי (כמו בניסוי Fig. 15–15), ולאחר מכן בניסוי אוכלוסיית ביציות צפרדע מגורות בפרוגסטרון (Fig. 15–20) — אילו תופעות יימדדו במעבדה?",
+    "options": [
+      "חלבון Y (t½ קצר פי 10) כבה וגם *עולה* מהר פי 10 לשיווי המשקל החדש; ובביציות, משוב חיובי חזק יוצר תגובת הכל-או-כלום (0%/100%) שממוצע האוכלוסייה עלול להסוות כהדרגתית.",
+      "חלבון X האיטי מגיע למחצית עלייתו פי עשרה מהר יותר מ-Y כיוון שקצב הדעיכה מעכב את יצירתו, וכל ביצית יחידה מפעילה את קינאז ה-MAPK בהדרגה לרמת ביניים אחידה של 50%.",
+      "שני החלבונים X ו-Y מגיעים לשיאם בתוך חצי שנייה עקב דיפוזיה מואצת של CaMKII בפיגומים, ובאוכלוסיית הביציות כל התאים נתקעים במצב ביניים אחיד ללא סף תגובה.",
+      "הפעלת GAP מורידה את ריכוז ה-GTP בציטוזול לפי עשרה פחות מ-GDP כדי שמשוב שלילי עם השהיה קצרה יהפוך את התאים באופן בלתי-הפיך למסלול מוות תאי מתוכנת והדרגתי."
+    ],
+    "correctIndex": 0,
+    "explanation": "לפי PDF pp. 926–929 (Figs. 15–15, 15–20, Problems 15–11, 15–15), מחצית זמן ההגעה לריכוז היציב החדש שווה בדיוק לזמן מחצית החיים של המולקולה (Turnover קובע גם עלייה וגם ירידה!). התמונה הממוצעת ב-Pooled oocytes (Fig. 15–20A) עשויה להסתיר התנהגות בי-סטבילית מוחלטת (Single oocyte = 0 or 100%).",
+    "simpleReteach": "**Turnover קצר = עלייה *וגם* דעיכה מהירות יותר**; **משוב חיובי חזק = תגובת הכל-או-כלום (0%/100%) בכל תא יחיד**, שממוצע האוכלוסייה עלול להסוות כהדרגתית.",
+    "tags": [
+      "Cell Biology",
+      "Cell Signaling",
+      "Principles Of Cell Signaling"
+    ]
+  },
+  {
+    "id": "q_cell_ch15_new_03",
+    "subtopicId": "cell-biology-ch-15-signaling-through-g-protein-coupled-receptors",
+    "chapterId": "cell-biology-ch-15",
+    "areaId": "cell-biology",
+    "difficulty": 3,
+    "question": "חוקרת בודקת דגימת אפיתל מעי שטופלה ב**רעלן כולרה (Cholera toxin)** מול דגימה שטופלה ב**רעלן שעלת (Pertussis toxin)**, ובוחנת במקביל מוטציה המעכבת את החלבון **RGS** בתיאום קישור חלבון G. איזה תיאור מנגנוני מדויק?",
+    "options": [
+      "רעלן כולרה חוסם הידרוליזת GTP של Gαi ומונע הפרשת Cl⁻, בעוד רעלן שעלת מזרחן את RGS כדי לפרק PI(4,5)P₂ ולעודד היצמדות שלפוחיות קלתרין בממברנת המעי.",
+      "כולרה מדביק ADP-ribose ל-Gαs ונועל כ-GTP דולק (cAMP רצוף ואיבוד Cl⁻/מים); שעלת מדביק ADP-ribose ל-Gαi ומונע קישור לקולטן (תקוע כ-GDP); וחסר RGS (GAP) מאריך את ה-G.",
+      "שני הרעלנים חוסמים מבחוץ את אתר הליגנד של קולטני סרוטונין כדי למנוע עיגון שומני של תת-היחידה β בממברנת המעי הדק, במערכת השריר החלק ובקוצב של שריר הלב.",
+      "אנזים PKA מופעל ע״י מולקולת cAMP בודדת ומתנתק מהקרום בעקבות ביקוע קוולנטי של פיגומי AKAP בידי cAMP phosphodiesterase בעת זיהום חיידקי חריף במעי הדק."
+    ],
+    "correctIndex": 1,
+    "explanation": "לפי PDF pp. 933–936 (Figs. 15–23..15–27), ההבחנה ההפוכה בין כולרה (Gαs נתקע ב-**GTP דולק**) לשעלת (Gαi נתקע ב-**GDP מנותק מקולטן**) קלאסית ומדויקת; **RGS (~25 חלבונים) פועל כ-GAP לתת-יחידה α**.",
+    "simpleReteach": "**כולרה = ADP-ריבוזילציה של Gαs (תקוע ON עם GTP!)**; **שעלת = ADP-ריבוזילציה של Gαi (תקוע OFF כ-GDP)**; **RGS = GAP לתת-יחידה Gα**.",
+    "tags": [
+      "Cell Biology",
+      "Cell Signaling",
+      "Signaling Through G Protein Coupled Receptors"
+    ]
+  },
+  {
+    "id": "q_cell_ch15_new_04",
+    "subtopicId": "cell-biology-ch-15-signaling-through-g-protein-coupled-receptors",
+    "chapterId": "cell-biology-ch-15",
+    "areaId": "cell-biology",
+    "difficulty": 3,
+    "question": "בהשוואת האפקטים החשמליים והשליחיים ב**גלי הפריית ביצית ו-CaM-kinase II בסינפסות**, ב**תאי שריר הלב (Vagus / אצטילכולין)**, ובתא **קנה בעין האנושית (Rod photoreceptor)** המגיב להבזק אור — מה מתרחש?",
+    "options": [
+      "בקנה הראייה, אור מדליק Adenylyl cyclase להגדלת cAMP הפותח תעלות Na⁺ ליצירת דפולריזציה חדה, בדומה בדיוק לתאי הריח ולאפקט הוואגלי על קצב הלב וה-CICR.",
+      "בגירוי אצטילכולין מוסקריני בלב, Gαs סוגר את תעלות האשלגן ויוצר טכיקרדיה, ואילו CaMKII מופעל רק לאחר פירוק פרוטאוליטי בלתי-הפיך במערכת הגולג׳י התאית.",
+      "השליח IP₃ נשאר מעוגן בשכבה החיצונית של קרום הפלזמה לשחרור PKC לחוץ-תאי, בעוד Diacylglycerol נודד חופשי בציטוזול לפתיחת תעלות שחרור Ca²⁺ על ממברנת ה-ER.",
+      "Gq → PLCβ משחרר IP₃ ו-Ca²⁺ (CICR) ש-CaMKII (12 יחידות) רושם כזיכרון באוטופוספורילציה; בלב Gi פותח K⁺ ב-Gβγ; ובראייה (Transducin → PDE) ↓cGMP סוגר תעלות ויוצר היפרפולריזציה."
+    ],
+    "correctIndex": 3,
+    "explanation": "לפי PDF pp. 938–947 (Figs. 15–30..15–42), הנקודה הכפולה שמבלבלת לומדים (וסתירות הסיחים): (1) בריח (Golf) ה-cAMP *עולה* ו*פותח* תעלות (**דפולריזציה**), אך בראייה (Transducin) ה-cGMP *צונח* ו*סוגר* תעלות (**היפרפולריזציה**!); (2) מי שפותח תעלות K⁺ בלב הם ישירות תת-יחידות **Gβγ** (ולא Gα) של Gi!",
+    "simpleReteach": "**ריח = ↑cAMP ← פתיחת תעלות (דפולריזציה)** מול **ראייה בקנה = Transducin → cGMP PDE → ↓cGMP ← סגירת תעלות (היפרפולריזציה)**; **מוסקריני בלב = Gβγ פותח K⁺**; **CaMKII (12-מר)** מפענח תדרי Ca²⁺ באוטופוספורילציה.",
+    "tags": [
+      "Cell Biology",
+      "Cell Signaling",
+      "Signaling Through G Protein Coupled Receptors"
+    ]
+  },
+  {
+    "id": "q_cell_ch15_new_05",
+    "subtopicId": "cell-biology-ch-15-signaling-through-g-protein-coupled-receptors",
+    "chapterId": "cell-biology-ch-15",
+    "areaId": "cell-biology",
+    "difficulty": 3,
+    "question": "חולה לוקח **ניטרוגליצרין** לתעוקת חזה (Angina) או מעכב הפוספודיאסטראז **ויאגרה (Viagra)**; במקביל, חולה אחרת מפתחת סבילות לגירוי מתמשך דרך קולטני GPCR עקב פעולת **GRKs** ו-**Arrestin**. מה משותף ומפריד בשני המסלולים?",
+    "options": [
+      "גז NO מיוצר מפירוק גליצין באנדוזומים ופותח ישירות תעלות תלויות-cAMP בקרום הפלזמה של שריר חלק, בעוד Viagra מאיצה את cGMP phosphodiesterase לכיווץ מוגבר של כלי הדם.",
+      "החלבון Arrestin פועל כ-GEF הידרופובי הטוען GTP על תת-היחידה Gα של קולטנים ריקים ומגביר איתות לאורך האנדוזומים ללא זרחון מקדים של GRK או גיוס קלתרין.",
+      "ניטרוגליצרין מוסר NO לאטום ה-Fe באתר הפעיל של sGC ומעלה cGMP להרפיית כלי דם (Viagra מעכבת PDE); ו-GRK מזרחן Ser/Thr ב-GPCR לגייס Arrestin החוסם G ומגייס קלתרין (ואף מאותת באנדוזום).",
+      "הקינאז GRK מפרק קוולנטית את הזנב הציטוזולי של GPCR באנדוזומים, וכך מפעיל מחדש את Adenylyl cyclase להגדלת cGMP מבלי להזדקק לקשירת Arrestin או לחלבון G טרימרי."
+    ],
+    "correctIndex": 2,
+    "explanation": "לפי PDF pp. 947–950 (Figs. 15–41, 15–43), NO נוצר מ-**ארגינין** (eNOS/nNOS/iNOS), מפעיל **Guanylyl cyclase מסיס** להגדלת cGMP ולהרפיה, ו-Viagra משמרת את ה-cGMP כנגד PDE. חשוב לזכור שארסטין קושר רק קולטן מזורחן-GRK, עוצר גיוס חלבון G, מסייע באנדוציטוזה קלתרינית — ובניגוד למסלול הקלאסי, לעיתים גם מתניע איתות עצמאי מתוך האנדוזום!",
+    "simpleReteach": "**ניטרוגליצרין (NO) ← sGC → ↑cGMP ← הרפיה (Viagra מעכבת cGMP PDE)**; **GRK** מזרחנת GPCR מופעל ← **Arrestin** חוסם חלבון G ומכוון קלתרין (ולפעמים ממשיך לאותת מאנדוזום).",
+    "tags": [
+      "Cell Biology",
+      "Cell Signaling",
+      "Signaling Through G Protein Coupled Receptors"
+    ]
+  },
+  {
+    "id": "q_cell_ch15_new_06",
+    "subtopicId": "cell-biology-ch-15-signaling-through-enzyme-coupled-receptors",
+    "chapterId": "cell-biology-ch-15",
+    "areaId": "cell-biology",
+    "difficulty": 3,
+    "question": "בהבחנה בין הדלקת קולטן ה-EGF (EGFR) מול קולטני **PDGF** ו-אינסולין, ומדוע פגיעה באנזים **c-Cbl** מול פגיעה בשינוע הרטרוגרדי של שלפוחיות **NGF–TrkA** מובילות לתוצאות ביולוגיות הפוכות?",
+    "options": [
+      "קולטן EGFR פעיל תמידית כטרימר מצומד-Gi, ואובדן האנזים c-Cbl מוביל לחיסול מהיר של סיבי עצב בשל שפעול-יתר ופירוק קולטני Notch לאורך שלפוחיות האקסון.",
+      "בשונה מ-PDGF/אינסולין (זרחון-צולב, IRS1), דימר EGFR נדלק א-סימטרית (Activator → Receiver, אף בפסאודוקינאז); איבוד c-Cbl מונע פירוק RTK (סרטן), ו-NGF–TrkA מאותת רטרוגרדית באקסון.",
+      "אנדוציטוזת שלפוחיות NGF–TrkA באקסון מנתקת מידית כל איתות עוד לפני הגעתו לגוף תא העצב באמצעות דה-פוספורילציה של Ras-GTP והרס הקולטן בידי החלבון GAP.",
+      "החלבון המתווך Grb2 נקשר ל-Sos דרך תחום PTB של קולטן האינסולין וגורם ליוביקוויטינציה ולפירוק עצמי של דימר הקולטן וה-IRS1 באמצעות ליגאז ה-Ephexin של הממברנה."
+    ],
+    "correctIndex": 1,
+    "explanation": "לפי PDF pp. 951–956 (Figs. 15–45..15–48), מנגנון ה-Activator/Receiver של EGFR הוא יחיד מסוגו (כאשר תופעת הפסאודוקינאזות הפעילות-מכנית בולטת בבירור!). c-Cbl הוא הבלם השלילי (אובדנו = סרטן), בעוד הובלת אנדוזום **NGF–TrkA** לאורך האקסון מוכיחה שאנדוציטוזה עשויה דווקא *לשמר ולהעביר* אותות למרחקים!",
+    "simpleReteach": "**EGFR = דימר א-סימטרי אלוסטרי (Activator → Receiver)** בניגוד לזרחון-צולב קטליטי של PDGF/Insulin; **c-Cbl** מזרז הרס ליזוזומי של RTK (אובדן ← סרטן); **NGF–TrkA** מאותת למרחוק משלפוחיות אנדוציטוטיות.",
+    "tags": [
+      "Cell Biology",
+      "Cell Signaling",
+      "Signaling Through Enzyme Coupled Receptors"
+    ]
+  },
+  {
+    "id": "q_cell_ch15_new_07",
+    "subtopicId": "cell-biology-ch-15-signaling-through-enzyme-coupled-receptors",
+    "chapterId": "cell-biology-ch-15",
+    "areaId": "cell-biology",
+    "difficulty": 3,
+    "question": "בהבנת ציר ה-**PI 3-kinase – Akt – mTORC1**, אילו השלכות תאיות נגרמות ממוטציית אובדן-תפקוד ב-**PTEN**, מהו ההבדל הרפמיציני בין **mTORC1** ל-**mTORC2**, וכיצד מסלול זה דורש על פני הליזוזום *גם* חומצות אמינו וגם פקטור גדילה?",
+    "options": [
+      "מוטנט PTEN עוצר חלוקת תאים כי PLCγ חותכת מיידית את PI(3,4,5)P₃ ל-IP₃ בציטוזול; ובקומפלקסי הקינאז, mTORC2 רגישה לרפמיצין בעוד mTORC1 אטומה אליו לגמרי.",
+      "חומצות אמינו מפעילות בליזוזום את TSC המזרז הידרוליזת Rheb-GTP, ואילו PDK1 מזרחן את Bcl2 כדי לשלוח אותו לפירוק בפרוטאוזום ולאפופטוזיס מהירה של תאי הגידול.",
+      "קינאז Erk בציר ה-MAPK מפרק ישירות את PI(4,5)P₂ במעטפת הגרעין ומדליק את Gator1 לבלום לחלוטין שעתוק גנים מוקדמים מיידיים וגיוס של תחומי PH אל הממברנה.",
+      "PTEN הורס PIP₃ (אינו נחתך ב-PLC, חסרו → סרטן); mTORC2 (עמיד רפמיצין) + PDK1 מדליקים Akt (Bad → 14-3-3 → Bcl2); ובליזוזום mTORC1 (רגיש) דורשת Rag-GTP (חומצות אמינו) ו-Rheb-GTP (TSC)."
+    ],
+    "correctIndex": 3,
+    "explanation": "לפי PDF pp. 959–962 (Figs. 15–53..15–55), הפרדת **mTORC1 (raptor, רגיש לרפמיצין, ליזוזומלי)** מול **mTORC2 (rictor, עמיד לרפמיצין, ממברנת פלזמה על Akt)** והצמתים הכפולים בליזוזום (Rag-GTP של חומצות אמינו + Rheb-GTP של פקטורי גדילה) מתארים קואורדינציית גדילה בפירוט מושלם (כולל אי-חיתוך PIP₃ בידי PLC ודיכוי אפופטוזיס ב-Bad/14-3-3/Bcl2).",
+    "simpleReteach": "**PTEN** הורס PIP₃ (שאינו נחתך ב-PLC; אובדן ← סרטן); **mTORC2** (עמיד רפמיצין) + PDK1 מפעילים **Akt** (Bad → 14-3-3 → Bcl2); **mTORC1** (רגיש רפמיצין) דורש **גם חומצות אמינו (Rag-GTP) וגם גדילה (Akt/Erk חוסמים TSC ← Rheb-GTP)**.",
+    "tags": [
+      "Cell Biology",
+      "Cell Signaling",
+      "Signaling Through Enzyme Coupled Receptors"
+    ]
+  },
+  {
+    "id": "q_cell_ch15_new_08",
+    "subtopicId": "cell-biology-ch-15-signaling-through-enzyme-coupled-receptors",
+    "chapterId": "cell-biology-ch-15",
+    "areaId": "cell-biology",
+    "difficulty": 3,
+    "question": "מה מבדיל בין העברת האות המיידית ב**קולטני ציטוקינים (JAK–STAT)** לבין מסלול **על-משפחת TGFβ**, ובאיזה מנגנון ב-TGFβ התא קורא את עוצמת האות ומשכו ומווסת כיבוי?",
+    "options": [
+      "ציטוקינים מגייסים JAKs (Tyr) ל-STAT בדימרי SH2–pY; קולטני TGFβ הם Ser/Thr (Type II → I) המזרחנים R-Smad + Smad4 — קלתרין+SARA מדליקים, קוועולות+Smad7/Smurf מכבים, ודילוג גרעיני קורא מינון.",
+      "ב-JAK–STAT הקולטן עצמו נושא פעילות קינאז תלויית-Ser/Thr, ובמסלול TGFβ פקטורי STAT5 קושרים רצפי פרולין ב-SH3 ונשארים בציטוזול ללא כניסה לגרעין וללא דילוג בין המדורים.",
+      "אנדוציטוזת קולטן TGFβ בקוועולות יחד עם SARA מזרזת הפעלת Smad4 בממברנה, בעוד שלפוחיות קלתרין מגייסות את Smurf לפירוק הקולטן ורצפי הקשירה שלו באוטופגיה ליזוזומית.",
+      "המעכבים Smad7 ו-Smurf מפרקים את דימרי EGFR במטרה להשבית את האות של JAK2 בתוך מוקדי ההדבקה התאיים המתווכים על ידי אינטגרינים, שיירי pTyr והחלבון FAK בקרום הפלזמה."
+    ],
+    "correctIndex": 0,
+    "explanation": "לפי PDF pp. 963–967 (Figs. 15–57, 15–58), JAK–STAT עובד על **טירוזינים ותחום SH2 הדדי**, בעוד TGFβ (Type I/II) עובד על **סרין/תריאונין (R-Smads + Smad4)** ומראה משמעות מפוצלת לאנדוציטוזה (Clathrin/SARA מדליק vs Caveolae/Smurf משמיד)!",
+    "simpleReteach": "**ציטוקינים = JAK (Tyr) ← דימר SH2–pY של STAT**; **TGFβ = Type II → Type I (Ser/Thr) ← R-Smad + Smad4** (**קלתרין+SARA מדליק** מול **קוועולות+Smad7/Smurf משמיד**, ודילוג גרעיני קורא מינון ומשך).",
+    "tags": [
+      "Cell Biology",
+      "Cell Signaling",
+      "Signaling Through Enzyme Coupled Receptors"
+    ]
+  },
+  {
+    "id": "q_cell_ch15_new_09",
+    "subtopicId": "cell-biology-ch-15-alternative-signaling-routes-in-gene-regulation",
+    "chapterId": "cell-biology-ch-15",
+    "areaId": "cell-biology",
+    "difficulty": 3,
+    "question": "למרות השוני בצורת האקטיבציה של **Notch**, **Wnt** ו-**Hedgehog** בהתפתחות העוברית, מהו העיקרון המשותף לתוצאת השעתוק של שלושתם, ומהם התרחישים האופייניים בהפרת בקרתם בפתולוגיה אנושית (Alzheimer, סרטן המעי הגס, ו-Basal cell carcinoma)?",
+    "options": [
+      "שלושתם פועלים ע״י זרחון של פקטור NFκB בגרעין, ואילו ביקוע Notch ע״י GSK3 מונע פירוק ציליארי של β-catenin ואת הופעת תסמונת הציקלופיה ההתפתחותית בעוברי כבשים.",
+      "שלושתם מסיטים מדיכוי להפעלה: Notch (3 חיתוכים ← Rbpsuh, γ-secretase/Presenilin באלצהיימר); Wnt (APC ב-80% סרטני מעי מציל β-catenin מ-Groucho); ו-Hedgehog (Patched ב-BCC, ו-Cyclopamine על Smoothened).",
+      "במסלול Wnt, היעדר ליגנד מזרז תעתוק חופשי של β-catenin עם Groucho בלי סיוע של Axin, בעוד Patched מדליק תמידית את Smoothened גם ללא כולסטרול באבובית הגולג׳י התאית.",
+      "הקולטנים Notch ו-Frizzled חוסמים מבחוץ תעלות יונים בשערה הראשונית ללא ביקוע פרוטאוליטי משולש, בעוד התרופה Cyclopamine מזרחנת ישירות את Gli3 ליצירת שגשוג אפיתליאלי בעור."
+    ],
+    "correctIndex": 1,
+    "explanation": "לפי PDF pp. 967–973 (Figs. 15–59..15–62), העיקרון המשולש (היפוך משעתוק מדוכא למואץ) וההקשרים הקליניים החדים של שלושת המסלולים (Presenilin באלצהיימר; APC ב-80% מסרטני המעי הגס; Patched ב-BCC ו-Cyclopamine על Smoothened בציקלופיה/טיפול) מקושרים ישירות לטקסט.",
+    "simpleReteach": "**Notch (Presenilin/γ-secretase, Rbpsuh), Wnt (APC 80% סרטן מעי, Groucho), ו-Hedgehog (שערה ראשונית, Patched/Smoothened ו-Cyclopamine)** — כולם ממירים גני מטרה מ**דיכוי** ל**הפעלה**!",
+    "tags": [
+      "Cell Biology",
+      "Cell Signaling",
+      "Alternative Signaling Routes In Gene Regulation"
+    ]
+  },
+  {
+    "id": "q_cell_ch15_new_10",
+    "subtopicId": "cell-biology-ch-15-alternative-signaling-routes-in-gene-regulation",
+    "chapterId": "cell-biology-ch-15",
+    "areaId": "cell-biology",
+    "difficulty": 3,
+    "question": "מדוע חשיפה רצופה ל-**TNFα** מדליקה את \"גן B\" המאוחר בעוד שפולס קצר מדליק רק \"גן A\" במסלול **NFκB**, וממה נבנה השעון הצירקדי המרכזי הפועל **אפילו בתוך מבחנה** בציאנובקטריום Synechococcus elongatus לעומת זבוב הדרוזופילה?",
+    "options": [
+      "בחשיפה קצרה ל-TNFα, הקומפלקס NFκB מתמחזר לצמיתות ע״י האנזים Notum, ובציאנובקטריום השעון הצירקדי דורש שעתוק ותרגום מתמידים של החלבונים Tim ו-Per על גבי הריבוזומים.",
+      "קולטני גרעין של הורמון תירואיד מחזיקים מוטציית IκB קבועה ולעולם אינם מדכאים שעתוק בנוכחות ליגנד או חסרונו, ואילו קולטני ה-PPARs מפרקים את KaiC בתוך השערה הראשונית.",
+      "התת-יחידה NEMO של IKK משעתקת ישירות גני צמיחה מאוחרים במבחנה ללא מעורבות NFκB או IκBα, מיד כשחלבון KaiA מאותחל באור כחול בעזרת Cryptochrome של הדרוזופילה.",
+      "ב-NFκB, IKK הורס IκB ומשחרר NFκB המשעתק את IκBα עצמו: ב-TNFα רצוף IκBα נהרס שוב לתנודות המדליקות גן B; ושעון הציאנו במבחנה הוא KaiA/B/C + ATP (מול לולאת שעתוק Tim–Per ו-Cryptochrome בזבוב)."
+    ],
+    "correctIndex": 3,
+    "explanation": "לפי PDF pp. 973–979 (Figs. 15–63..15–68), תנודות NFκB הן הממחישות כיצד משוב שלילי (NFκB → ↑IκBα) מול פירוק רצוף (IKK) מקודד את *משך* החשיפה החיצונית בבחירת גנים (A vs A+B)! ושעון ה-KaiA/B/C של ציאנובקטריה מפורסם בתור הוכחה שקוצב 24h יכול לפעול **ללא שעתוק/תרגום כלל** (רק 3 חלבונים + ATP!).",
+    "simpleReteach": "**TNFα ממושך ← תנודות NFκB ↔ IκBα** (הדלקת גן A + B המאוחר); **שעון דרוזופילה = שעתוק (Tim–Per, אור→Cryptochrome)** מול **שעון ציאנובקטריה = פוסט-תרגומי במבחנה (KaiA/B/C + ATP)**.",
+    "tags": [
+      "Cell Biology",
+      "Cell Signaling",
+      "Alternative Signaling Routes In Gene Regulation"
+    ]
+  },
+  {
+    "id": "q_cell_ch15_new_11",
+    "subtopicId": "cell-biology-ch-15-signaling-in-plants",
+    "chapterId": "cell-biology-ch-15",
+    "areaId": "cell-biology",
+    "difficulty": 3,
+    "question": "למרות שצמחים ובעלי חיים התפתחו באופן עצמאי לרב-תאיות מאב משותף חד-תאי (בעוד פטריות קרובות בהרבה לחיות מצמחים), אילו משפחות קולטנים ומסלולים **נעדרים בצמחים פורחים**, ומה מייחד את **מסלול האתילן ב-ER** מול הורמון הסטרואיד הצמחי **ברסינוסטרואיד**?",
+    "options": [
+      "צמחים חסרים קולטני גרעין הומולוגיים, cAMP, JAK/STAT, TGFβ, Notch, Wnt, Hh (RTKs נדירים ← מעל 300 קינאזות Ser/Thr כ-Bri1 מבחוץ); אתילן ב-ER: ריק מדליק CTR1 להרס EIN3, אתילן משחררו.",
+      "צמחים פורחים מסתמכים על מסלולי cAMP, JAK–STAT, Wnt ו-RTKs דומיננטיים להעברת אותות, בעוד גז האתילן נקשר ישירות לקולטן שטח מסוג Bri1 כדי להפעיל את CTR1 במיטוכונדריה התאית.",
+      "סטרואידים צמחיים (ברסינוסטרואידים) חודרים דרך ממברנת הפלזמה וקולטני גרעין הומולוגיים לפרוגסטרון, ואתילן מדליק קולטני GPCR בקרום הפלזמה לשפעול אקטיבי של פירוק EIN3 בפרוטאוזום.",
+      "למעשה פטריות קרובות אבולוציונית לצמחים פורחים יותר מאשר לבעלי חיים, וכל הורמוני הצמח — כולל אתילן ואוקסין — פועלים דרך חיתוך פרוטאוליטי בלתי-הפיך של שומנים דו-שכבתיים."
+    ],
+    "correctIndex": 0,
+    "explanation": "לפי PDF pp. 979–982 (Figs. 15–69..15–71, Problems 15–5, 15–17), שני היפוכי החשיבה הצמחיים קלאסיים: (א) **סטרואיד צמחי (Brassinosteroid)** פועל דווקא על קולטן **שטח (Bri1 LRR-Ser/Thr kinase)** ולא קולטן גרעיני (למעשה קולטני גרעין הומולוגיים נעדרים בצמחים!); (ב) **אתילן** ממוקם ב-**ER**, וריק = פעיל (CTR1 הורס EIN3), מלא = כבוי (EIN3 פעיל!).",
+    "simpleReteach": "**בצמחים חסרים cAMP, Nuclear receptors, JAK/STAT/Wnt/Notch/Hh/TGFβ וכמעט RTKs ← במקומם LRR Ser/Thr (Bri1 לסטרואידים!)**; **אתילן (ER)**: **ריק = מדכא (CTR1 ← הרס EIN3), אתילן = משתיק קולטן ושומר EIN3**.",
+    "tags": [
+      "Cell Biology",
+      "Cell Signaling",
+      "Signaling In Plants"
+    ]
+  },
+  {
+    "id": "q_cell_ch15_new_12",
+    "subtopicId": "cell-biology-ch-15-signaling-in-plants",
+    "chapterId": "cell-biology-ch-15",
+    "areaId": "cell-biology",
+    "difficulty": 3,
+    "question": "כששורש צמח מוטה אופקית ב-90°, כיצד תנועת ההורמון **אוקסין (Auxin)** מכוונת אותו בחזרה מטה (Gravitropism), ומה מאפיין את שלוש משפחות ה**פוטופרוטאינים (Phytochrome, Phototropin, Cryptochrome)**?",
+    "options": [
+      "אוקסין מזרז ישירות את חיתוך Notch בתאי כובע השורש להאצת התארכות בצד התחתון של השורש והטייתו מטה, ואילו חלבוני Cryptochrome מבצעים תיקון שברי DNA בחיות יבשתיות ובשמרים בלבד.",
+      "קולטני האור Phytochromes שכיחים בכבד האנושי ומתהפכים בקליטת אור אולטרה-סגול כדי להמיר את נשאי האוקסין הסטטיים בחזרה לצורתם הפסיבית בתוך הסטרומה של הכלורופלסט והתילקואיד.",
+      "אוקסין (קולטן לא-הומולוגי המפרק Aux/IAA לשחרור ARF) מופנה לתחתית השורש ושם *מעכב* התארכות; Phytochrome (צמחים בלבד) = *אדום/תת-אדום*, Phototropin ו-Cryptochrome = *כחול* (ללא תיקון DNA).",
+      "נשאי הייצוא של אוקסין מעוגנים קוולנטית בקיר התא ואינם ניתנים להזזה, בעוד Phototropin רגיש לתת-אדום ומכוון את תנועת המיטוכונדריות בצמחים דו-פסיגיים ללא תיווך ממברנלי של קולטנים."
+    ],
+    "correctIndex": 2,
+    "explanation": "לפי PDF pp. 982–985 (Figs. 15–72..15–74), פרדוקס השורש חשוב להבנה: בשורש אוקסין **מעכב** התארכות (בניגוד לגבעול/פוטוטרופיזם!), ולכן הפניית אוקסין לצד *התחתון* מאיטה אותו ומעקלת את הקצה מטה (Fig. 15–73)! והדקדוק בפוטופרוטאינים: **Phytochrome** (צמחים ואצות בלבד, אדום/תת-אדום); **Phototropin** + **Cryptochrome** (אור כחול; קריפטוכרום משותף לשעוני בעלי חיים ואיבד תיקון DNA של פוטוליאז).",
+    "simpleReteach": "**אוקסין (Aux/IAA לפרוטאוזום → ARF)**: הסטת נשאי ייצוא מכוונת לתחתית השורש ושם אוקסין **מעכב התארכות** ← השורש מתעגל מטה; **Phytochrome = אדום/תת-אדום (צמחים בלבד)**; **Phototropin & Cryptochrome = כחול** (Cryptochrome בשעונים בלי תיקון UV).",
+    "tags": [
+      "Cell Biology",
+      "Cell Signaling",
+      "Signaling In Plants"
     ]
   }
 ]

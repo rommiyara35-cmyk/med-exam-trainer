@@ -879,31 +879,41 @@ function formatRTL(str, accentBold = false) {
   });
   // Wrap LTR tokens using Private Use Area codepoints (\uE100-\uE4FF)
   const bdiPlaceholders = [];
-  const saveBdi = (content) => {
+  const saveBdi = (content, nowrap = false) => {
     const idx = bdiPlaceholders.length;
-    bdiPlaceholders.push(`<bdi dir="ltr">${content}</bdi>`);
+    bdiPlaceholders.push(`<bdi dir="ltr"${nowrap ? ' style="white-space:nowrap"' : ''}>${content}</bdi>`);
     return String.fromCharCode(0xE100 + idx);
   };
-  // 1. Render and wrap LaTeX math ($...$ or $$...$$) in <bdi dir="ltr">
-  s = s.replace(/\$\$[^$]+\$\$|\$[^$]+\$/g, m => saveBdi(renderLatexInline(m)));
-  // 2. Wrap parenthesized expressions that contain no Hebrew characters and have Latin/digits/symbols
-  s = s.replace(/\(([^()\u0590-\u05FF\uE000-\uE4FF]*[A-Za-z0-9α-ωΑ-ΩΔ±+\-/%][^()\u0590-\u05FF\uE000-\uE4FF]*)\)/g, m => saveBdi(m));
-  // 3. Wrap signed numbers with units/symbols (e.g. -70mV, -70 mV, +30mV) when preceded by space/start/paren
-  s = s.replace(/(^|[\s(])([+-]\d+(?:\.\d+)?\s*(?:mV|mM|µM|nM|pM|kDa|Da|nm|µm|mm|cm|mL|dL|L|mg|g|kg|kcal|kJ|mol|mmol|µmol|s|ms|Hz|%|°C)(?:\/[A-Za-z]+)?)/g,
+  // 1. Render and wrap LaTeX math ($...$ or $$...$$) in <bdi dir="ltr"> (keep short inline math unbroken across lines)
+  s = s.replace(/\$\$[^$]+\$\$|\$[^$]+\$/g, m => saveBdi(renderLatexInline(m), m.length <= 65 && !m.startsWith('$$')));
+  // 2. Wrap parenthesized pure-LTR expressions (supporting 1 level of balanced inner parens, skipping PI(4,5)P2 and n(0.096))
+  s = s.replace(/(?:^|(?<=[\s,:;→←↔\-–]))\((?:[^()\u0590-\u05FF\uE000-\uE0FF]|\([^()\u0590-\u05FF\uE000-\uE0FF]*\))*\)/g, m => {
+    const inner = m.slice(1, -1);
+    return /[A-Za-z0-9α-ωΑ-ΩΔ¹²³⁰-⁹₀-₉ᵢ\u00BC-\u00BE\uE100-\uE4FF±+\-/%]/.test(inner) ? saveBdi(m) : m;
+  });
+  // 1b. Wrap standalone chemical/lipid formulas with parenthesized indices (e.g., PI(4,5)P₂) and bracketed ratios ([ATP]/[ADP][Pᵢ])
+  s = s.replace(/(?:^|(?<=[\s(\[\/\-–,]))[A-Za-z][A-Za-z0-9]*\([0-9,]+\)[A-Za-z0-9¹²³₀-₉⁰-⁹ᵢ⁺⁻]*/g, m => saveBdi(m));
+  s = s.replace(/\[[A-Za-zα-ωΑ-ΩΔ][A-Za-z0-9α-ωΑ-ΩΔ¹²³₀-₉⁰-⁹ᵢ⁺⁻]*\](?:\/?\[[A-Za-zα-ωΑ-ΩΔ][A-Za-z0-9α-ωΑ-ΩΔ¹²³₀-₉⁰-⁹ᵢ⁺⁻]*\])*/g, m => saveBdi(m));
+  // 1c. Wrap compact inline equations/assignments with numbers/ranges or parenthesized factors (e.g., ΔG₀ = -n(0.096)ΔE'₀)
+  s = s.replace(/[A-Za-zα-ωΑ-ΩΔ][A-Za-z0-9α-ωΑ-ΩΔ¹²³₀-₉⁰-⁹ᵢ⁺⁻′'’]*\s*[=≈]\s*(?:[+-]?\d+(?:\.\d+)?(?:\.\.[+-]?\d+(?:\.\d+)?)?(?:\s*(?:kJ\/mole?|kcal\/mole?|mV|mM|µM|nM|pM|kDa|Da|nm|µm|mm|cm|mL|dL|L|mg|g|kg|mmol|µmol|s|ms|Hz|%|°C|°|rpm))?|[+-]?[A-Za-zα-ωΑ-ΩΔ][A-Za-z0-9α-ωΑ-ΩΔ¹²³⁰-⁹₀-₉ᵢ⁺⁻′'’]*(?:\([0-9.]+\)[A-Za-z0-9α-ωΑ-ΩΔ¹²³⁰-⁹₀-₉ᵢ⁺⁻′'’]*)?)/g, m => saveBdi(m));
+  // 3. Wrap signed numbers or ranges (with or without trailing unit) when preceded by start/space/paren/bracket/eq/comma/arrow
+  s = s.replace(/(^|[\s(\[=→←:,])([+-]\d+(?:\.\d+)?(?:\.\.[+-]?\d+(?:\.\d+)?)?(?:\s*(?:mV|mM|µM|nM|pM|kDa|Da|nm|µm|mm|cm|mL|dL|L|mg|g|kg|kcal|kJ|mol|mmol|µmol|s|ms|Hz|%|°C|°)(?:\/[A-Za-z0-9]+)?)?)/g,
     (m, pre, token) => pre + saveBdi(token));
-  // 4. Wrap English/Latin/scientific/numeric-unit phrases (excluding Hebrew characters and PUA placeholders)
-  s = s.replace(/[A-Za-zα-ωΑ-ΩΔ][A-Za-z0-9α-ωΑ-ΩΔ₂₃₄⁺⁻°'’\-\/.,+:;]*(\s+[A-Za-z0-9α-ωΑ-ΩΔ₂₃₄⁺⁻°'’\-\/.,+:;]+)*|\d+(?:[.,]\d+)?(?:\s*(?:mV|mM|µM|nM|pM|kDa|Da|nm|µm|mm|cm|mL|dL|L|mg|g|kg|kcal|kJ|mol|mmol|µmol|s|ms|Hz|%|°C|טור|mmHg)(?:\/[A-Za-z0-9]+)?)/g,
+  // 4. Wrap English/Latin/scientific/numeric-unit phrases (including Unicode sub/superscripts, vulgar fractions t½, tight arrows, and numeric ratios like 2.5/NADH)
+  s = s.replace(/(?:[~≤≥]?\d+(?:[.,]\d+)?(?:\s*\/\s*|\s+(?=[A-Za-zα-ωΑ-ΩΔ])))?[A-Za-zα-ωΑ-ΩΔ][A-Za-z0-9α-ωΑ-ΩΔ¹²³₀-₉⁰-⁹ᵢ⁺⁻\u00BC-\u00BE•°′'’\-\–\/↔→←⇌.,+:;]*(\s+[A-Za-z0-9α-ωΑ-ΩΔ¹²³₀-₉⁰-⁹ᵢ⁺⁻\u00BC-\u00BE•°′'’\-\–\/↔→←⇌.,+:;]+)*|~?\d+(?:[.,]\d+)?(?:\s*(?:mV|mM|µM|nM|pM|kDa|Da|nm|µm|mm|cm|mL|dL|L|mg|g|kg|kcal|kJ|mol|mmol|µmol|s|ms|Hz|%|°C|°|טור|mmHg)(?:\/[A-Za-z0-9]+)?)?/g,
     m => {
-      // Keep trailing sentence punctuation (period/comma/colon/semicolon) outside <bdi> so RTL sentence flow stays natural
-      const trailMatch = m.match(/([.,:;]+)$/);
+      // Keep trailing sentence punctuation/hyphens and trailing " +" outside <bdi>, while preserving radical O₂•–
+      const trailMatch = m.match(/((?:(?<!•)[\-–]|[.,:;])+|\s+\+)$/);
       if (trailMatch) {
         const core = m.slice(0, -trailMatch[1].length);
         return core ? saveBdi(core) + trailMatch[1] : m;
       }
       return saveBdi(m);
     });
-  // Restore BDI placeholders
-  s = s.replace(/[\uE100-\uE4FF]/g, ch => bdiPlaceholders[ch.charCodeAt(0) - 0xE100] ?? ch);
+  // Restore BDI placeholders (loop in case an outer paren placeholder contains an inner math placeholder)
+  for (let pass = 0; pass < 4 && /[\uE100-\uE4FF]/.test(s); pass++) {
+    s = s.replace(/[\uE100-\uE4FF]/g, ch => bdiPlaceholders[ch.charCodeAt(0) - 0xE100] ?? ch);
+  }
   // Restore bold placeholders with recursive formatRTL on inner content
   s = s.replace(/[\uE000-\uE0FF]/g, ch => {
     const inner = boldPlaceholders[ch.charCodeAt(0) - 0xE000] ?? '';
@@ -1547,6 +1557,10 @@ const ACTIVE_LEARN_AUDIT = {
     'lesson_molecular-biology-ch-06',
     'lesson_molecular-biology-ch-07',
     'lesson_cell-biology-ch-10',
+    'lesson_cell-biology-ch-12',
+    'lesson_cell-biology-ch-13',
+    'lesson_cell-biology-ch-14',
+    'lesson_cell-biology-ch-15',
     'lesson_cell-biology-ch-16',
     'lesson_cell-biology-ch-18',
     'lesson_physiology-ch-01',
@@ -1576,10 +1590,6 @@ const ACTIVE_LEARN_AUDIT = {
     'lesson_molecular-biology-ch-04',
     'lesson_molecular-biology-ch-08',
     'lesson_molecular-biology-ch-09',
-    'lesson_cell-biology-ch-12',
-    'lesson_cell-biology-ch-13',
-    'lesson_cell-biology-ch-14',
-    'lesson_cell-biology-ch-15',
     'lesson_cell-biology-ch-17'
   ]
 };
@@ -11302,10 +11312,12 @@ function renderSbsSpecDiagramSVG(diagramId, spec) {
 function getStepByStepDiagramSVG(diagramId) {
   const fitTxt = (str, maxW, baseFs) => {
     const s = String(str || '').replace(/<[^>]+>/g, '');
-    const estW = s.length * baseFs * 0.62;
+    const isHeb = /[\u0590-\u05FF]/.test(s);
+    const estW = s.length * baseFs * (isHeb ? 0.56 : 0.62);
     if (estW <= maxW) return `font-size="${baseFs}"`;
-    const scaled = Math.max(6.6, +(baseFs * (maxW / estW)).toFixed(1));
-    return `font-size="${scaled}" textLength="${maxW}" lengthAdjust="spacingAndGlyphs"`;
+    const scaled = Math.max(isHeb ? 5.0 : 6.6, +(baseFs * (maxW / estW)).toFixed(1));
+    // Never emit textLength/lengthAdjust on Hebrew/mixed RTL <text>: Chromium reverses <tspan> clause order when textLength is set
+    return isHeb ? `font-size="${scaled}"` : `font-size="${scaled}" textLength="${maxW}" lengthAdjust="spacingAndGlyphs"`;
   };
 
   if (window.WAVE_DIAGRAM_RENDERERS && typeof window.WAVE_DIAGRAM_RENDERERS[diagramId] === 'function') {
