@@ -7,13 +7,13 @@ window.WAVE_DIAGRAM_RENDERERS = {
     return `
       <svg viewBox="0 0 330 175" role="img" aria-label="מערכת מאזן המים הפתוחה בבקרת היפותלמוס">
         <rect x="6" y="6" width="318" height="163" rx="12" fill="var(--surface)" stroke="var(--sep)" stroke-width="1"/>
-        <text x="165" y="21" text-anchor="middle" ${fitTxt('הומאוסטזיס ומאזן מים פתוח (Steady-State, Fig. 2.1)', 296, 9.8)} font-weight="800" fill="var(--label2)">הומאוסטזיס ומאזן מים פתוח (Steady-State, Fig. 2.1)</text>
+ <text x="165" y="21" text-anchor="middle" ${fitTxt('הומאוסטזיס ומאזן מים פתוח (Steady-State)', 296, 9.8)} font-weight="800" fill="var(--label2)">הומאוסטזיס ומאזן מים פתוח (Steady-State)</text>
 
         <rect x="206" y="29" width="108" height="58" rx="8" fill="var(--surface2)" stroke="var(--success)" stroke-width="1.3"/>
         <text x="260" y="43" text-anchor="middle" ${fitTxt('כניסה (Input)', 96, 8.8)} font-weight="800" fill="var(--success)">כניסה (Input)</text>
         <text x="260" y="57" text-anchor="middle" ${fitTxt('מזון + מטבוליזם (לא מבוקר)', 98, 7.6)} font-weight="600" fill="var(--label2)">מזון + מטבוליזם (לא מבוקר)</text>
         <rect x="212" y="63" width="96" height="18" rx="5" fill="var(--tint-success)"/>
-        <text x="260" y="75" text-anchor="middle" ${fitTxt('שתייה (צמא — מבוקר ✓)', 90, 7.8)} font-weight="800" fill="var(--success)">שתייה (צמא — מבוקר ✓)</text>
+        <text x="260" y="75" text-anchor="middle" ${fitTxt('שתייה (צמא ✓)', 82, 7.4)} font-weight="800" fill="var(--success)">שתייה (צמא ✓)</text>
 
         <rect x="116" y="29" width="80" height="58" rx="8" fill="var(--tint-accent)" stroke="var(--accent)" stroke-width="1.4"/>
         <text x="156" y="44" text-anchor="middle" ${fitTxt('מאגר גוף', 72, 8.8)} font-weight="800" fill="var(--accent)">מאגר גוף</text>
@@ -25,7 +25,7 @@ window.WAVE_DIAGRAM_RENDERERS = {
         <text x="61" y="43" text-anchor="middle" ${fitTxt('יציאה (Output)', 80, 8.8)} font-weight="800" fill="var(--danger)">יציאה (Output)</text>
         <text x="61" y="56" text-anchor="middle" ${fitTxt('ריאות, זיעה, צואה', 82, 7.4)} font-weight="600" fill="var(--label2)">ריאות, זיעה, צואה</text>
         <rect x="21" y="63" width="80" height="18" rx="5" fill="var(--tint-danger)"/>
-        <text x="61" y="75" text-anchor="middle" ${fitTxt('שתן (ADH — מבוקר ✓)', 76, 7.4)} font-weight="800" fill="var(--danger)">שתן (ADH — מבוקר ✓)</text>
+        <text x="61" y="75" text-anchor="middle" ${fitTxt('שתן (ADH ✓)', 70, 7.2)} font-weight="800" fill="var(--danger)">שתן (ADH ✓)</text>
 
         <line x1="205" y1="58" x2="197" y2="58" stroke="var(--success)" stroke-width="2"/>
         <line x1="115" y1="58" x2="107" y2="58" stroke="var(--danger)" stroke-width="2"/>
@@ -81,7 +81,7 @@ window.WAVE_DIAGRAM_RENDERERS = {
     return `
       <svg viewBox="0 0 330 175" role="img" aria-label="משוואת המוליכות המשוקללת וקליניקה של אשלגן">
         <rect x="6" y="6" width="318" height="163" rx="12" fill="var(--surface)" stroke="var(--sep)" stroke-width="1"/>
-        <text x="165" y="21" text-anchor="middle" ${fitTxt('משוואת המוליכות המשוקללת (Eq. 2.7) והשפעת [K⁺]ₒ (Fig. 2.4)', 296, 9.6)} font-weight="800" fill="var(--label2)">משוואת המוליכות המשוקללת (Eq. 2.7) והשפעת [K⁺]ₒ (Fig. 2.4)</text>
+ <text x="165" y="21" text-anchor="middle" ${fitTxt('משוואת המוליכות המשוקללת והשפעת [K⁺]ₒ', 296, 9.6)} font-weight="800" fill="var(--label2)">משוואת המוליכות המשוקללת והשפעת [K⁺]ₒ</text>
 
         <rect x="18" y="29" width="294" height="58" rx="8" fill="var(--surface2)" stroke="var(--accent)" stroke-width="1.2"/>
         <line x1="40" y1="62" x2="290" y2="62" stroke="var(--label3)" stroke-width="2.5" stroke-linecap="round"/>
@@ -114,7 +114,7 @@ window.WAVE_DIAGRAM_RENDERERS = {
     return `
       <svg viewBox="0 0 330 175" role="img" aria-label="אפקט Gibbs-Donnan, RVD, RVI ודמיאלינציה אוסמוטית">
         <rect x="6" y="6" width="318" height="163" rx="12" fill="var(--surface)" stroke="var(--sep)" stroke-width="1"/>
-        <text x="165" y="21" text-anchor="middle" ${fitTxt('ויסות נפח התא: Gibbs-Donnan (איזוטוני), RVD ו-RVI (Figs. 2.6–2.7)', 298, 9.5)} font-weight="800" fill="var(--label2)">ויסות נפח התא: Gibbs-Donnan (איזוטוני), RVD ו-RVI (Figs. 2.6–2.7)</text>
+ <text x="165" y="21" text-anchor="middle" ${fitTxt('ויסות נפח התא: Gibbs-Donnan (איזוטוני), RVD ו-RVI', 298, 9.5)} font-weight="800" fill="var(--label2)">ויסות נפח התא: Gibbs-Donnan (איזוטוני), RVD ו-RVI</text>
 
         <rect x="218" y="30" width="96" height="82" rx="8" fill="var(--tint-warning)" stroke="var(--warning)" stroke-width="1.2"/>
         <text x="266" y="45" text-anchor="middle" ${fitTxt('בסביבה איזוטונית', 88, 8.1)} font-weight="800" fill="var(--warning)">בסביבה איזוטונית</text>
@@ -176,7 +176,7 @@ window.WAVE_DIAGRAM_RENDERERS = {
     return `
       <svg viewBox="0 0 330 175" role="img" aria-label="מדורי הנוירון והתפלגות אברונים ותעלות">
         <rect x="6" y="6" width="318" height="163" rx="12" fill="var(--surface)" stroke="var(--sep)" stroke-width="1"/>
-        <text x="165" y="21" text-anchor="middle" ${fitTxt('התמחות מדורי הנוירון: דנדריטים, Soma ואקסון (Fig. 4.1)', 296, 9.8)} font-weight="800" fill="var(--label2)">התמחות מדורי הנוירון: דנדריטים, Soma ואקסון (Fig. 4.1)</text>
+ <text x="165" y="21" text-anchor="middle" ${fitTxt('התמחות מדורי הנוירון: דנדריטים, Soma ואקסון', 296, 9.8)} font-weight="800" fill="var(--label2)">התמחות מדורי הנוירון: דנדריטים, Soma ואקסון</text>
 
         <rect x="218" y="31" width="96" height="106" rx="8" fill="var(--tint-accent)" stroke="var(--accent)" stroke-width="1.3"/>
         <text x="266" y="46" text-anchor="middle" ${fitTxt('דנדריטים + Spines', 88, 8.4)} font-weight="800" fill="var(--accent)">דנדריטים + Spines</text>
@@ -211,7 +211,7 @@ window.WAVE_DIAGRAM_RENDERERS = {
     return `
       <svg viewBox="0 0 330 175" role="img" aria-label="הובלה אקסונלית מהירה עם קינזין ודינאין מול איטית">
         <rect x="6" y="6" width="318" height="163" rx="12" fill="var(--surface)" stroke="var(--sep)" stroke-width="1"/>
-        <text x="165" y="21" text-anchor="middle" ${fitTxt('הובלה אקסונלית על מיקרוטובולים (תלוית ATP + Ca²⁺, Fig. 4.3)', 296, 9.5)} font-weight="800" fill="var(--label2)">הובלה אקסונלית על מיקרוטובולים (תלוית ATP + Ca²⁺, Fig. 4.3)</text>
+ <text x="165" y="21" text-anchor="middle" ${fitTxt('הובלה אקסונלית על מיקרוטובולים (תלוית ATP + Ca²⁺)', 296, 9.5)} font-weight="800" fill="var(--label2)">הובלה אקסונלית על מיקרוטובולים (תלוית ATP + Ca²⁺)</text>
 
         <rect x="248" y="34" width="66" height="86" rx="8" fill="var(--tint-accent)" stroke="var(--accent)" stroke-width="1.2"/>
         <text x="281" y="75" text-anchor="middle" ${fitTxt('Soma', 58, 9.5)} font-weight="800" fill="var(--accent)">Soma</text>
@@ -243,7 +243,7 @@ window.WAVE_DIAGRAM_RENDERERS = {
     return `
       <svg viewBox="0 0 330 175" role="img" aria-label="תאי גלייה לא-מיאליניים ב-CNS">
         <rect x="6" y="6" width="318" height="163" rx="12" fill="var(--surface)" stroke="var(--sep)" stroke-width="1"/>
-        <text x="165" y="21" text-anchor="middle" ${fitTxt('תאי גלייה ב-CNS (פי 4–10 מהנוירונים: 10¹³ מול 10¹², Fig. 4.4)', 298, 9.5)} font-weight="800" fill="var(--label2)">תאי גלייה ב-CNS (פי 4–10 מהנוירונים: 10¹³ מול 10¹², Fig. 4.4)</text>
+ <text x="165" y="21" text-anchor="middle" ${fitTxt('תאי גלייה ב-CNS (פי 4–10 מהנוירונים: 10¹³ מול 10¹²)', 298, 9.5)} font-weight="800" fill="var(--label2)">תאי גלייה ב-CNS (פי 4–10 מהנוירונים: 10¹³ מול 10¹²)</text>
 
         <rect x="206" y="30" width="108" height="96" rx="8" fill="var(--tint-success)" stroke="var(--success)" stroke-width="1.3"/>
         <text x="260" y="45" text-anchor="middle" ${fitTxt('אסטרוציטים (Astrocytes)', 98, 8.2)} font-weight="800" fill="var(--success)">אסטרוציטים (Astrocytes)</text>
@@ -279,7 +279,7 @@ window.WAVE_DIAGRAM_RENDERERS = {
     return `
       <svg viewBox="0 0 330 175" role="img" aria-label="השוואת אוליגודנדרוציט ב-CNS מול תא שוואן ו-Remak bundle ב-PNS">
         <rect x="6" y="6" width="318" height="163" rx="12" fill="var(--surface)" stroke="var(--sep)" stroke-width="1"/>
-        <text x="165" y="21" text-anchor="middle" ${fitTxt('מיאלין ואקסונים לא-מיאליניים: CNS מול PNS (Fig. 4.5)', 296, 9.8)} font-weight="800" fill="var(--label2)">מיאלין ואקסונים לא-מיאליניים: CNS מול PNS (Fig. 4.5)</text>
+ <text x="165" y="21" text-anchor="middle" ${fitTxt('מיאלין ואקסונים לא-מיאליניים: CNS מול PNS', 296, 9.8)} font-weight="800" fill="var(--label2)">מיאלין ואקסונים לא-מיאליניים: CNS מול PNS</text>
 
         <rect x="169" y="29" width="145" height="114" rx="9" fill="var(--tint-accent)" stroke="var(--accent)" stroke-width="1.3"/>
         <text x="241" y="45" text-anchor="middle" ${fitTxt('CNS: אוליגודנדרוציט', 132, 9.0)} font-weight="800" fill="var(--accent)">CNS: אוליגודנדרוציט</text>
@@ -313,7 +313,7 @@ window.WAVE_DIAGRAM_RENDERERS = {
     return `
       <svg viewBox="0 0 330 175" role="img" aria-label="מעגל RC מקבילי, קבוע זמן τ וקבוע מרחק λ">
         <rect x="6" y="6" width="318" height="163" rx="12" fill="var(--surface)" stroke="var(--sep)" stroke-width="1"/>
-        <text x="165" y="21" text-anchor="middle" ${fitTxt('התגובה הפסיבית: מעגל RC, קבוע הזמן τ וקבוע המרחק λ (Figs. 5.1–5.3)', 296, 9.5)} font-weight="800" fill="var(--label2)">התגובה הפסיבית: מעגל RC, קבוע הזמן τ וקבוע המרחק λ (Figs. 5.1–5.3)</text>
+ <text x="165" y="21" text-anchor="middle" ${fitTxt('התגובה הפסיבית: מעגל RC, קבוע הזמן τ וקבוע המרחק λ', 296, 9.5)} font-weight="800" fill="var(--label2)">התגובה הפסיבית: מעגל RC, קבוע הזמן τ וקבוע המרחק λ</text>
 
         <rect x="169" y="29" width="145" height="114" rx="9" fill="var(--surface2)" stroke="var(--accent)" stroke-width="1.3"/>
         <text x="241" y="44" text-anchor="middle" ${fitTxt('מעגל RC וקבוע הזמן τ', 132, 8.8)} font-weight="800" fill="var(--accent)">מעגל RC וקבוע הזמן τ</text>
@@ -342,7 +342,7 @@ window.WAVE_DIAGRAM_RENDERERS = {
     return `
       <svg viewBox="0 0 330 175" role="img" aria-label="פוטנציאל הפעולה, מוליכויות gNa ו-gK ותגובה מקומית">
         <rect x="6" y="6" width="318" height="163" rx="12" fill="var(--surface)" stroke="var(--sep)" stroke-width="1"/>
-        <text x="165" y="21" text-anchor="middle" ${fitTxt('ספי ה-Local Response ומאפייני פוטנציאל הפעולה (Figs. 5.4, 5.7)', 296, 9.5)} font-weight="800" fill="var(--label2)">ספי ה-Local Response ומאפייני פוטנציאל הפעולה (Figs. 5.4, 5.7)</text>
+ <text x="165" y="21" text-anchor="middle" ${fitTxt('ספי ה-Local Response ומאפייני פוטנציאל הפעולה', 296, 9.5)} font-weight="800" fill="var(--label2)">ספי ה-Local Response ומאפייני פוטנציאל הפעולה</text>
 
         <rect x="16" y="29" width="186" height="114" rx="9" fill="var(--surface2)" stroke="var(--sep)" stroke-width="1.2"/>
         <line x1="26" y1="90" x2="194" y2="90" stroke="var(--label3)" stroke-width="1" stroke-dasharray="3 3"/>
@@ -354,7 +354,7 @@ window.WAVE_DIAGRAM_RENDERERS = {
         <path d="M72,104 Q92,76 132,104" fill="none" stroke="var(--success)" stroke-width="1.8"/>
         <text x="108" y="42" font-size="7.6" font-weight="800" fill="var(--accent)" direction="ltr">Overshoot (&gt;0)</text>
         <text x="148" y="128" font-size="7.3" font-weight="700" fill="var(--success)">gK · Afterhyperpol</text>
-        <text x="58" y="135" font-size="7.2" font-weight="700" fill="var(--danger)">gNa (מהיר וחולף)</text>
+        <text x="60" y="135" text-anchor="middle" ${fitTxt('gNa (מהיר וחולף)', 82, 7.2)} font-weight="700" fill="var(--danger)">gNa (מהיר וחולף)</text>
 
         <rect x="208" y="29" width="106" height="114" rx="9" fill="var(--tint-accent)" stroke="var(--accent)" stroke-width="1.2"/>
         <text x="261" y="45" text-anchor="middle" ${fitTxt('עקרונות מפתח', 96, 8.6)} font-weight="800" fill="var(--accent)">עקרונות מפתח</text>
@@ -365,7 +365,7 @@ window.WAVE_DIAGRAM_RENDERERS = {
         <text x="261" y="116" text-anchor="middle" ${fitTxt('3. gK/gNa ≠ 0 בשיא', 96, 7.5)} font-weight="800" fill="var(--danger)" direction="ltr">3. gK/gNa ≠ 0 בשיא</text>
         <text x="261" y="131" text-anchor="middle" ${fitTxt('+ זרם קיבולי פעיל', 96, 7.2)} font-weight="700" fill="var(--label)">+ זרם קיבולי פעיל</text>
 
-        <text x="165" y="159" text-anchor="middle" ${fitTxt('ב-Fig. 5.7 זרם INa יורד לפני שיא המתח · ללא גיוס תעלות K⁺ תלויות-מתח אין Afterhyperpol', 298, 7.5)} font-weight="700" fill="var(--label2)">ב-Fig. 5.7 זרם INa יורד לפני שיא המתח · ללא גיוס תעלות K⁺ תלויות-מתח אין Afterhyperpol</text>
+ <text x="165" y="159" text-anchor="middle" ${fitTxt('זרם INa יורד לפני שיא המתח · ללא גיוס תעלות K⁺ תלויות-מתח אין Afterhyperpol', 298, 7.5)} font-weight="700" fill="var(--label2)">זרם INa יורד לפני שיא המתח · ללא גיוס תעלות K⁺ תלויות-מתח אין Afterhyperpol</text>
       </svg>
     `;
   },
@@ -374,7 +374,7 @@ window.WAVE_DIAGRAM_RENDERERS = {
     return `
       <svg viewBox="0 0 330 175" role="img" aria-label="שלושת מצבי תעלת הנתרן, תקופות רפרקטוריות ורעלנים">
         <rect x="6" y="6" width="318" height="163" rx="12" fill="var(--surface)" stroke="var(--sep)" stroke-width="1"/>
-        <text x="165" y="21" text-anchor="middle" ${fitTxt('שערי Na⁺/K⁺, רעלנים, אקומודציה ותקופות רפרקטוריות (Figs. 5.5–5.6)', 298, 9.4)} font-weight="800" fill="var(--label2)">שערי Na⁺/K⁺, רעלנים, אקומודציה ותקופות רפרקטוריות (Figs. 5.5–5.6)</text>
+ <text x="165" y="21" text-anchor="middle" ${fitTxt('שערי Na⁺/K⁺, רעלנים, אקומודציה ותקופות רפרקטוריות', 298, 9.4)} font-weight="800" fill="var(--label2)">שערי Na⁺/K⁺, רעלנים, אקומודציה ותקופות רפרקטוריות</text>
 
         <rect x="220" y="32" width="90" height="44" rx="7" fill="var(--tint-success)" stroke="var(--success)" stroke-width="1.2"/>
         <text x="265" y="48" text-anchor="middle" ${fitTxt('Closed (זמין)', 82, 8.3)} font-weight="800" fill="var(--success)">Closed (זמין)</text>
@@ -411,7 +411,7 @@ window.WAVE_DIAGRAM_RENDERERS = {
     return `
       <svg viewBox="0 0 330 175" role="img" aria-label="הולכה קפיצית במיאלין וטבלת סיבים 5.1">
         <rect x="6" y="6" width="318" height="163" rx="12" fill="var(--surface)" stroke="var(--sep)" stroke-width="1"/>
-        <text x="165" y="21" text-anchor="middle" ${fitTxt('הולכה, מיאלין (Saltatory Conduction) וסיווג סיבים (Table 5.1)', 296, 9.5)} font-weight="800" fill="var(--label2)">הולכה, מיאלין (Saltatory Conduction) וסיווג סיבים (Table 5.1)</text>
+ <text x="165" y="21" text-anchor="middle" ${fitTxt('הולכה, מיאלין (Saltatory Conduction) וסיווג סיבים', 296, 9.5)} font-weight="800" fill="var(--label2)">הולכה, מיאלין (Saltatory Conduction) וסיווג סיבים</text>
 
         <rect x="16" y="29" width="298" height="58" rx="8" fill="var(--tint-accent)" stroke="var(--accent)" stroke-width="1.2"/>
         <line x1="28" y1="57" x2="302" y2="57" stroke="var(--label2)" stroke-width="4"/>
@@ -428,7 +428,7 @@ window.WAVE_DIAGRAM_RENDERERS = {
         <text x="241" y="134" text-anchor="middle" ${fitTxt('(דיונון 500 µm חשוף = 20 m/s)', 132, 7.1)} font-weight="600" fill="var(--label2)">(דיונון 500 µm חשוף = 20 m/s)</text>
 
         <rect x="16" y="94" width="145" height="48" rx="7" fill="var(--surface2)" stroke="var(--warning)" stroke-width="1.2"/>
-        <text x="88" y="108" text-anchor="middle" ${fitTxt('Table 5.1 & דמיאלינציה', 132, 8.0)} font-weight="800" fill="var(--warning)">Table 5.1 &amp; דמיאלינציה</text>
+ <text x="88" y="108" text-anchor="middle" ${fitTxt('סיווג סיבים ודמיאלינציה', 132, 8.0)} font-weight="800" fill="var(--warning)">סיווג סיבים ודמיאלינציה</text>
         <text x="88" y="121" text-anchor="middle" ${fitTxt('Aα(Ia) 80–120 · C 0.5–2 m/s', 132, 7.3)} font-weight="700" fill="var(--label)" direction="ltr">Aα(Ia) 80–120 · C 0.5–2 m/s</text>
         <text x="88" y="134" text-anchor="middle" ${fitTxt('MS/סוכרת: λ ↓ → כשל הולכה', 132, 7.2)} font-weight="700" fill="var(--danger)">MS/סוכרת: λ ↓ → כשל הולכה</text>
 
@@ -441,7 +441,7 @@ window.WAVE_DIAGRAM_RENDERERS = {
     return `
       <svg viewBox="0 0 330 175" role="img" aria-label="שלושה מודלי התמרה חושית והמרה בקולטן עורי מול דו-תאי">
         <rect x="6" y="6" width="318" height="163" rx="12" fill="var(--surface)" stroke="var(--sep)" stroke-width="1"/>
-        <text x="165" y="21" text-anchor="middle" ${fitTxt('התמרה חושית (Figs. 5.13–5.14) — עד סף האפרנט (ללא Coding)', 296, 9.4)} font-weight="800" fill="var(--label2)">התמרה חושית (Figs. 5.13–5.14) — עד סף האפרנט (ללא Coding)</text>
+ <text x="165" y="21" text-anchor="middle" ${fitTxt('התמרה חושית — עד סף האפרנט (ללא Coding)', 296, 9.4)} font-weight="800" fill="var(--label2)">התמרה חושית — עד סף האפרנט (ללא Coding)</text>
 
         <rect x="218" y="30" width="96" height="66" rx="8" fill="var(--tint-success)" stroke="var(--success)" stroke-width="1.2"/>
         <text x="266" y="45" text-anchor="middle" ${fitTxt('כימורצפטור', 88, 8.2)} font-weight="800" fill="var(--success)">כימורצפטור</text>
@@ -462,7 +462,7 @@ window.WAVE_DIAGRAM_RENDERERS = {
         <text x="63" y="88" text-anchor="middle" ${fitTxt('היפרפולריזציה ↓', 86, 8.0)} font-weight="800" fill="var(--danger)">היפרפולריזציה ↓</text>
 
         <rect x="16" y="103" width="298" height="39" rx="8" fill="var(--surface2)" stroke="var(--sep)" stroke-width="1.1"/>
-        <text x="165" y="118" text-anchor="middle" ${fitTxt('חד-תאי (Fig. 5.14 עור): זרם מדפלר ← קשר רנוויה הראשון יורה פוטנציאל פעולה', 286, 7.7)} font-weight="800" fill="var(--label)">חד-תאי (Fig. 5.14 עור): זרם מדפלר ← קשר רנוויה הראשון יורה פוטנציאל פעולה</text>
+ <text x="165" y="118" text-anchor="middle" ${fitTxt('חד-תאי (עור): זרם מדפלר ← קשר רנוויה הראשון יורה פוטנציאל פעולה', 286, 7.7)} font-weight="800" fill="var(--label)">חד-תאי (עור): זרם מדפלר ← קשר רנוויה הראשון יורה פוטנציאל פעולה</text>
         <text x="165" y="133" text-anchor="middle" ${fitTxt('דו-תאי (שבלול האוזן): תא שיער מתמיר → סינפסה כימית → אפרנט ראשוני יורה', 286, 7.6)} font-weight="700" fill="var(--label2)">דו-תאי (שבלול האוזן): תא שיער מתמיר → סינפסה כימית → אפרנט ראשוני יורה</text>
 
         <text x="165" y="159" text-anchor="middle" ${fitTxt('סף הגירוי = הגירוי החלש ביותר שמזוהה מהימנות (לאדם אין חישה חשמלית/מגנטית)', 296, 7.6)} font-weight="700" fill="var(--label3)">סף הגירוי = הגירוי החלש ביותר שמזוהה מהימנות (לאדם אין חישה חשמלית/מגנטית)</text>
@@ -475,7 +475,7 @@ window.WAVE_DIAGRAM_RENDERERS = {
     return `
       <svg viewBox="0 0 330 175" role="img" aria-label="סינפסה חשמלית ומבנה Connexon ו-Connexin 36">
         <rect x="6" y="6" width="318" height="163" rx="12" fill="var(--surface)" stroke="var(--sep)" stroke-width="1"/>
-        <text x="165" y="21" text-anchor="middle" ${fitTxt('סינפסה חשמלית (Gap Junction, Fig. 6.1): דו-כיווניות וסינון', 296, 9.6)} font-weight="800" fill="var(--label2)">סינפסה חשמלית (Gap Junction, Fig. 6.1): דו-כיווניות וסינון</text>
+ <text x="165" y="21" text-anchor="middle" ${fitTxt('סינפסה חשמלית (Gap Junction): דו-כיווניות וסינון', 296, 9.6)} font-weight="800" fill="var(--label2)">סינפסה חשמלית (Gap Junction): דו-כיווניות וסינון</text>
 
         <rect x="20" y="33" width="124" height="72" rx="8" fill="var(--tint-accent)" stroke="var(--accent)" stroke-width="1.3"/>
         <text x="82" y="54" text-anchor="middle" ${fitTxt('תא ב׳', 110, 9.2)} font-weight="800" fill="var(--accent)">תא ב׳</text>
@@ -503,7 +503,7 @@ window.WAVE_DIAGRAM_RENDERERS = {
     return `
       <svg viewBox="0 0 330 175" role="img" aria-label="פוטנציאל הדיכוי וזרם הזנב ושחרור קוונטי mEPP">
         <rect x="6" y="6" width="318" height="163" rx="12" fill="var(--surface)" stroke="var(--sep)" stroke-width="1"/>
-        <text x="165" y="21" text-anchor="middle" ${fitTxt('Suppression Potential (Fig. 6.4) ושחרור קוונטי (Fig. 6.5)', 296, 9.6)} font-weight="800" fill="var(--label2)">Suppression Potential (Fig. 6.4) ושחרור קוונטי (Fig. 6.5)</text>
+ <text x="165" y="21" text-anchor="middle" ${fitTxt('Suppression Potential ושחרור קוונטי', 296, 9.6)} font-weight="800" fill="var(--label2)">Suppression Potential ושחרור קוונטי</text>
 
         <rect x="169" y="29" width="145" height="114" rx="9" fill="var(--surface2)" stroke="var(--danger)" stroke-width="1.3"/>
         <text x="241" y="44" text-anchor="middle" ${fitTxt('ניסוי Suppression (ECa)', 132, 8.6)} font-weight="800" fill="var(--danger)">ניסוי Suppression (ECa)</text>
@@ -526,7 +526,7 @@ window.WAVE_DIAGRAM_RENDERERS = {
         <text x="117" y="120" text-anchor="middle" font-size="7.2" fill="var(--success)" font-weight="800">3×</text>
         <text x="88" y="134" text-anchor="middle" ${fitTxt('1 mEPP = שלפוחית (~10,000 ACh)', 134, 7.2)} font-weight="700" fill="var(--label)">1 mEPP = שלפוחית (~10,000 ACh)</text>
 
-        <text x="165" y="159" text-anchor="middle" ${fitTxt('חריץ ~20 nm · Table 6.1: קלאסי (טרמינל, שקופה) מול פפטידי (Soma, צפופה)', 298, 7.5)} font-weight="700" fill="var(--label2)">חריץ ~20 nm · Table 6.1: קלאסי (טרמינל, שקופה) מול פפטידי (Soma, צפופה)</text>
+ <text x="165" y="159" text-anchor="middle" ${fitTxt('חריץ ~20 nm · קלאסי (טרמינל, שקופה) מול פפטידי (Soma, צפופה)', 298, 7.5)} font-weight="700" fill="var(--label2)">חריץ ~20 nm · קלאסי (טרמינל, שקופה) מול פפטידי (Soma, צפופה)</text>
       </svg>
     `;
   },
@@ -535,7 +535,7 @@ window.WAVE_DIAGRAM_RENDERERS = {
     return `
       <svg viewBox="0 0 330 175" role="img" aria-label="איחוי שלפוחיות SNARE ו-Synaptotagmin ומיחזור Clathrin מול Kiss-and-run">
         <rect x="6" y="6" width="318" height="163" rx="12" fill="var(--surface)" stroke="var(--sep)" stroke-width="1"/>
-        <text x="165" y="21" text-anchor="middle" ${fitTxt('מנגנון האיחוי (SNAREs + Synaptotagmin) ומיחזור שלפוחיות (Fig. 6.6)', 298, 9.4)} font-weight="800" fill="var(--label2)">מנגנון האיחוי (SNAREs + Synaptotagmin) ומיחזור שלפוחיות (Fig. 6.6)</text>
+ <text x="165" y="21" text-anchor="middle" ${fitTxt('מנגנון האיחוי (SNAREs + Synaptotagmin) ומיחזור שלפוחיות', 298, 9.4)} font-weight="800" fill="var(--label2)">מנגנון האיחוי (SNAREs + Synaptotagmin) ומיחזור שלפוחיות</text>
 
         <rect x="169" y="29" width="145" height="114" rx="9" fill="var(--tint-accent)" stroke="var(--accent)" stroke-width="1.3"/>
         <text x="241" y="45" text-anchor="middle" ${fitTxt('רוכסן SNARE + חיישן Ca²⁺', 134, 8.4)} font-weight="800" fill="var(--accent)">רוכסן SNARE + חיישן Ca²⁺</text>
@@ -547,7 +547,7 @@ window.WAVE_DIAGRAM_RENDERERS = {
         <text x="241" y="135" text-anchor="middle" ${fitTxt('מתחם 2 · Microdomain (~0.2 ms)', 134, 7.1)} font-weight="700" fill="var(--label)">מתחם 2 · Microdomain (~0.2 ms)</text>
 
         <rect x="16" y="29" width="145" height="114" rx="9" fill="var(--surface2)" stroke="var(--success)" stroke-width="1.3"/>
-        <text x="88" y="45" text-anchor="middle" ${fitTxt('שני מסלולי מיחזור (Fig. 6.6)', 134, 8.4)} font-weight="800" fill="var(--success)">שני מסלולי מיחזור (Fig. 6.6)</text>
+ <text x="88" y="45" text-anchor="middle" ${fitTxt('שני מסלולי מיחזור', 134, 8.4)} font-weight="800" fill="var(--success)">שני מסלולי מיחזור</text>
         <rect x="24" y="54" width="129" height="38" rx="6" fill="var(--tint-warning)"/>
         <text x="88" y="69" text-anchor="middle" ${fitTxt('1. Clathrin-coated pits', 120, 7.8)} font-weight="800" fill="var(--warning)" direction="ltr">1. Clathrin-coated pits</text>
         <text x="88" y="83" text-anchor="middle" ${fitTxt('קריסה לממברנה → אנדוציטוזה', 122, 7.1)} font-weight="600" fill="var(--label)">קריסה לממברנה → אנדוציטוזה</text>
@@ -565,7 +565,7 @@ window.WAVE_DIAGRAM_RENDERERS = {
     return `
       <svg viewBox="0 0 330 175" role="img" aria-label="משוואה 6.1, פוטנציאל היפוך ומקדם ביטחון ב-NMJ">
         <rect x="6" y="6" width="318" height="163" rx="12" fill="var(--surface)" stroke="var(--sep)" stroke-width="1"/>
-        <text x="165" y="21" text-anchor="middle" ${fitTxt('EPSP vs IPSP, פוטנציאל היפוך (Eq. 6.1) ומקדם ביטחון (Fig. 6.7)', 298, 9.4)} font-weight="800" fill="var(--label2)">EPSP vs IPSP, פוטנציאל היפוך (Eq. 6.1) ומקדם ביטחון (Fig. 6.7)</text>
+ <text x="165" y="21" text-anchor="middle" ${fitTxt('EPSP vs IPSP, פוטנציאל היפוך ומקדם ביטחון', 298, 9.4)} font-weight="800" fill="var(--label2)">EPSP vs IPSP, פוטנציאל היפוך ומקדם ביטחון</text>
 
         <rect x="218" y="29" width="96" height="114" rx="8" fill="var(--tint-success)" stroke="var(--success)" stroke-width="1.2"/>
         <text x="266" y="45" text-anchor="middle" ${fitTxt('EPSP (קטיוני)', 88, 8.4)} font-weight="800" fill="var(--success)">EPSP (קטיוני)</text>
@@ -602,7 +602,7 @@ window.WAVE_DIAGRAM_RENDERERS = {
     return `
       <svg viewBox="0 0 330 175" role="img" aria-label="אינטגרציה סינפטית ופלסטיות קצרה וארוכה">
         <rect x="6" y="6" width="318" height="163" rx="12" fill="var(--surface)" stroke="var(--sep)" stroke-width="1"/>
-        <text x="165" y="21" text-anchor="middle" ${fitTxt('אינטגרציה סינפטית (Fig. 6.8) ופלסטיות קצרה/ארוכה (Figs. 6.9–6.10)', 298, 9.2)} font-weight="800" fill="var(--label2)">אינטגרציה סינפטית (Fig. 6.8) ופלסטיות קצרה/ארוכה (Figs. 6.9–6.10)</text>
+ <text x="165" y="21" text-anchor="middle" ${fitTxt('אינטגרציה סינפטית ופלסטיות קצרה/ארוכה', 298, 9.2)} font-weight="800" fill="var(--label2)">אינטגרציה סינפטית ופלסטיות קצרה/ארוכה</text>
 
         <rect x="218" y="29" width="96" height="114" rx="8" fill="var(--surface2)" stroke="var(--accent)" stroke-width="1.2"/>
         <text x="266" y="44" text-anchor="middle" ${fitTxt('אינטגרציה דנדריטית', 88, 8.0)} font-weight="800" fill="var(--accent)">אינטגרציה דנדריטית</text>
@@ -640,7 +640,7 @@ window.WAVE_DIAGRAM_RENDERERS = {
     return `
       <svg viewBox="0 0 330 175" role="img" aria-label="סרקומר שריר השלד והעברת כוח אורכית ורוחבית">
         <rect x="6" y="6" width="318" height="163" rx="12" fill="var(--surface)" stroke="var(--sep)" stroke-width="1"/>
-        <text x="165" y="21" text-anchor="middle" ${fitTxt('ארגון הסרקומר (2 µm) והעברת הכוח האורכית/הרוחבית (Figs. 12.3–12.4)', 298, 9.4)} font-weight="800" fill="var(--label2)">ארגון הסרקומר (2 µm) והעברת הכוח האורכית/הרוחבית (Figs. 12.3–12.4)</text>
+ <text x="165" y="21" text-anchor="middle" ${fitTxt('ארגון הסרקומר (2 µm) והעברת הכוח האורכית/הרוחבית', 298, 9.4)} font-weight="800" fill="var(--label2)">ארגון הסרקומר (2 µm) והעברת הכוח האורכית/הרוחבית</text>
 
         <rect x="18" y="29" width="294" height="68" rx="8" fill="var(--surface2)" stroke="var(--sep)" stroke-width="1.2"/>
         <line x1="34" y1="38" x2="34" y2="80" stroke="var(--accent)" stroke-width="3"/>
@@ -678,7 +678,7 @@ window.WAVE_DIAGRAM_RENDERERS = {
     return `
       <svg viewBox="0 0 330 175" role="img" aria-label="צימוד EC בטריאדה, מחזור גשר רוחבי ופתולוגיות Ca++">
         <rect x="6" y="6" width="318" height="163" rx="12" fill="var(--surface)" stroke="var(--sep)" stroke-width="1"/>
-        <text x="165" y="21" text-anchor="middle" ${fitTxt('EC-Coupling (5 חלבונים), מחזור הגשר הרוחבי ופתולוגיות (Figs. 12.9, 12.11)', 298, 9.2)} font-weight="800" fill="var(--label2)">EC-Coupling (5 חלבונים), מחזור הגשר הרוחבי ופתולוגיות (Figs. 12.9, 12.11)</text>
+ <text x="165" y="21" text-anchor="middle" ${fitTxt('EC-Coupling (5 חלבונים), מחזור הגשר הרוחבי ופתולוגיות', 298, 9.2)} font-weight="800" fill="var(--label2)">EC-Coupling (5 חלבונים), מחזור הגשר הרוחבי ופתולוגיות</text>
 
         <rect x="169" y="29" width="145" height="114" rx="9" fill="var(--tint-accent)" stroke="var(--accent)" stroke-width="1.3"/>
         <text x="241" y="44" text-anchor="middle" ${fitTxt('טריאדה (צימוד מכני ישיר ✓)', 134, 8.2)} font-weight="800" fill="var(--accent)">טריאדה (צימוד מכני ישיר ✓)</text>
@@ -707,7 +707,7 @@ window.WAVE_DIAGRAM_RENDERERS = {
     return `
       <svg viewBox="0 0 330 175" role="img" aria-label="סוגי סיבי שריר I, IIa, IIx, עקרון הגודל ורגישות Ca++">
         <rect x="6" y="6" width="318" height="163" rx="12" fill="var(--surface)" stroke="var(--sep)" stroke-width="1"/>
-        <text x="165" y="21" text-anchor="middle" ${fitTxt('סוגי סיבים אנושיים (Tables 12.1–12.2) ו-Size Principle (Fig. 12.14)', 298, 9.3)} font-weight="800" fill="var(--label2)">סוגי סיבים אנושיים (Tables 12.1–12.2) ו-Size Principle (Fig. 12.14)</text>
+ <text x="165" y="21" text-anchor="middle" ${fitTxt('סוגי סיבים אנושיים ו-Size Principle', 298, 9.3)} font-weight="800" fill="var(--label2)">סוגי סיבים אנושיים ו-Size Principle</text>
 
         <rect x="218" y="30" width="96" height="90" rx="8" fill="var(--tint-success)" stroke="var(--success)" stroke-width="1.3"/>
         <text x="266" y="45" text-anchor="middle" ${fitTxt('Type I (MYH7)', 88, 8.3)} font-weight="800" fill="var(--success)" direction="ltr">Type I (MYH7)</text>
@@ -744,7 +744,7 @@ window.WAVE_DIAGRAM_RENDERERS = {
     return `
       <svg viewBox="0 0 330 175" role="img" aria-label="גיוס יחידות, טטנוס והרכיב האלסטי הטורי">
         <rect x="6" y="6" width="318" height="163" rx="12" fill="var(--surface)" stroke="var(--sep)" stroke-width="1"/>
-        <text x="165" y="21" text-anchor="middle" ${fitTxt('ויסות כוח הכיווץ: Recruitment ו-Tetany (Figs. 12.15–12.16)', 296, 9.6)} font-weight="800" fill="var(--label2)">ויסות כוח הכיווץ: Recruitment ו-Tetany (Figs. 12.15–12.16)</text>
+ <text x="165" y="21" text-anchor="middle" ${fitTxt('ויסות כוח הכיווץ: Recruitment ו-Tetany', 296, 9.6)} font-weight="800" fill="var(--label2)">ויסות כוח הכיווץ: Recruitment ו-Tetany</text>
 
         <rect x="169" y="29" width="145" height="114" rx="9" fill="var(--tint-accent)" stroke="var(--accent)" stroke-width="1.3"/>
         <text x="241" y="45" text-anchor="middle" ${fitTxt('1. Recruitment (מרחבי)', 134, 8.3)} font-weight="800" fill="var(--accent)">1. Recruitment (מרחבי)</text>
@@ -775,7 +775,7 @@ window.WAVE_DIAGRAM_RENDERERS = {
     return `
       <svg viewBox="0 0 330 175" role="img" aria-label="טונוס שריר השלד במנוחה והתלותו בקשת רפלקס סנסורית">
         <rect x="6" y="6" width="318" height="163" rx="12" fill="var(--surface)" stroke="var(--sep)" stroke-width="1"/>
-        <text x="165" y="21" text-anchor="middle" ${fitTxt('טונוס שריר השלד (Skeletal Muscle Tone, PDF pp. 676–677)', 296, 9.6)} font-weight="800" fill="var(--label2)">טונוס שריר השלד (Skeletal Muscle Tone, PDF pp. 676–677)</text>
+ <text x="165" y="21" text-anchor="middle" ${fitTxt('טונוס שריר השלד (Skeletal Muscle Tone)', 296, 9.6)} font-weight="800" fill="var(--label2)">טונוס שריר השלד (Skeletal Muscle Tone)</text>
 
         <rect x="169" y="31" width="145" height="106" rx="9" fill="var(--tint-success)" stroke="var(--success)" stroke-width="1.3"/>
         <text x="241" y="47" text-anchor="middle" ${fitTxt('מצב תקין בגוף (Firmness)', 134, 8.6)} font-weight="800" fill="var(--success)">מצב תקין בגוף (Firmness)</text>
@@ -800,7 +800,7 @@ window.WAVE_DIAGRAM_RENDERERS = {
     return `
       <svg viewBox="0 0 330 175" role="img" aria-label="עקומות אורך-מתח וכוח-מהירות והספק של שריר שלד">
         <rect x="6" y="6" width="318" height="163" rx="12" fill="var(--surface)" stroke="var(--sep)" stroke-width="1"/>
-        <text x="165" y="21" text-anchor="middle" ${fitTxt('ביופיזיקה: אורך-מתח (Fig. 12.23) וכוח-מהירות (Fig. 12.24)', 296, 9.5)} font-weight="800" fill="var(--label2)">ביופיזיקה: אורך-מתח (Fig. 12.23) וכוח-מהירות (Fig. 12.24)</text>
+ <text x="165" y="21" text-anchor="middle" ${fitTxt('ביופיזיקה: אורך-מתח וכוח-מהירות', 296, 9.5)} font-weight="800" fill="var(--label2)">ביופיזיקה: אורך-מתח וכוח-מהירות</text>
 
         <rect x="169" y="29" width="145" height="114" rx="9" fill="var(--surface2)" stroke="var(--accent)" stroke-width="1.3"/>
         <text x="241" y="44" text-anchor="middle" ${fitTxt('אורך-מתח (Isometric)', 132, 8.4)} font-weight="800" fill="var(--accent)">אורך-מתח (Isometric)</text>
@@ -834,38 +834,54 @@ window.WAVE_DIAGRAM_RENDERERS = {
     const s = String(str || '');
     if (!/[\u0590-\u05FF]/.test(s)) return s;
     const saved = [];
-    const hold = (tok) => {
-      const i = saved.length;
-      saved.push({
-        raw: tok,
-        wrapped: `<tspan direction="ltr" unicode-bidi="isolate">${tok}</tspan>`,
-      });
-      return String.fromCharCode(0xE200 + i);
-    };
     const expandRaw = (txt) => txt.replace(/[\uE200-\uE2FF]/g, ch => {
       const entry = saved[ch.charCodeAt(0) - 0xE200];
       return entry ? expandRaw(entry.raw) : ch;
     });
+    const hold = (tok) => {
+      const expanded = expandRaw(tok);
+      const i = saved.length;
+      saved.push({
+        raw: expanded,
+        wrapped: `<tspan direction="ltr" unicode-bidi="isolate">${expanded}</tspan>`,
+      });
+      return String.fromCharCode(0xE200 + i);
+    };
     let out = s;
     // 0. Keep key formulas intact: ΔG₀ = ..., Resolution = 0.61 λ / (n sin θ), 1 - exp(-t/τX), √N, ∝ NA⁴
-    out = out.replace(/Δ[A-Za-zα-ωΑ-Ω₀-₉′']+\s*[=≈]\s*[+-]?[A-Za-z0-9α-ωΑ-ΩΔ¹²³⁰-⁹₀-₉ᵢ⁺⁻′'().,\/+\-]+/g, m => hold(m));
+    out = out.replace(/Δ[A-Za-zα-ωΑ-Ωϵ₀-₉′'‡]+\s*[=≈]\s*[+-]?[A-Za-z0-9α-ωΑ-ΩΔϵ¹²³⁰-⁹₀-₉ᵢ\u2090-\u209C⁺⁻′'‡().,\/+\-]+/g, m => hold(m));
     out = out.replace(/(?:[A-Za-z]+\s*=\s*)?\d+(?:\.\d+)?\s*λ\s*\/\s*\([^)\u0590-\u05FF]+\)/g, m => hold(m));
     out = out.replace(/1\s*[\-–−]\s*exp\([^)\u0590-\u05FF]+\)/g, m => hold(m));
-    out = out.replace(/√[A-Za-z0-9α-ωΑ-ΩΔ()]+/g, m => hold(m));
-    out = out.replace(/∝\s*[A-Za-zα-ωΑ-ΩΔ0-9¹²³⁰-⁹⁻⁺/()]+/g, m => hold(m));
+    out = out.replace(/√[A-Za-z0-9α-ωΑ-ΩΔϵ()]+/g, m => hold(m));
+    out = out.replace(/∝\s*[A-Za-zα-ωΑ-ΩΔϵ0-9¹²³⁰-⁹⁻⁺/()]+/g, m => hold(m));
     // 0b. Keep prime polarity/chemical tokens (5′→3′, 3′→5′, 5′–P, 3′–OH, 2′–O–Me, 2′–OH, 5′) & numbered chemicals (5-methyl-C→T, 11-β)
-    out = out.replace(/\d+['′’](?:(?:\s*[→↔⇌]\s*\d+['′’])|(?:[\-–][A-Za-zα-ωΑ-ΩΔ0-9]+)+)?/g, m => hold(m));
-    out = out.replace(/\d+(?:,\d+)*[\-–][A-Za-zα-ωΑ-ΩΔ][A-Za-z0-9α-ωΑ-ΩΔ¹²³⁰-⁹₀-₉⁺⁻′'’\-–→↔]*(?:→[A-Za-z0-9]+)?/g, m => hold(m));
-    // 1. Standalone parenthesized pure-LTR runs (supporting 1 level of balanced inner parens)
-    out = out.replace(/(?:^|(?<=[\s,:;→←↔\-–]))\((?:[^()\u0590-\u05FF\uE200-\uE2FF]|\([^()\u0590-\u05FF\uE200-\uE2FF]*\))*\)/g, m => {
-      const inner = m.slice(1, -1);
-      return /[A-Za-z0-9α-ωΑ-ΩΔ\u00C5¹²³⁰-⁹₀-₉ᵢ\u00BC-\u00BE\uE200-\uE2FF±+\-−/%]/.test(inner) ? hold(m) : m;
+    out = out.replace(/\d+['′’](?:(?:\s*[→↔⇌]\s*\d+['′’])|(?:[\-–][A-Za-zα-ωΑ-ΩΔϵ0-9]+)+)?/g, m => hold(m));
+    out = out.replace(/\d+(?:,\d+)*[\-–][A-Za-zα-ωΑ-ΩΔϵ][A-Za-z0-9α-ωΑ-ΩΔϵ¹²³⁰-⁹₀-₉⁺⁻′'’\-–→↔]*(?:→[A-Za-z0-9]+)?/g, m => hold(m));
+    // 1. Standalone parenthesized pure-LTR runs (supporting 1 level of balanced inner parens and trailing multipliers like (CH₂O)ₙ/(CH₂O)n)
+    out = out.replace(/(?:^|(?<=[\s,:;→←↔\-–]))\((?:[^()\u0590-\u05FF\uE200-\uE2FF]|\([^()\u0590-\u05FF\uE200-\uE2FF]*\))*\)(?:[A-Za-z0-9¹²³⁰-⁹₀-₉ᵢ\u2090-\u209C⁺⁻]+)?/g, m => {
+      const closeIdx = m.lastIndexOf(')');
+      const inner = closeIdx > 0 ? m.slice(1, closeIdx) : m.slice(1, -1);
+      return /[A-Za-z0-9α-ωΑ-ΩΔϵ\u00C5¹²³⁰-⁹₀-₉ᵢ\u2090-\u209C\u00BC-\u00BE\uE200-\uE2FF±+\-−/%≈=‡—]/.test(inner) ? hold(m) : m;
+    });
+    // 1c. Multi-term pure-LTR equations (= / ≈ with parens, brackets, ½ fractions, ratios, ×, /, ^, or chained =)
+    out = out.replace(/(?:^|(?<=[\s,;:\[→←\u0590-\u05FF]|\s\())(?:(?:\d+\/)?[A-Za-z0-9α-ωΑ-ΩΔϵ\u00C5¹²³⁰-⁹₀-₉ᵢ\u2090-\u209C⁺⁻′'’‡°%\u00BC-\u00BE.\-\/\uE200-\uE2FF]+(?::\d+(?:\.\d+)?)*|\([^()\u0590-\u05FF\uE200-\uE2FF]*\)|\[[^\[\]\u0590-\u05FF\uE200-\uE2FF]*\])(?:[ \t]+(?:\d+\/)?[A-Za-z0-9α-ωΑ-ΩΔϵ\u00C5¹²³⁰-⁹₀-₉ᵢ\u2090-\u209C⁺⁻′'’‡°%\u00BC-\u00BE.\-\/\uE200-\uE2FF]+(?::\d+(?:\.\d+)?)*)*(?:[ \t]*[=≈][ \t]*(?:[+\-−~≈]?(?:\([^()\u0590-\u05FF\uE200-\uE2FF]*\)|\[[^\[\]\u0590-\u05FF\uE200-\uE2FF]*\]|[A-Za-z0-9α-ωΑ-ΩΔϵ\u00C5¹²³⁰-⁹₀-₉ᵢ\u2090-\u209C⁺⁻′'’‡°%\u00BC-\u00BE.+\-−\^\/×·=≈\uE200-\uE2FF]+(?::\d+(?:\.\d+)?)*)+)(?:[ \t]*(?:[+\-−\^\/×·=≈]|[ \t]+)(?!\s*[\u0590-\u05FF])(?:\([^()\u0590-\u05FF\uE200-\uE2FF]*\)|\[[^\[\]\u0590-\u05FF\uE200-\uE2FF]*\]|[A-Za-z0-9α-ωΑ-ΩΔϵ\u00C5¹²³⁰-⁹₀-₉ᵢ\u2090-\u209C⁺⁻′'’‡°%\u00BC-\u00BE.+\-−\^\/×·=≈\uE200-\uE2FF]+(?::\d+(?:\.\d+)?)*)+)*)+/g, m => {
+      const core = m.replace(/[\s.,:;→←]+$/, '');
+      if (!core) return m;
+      const rawCore = expandRaw(core);
+      const eqCount = (rawCore.match(/[=≈]/g) || []).length;
+      const eqIdx = rawCore.search(/[=≈]/);
+      const lhs = eqIdx >= 0 ? rawCore.slice(0, eqIdx) : '';
+      const rhs = eqIdx >= 0 ? rawCore.slice(eqIdx + 1) : '';
+      if (eqCount >= 2 || /[()\[\]½⅓¼¾×\/:]/.test(rhs) || /\//.test(lhs) || /P₅₀|Kw|pI|Vmax|Km|ε|ω/.test(rawCore)) {
+        return hold(core) + m.slice(core.length);
+      }
+      return m;
     });
     // 2. Functional/chemical notation with attached parens: PI(4,5)P₂, Cc(−), Cc(+), Cc(D), Cc(T)
-    out = out.replace(/[A-Za-z][A-Za-z0-9]*\([0-9,+−\-A-Za-z]{1,6}\)[A-Za-z0-9¹²³₀-₉⁰-⁹ᵢ⁺⁻]*/g, m => hold(m));
+    out = out.replace(/[A-Za-z][A-Za-z0-9]*\([0-9,+−\-A-Za-z]{1,6}\)[A-Za-z0-9¹²³₀-₉⁰-⁹ᵢ\u2090-\u209C⁺⁻]*/g, m => hold(m));
     // 3. Inline signed numbers / equations / Latin runs / comma lists / pathway chains (never bridging across '←')
     out = out.replace(
-      /(?:^|(?<=[\s(\[=→←:,]))[+\-−±]\d+(?:[.,]\d+)?(?:\.\.[+\-−]?\d+(?:[.,]\d+)?)?(?:\s*(?:kJ\/mole?|kcal\/mole?|mV|kV|V|mM|µM|μM|nM|pM|kDa|Da|nm|µm|μm|mm|cm|m|Å|%|°C|°))?|(?:^|(?<=[\s(\[,]))−[A-Z][A-Za-z0-9²³⁺⁻]*|(?:[~≤≥×↓↑]?\d+(?:[.,]\d+)?×?(?:\s*\/\s*|[ \t]*)(?=[A-Za-zα-ωΑ-ΩΔ\u00C5]))?[~≤≥×↓↑]?[A-Za-zα-ωΑ-ΩΔ\u00C5\uE200-\uE2FF][A-Za-z0-9α-ωΑ-ΩΔ\u00C5¹²³⁰-⁹₀-₉ᵢ⁺⁻\u00BC-\u00BE•°′'’=≈~×↑↓\-–\/.,+%&≫≪\uE200-\uE2FF]*(?:(?:[ \t]*,[ \t]*(?=[A-Za-z0-9α-ωΑ-ΩΔ\u00C5+\-\uE200-\uE2FF])|[ \t]*(?:[↔→⇌⊣=≈+·\/×&≫≪][ \t]*(?=[A-Za-z0-9α-ωΑ-ΩΔ\u00C5+\-\uE200-\uE2FF])|[ \t]+(?=[A-Za-z0-9α-ωΑ-ΩΔ\u00C5+\-\uE200-\uE2FF])))[A-Za-z0-9α-ωΑ-ΩΔ\u00C5¹²³⁰-⁹₀-₉ᵢ⁺⁻\u00BC-\u00BE•°′'’=≈~×↑↓\-–\/.+%&≫≪\uE200-\uE2FF]+)*(?=(?:[↔→←⇌⊣]*[\s,.;:!?()'"״׳]|[\-–](?=[\u0590-\u05FF])|$))|[~≤≥×±]?\d+(?:[.,]\d+)?(?:\/\d+)*(?:[¹²³⁰-⁹⁻⁺]+)?(?:\.\.\d+(?:[.,]\d+)?)?(?:[–\-]\d+(?:[.,]\d+)?)?(?:\s*[×])?(?:\s*(?:%|nm|µm|μm|mm|cm|Å|kDa|Da|mV|kV|V|kJ\/mol|kcal\/mol|rpm|aa|bp|kb|Mb|Gb|nt|zL|fs|ns|µs|μs|ms|µL|μL|mL|L|ng|µg|μg|mg|g|kg|ATP|H⁺|e⁻\/nm²|e⁻|S|h|min|m|s|atm|°C|°))?/g,
+      /(?:^|(?<=[\s(\[=→←:,]))[~≈≤≥]?[+\-−±]\d+(?:[.,]\d+)?(?:\.\.[+\-−]?\d+(?:[.,]\d+)?)?(?:\s*(?:kJ\/mole?|kcal\/mole?|mV|kV|V|mM|µM|μM|nM|pM|kDa|Da|nm|µm|μm|mm|cm|m|Å|kPa|torr|M²|M|%|°C|°))?|(?:^|(?<=[\s(\[,]))−[A-Z][A-Za-z0-9²³⁺⁻]*|(?:[~≤≥×↓↑]?\d+(?:[.,]\d+)?×?(?:\s*\/\s*|[ \t]*)(?=[A-Za-zα-ωΑ-ΩΔϵ\u00C5]))?[~≤≥×↓↑]?[A-Za-zα-ωΑ-ΩΔϵ\u00C5\uE200-\uE2FF][A-Za-z0-9α-ωΑ-ΩΔϵ\u00C5¹²³⁰-⁹₀-₉ᵢ\u2090-\u209C⁺⁻\u00BC-\u00BE•°′'’‡=≈~×↑↓\-–\/.,+%&≫≪\uE200-\uE2FF]*(?:(?:—(?=[A-Za-z0-9α-ωΑ-ΩΔϵ\u00C5])|[ \t]*,[ \t]*(?=[A-Za-z0-9α-ωΑ-ΩΔϵ\u00C5+\-−\uE200-\uE2FF])|[ \t]*(?:[↔→⇌⊣=≈+−·\/×&≫≪][ \t]*(?=[A-Za-z0-9α-ωΑ-ΩΔϵ\u00C5+\-−\uE200-\uE2FF])|[ \t]+(?=[A-Za-z0-9α-ωΑ-ΩΔϵ\u00C5+\-−\uE200-\uE2FF])))[A-Za-z0-9α-ωΑ-ΩΔϵ\u00C5¹²³⁰-⁹₀-₉ᵢ\u2090-\u209C⁺⁻\u00BC-\u00BE•°′'’‡=≈~×↑↓\-–\/.+%&≫≪\uE200-\uE2FF]+)*(?=(?:[↔→←⇌⊣]*[\s,.;:!?()'"״׳]|[\-–](?=[\u0590-\u05FF])|$))|[~≈≤≥×±]?(?:[+\-−](?=\d))?\d+(?:[.,]\d+)?(?::\d+(?:[.,]\d+)?)*(?:\/\d+)*(?:[¹²³⁰-⁹⁻⁺]+)?(?:\.\.\d+(?:[.,]\d+)?)?(?:[–\-]\d+(?:[.,]\d+)?)?(?:\s*[×])?(?:\s*(?:%|nm|µm|μm|mm|cm|Å|kDa|Da|mV|kV|V|kJ\/mol|kcal\/mol|kPa|torr|M²|M|rpm|aa|bp|kb|Mb|Gb|nt|aa|zL|fs|ns|µs|μs|ms|µL|μL|mL|L|ng|µg|μg|mg|g|kg|ATP|H⁺|e⁻\/nm²|e⁻|S|h|min|m|s|atm|°C|°))?/g,
       m => {
         const tr = m.match(/((?:\s*[↔→←⇌⊣]|(?<!•)[\-–]|[.,:;])+|(?<!\+|\))\s+\+)$/);
         let body = m;
@@ -2040,7 +2056,7 @@ window.WAVE_DIAGRAM_RENDERERS = {
     },
 
     molbio_ch01_unit5_models_phages_sarscov2_quant(fitTxt) {
-      return svgWrap(fitTxt, '7 אורגניזמי מודל (Table 1–2), SARS-CoV-2 ומשוב כמותי', [
+ return svgWrap(fitTxt, '7 אורגניזמי מודל, SARS-CoV-2 ומשוב כמותי', [
         box(170, 26, 148, 72, 'tint-accent', 'accent'),
         txt(fitTxt, 'מודלים מיקרוביאליים/חסרי חוליות', 244, 40, 138, 7.6, 'accent', 700),
         txt(fitTxt, 'E. coli: 4.6 Mb · 18% HGT · T4/λ', 244, 54, 138, 7.1, 'label', 600),
@@ -2250,7 +2266,7 @@ window.WAVE_DIAGRAM_RENDERERS = {
     molbio_ch05_unit5_transposons_virus_cre_lox(fitTxt) {
       return svgWrap(fitTxt, '3 מחלקות טרנספוזונים, HIV מול SARS-CoV-2 ו-Cre/LoxP', [
         box(170, 26, 148, 72, 'tint-accent', 'accent'),
-        txt(fitTxt, 'טרנספוזונים (Table 5–4)', 244, 40, 138, 7.8, 'accent', 700),
+ txt(fitTxt, 'טרנספוזונים', 244, 40, 138, 7.8, 'accent', 700),
         txt(fitTxt, '1. DNA-only: הופכיות + Direct rep.', 244, 54, 138, 7.1, 'label', 600),
         txt(fitTxt, '   (AmpR, V(D)J RAG1/2, Helitrons)', 244, 68, 138, 7.0, 'label2', 500),
         txt(fitTxt, '2. LTR-RT · 3. L1/Alu (מעל 30% באדם)', 244, 83, 138, 7.1, 'warning', 700),
@@ -2275,7 +2291,7 @@ window.WAVE_DIAGRAM_RENDERERS = {
         txt(fitTxt, 'טעות ~1:10⁴ · 3–5% mRNA מול ~80% rRNA', 244, 68, 138, 7.0, 'label2', 500),
         txt(fitTxt, 'חיידק: σ (–35/–10) · Scrunching · Gyrase', 244, 83, 138, 7.0, 'success', 600),
         box(12, 26, 148, 70, 'surface', 'sep'),
-        txt(fitTxt, 'Pol I / II / III (Table 6–2)', 86, 40, 138, 7.8, 'label', 700),
+ txt(fitTxt, 'Pol I / II / III', 86, 40, 138, 7.8, 'label', 700),
         txt(fitTxt, 'Pol I: 5.8S / 18S / 28S rRNA', 86, 54, 138, 7.2, 'label', 600),
         txt(fitTxt, 'Pol II: mRNA + miRNA/snoRNA/lncRNA', 86, 68, 138, 7.1, 'accent', 700),
         txt(fitTxt, 'Pol III: tRNA, 5S rRNA, U6', 86, 83, 138, 7.2, 'warning', 600),
@@ -2336,7 +2352,7 @@ window.WAVE_DIAGRAM_RENDERERS = {
     },
 
     molbio_ch06_unit4_antibiotics_nmd_chaperones_proteasome(fitTxt) {
-      return svgWrap(fitTxt, 'אנטיביוטיקה (Table 6–4), NMD/RQC, שפרונים ופרוטאזום 26S', [
+ return svgWrap(fitTxt, 'אנטיביוטיקה, NMD/RQC, שפרונים ופרוטאזום 26S', [
         box(170, 26, 148, 72, 'tint-danger', 'danger'),
         txt(fitTxt, 'מפת תקיפה אנטיביוטית', 244, 40, 138, 7.8, 'danger', 700),
         txt(fitTxt, 'Tetracycline (A) · Streptomycin (שגיאה)', 244, 54, 138, 7.0, 'label', 600),
@@ -2355,7 +2371,7 @@ window.WAVE_DIAGRAM_RENDERERS = {
     },
 
     molbio_ch06_unit5_rna_world_evolution_dna(fitTxt) {
-      return svgWrap(fitTxt, 'עולם ה-RNA, ריבוזימים במבחנה (Table 6–5) והמעבר ל-DNA', [
+ return svgWrap(fitTxt, 'עולם ה-RNA, ריבוזימים במבחנה והמעבר ל-DNA', [
         box(170, 26, 148, 66, 'tint-accent', 'accent'),
         txt(fitTxt, 'פרדוקס מידע-קטליזה ← RNA', 244, 40, 138, 7.8, 'accent', 700),
         txt(fitTxt, 'שומר תבנית + מקופל כריבוזים:', 244, 54, 138, 7.2, 'label', 600),
@@ -2375,7 +2391,7 @@ window.WAVE_DIAGRAM_RENDERERS = {
 
     // ── Ch. 07: Control of Gene Expression (5 diagrams) ──
     molbio_ch07_unit1_gene_control_motifs_pioneer(fitTxt) {
-      return svgWrap(fitTxt, 'תחנות בקרה (Fig. 7–6), מוטיבי DNA וחלוצים מול נוקלאוזום', [
+ return svgWrap(fitTxt, 'תחנות בקרה, מוטיבי DNA וחלוצים מול נוקלאוזום', [
         box(170, 26, 148, 66, 'tint-accent', 'accent'),
         txt(fitTxt, 'זהות גנום + 7 תחנות בקרה', 244, 40, 138, 7.8, 'accent', 700),
         txt(fitTxt, 'Gurdon ושיבוט צמח (30–60% גנים)', 244, 54, 138, 7.1, 'label', 600),
@@ -2389,7 +2405,7 @@ window.WAVE_DIAGRAM_RENDERERS = {
         box(12, 102, 306, 64, 'tint-success', 'success'),
         txt(fitTxt, 'מענה התא למחסום הנוקלאוזום ויצירת עקומת S קואופרטיבית', 165, 118, 294, 7.7, 'success', 700),
         txt(fitTxt, 'החלשת זיקה ב-20× (קצה) ועד 200× (ליבה): גיוס הדדי לחשוף מוטיב על הנוקלאוזום', 165, 135, 294, 7.2, 'label', 600),
-        txt(fitTxt, 'חלוצי Oct4 / Sox2 (Fig. 7–13) קושרים מוטיב חשוף ופורצים כרומטין סגור לגיוס פקטורים', 165, 151, 294, 7.2, 'accent', 600),
+ txt(fitTxt, 'חלוצי Oct4 / Sox2 קושרים מוטיב חשוף ופורצים כרומטין סגור לגיוס פקטורים', 165, 151, 294, 7.2, 'accent', 600),
       ].join(''));
     },
 
@@ -2406,7 +2422,7 @@ window.WAVE_DIAGRAM_RENDERERS = {
         txt(fitTxt, 'IFN-β: K9ac→S10ph→K14ac→TFIID', 86, 68, 138, 7.0, 'warning', 700),
         txt(fitTxt, 'שחרור השהיית Pol II (~50 nt) לחציה', 86, 83, 138, 7.0, 'accent', 600),
         box(170, 104, 148, 62, 'tint-danger', 'danger'),
-        txt(fitTxt, '6 מנגנוני דיכוי (Fig. 7–27)', 244, 119, 138, 7.7, 'danger', 700),
+ txt(fitTxt, '6 מנגנוני דיכוי', 244, 119, 138, 7.7, 'danger', 700),
         txt(fitTxt, 'תחרות · חסימת הפעלה · נעילת TBP', 244, 135, 138, 7.1, 'label', 600),
         txt(fitTxt, 'גיוס רימודלר, HDAC ו-HMTs למסכה', 244, 151, 138, 7.1, 'label2', 500),
         box(12, 104, 148, 62, 'surface', 'sep'),
@@ -2422,9 +2438,9 @@ window.WAVE_DIAGRAM_RENDERERS = {
         txt(fitTxt, 'קומבינטוריקה ו-iPS (Oct/Sox/Klf4)', 244, 40, 138, 7.5, 'accent', 700),
         txt(fitTxt, 'Eve stripe 2: +Bicoid/Hb, −Krüppel/Gt', 244, 54, 138, 7.0, 'label', 600),
         txt(fitTxt, 'α-globin R1–R5 · MyoD · Eyeless', 244, 68, 138, 7.1, 'label', 600),
-        txt(fitTxt, 'לולאת FFL (Fig. 7–44): קצר vs ממושך', 244, 83, 138, 7.0, 'success', 700),
+ txt(fitTxt, 'לולאת FFL: קצר vs ממושך', 244, 83, 138, 7.0, 'success', 700),
         box(12, 26, 148, 68, 'tint-warning', 'warning'),
-        txt(fitTxt, '4 ערוצי זיכרון אפיגנטי (Fig. 7–56)', 86, 40, 138, 7.5, 'warning', 700),
+ txt(fitTxt, '4 ערוצי זיכרון אפיגנטי', 86, 40, 138, 7.5, 'warning', 700),
         txt(fitTxt, 'מתילאז משמר על גדיל חצי-ממותל', 86, 54, 138, 7.1, 'label', 600),
         txt(fitTxt, '~20k CG islands לא-ממותלים (60%)', 86, 68, 138, 7.0, 'accent', 600),
         txt(fitTxt, 'Reader–Writer · משוב חיובי · פריון', 86, 83, 138, 7.1, 'label2', 500),
@@ -2560,7 +2576,7 @@ window.WAVE_DIAGRAM_RENDERERS = {
         txt(fitTxt, 'CRISPR–Cas9 (PAM): NHEJ/HR · Cas9 מומתת', 86, 68, 138, 6.9, 'warning', 700),
         txt(fitTxt, '6,000 שמרי ברקוד (~1,000 חיוניים) · RNAi', 86, 83, 138, 6.9, 'danger', 600),
         box(12, 102, 306, 64, 'surface', 'sep'),
-        txt(fitTxt, 'מדידת ביטוי ואינטראקציה גנומית (Fig. 8–52 ואילך):', 165, 118, 294, 7.7, 'label', 700),
+ txt(fitTxt, 'מדידת ביטוי ואינטראקציה גנומית:', 165, 118, 294, 7.7, 'label', 700),
         txt(fitTxt, 'qRT-PCR  |  scRNA-seq (44 קבוצות תאים באורגניזם)  |  מיפויים על 3–10 אלפי תאים', 165, 135, 294, 7.2, 'accent', 600),
         txt(fitTxt, 'ChIP-seq: הצלבת פורמלדהיד (~200 nt)  |  Ribosome profiling: ~20 nt מוגנים תחת ריבוזום', 165, 151, 294, 7.2, 'success', 700),
       ].join(''));
@@ -2604,7 +2620,7 @@ window.WAVE_DIAGRAM_RENDERERS = {
         txt(fitTxt, 'מצלמות CMOS רגישות + אופטיקה מתקנת', 86, 84, 138, 6.9, 'accent', 600),
         box(12, 106, 306, 60, 'surface', 'sep'),
         txt(fitTxt, 'ניגודיות לתא חי (הפרשי אינדקס שבירה): פאזה מול מידוד וקיבוע', 165, 121, 294, 7.5, 'label', 700),
-        txt(fitTxt, 'חי (Fig. 9–7): Dark-field · Phase-contrast (הזזת פאזה + טבעת) · DIC (צל 3D בשיפוע)', 165, 137, 294, 7.1, 'accent', 600),
+ txt(fitTxt, 'חי: Dark-field · Phase-contrast (הזזת פאזה + טבעת) · DIC (צל 3D בשיפוע)', 165, 137, 294, 7.1, 'accent', 600),
         txt(fitTxt, 'מקובע: Glutaraldehyde ← חיתוך Microtome (0.5–10 µm) + צביעת H&E', 165, 153, 294, 7.1, 'label2', 500),
       ].join(''));
     },
@@ -2696,7 +2712,7 @@ window.WAVE_DIAGRAM_RENDERERS = {
   Object.assign(window.WAVE_DIAGRAM_RENDERERS, {
     // ── Ch. 01: The Foundations of Biochemistry (5 diagrams) ──
     biochem_ch01_unit1_carbon_geometry(fitTxt) {
-      return svgWrap(fitTxt, 'יסודות החיים (H, O, N, C מעל 99%) וגאומטריית הפחמן (Fig. 1-13)', [
+ return svgWrap(fitTxt, 'יסודות החיים (H, O, N, C מעל 99%) וגאומטריית הפחמן', [
         box(220, 26, 98, 72, 'tint-accent', 'accent'),
         txt(fitTxt, 'הרכב היסודות בתא', 269, 41, 88, 7.9, 'accent', 700),
         txt(fitTxt, 'H, O, N, C: מעל 99% מסה', 269, 56, 88, 7.1, 'label', 600),
@@ -2711,7 +2727,7 @@ window.WAVE_DIAGRAM_RENDERERS = {
         txt(fitTxt, 'קשר כפול C=C', 60, 41, 86, 8.0, 'warning', 700),
         txt(fitTxt, 'אורך קצר: 0.134 nm', 60, 56, 86, 7.3, 'label', 600),
         txt(fitTxt, 'גאומטריה מישורית וקשיחה', 60, 71, 86, 7.1, 'danger', 700),
-        txt(fitTxt, 'אין סיבוב חופשי (cis/trans)', 60, 85, 86, 7.0, 'label2', 600),
+        txt(fitTxt, 'אין סיבוב חופשי (trans)', 60, 85, 86, 7.0, 'label2', 600),
         box(12, 108, 306, 58, 'surface', 'sep'),
         txt(fitTxt, 'ורסטיליות הפחמן: 4 אלקטרוני ערכיות יוצרים שלדים קוולנטיים יציבים', 165, 124, 294, 7.6, 'accent', 700),
         txt(fitTxt, 'קשרי C—O, C—N, C—H מאפשרים הוספת קבוצות פונקציונליות מגוונות', 165, 140, 294, 7.3, 'label', 600),
@@ -2720,17 +2736,17 @@ window.WAVE_DIAGRAM_RENDERERS = {
     },
 
     biochem_ch01_unit2_molecular_hierarchy(fitTxt) {
-      return svgWrap(fitTxt, 'קבוצות פונקציונליות, Mr מול Da והרכב E. coli (Table 1-1)', [
+ return svgWrap(fitTxt, 'קבוצות פונקציונליות, Mr מול Da והרכב E. coli', [
         box(170, 26, 148, 70, 'tint-accent', 'accent'),
         txt(fitTxt, 'Acetyl-CoA ומסה מולקולרית', 244, 40, 138, 7.7, 'accent', 700),
         txt(fitTxt, 'Thioester · Amido · Imidazole', 244, 54, 138, 7.1, 'label', 600),
         txt(fitTxt, 'Mr חסר יחידות מול m בדלטון (Da)', 244, 68, 138, 7.1, 'success', 700),
         txt(fitTxt, '1 Da = 1 u = 1.6606 × 10⁻²⁴ g', 244, 83, 138, 7.0, 'label2', 600),
         box(12, 26, 148, 70, 'tint-success', 'success'),
-        txt(fitTxt, 'הרכב תא E. coli (Table 1-1)', 86, 40, 138, 7.7, 'success', 700),
+ txt(fitTxt, 'הרכב תא E. coli', 86, 40, 138, 7.7, 'success', 700),
         txt(fitTxt, 'מים 70% · חלבונים 15% (~3,000 מינים)', 86, 54, 138, 7.1, 'label', 600),
         txt(fitTxt, 'RNA 6% (~3,000) · רב-סוכר 3% (~20)', 86, 68, 138, 7.1, 'accent', 600),
-        txt(fitTxt, 'ליפידים 2% (~50) · DNA 1% · מונומרים ~2,600', 86, 83, 138, 6.9, 'warning', 700),
+        txt(fitTxt, 'ליפידים 2% · DNA 1% · מונומרים ~2,600', 86, 83, 138, 6.9, 'warning', 700),
         box(12, 106, 306, 60, 'surface', 'sep'),
         txt(fitTxt, 'מקרומולקולות: פולימרים עם Mr מעל 5,000 (חלבונים, חומצות גרעין, רב-סוכרים)', 165, 122, 294, 7.5, 'label', 700),
         txt(fitTxt, 'ליפידים (Mr 750–1,500) אינם מקרומולקולות אך מתארגנים למבני-על ממברנליים', 165, 138, 294, 7.3, 'danger', 600),
@@ -2770,7 +2786,7 @@ window.WAVE_DIAGRAM_RENDERERS = {
         txt(fitTxt, 'אקסרגוני: ΔG שלילי (ספונטני)', 86, 68, 138, 7.2, 'success', 700),
         txt(fitTxt, 'אנדרגוני: ΔG חיובי (דורש השקעה)', 86, 83, 138, 7.2, 'danger', 600),
         box(12, 106, 306, 60, 'surface', 'sep'),
-        txt(fitTxt, 'החוק הראשון: שימור האנרגיה  |  החוק השני: אנטרופיית היקום (מערכת + סביבה) תמיד גדלה', 165, 122, 294, 7.4, 'label', 700),
+        txt(fitTxt, 'חוק 1: שימור אנרגיה · חוק 2: אנטרופיית היקום (מערכת+סביבה) תמיד גדלה', 165, 122, 294, 7.4, 'label', 700),
         txt(fitTxt, 'פוטוטרופים קולטים אור שמש  ·  כימוטרופים מחמצנים חומרי הזנה אורגניים או אי-אורגניים', 165, 138, 294, 7.3, 'accent', 600),
         txt(fitTxt, 'התא משמר סדר פנימי גבוה על ידי שחרור חום והגדלת מספר המולקולות האקראיות בסביבה', 165, 154, 294, 7.1, 'label2', 500),
       ].join(''));
@@ -2787,7 +2803,7 @@ window.WAVE_DIAGRAM_RENDERERS = {
         txt(fitTxt, 'ΔG בתא מול ΔG°', 164, 41, 86, 7.9, 'success', 700),
         txt(fitTxt, 'ΔG° = −RT ln Keq', 164, 55, 86, 7.2, 'label', 600),
         txt(fitTxt, 'Keq = 2.22 × 10⁵ M', 164, 69, 86, 7.1, 'label2', 600),
-        txt(fitTxt, 'בתא (Q=5×10⁻⁴): ~−50 kJ/mol', 164, 84, 86, 7.0, 'warning', 700),
+        txt(fitTxt, 'בתא: ΔG ≈ −50 kJ/mol', 164, 84, 86, 7.0, 'warning', 700),
         box(12, 26, 96, 72, 'tint-warning', 'warning'),
         txt(fitTxt, 'קטליזה ובקרת משוב', 60, 41, 86, 7.8, 'warning', 700),
         txt(fitTxt, 'אנזים מוריד רק את ΔG‡!', 60, 55, 86, 7.1, 'accent', 700),
@@ -2807,7 +2823,7 @@ window.WAVE_DIAGRAM_RENDERERS = {
         txt(fitTxt, 'מולקולת המים וקשר המימן', 244, 40, 138, 7.8, 'accent', 700),
         txt(fitTxt, 'זווית 104.5° (דחיית זוגות לא-קושרים)', 244, 54, 138, 7.1, 'label', 600),
         txt(fitTxt, 'חוזק קשר מימן: ~23 kJ/mol (מול 470 O—H)', 244, 68, 138, 7.0, 'warning', 700),
-        txt(fitTxt, 'קרח: 4.0 קשרים · מים נוזליים: ~3.4 (1–20 ps)', 244, 83, 138, 6.9, 'success', 700),
+        txt(fitTxt, 'קרח: 4 קשרים · נוזל: ~3.4 (1–20 ps)', 244, 83, 138, 6.9, 'success', 700),
         box(12, 26, 148, 70, 'tint-success', 'success'),
         txt(fitTxt, 'ממיסות וחוק קולון', 86, 40, 138, 7.8, 'success', 700),
         txt(fitTxt, 'F = Q₁Q₂ / (ε · r²) — מיסוך דיאלקטרי', 86, 54, 138, 7.2, 'accent', 700),
@@ -2824,16 +2840,16 @@ window.WAVE_DIAGRAM_RENDERERS = {
       return svgWrap(fitTxt, 'האפקט ההידרופובי (ΔS של המים!), כוחות ואן-דר-וואלס ואוסמוזה', [
         box(170, 26, 148, 70, 'tint-accent', 'accent'),
         txt(fitTxt, 'האפקט ההידרופובי ואמפיפיליות', 244, 40, 138, 7.7, 'accent', 700),
-        txt(fitTxt, 'כלוב מים מסודר סביב זנב לא-קוטבי (ΔS שלילי)', 244, 54, 138, 7.0, 'danger', 600),
-        txt(fitTxt, 'התלכדות למיצלה/דו-שכבה משחררת מים (ΔS חיובי!)', 244, 68, 138, 7.0, 'success', 700),
+        txt(fitTxt, 'כלוב מים סביב זנב הידרופובי (ΔS שלילי)', 244, 54, 138, 7.0, 'danger', 600),
+        txt(fitTxt, 'התלכדות למיצלה משחררת מים (ΔS חיובי!)', 244, 68, 138, 7.0, 'success', 700),
         txt(fitTxt, 'חשיבות קריטית בקיפול חלבון וקישור ליגנד', 244, 83, 138, 7.0, 'label', 600),
         box(12, 26, 148, 70, 'tint-warning', 'warning'),
         txt(fitTxt, 'אוסמוזה ולחץ אוסמוטי (Π = icRT)', 86, 40, 138, 7.7, 'warning', 700),
         txt(fitTxt, 'תכונה קוליגטיבית (תלויה במספר החלקיקים!)', 86, 54, 138, 7.0, 'label', 600),
-        txt(fitTxt, 'איזוטוני · היפרטוני (כיווץ) · היפוטוני (התנפחות)', 86, 68, 138, 6.9, 'accent', 700),
+        txt(fitTxt, 'איזוטוני · היפרטוני (כיווץ) · היפוטוני', 86, 68, 138, 6.9, 'accent', 700),
         txt(fitTxt, 'אגירת גליקוגן מונעת התפוצצות אוסמוטית', 86, 83, 138, 7.0, 'success', 700),
         box(12, 106, 306, 60, 'surface', 'sep'),
-        txt(fitTxt, 'ארבעת הקשרים החלשים: קשרי מימן, אינטראקציות יוניות (גשר מלח), הידרופוביות וואן-דר-וואלס', 165, 122, 294, 7.4, 'label', 700),
+        txt(fitTxt, '4 קשרים חלשים: קשרי מימן, אינטראקציות יוניות (גשר מלח), הידרופוביות וואן-דר-וואלס', 165, 122, 294, 7.4, 'label', 700),
         txt(fitTxt, 'רדיוס ואן-דר-וואלס (~4 kJ/mol): איזון בין משיכת דיפולים מושרים לדחיית ענני אלקטרונים', 165, 138, 294, 7.2, 'accent', 600),
         txt(fitTxt, 'מולקולות מים קשורות בחללי חלבונים (כגון ב-Hemoglobin ו-Cytochrome f) מייצבות את המבנה', 165, 154, 294, 7.1, 'label2', 500),
       ].join(''));
@@ -2848,12 +2864,12 @@ window.WAVE_DIAGRAM_RENDERERS = {
         txt(fitTxt, 'מהיר בהרבה מדיפוזיה של Na⁺, K⁺ או Cl⁻!', 244, 83, 138, 7.0, 'success', 700),
         box(12, 26, 148, 70, 'tint-success', 'success'),
         txt(fitTxt, 'מכפלת היונים Kw וסולם ה-pH', 86, 40, 138, 7.8, 'success', 700),
-        txt(fitTxt, '[H₂O] = (1,000 g/L)/(18.015 g/mol) = 55.5 M', 86, 54, 138, 7.0, 'label', 600),
-        txt(fitTxt, 'Kw = [H⁺][OH⁻] = (55.5 M)(1.8×10⁻¹⁶ M) = 10⁻¹⁴ M²', 86, 68, 138, 6.8, 'accent', 700),
-        txt(fitTxt, 'pH = −log[H⁺]  |  pH + pOH = 14 (ניטרלי = 7.0)', 86, 83, 138, 7.0, 'label2', 600),
+        txt(fitTxt, '[H₂O] = 1,000 / 18.015 = 55.5 M', 86, 54, 138, 7.0, 'label', 600),
+        txt(fitTxt, 'Kw = (55.5 M)(1.8×10⁻¹⁶ M) = 10⁻¹⁴ M²', 86, 68, 138, 6.8, 'accent', 700),
+        txt(fitTxt, 'pH = −log[H⁺] · pH + pOH = 14', 86, 83, 138, 7.0, 'label2', 600),
         box(12, 106, 306, 60, 'surface', 'sep'),
         txt(fitTxt, 'סולם ה-pH הוא לוגריתמי (בסיס 10): ירידה של יחידת pH אחת = עלייה פי 10 בריכוז [H⁺]!', 165, 122, 294, 7.5, 'danger', 700),
-        txt(fitTxt, 'דם עורקי תקין: pH 7.40  ·  ציטוזול: ~7.0–7.4  ·  ליזוזום: ~4.5–5.0  ·  מיץ קיבה: ~1.5–2.0', 165, 138, 294, 7.3, 'accent', 600),
+        txt(fitTxt, 'דם: pH 7.40 · ציטוזול: ~7.0–7.4 · ליזוזום: ~4.5–5.0 · מיץ קיבה: ~1.5–2.0', 165, 138, 294, 7.3, 'accent', 600),
         txt(fitTxt, 'חמצת (Acidosis): pH דם מתחת ל-7.35  |  בססת (Alkalosis): pH דם מעל 7.45', 165, 154, 294, 7.2, 'label', 600),
       ].join(''));
     },
@@ -2864,16 +2880,16 @@ window.WAVE_DIAGRAM_RENDERERS = {
         txt(fitTxt, 'חומצות חלשות ו-pKa', 244, 40, 138, 7.8, 'accent', 700),
         txt(fitTxt, 'HA ⇌ H⁺ + A⁻  |  Ka = ([H⁺][A⁻]) / [HA]', 244, 54, 138, 7.1, 'label', 600),
         txt(fitTxt, 'pKa = −log Ka (ככל ש-pKa קטן ← חומצה חזקה)', 244, 68, 138, 7.0, 'warning', 700),
-        txt(fitTxt, 'חומצה אצטית: pKa = 4.76 · פוספט H₂PO₄⁻: 6.86', 244, 83, 138, 6.9, 'success', 600),
+        txt(fitTxt, 'אצטית: pKa = 4.76 · פוספט H₂PO₄⁻: 6.86', 244, 83, 138, 6.9, 'success', 600),
         box(12, 26, 148, 70, 'tint-success', 'success'),
         txt(fitTxt, 'משוואת הנדרסון-הסלבלך וטווח הבופר', 86, 40, 138, 7.6, 'success', 700),
         txt(fitTxt, 'pH = pKa + log([A⁻] / [HA])', 86, 54, 138, 7.5, 'accent', 700),
         txt(fitTxt, 'בנקודת האמצע: [A⁻] = [HA] ← pH = pKa!', 86, 68, 138, 7.2, 'label', 700),
         txt(fitTxt, 'טווח קיבולת הבופר היעיל: pKa ± 1 יחידת pH', 86, 83, 138, 7.0, 'warning', 700),
         box(12, 106, 306, 60, 'surface', 'sep'),
-        txt(fitTxt, 'בנקודת הפיתול (pH = pKa) השיפוע של עקומת הטיטרציה הוא המתון ביותר וההתנגדות לשינוי pH מרבית', 165, 122, 294, 7.3, 'label', 700),
-        txt(fitTxt, 'כאשר [A⁻]/[HA] = 10:1 מתקיים pH = pKa + 1  |  כאשר [A⁻]/[HA] = 1:10 מתקיים pH = pKa − 1', 165, 138, 294, 7.3, 'accent', 600),
-        txt(fitTxt, 'חומצה זרחתית (H₃PO₄) היא תלת-פרוטית עם שלוש מדרגות טיטרציה: pKa₁=2.14, pKa₂=6.86, pKa₃=12.4', 165, 154, 294, 7.0, 'label2', 500),
+        txt(fitTxt, 'בנקודת הפיתול (pH = pKa) שיפוע עקומת הטיטרציה מתון ביותר ויכולת הבופר מרבית', 165, 122, 294, 7.3, 'label', 700),
+        txt(fitTxt, 'כש-[A⁻]/[HA] = 10:1 ← pH = pKa + 1 · כש-1:10 ← pH = pKa − 1', 165, 138, 294, 7.3, 'accent', 600),
+        txt(fitTxt, 'H₃PO₄ היא תלת-פרוטית עם 3 שלבי יינון: pKa₁=2.14, pKa₂=6.86, pKa₃=12.4', 165, 154, 294, 7.0, 'label2', 500),
       ].join(''));
     },
 
@@ -2890,9 +2906,9 @@ window.WAVE_DIAGRAM_RENDERERS = {
         txt(fitTxt, 'pH = 6.1 + log([HCO₃⁻] / (0.23 × pCO₂))', 86, 68, 138, 7.1, 'accent', 700),
         txt(fitTxt, 'ב-pH 7.4: יחס [HCO₃⁻]/[H₂CO₃] ≈ 20 : 1', 86, 83, 138, 7.1, 'danger', 700),
         box(12, 106, 306, 60, 'surface', 'sep'),
-        txt(fitTxt, 'מדוע ביקרבונט יעיל ב-pH 7.4 למרות pKa = 6.1? כי הריאות פולטות CO₂ ושומרות על [CO₂(d)] קבוע!', 165, 122, 294, 7.3, 'label', 700),
-        txt(fitTxt, 'היפרוונטילציה ← פליטת CO₂ מוגברת ← עליית pH הדם (בססת נשימתית)  |  היפווונטילציה ← חמצת נשימתית', 165, 138, 294, 7.1, 'accent', 600),
-        txt(fitTxt, 'לאנזימים פרופיל pH אופטימלי חד: Pepsin בקיבה ~1.6 · Trypsin במעי ~8.0 · Alkaline phosphatase ~8.5', 165, 154, 294, 7.0, 'label2', 500),
+        txt(fitTxt, 'מדוע ביקרבונט יעיל ב-pH 7.4 (pKa=6.1)? הריאות פולטות CO₂ ושומרות [CO₂(d)] קבוע', 165, 122, 294, 7.3, 'label', 700),
+        txt(fitTxt, 'היפרוונטילציה ← פליטת CO₂ ← בססת נשימתית · היפווונטילציה ← חמצת נשימתית', 165, 138, 294, 7.1, 'accent', 600),
+        txt(fitTxt, 'pH אופטימלי לאנזימים: Pepsin ~1.6 · Trypsin ~8.0 · Alkaline phosphatase ~8.5', 165, 154, 294, 7.0, 'label2', 500),
       ].join(''));
     },
 
@@ -2901,17 +2917,17 @@ window.WAVE_DIAGRAM_RENDERERS = {
       return svgWrap(fitTxt, '20 חומצות האמינו (L-סטריאואיזומרים), 5 הקבוצות ובליעת UV ב-280 nm', [
         box(170, 26, 148, 70, 'tint-accent', 'accent'),
         txt(fitTxt, 'מבנה Cα ו-5 קבוצות שייר ה-R', 244, 40, 138, 7.7, 'accent', 700),
-        txt(fitTxt, 'כולן כיראליות L (פרט ל-Gly; ל-Ile ו-Thr 2 מרכזים)', 244, 54, 138, 6.9, 'label', 600),
-        txt(fitTxt, '1 לא-קוטבי אליפטי (Pro אימינו) · 2 ארומטי (Phe,Tyr,Trp)', 244, 68, 138, 6.8, 'label', 600),
-        txt(fitTxt, '3 קוטבי לא-טעון (Cys→Cystine) · 4 חיובי · 5 שלילי', 244, 83, 138, 6.8, 'success', 700),
+        txt(fitTxt, 'כולן L (ל-Gly אין כיראליות; Ile/Thr 2)', 244, 54, 138, 6.9, 'label', 600),
+        txt(fitTxt, '1 אליפטי (Pro) · 2 ארומטי (Phe,Tyr,Trp)', 244, 68, 138, 6.8, 'label', 600),
+        txt(fitTxt, '3 קוטבי (Cys→Cystine) · 4 חיובי · 5 שלילי', 244, 83, 138, 6.8, 'success', 700),
         box(12, 26, 148, 70, 'tint-warning', 'warning'),
         txt(fitTxt, 'חוק למברט-ביר ב-280 nm ונגזרות', 86, 40, 138, 7.7, 'warning', 700),
         txt(fitTxt, 'A = log(I₀/I) = ε · c · l', 86, 54, 138, 7.4, 'accent', 700),
         txt(fitTxt, 'בליעה ב-280 nm: Trp חזק פי ~4 מ-Tyr!', 86, 68, 138, 7.1, 'danger', 700),
-        txt(fitTxt, '4-Hyp/5-Hyl (צפדינה) · Gla (ויטמין K) · SeCys/Pyl', 86, 83, 138, 6.8, 'label2', 600),
+        txt(fitTxt, '4-Hyp/5-Hyl (ויט׳ C) · Gla · SeCys/Pyl', 86, 83, 138, 6.8, 'label2', 600),
         box(12, 106, 306, 60, 'surface', 'sep'),
-        txt(fitTxt, 'שני שיירי Cysteine מתחמצנים לקשר דיסולפידי קוולנטי (—S—S—, Cystine) המייצב חלבונים חוץ-תאיים', 165, 122, 294, 7.3, 'label', 700),
-        txt(fitTxt, 'שלוש החומצות הטעונות חיובית ב-pH 7.0: Lysine, Arginine, Histidine (pKa=6.0, ניטרלי/חיובי ב-pH 7)', 165, 138, 294, 7.2, 'accent', 600),
+        txt(fitTxt, 'שני שיירי Cys מתחמצנים לקשר דיסולפידי (—S—S—, Cystine) המייצב חלבונים חוץ-תאיים', 165, 122, 294, 7.3, 'label', 700),
+        txt(fitTxt, 'טעונות חיובית ב-pH 7: Lys, Arg ו-His (pKa=6.0, ניטרלי ברובו ב-pH 7)', 165, 138, 294, 7.2, 'accent', 600),
         txt(fitTxt, 'שתי החומצות הטעונות שלילית ב-pH 7.0: Aspartate (β-COO⁻) ו-Glutamate (γ-COO⁻)', 165, 154, 294, 7.2, 'label2', 500),
       ].join(''));
     },
@@ -2922,15 +2938,15 @@ window.WAVE_DIAGRAM_RENDERERS = {
         txt(fitTxt, 'טיטרציה של גליצין וחישוב pI', 244, 40, 138, 7.7, 'accent', 700),
         txt(fitTxt, 'pK₁ (—COOH) = 2.34 · pK₂ (—NH₃⁺) = 9.60', 244, 54, 138, 7.0, 'label', 600),
         txt(fitTxt, 'מדוע pK₁ נמוך מ-4.76? דחייה מ-NH₃⁺ הסמוך!', 244, 68, 138, 7.0, 'warning', 700),
-        txt(fitTxt, 'גליצין: pI = ½(pK₁ + pK₂) = ½(2.34+9.60) = 5.97', 244, 83, 138, 7.0, 'success', 700),
+        txt(fitTxt, 'pI = ½(pK₁ + pK₂) = ½(2.34+9.60) = 5.97', 244, 83, 138, 7.0, 'success', 700),
         box(12, 26, 148, 70, 'tint-success', 'success'),
         txt(fitTxt, 'חישוב pI לחומצות עם שייר R מתיינן', 86, 40, 138, 7.6, 'success', 700),
-        txt(fitTxt, 'ממוצע שני ה-pKa המקיפים את הצוויטריון (מטען 0):', 86, 54, 138, 6.9, 'label', 600),
+        txt(fitTxt, 'ממוצע שני ה-pKa המקיפים מטען 0:', 86, 54, 138, 6.9, 'label', 600),
         txt(fitTxt, 'Glutamate (pK₁=2.19, pKR=4.25): pI = 3.22', 86, 68, 138, 7.1, 'danger', 700),
         txt(fitTxt, 'Histidine (pKR=6.0, pK₂=9.17): pI = 7.59', 86, 83, 138, 7.1, 'accent', 700),
         box(12, 106, 306, 60, 'surface', 'sep'),
         txt(fitTxt, 'ב-pH = pI המטען החשמלי נטו הוא 0 והמולקולה אינה נודדת בשדה חשמלי', 165, 122, 294, 7.5, 'label', 700),
-        txt(fitTxt, 'ב-pH נמוך מ-pI המטען נטו חיובי (+1 או +2)  |  ב-pH גבוה מ-pI המטען נטו שלילי (−1 או −2)', 165, 138, 294, 7.3, 'accent', 600),
+        txt(fitTxt, 'ב-pH נמוך מ-pI המטען חיובי (+1/+2) · ב-pH גבוה מ-pI המטען שלילי (−1/−2)', 165, 138, 294, 7.3, 'accent', 600),
         txt(fitTxt, 'היסטידין הוא חומצת האמינו היחידה המשמשת כבופר יעיל ב-pH פיזיולוגי בזכות pKR = 6.0', 165, 154, 294, 7.1, 'label2', 500),
       ].join(''));
     },
@@ -2939,18 +2955,18 @@ window.WAVE_DIAGRAM_RENDERERS = {
       return svgWrap(fitTxt, 'הקשר הפפטידי (כיוון N → C), הערכת מספר שיירים וחלבונים מצומדים', [
         box(170, 26, 148, 70, 'tint-accent', 'accent'),
         txt(fitTxt, 'פפטידים וכיוון הכתיבה N → C', 244, 40, 138, 7.7, 'accent', 700),
-        txt(fitTxt, 'דחיסה אנדרה-גונית (t₁/₂ הידרוליזה ~7 שנים)', 244, 54, 138, 7.0, 'label', 600),
+        txt(fitTxt, 'דחיסה אנדרגונית (t₁/₂ הידרוליזה ~7 שנים)', 244, 54, 138, 7.0, 'label', 600),
         txt(fitTxt, 'קצה N-טרמינלי משמאל ← C-טרמינלי מימין', 244, 68, 138, 7.1, 'success', 700),
-        txt(fitTxt, 'הורמונים: Oxytocin (9) · Insulin · Glucagon', 244, 83, 138, 7.0, 'warning', 600),
+        txt(fitTxt, 'הורמונים: Oxytocin(9), Insulin, Glucagon', 244, 83, 138, 7.0, 'warning', 600),
         box(12, 26, 148, 70, 'tint-success', 'success'),
         txt(fitTxt, 'משקל שייר ממוצע (110) וצימוד', 86, 40, 138, 7.7, 'success', 700),
         txt(fitTxt, 'ממוצע חומצת אמינו 128 פחות מים 18 = 110!', 86, 54, 138, 7.0, 'accent', 700),
-        txt(fitTxt, 'מספר שיירים ≈ Mr / 110 (Titin: 27,000 שיירים)', 86, 68, 138, 7.0, 'label', 600),
-        txt(fitTxt, 'קבוצות פרוסתטיות: ליפו/גליקו/פוספו/המו/מטלו', 86, 83, 138, 6.9, 'label2', 600),
+        txt(fitTxt, 'מספר שיירים ≈ Mr / 110 (Titin ~27,000)', 86, 68, 138, 7.0, 'label', 600),
+        txt(fitTxt, 'פרוסתטיות: ליפו/גליקו/פוספו/המו/מטלו', 86, 83, 138, 6.9, 'label2', 600),
         box(12, 106, 306, 60, 'surface', 'sep'),
-        txt(fitTxt, 'התנהגות אלקטרופורטית של פפטיד נקבעת על ידי קבוצות ה-R המתייננות ושני הקצוות החופשיים בלבד', 165, 122, 294, 7.3, 'label', 700),
+        txt(fitTxt, 'המטען האלקטרופורטי של פפטיד נקבע ע״י קבוצות ה-R המתייננות והקצוות החופשיים', 165, 122, 294, 7.3, 'label', 700),
         txt(fitTxt, 'חלבונים מרובי תת-יחידות (Oligomeric): פרוטומרים זהים או שונים (למשל Hemoglobin α₂β₂)', 165, 138, 294, 7.3, 'accent', 600),
-        txt(fitTxt, 'הצימוד הקוולנטי או הלא-קוולנטי לקבוצה פרוסתטית מרחיב דרמטית את היכולות הכימיות של החלבון', 165, 154, 294, 7.1, 'label2', 500),
+        txt(fitTxt, 'צימוד קוולנטי או לא-קוולנטי לקבוצה פרוסתטית מרחיב את התפקוד הכימי של החלבון', 165, 154, 294, 7.1, 'label2', 500),
       ].join(''));
     },
 
@@ -2959,17 +2975,17 @@ window.WAVE_DIAGRAM_RENDERERS = {
         box(170, 26, 148, 70, 'tint-accent', 'accent'),
         txt(fitTxt, '3 שיטות הכרומטוגרפיה בעמודה', 244, 40, 138, 7.7, 'accent', 700),
         txt(fitTxt, '1 חילוף יונים (קטיון קושר +, אניון קושר −)', 244, 54, 138, 7.0, 'label', 600),
-        txt(fitTxt, '2 סינון ג׳ל (Size-exclusion): הגדולים יוצאים ראשונים!', 244, 68, 138, 6.8, 'success', 700),
-        txt(fitTxt, '3 כרומטוגרפיית זיקה (Affinity): קישור ספציפי לליגנד', 244, 83, 138, 6.9, 'warning', 700),
+        txt(fitTxt, '2 סינון ג׳ל (SEC): הגדולים יוצאים ראשונים', 244, 68, 138, 6.8, 'success', 700),
+        txt(fitTxt, '3 זיקה (Affinity): קישור ספציפי לליגנד', 244, 83, 138, 6.9, 'warning', 700),
         box(12, 26, 148, 70, 'tint-warning', 'warning'),
         txt(fitTxt, 'SDS-PAGE ואלקטרופורזה דו-ממדית (2D)', 86, 40, 138, 7.6, 'warning', 700),
-        txt(fitTxt, 'SDS (1 ל-2 שיירים): מטען שלילי אחיד ← הפרדה לפי Mr!', 86, 54, 138, 6.8, 'accent', 700),
-        txt(fitTxt, 'β-mercaptoethanol פותח קשרי דיסולפיד (—S—S—)', 86, 68, 138, 6.9, 'label', 600),
+        txt(fitTxt, 'SDS (1 ל-2 שיירים): מטען שלילי ← לפי Mr', 86, 54, 138, 6.8, 'accent', 700),
+        txt(fitTxt, 'β-mercaptoethanol מחזר קשרי —S—S—', 86, 68, 138, 6.9, 'label', 600),
         txt(fitTxt, '2D: מיקוד איזואלקטרי (pI) × SDS-PAGE (Mr)', 86, 83, 138, 7.0, 'success', 700),
         box(12, 106, 306, 60, 'surface', 'sep'),
-        txt(fitTxt, 'פעילות סגולית (Specific Activity) = יחידות פעילות אנזימטית (Units) / סך מ״ג חלבון בדגימה', 165, 122, 294, 7.4, 'label', 700),
-        txt(fitTxt, 'עם התקדמות שלבי הטיהור: סך החלבון יורד בחדות ואילו הפעילות הסגולית עולה עד לערך מרבי קבוע!', 165, 138, 294, 7.3, 'accent', 600),
-        txt(fitTxt, 'ב-SDS-PAGE קיים יחס ליניארי הפוך בין log Mr לבין מרחק הנדידה של החלבון בג׳ל הפוליאקרילאמיד', 165, 154, 294, 7.1, 'label2', 500),
+        txt(fitTxt, 'פעילות סגולית = יחידות אנזים (Units) / סך מ״ג חלבון בדגימה', 165, 122, 294, 7.4, 'label', 700),
+        txt(fitTxt, 'בהתקדמות הטיהור סך החלבון יורד בחדות והפעילות הסגולית עולה עד למקסימום קבוע', 165, 138, 294, 7.3, 'accent', 600),
+        txt(fitTxt, 'ב-SDS-PAGE קיים יחס ליניארי הפוך בין log Mr למרחק הנדידת החלבון בג׳ל', 165, 154, 294, 7.1, 'label2', 500),
       ].join(''));
     },
 
@@ -2978,37 +2994,37 @@ window.WAVE_DIAGRAM_RENDERERS = {
         box(170, 26, 148, 70, 'tint-accent', 'accent'),
         txt(fitTxt, 'ריצוף אדמן, ביקוע וסינתזת Merrifield', 244, 40, 138, 7.6, 'accent', 700),
         txt(fitTxt, 'Sanger (FDNB) · Edman (PITC מהקצה ה-N)', 244, 54, 138, 7.0, 'label', 600),
-        txt(fitTxt, 'Trypsin: צד C של Lys, Arg · CNBr: צד C של Met', 244, 68, 138, 6.9, 'warning', 700),
+        txt(fitTxt, 'Trypsin: C של Lys,Arg · CNBr: C של Met', 244, 68, 138, 6.9, 'warning', 700),
         txt(fitTxt, 'סינתזת Merrifield במצע מוצק: כיוון C → N!', 244, 83, 138, 7.0, 'danger', 700),
         box(12, 26, 148, 70, 'tint-success', 'success'),
         txt(fitTxt, 'ספקטרומטריית מסות ואבולוציה', 86, 40, 138, 7.7, 'success', 700),
         txt(fitTxt, 'MALDI-MS & ESI-MS/MS (הפרשי מסה בין שיאים)', 86, 54, 138, 6.9, 'accent', 700),
-        txt(fitTxt, 'הומולוגים: Orthologs (מינים) מול Paralogs (הכפלה)', 86, 68, 138, 6.9, 'label', 600),
+        txt(fitTxt, 'הומולוגים: Orthologs (מינים), Paralogs', 86, 68, 138, 6.9, 'label', 600),
         txt(fitTxt, 'שיירים שמורים (Invariant) ← חיוניים לתפקוד', 86, 83, 138, 7.0, 'label2', 600),
         box(12, 106, 306, 60, 'surface', 'sep'),
-        txt(fitTxt, 'חוקרי רצף משלבים שני אנזימי ביקוע שונים ליצירת מקטעים חופפים (Overlapping peptides) והרכבת הסדר', 165, 122, 294, 7.3, 'label', 700),
-        txt(fitTxt, 'בניגוד לריבוזום המסנתז חלבון מכיוון N ל-C, סינתזה כימית של Merrifield מעגנת את קצה C ובונה C → N', 165, 138, 294, 7.2, 'accent', 600),
-        txt(fitTxt, 'מספר ההחלפות השמרניות והלא-שמרניות בחלבון שמור (כמו Cytochrome c) משמש כשעון מולקולרי אבולוציוני', 165, 154, 294, 7.0, 'label2', 500),
+        txt(fitTxt, 'משלבים 2 אנזימי ביקוע שונים ליצירת מקטעים חופפים (Overlapping peptides)', 165, 122, 294, 7.3, 'label', 700),
+        txt(fitTxt, 'סינתזת Merrifield מעגנת את קצה C ובונה C → N (בניגוד לריבוזום הבונה N → C)', 165, 138, 294, 7.2, 'accent', 600),
+        txt(fitTxt, 'קצב החלפות בחלבון שמור (כגון Cytochrome c) משמש שעון מולקולרי אבולוציוני', 165, 154, 294, 7.0, 'label2', 500),
       ].join(''));
     },
 
     // ── Ch. 04: The Three-Dimensional Structure of Proteins (5 diagrams) ──
     biochem_ch04_unit1_peptide_plane_dihedrals(fitTxt) {
-      return svgWrap(fitTxt, 'מישור הקשר הפפטידי הקשיח (ω) וזוויות הפיתול φ ו-ψ (Fig. 4-2)', [
+ return svgWrap(fitTxt, 'מישור הקשר הפפטידי הקשיח (ω) וזוויות הפיתול φ ו-ψ', [
         box(170, 26, 148, 70, 'tint-accent', 'accent'),
         txt(fitTxt, 'תהודה ומישוריות הקשר הפפטידי', 244, 40, 138, 7.7, 'accent', 700),
-        txt(fitTxt, 'אופי כפול חלקי: C—N קצר (1.33 Å מול 1.45 Å)', 244, 54, 138, 7.0, 'label', 600),
-        txt(fitTxt, 'דיפול חשמלי: חמצן קרבונילי δ− · מימן אמידי δ+', 244, 68, 138, 7.0, 'warning', 700),
-        txt(fitTxt, 'אין סיבוב סביב ω! (99.95% trans · ב-Pro ~6% cis)', 244, 83, 138, 6.9, 'success', 700),
+        txt(fitTxt, 'אופי כפול חלקי: C—N קצר (1.32–1.33 Å)', 244, 54, 138, 7.0, 'label', 600),
+        txt(fitTxt, 'דיפול: חמצן קרבוניל δ− · מימן אמיד δ+', 244, 68, 138, 7.0, 'warning', 700),
+        txt(fitTxt, 'אין סיבוב ב-ω (99.95% trans; Pro ~6% cis)', 244, 83, 138, 6.9, 'success', 700),
         box(12, 26, 148, 70, 'tint-success', 'success'),
         txt(fitTxt, 'זוויות הפיתול φ (Phi) ו-ψ (Psi)', 86, 40, 138, 7.7, 'success', 700),
         txt(fitTxt, 'φ (Phi): סיבוב סביב הקשר N—Cα', 86, 54, 138, 7.3, 'accent', 700),
         txt(fitTxt, 'ψ (Psi): סיבוב סביב הקשר Cα—C', 86, 68, 138, 7.3, 'accent', 700),
-        txt(fitTxt, 'מוגבלות בחדות ע״י הפרעה סטרית (Ramachandran)', 86, 83, 138, 6.9, 'danger', 600),
+        txt(fitTxt, 'מוגבלות בהפרעה סטרית (Ramachandran)', 86, 83, 138, 6.9, 'danger', 600),
         box(12, 106, 306, 60, 'surface', 'sep'),
-        txt(fitTxt, '4 רמות מבנה: ראשוני (רצף קוולנטי) ← שניוני (סליל α, משטח β) ← שלישוני (3D) ← רביעוני (תת-יחידות)', 165, 122, 294, 7.3, 'label', 700),
+        txt(fitTxt, '4 רמות מבנה: ראשוני (רצף) ← שניוני (α, β) ← שלישוני (3D) ← רביעוני (תת-יחידות)', 165, 122, 294, 7.3, 'label', 700),
         txt(fitTxt, 'הקונפורמציה הנטיבית (Native) מיוצבת ע״י האפקט ההידרופובי, קשרי מימן פנימיים וגשרי מלח', 165, 138, 294, 7.3, 'accent', 600),
-        txt(fitTxt, 'שלד הפוליפפטיד הוא שרשרת של מישורים פפטידיים קשיחים המחוברים בנקודות ציר גמישות סביב פחמני ה-Cα', 165, 154, 294, 7.1, 'label2', 500),
+        txt(fitTxt, 'שלד הפוליפפטיד בנוי ממישורים פפטידיים קשיחים המחוברים בצירים גמישים ב-Cα', 165, 154, 294, 7.1, 'label2', 500),
       ].join(''));
     },
 
@@ -3017,22 +3033,22 @@ window.WAVE_DIAGRAM_RENDERERS = {
         box(220, 26, 98, 72, 'tint-accent', 'accent'),
         txt(fitTxt, 'סליל α ימני (Pauling)', 269, 41, 88, 7.9, 'accent', 700),
         txt(fitTxt, '3.6 שיירים · פסיעה 5.4 Å', 269, 55, 88, 7.1, 'label', 600),
-        txt(fitTxt, 'קשר מימן: C=O(i) ↔ N-H(i+4)', 269, 69, 88, 6.9, 'success', 700),
-        txt(fitTxt, 'דיפול מאקרוסקופי: N(+) → C(−)', 269, 84, 88, 6.9, 'warning', 700),
+        txt(fitTxt, 'מימן: C=O(i) ↔ N-H(i+4)', 269, 69, 88, 6.9, 'success', 700),
+        txt(fitTxt, 'דיפול סליל: N(+) → C(−)', 269, 84, 88, 6.9, 'warning', 700),
         box(116, 26, 96, 72, 'tint-success', 'success'),
         txt(fitTxt, 'משטחי β ופניות β', 164, 41, 86, 7.9, 'success', 700),
         txt(fitTxt, 'אנטי-מקביל (6.5 Å, קו ישר)', 164, 55, 86, 7.0, 'label', 600),
-        txt(fitTxt, 'מקביל (7.0 Å, קשרים משופעים)', 164, 69, 86, 7.0, 'label2', 600),
-        txt(fitTxt, 'פניית β (4 שיירים: 1↔4, Gly/Pro)', 164, 84, 86, 6.8, 'accent', 700),
+        txt(fitTxt, 'מקביל (7.0 Å, משופע)', 164, 69, 86, 7.0, 'label2', 600),
+        txt(fitTxt, 'פניית β (1↔4, Gly/Pro)', 164, 84, 86, 6.8, 'accent', 700),
         box(12, 26, 96, 72, 'tint-warning', 'warning'),
         txt(fitTxt, 'רמצ׳נדרן ו-CD', 60, 41, 86, 7.9, 'warning', 700),
         txt(fitTxt, 'Gly: הטווח הרחב ביותר!', 60, 55, 86, 7.1, 'success', 700),
         txt(fitTxt, 'Pro: הטווח המצומצם ביותר!', 60, 69, 86, 7.1, 'danger', 700),
-        txt(fitTxt, 'ספקטרוסקופיית CD (190–250 nm)', 60, 84, 86, 6.8, 'label', 600),
+        txt(fitTxt, 'CD ספקטרלי (190–250 nm)', 60, 84, 86, 6.8, 'label', 600),
         box(12, 108, 306, 58, 'surface', 'sep'),
-        txt(fitTxt, 'שוברי סליל α: Proline (טבעת קשיחה וחסר מימן אמידי) ו-Glycine (גמישות יתר קונפורמציונית)', 165, 124, 294, 7.4, 'danger', 700),
+        txt(fitTxt, 'שוברי סליל α: Proline (טבעת קשיחה, בלי N-H) ו-Glycine (גמישות יתר)', 165, 124, 294, 7.4, 'danger', 700),
         txt(fitTxt, 'בפניית β מסוג Type II מופיע Gly בעמדה 3, ובפניות β כ-6% מקשרי ה-Pro הם בתצורת cis החדה', 165, 140, 294, 7.3, 'accent', 600),
-        txt(fitTxt, 'Circular Dichroism (CD) מודד הבדלי בליעה של אור מקוטב מעגלית שמאלי וימני לזיהוי תכולת α ו-β', 165, 155, 294, 7.1, 'label2', 500),
+        txt(fitTxt, 'ספקטרוסקופיית CD מודדת בליעת אור מקוטב מעגלית לזיהוי תכולת α ו-β', 165, 155, 294, 7.1, 'label2', 500),
       ].join(''));
     },
 
@@ -3040,18 +3056,18 @@ window.WAVE_DIAGRAM_RENDERERS = {
       return svgWrap(fitTxt, 'חלבונים סיביים (קרטין, קולגן, פיברואין) מול גלובולריים ו-IDPs', [
         box(170, 26, 148, 70, 'tint-accent', 'accent'),
         txt(fitTxt, 'שלושת החלבונים הסיביים', 244, 40, 138, 7.8, 'accent', 700),
-        txt(fitTxt, 'α-Keratin: סלילי α ימניים ← Coiled coil שמאלי (Cys)', 244, 54, 138, 6.8, 'label', 600),
-        txt(fitTxt, 'Collagen (Gly–X–Pro/4-Hyp): 3 שרשראות שמאליות ← ימני!', 244, 68, 138, 6.7, 'success', 700),
-        txt(fitTxt, 'Silk fibroin: משטחי β אנטי-מקבילים עשירים ב-Ala/Gly', 244, 83, 138, 6.8, 'warning', 700),
+        txt(fitTxt, 'α-Keratin: α ימני ← Coiled coil שמאלי', 244, 54, 138, 6.8, 'label', 600),
+        txt(fitTxt, 'Collagen (Gly-X-Pro/4-Hyp): 3 ← ימני', 244, 68, 138, 6.7, 'success', 700),
+        txt(fitTxt, 'Silk fibroin: משטחי β אנטי-מקבילים', 244, 83, 138, 6.8, 'warning', 700),
         box(12, 26, 148, 70, 'tint-success', 'success'),
         txt(fitTxt, 'חלבונים גלובולריים, מוטיבים ו-IDPs', 86, 40, 138, 7.6, 'success', 700),
-        txt(fitTxt, 'ליבה הידרופובית צפופה · מוטיבים (βαβ, β barrel)', 86, 54, 138, 6.9, 'label', 600),
-        txt(fitTxt, 'מתחמים (Domains) · סיווג CATH / SCOP (α, β, α/β, α+β)', 86, 68, 138, 6.8, 'accent', 700),
-        txt(fitTxt, 'IDPs (חסרי מבנה קבוע): קושרים שותפים מרובים!', 86, 83, 138, 7.0, 'label2', 600),
+        txt(fitTxt, 'ליבה הידרופובית · מוטיבים (βαβ, β barrel)', 86, 54, 138, 6.9, 'label', 600),
+        txt(fitTxt, 'Domains · סיווג CATH/SCOP (α, β, α/β)', 86, 68, 138, 6.8, 'accent', 700),
+        txt(fitTxt, 'IDPs (חסרי מבנה קבוע): קישור מרובה', 86, 83, 138, 7.0, 'label2', 600),
         box(12, 106, 306, 60, 'surface', 'sep'),
         txt(fitTxt, 'בקולגן Gly הכרחי בכל עמדה שלישית כי הוא היחיד שנכנס במרכז הצפוף של הסליל המשולש', 165, 122, 294, 7.4, 'label', 700),
-        txt(fitTxt, 'ויטמין C (Ascorbate) נדרש ל-Prolyl 4-hydroxylase; חסרונו גורם לצפדינה (Scurvy) ושבירות כלי דם', 165, 138, 294, 7.3, 'danger', 700),
-        txt(fitTxt, 'קישורי צלב קוולנטיים בין סיבי טרופוקולגן נוצרים משיירי Lys ו-His מותמרים (Allysine) ללא דיסולפיד', 165, 154, 294, 7.1, 'label2', 500),
+        txt(fitTxt, 'ויטמין C דרוש ל-Prolyl 4-hydroxylase; חסרונו גורם לצפדינה (Scurvy)', 165, 138, 294, 7.3, 'danger', 700),
+        txt(fitTxt, 'קישורי צלב בקולגן נוצרים משיירי Lys ו-His (Allysine) ולא מקשרי דיסולפיד', 165, 154, 294, 7.1, 'label2', 500),
       ].join(''));
     },
 
@@ -3059,23 +3075,23 @@ window.WAVE_DIAGRAM_RENDERERS = {
       return svgWrap(fitTxt, 'ניסוי אנפינסן (RNase A), משפך הקיפול, שפרונים (Hsp70/GroEL) ועמילואידים', [
         box(170, 26, 148, 70, 'tint-accent', 'accent'),
         txt(fitTxt, 'ניסוי אנפינסן ומשפך הקיפול', 244, 40, 138, 7.7, 'accent', 700),
-        txt(fitTxt, 'RNase A (4 קשרי S—S): 8 M Urea + β-mercaptoethanol', 244, 54, 138, 6.8, 'label', 600),
-        txt(fitTxt, 'הסרתם משיבה 100% פעילות ← הרצף קובע את המבנה!', 244, 68, 138, 6.8, 'success', 700),
-        txt(fitTxt, 'פרדוקס לוינתל (10⁷⁷ שנים) נפתר במשפך אנרגיה חופשית', 244, 83, 138, 6.8, 'warning', 700),
+        txt(fitTxt, 'RNase A (4 S—S): 8 M Urea + β-ME', 244, 54, 138, 6.8, 'label', 600),
+        txt(fitTxt, 'הסרתם משיבה 100% פעילות (הרצף קובע!)', 244, 68, 138, 6.8, 'success', 700),
+        txt(fitTxt, 'פרדוקס לוינתל נפתר במשפך קיפול', 244, 83, 138, 6.8, 'warning', 700),
         box(12, 26, 148, 70, 'tint-warning', 'warning'),
         txt(fitTxt, 'שפרונים (Hsp70, GroEL/GroES) ופריונים', 86, 40, 138, 7.5, 'warning', 700),
-        txt(fitTxt, 'PDI (דיסולפידים) · PPI (איזומריזציית cis-trans ב-Pro)', 86, 54, 138, 6.8, 'label', 600),
-        txt(fitTxt, 'Hsp70 (Mr 70,000) · Chaperonin GroEL/GroES (תא ATP)', 86, 68, 138, 6.8, 'accent', 700),
-        txt(fitTxt, 'עמילואידים (משטחי β): אלצהיימר (Aβ), פרקינסון, PrPSc', 86, 83, 138, 6.8, 'danger', 700),
+        txt(fitTxt, 'PDI (דיסולפידים) · PPI (cis-trans Pro)', 86, 54, 138, 6.8, 'label', 600),
+        txt(fitTxt, 'Hsp70 (70 kDa) · GroEL/GroES (תא ATP)', 86, 68, 138, 6.8, 'accent', 700),
+        txt(fitTxt, 'עמילואידים (β): אלצהיימר, פרקינסון, PrPSc', 86, 83, 138, 6.8, 'danger', 700),
         box(12, 106, 306, 60, 'surface', 'sep'),
-        txt(fitTxt, 'דנטורציה (חום, קיצוניות pH, אוריאה, גואנידיניום, SDS) פורסת את המבנה השלישוני ללא שבירת קשר פפטידי!', 165, 122, 294, 7.2, 'label', 700),
+        txt(fitTxt, 'דנטורציה (חום, pH קיצוני, אוריאה, SDS) פורסת מבנה 3D בלי לשבור קשר פפטידי', 165, 122, 294, 7.2, 'label', 700),
         txt(fitTxt, 'סיסטיק פיברוזיס (CF): מחיקת Phe508 ב-CFTR גורמת לקיפול שגוי ולפירוק החלבון בפרוטאוזום', 165, 138, 294, 7.3, 'danger', 700),
-        txt(fitTxt, 'במחלות פריונים (Kuru, CJD, BSE) הצורה העשירה במשטחי β (PrPSc) ממירה קטליטית את החלבון התקין (PrPC)', 165, 154, 294, 7.1, 'label2', 500),
+        txt(fitTxt, 'במחלות פריונים (Kuru, CJD, BSE) הצורה הפתולוגית PrPSc ממירה קטליטית את PrPC', 165, 154, 294, 7.1, 'label2', 500),
       ].join(''));
     },
 
     biochem_ch04_unit5_structural_biology_methods(fitTxt) {
-      return svgWrap(fitTxt, 'פענוח מבנה תלת-ממדי: קריסטלוגרפיית קרני X, NMR ו-Cryo-EM (Box 4-5)', [
+ return svgWrap(fitTxt, 'פענוח מבנה תלת-ממדי: קריסטלוגרפיית קרני X, NMR ו-Cryo-EM', [
         box(220, 26, 98, 72, 'tint-accent', 'accent'),
         txt(fitTxt, 'קריסטלוגרפיית X-ray', 269, 41, 88, 7.8, 'accent', 700),
         txt(fitTxt, 'דרוש גביש חלבון טהור', 269, 55, 88, 7.1, 'label', 600),
@@ -3084,17 +3100,17 @@ window.WAVE_DIAGRAM_RENDERERS = {
         box(116, 26, 96, 72, 'tint-success', 'success'),
         txt(fitTxt, 'תהודה מגנטית (2D NMR)', 164, 41, 86, 7.8, 'success', 700),
         txt(fitTxt, 'חלבון בתמיסה (בלי גיבוש!)', 164, 55, 86, 7.1, 'label', 600),
-        txt(fitTxt, 'גרעיני ¹H, ¹³C, ¹⁵N · אפקט NOE', 164, 69, 86, 6.9, 'accent', 700),
-        txt(fitTxt, 'דינמיקה ותנועה קונפורמציונית', 164, 84, 86, 6.9, 'label2', 600),
+        txt(fitTxt, '¹H, ¹³C, ¹⁵N · אפקט NOE', 164, 69, 86, 6.9, 'accent', 700),
+        txt(fitTxt, 'דינמיקה ותנועה במבנה', 164, 84, 86, 6.9, 'label2', 600),
         box(12, 26, 96, 72, 'tint-warning', 'warning'),
         txt(fitTxt, 'מיקרוסקופיית Cryo-EM', 60, 41, 86, 7.8, 'warning', 700),
         txt(fitTxt, 'הקפאה זגוגית (בלי גביש!)', 60, 55, 86, 7.1, 'label', 600),
         txt(fitTxt, 'אידיאלי לקומפלקסי ענק', 60, 69, 86, 7.1, 'success', 700),
         txt(fitTxt, 'ולחלבוני ממברנה לא-מסיסים', 60, 84, 86, 7.0, 'accent', 700),
         box(12, 108, 306, 58, 'surface', 'sep'),
-        txt(fitTxt, 'כל המבנים המפוענחים מופקדים במאגר החופשי העולמי Protein Data Bank (PDB — קוד בן 4 תווים)', 165, 124, 294, 7.4, 'label', 700),
-        txt(fitTxt, 'ב-NMR אפקט Nuclear Overhauser Effect (NOE) מודד מרחקים בין אטומי מימן קרובים במרחב (מתחת ל-5 Å)', 165, 140, 294, 7.2, 'accent', 600),
-        txt(fitTxt, 'ב-Cryo-EM מיצוע ממוחשב של מאות אלפי תמונות דו-ממדיות בזוויות אקראיות משחזר מבנה 3D ברזולוציה גבוהה', 165, 155, 294, 7.0, 'label2', 500),
+        txt(fitTxt, 'כל המבנים מופקדים במאגר הציבורי Protein Data Bank (PDB — קוד 4 תווים)', 165, 124, 294, 7.4, 'label', 700),
+        txt(fitTxt, 'ב-NMR אפקט NOE מודד מרחקים בין אטומי מימן קרובים במרחב (מתחת ל- 5 Å)', 165, 140, 294, 7.2, 'accent', 600),
+        txt(fitTxt, 'ב-Cryo-EM מיצוע אלפי תמונות 2D בזוויות אקראיות משחזר מבנה 3D ברזולוציה גבוהה', 165, 155, 294, 7.0, 'label2', 500),
       ].join(''));
     },
 
@@ -3104,17 +3120,17 @@ window.WAVE_DIAGRAM_RENDERERS = {
         box(170, 26, 148, 70, 'tint-accent', 'accent'),
         txt(fitTxt, 'קבוצת ההם ומיוגלובין (Mr 16,700)', 244, 40, 138, 7.7, 'accent', 700),
         txt(fitTxt, 'Protoporphyrin IX + Fe²⁺ (6 קואורדינציות)', 244, 54, 138, 7.1, 'label', 600),
-        txt(fitTxt, 'קשר 5: Proximal His (His93 / His F8) · קשר 6: O₂', 244, 68, 138, 6.9, 'success', 700),
-        txt(fitTxt, 'Distal His (His64/E7): מוריד CO/O₂ מ-20,000 ל-40!', 244, 83, 138, 6.8, 'warning', 700),
+        txt(fitTxt, 'קשר 5: His F8 (His93) · קשר 6: O₂', 244, 68, 138, 6.9, 'success', 700),
+        txt(fitTxt, 'His E7 (His64): CO/O₂ יורד ל-40!', 244, 83, 138, 6.8, 'warning', 700),
         box(12, 26, 148, 70, 'tint-success', 'success'),
         txt(fitTxt, 'עקומת הקישור ההיפרבולית ו-Kd', 86, 40, 138, 7.7, 'success', 700),
-        txt(fitTxt, 'Y = [L] / ([L] + Kd)  |  Y = pO₂ / (pO₂ + P₅₀)', 86, 54, 138, 7.0, 'accent', 700),
-        txt(fitTxt, 'ב-Y = 0.5: [L] = Kd  ·  ב-Y = 0.9: [L] = 9 Kd!', 86, 68, 138, 7.1, 'label', 700),
-        txt(fitTxt, 'מיוגלובין: P₅₀ = 0.26 kPa · Avidin-Biotin Kd = 10⁻¹⁵ M', 86, 83, 138, 6.8, 'label2', 600),
+        txt(fitTxt, 'Y = [L]/([L]+Kd)  |  Y = pO₂/(pO₂+P₅₀)', 86, 54, 138, 7.0, 'accent', 700),
+        txt(fitTxt, 'ב-Y=0.5: [L]=Kd · ב-Y=0.9: [L]=9Kd', 86, 68, 138, 7.1, 'label', 700),
+        txt(fitTxt, 'מיוגלובין P₅₀ = 0.26 kPa · Avidin 10⁻¹⁵ M', 86, 83, 138, 6.8, 'label2', 600),
         box(12, 106, 306, 60, 'surface', 'sep'),
-        txt(fitTxt, 'קבורת ההם בחלבון מונעת חמצון בלתי-הפיך של Fe²⁺ (Ferrous) ל-Fe³⁺ (Ferric, שאינו קושר O₂!)', 165, 122, 294, 7.4, 'danger', 700),
-        txt(fitTxt, 'קשר מימן מ-His E7 מייצב אלקטרוסטטית את הקומפלקס הקוטבי Fe–O₂ פי ~500, ותנודות "נשימה" פותחות מעבר', 165, 138, 294, 7.2, 'accent', 600),
-        txt(fitTxt, 'ארבעת הגלובינים ביונקים: מיוגלובין (שריר), המוגלובין (דם), נוירוגלובין (מוח) וציטוגלובין (כלי דם)', 165, 154, 294, 7.1, 'label2', 500),
+        txt(fitTxt, 'קבורת ההם בחלבון מונעת חמצון בלתי-הפיך של Fe²⁺ ל-Fe³⁺ (שאינו קושר O₂)', 165, 122, 294, 7.4, 'danger', 700),
+        txt(fitTxt, 'קשר מימן מ-His E7 מייצב את Fe–O₂ פי ~500 ותנודות חלבון פותחות מעבר', 165, 138, 294, 7.2, 'accent', 600),
+        txt(fitTxt, '4 גלובינים ביונקים: מיוגלובין (שריר), המוגלובין (דם), נוירוגלובין וציטוגלובין', 165, 154, 294, 7.1, 'label2', 500),
       ].join(''));
     },
 
@@ -3122,17 +3138,17 @@ window.WAVE_DIAGRAM_RENDERERS = {
       return svgWrap(fitTxt, 'המוגלובין (α₂β₂), מעבר T → R של פרוץ, קואופרטיביות (nH ≈ 3) ו-MWC', [
         box(170, 26, 148, 70, 'tint-accent', 'accent'),
         txt(fitTxt, 'המוגלובין (α₂β₂) ומעבר הקונפורמציה T → R', 244, 40, 138, 7.5, 'accent', 700),
-        txt(fitTxt, 'דם עורקי (13.3 kPa): 96% רווי · ורידי (4 kPa): 64%', 244, 54, 138, 6.9, 'label', 600),
-        txt(fitTxt, 'קישור O₂ מיישר את ההם המקומר ← מושך His F8 וסליל F', 244, 68, 138, 6.8, 'success', 700),
-        txt(fitTxt, 'שובר גשרי מלח של His HC3 (His146) בממשק α₁β₂!', 244, 83, 138, 6.9, 'warning', 700),
+        txt(fitTxt, 'עורקי (13.3 kPa): 96% · ורידי (4 kPa): 64%', 244, 54, 138, 6.9, 'label', 600),
+        txt(fitTxt, 'קישור O₂ מיישר ההם ← מושך His F8 ו-F', 244, 68, 138, 6.8, 'success', 700),
+        txt(fitTxt, 'שובר גשרי מלח ב-His HC3 בממשק α₁β₂', 244, 83, 138, 6.9, 'warning', 700),
         box(12, 26, 148, 70, 'tint-success', 'success'),
         txt(fitTxt, 'משוואת היל (nH) ומודלי האלוסטריה', 86, 40, 138, 7.6, 'success', 700),
         txt(fitTxt, 'log[Y/(1−Y)] = n log pO₂ − n log P₅₀', 86, 54, 138, 7.2, 'accent', 700),
-        txt(fitTxt, 'מיוגלובין: nH = 1.0 · המוגלובין: nH ≈ 3.0 (n = 4)', 86, 68, 138, 7.0, 'label', 700),
-        txt(fitTxt, 'MWC (All-or-none, 1965) מול Sequential (קושלנד 1966)', 86, 83, 138, 6.8, 'label2', 600),
+        txt(fitTxt, 'מיוגלובין nH = 1.0 · המוגלובין nH ≈ 3.0', 86, 68, 138, 7.0, 'label', 700),
+        txt(fitTxt, 'MWC (1965) מול Sequential (Koshland 1966)', 86, 83, 138, 6.8, 'label2', 600),
         box(12, 106, 306, 60, 'surface', 'sep'),
-        txt(fitTxt, 'העקומה הסיגמואידית פותרת את הדילמה הפיזיולוגית: זיקה גבוהה בריאות (מצב R) וזיקה נמוכה ברקמות (מצב T)', 165, 122, 294, 7.3, 'label', 700),
-        txt(fitTxt, 'בממשק α₁β₁ (מעל 30 שיירים) הדימר נשאר יציב, ואילו הממשק α₁β₂ (19 שיירים) מחליק ומסתובב במעבר T → R', 165, 138, 294, 7.2, 'accent', 600),
+        txt(fitTxt, 'העקומה הסיגמואידית: זיקה גבוהה בריאות (מצב R) ופריקה יעילה ברקמות (מצב T)', 165, 122, 294, 7.3, 'label', 700),
+        txt(fitTxt, 'ממשק α₁β₁ (מעל 30 שיירים) יציב, ואילו α₁β₂ (19 שיירים) מחליק במעבר T → R', 165, 138, 294, 7.2, 'accent', 600),
         txt(fitTxt, 'חמצן פועל בהמוגלובין הן כליגנד והן כמודולטור אלוסטרי הומוטרופי מאקטב', 165, 154, 294, 7.2, 'label2', 500),
       ].join(''));
     },
@@ -3141,23 +3157,23 @@ window.WAVE_DIAGRAM_RENDERERS = {
       return svgWrap(fitTxt, 'הרעלת CO, אפקט בוהר (H⁺/CO₂), בקרת 2,3-BPG, HbF ואנמיה חרמשית', [
         box(220, 26, 98, 72, 'tint-accent', 'accent'),
         txt(fitTxt, 'אפקט בוהר (H⁺ ו-CO₂)', 269, 41, 88, 7.8, 'accent', 700),
-        txt(fitTxt, 'רקמות (pH 7.2) מול ריאות (7.6)', 269, 55, 88, 6.9, 'label', 600),
-        txt(fitTxt, 'פרוטונציית His146 (גשר Asp94)', 269, 69, 88, 6.8, 'warning', 700),
-        txt(fitTxt, 'קרבמט בקצה N ← מייצבים מצב T!', 269, 84, 88, 6.8, 'success', 700),
+        txt(fitTxt, 'רקמות (7.2) vs ריאות (7.6)', 269, 55, 88, 6.9, 'label', 600),
+        txt(fitTxt, 'פרוטונציית His146–Asp94', 269, 69, 88, 6.8, 'warning', 700),
+        txt(fitTxt, 'קרבמט N-טרמינלי ← מצב T', 269, 84, 88, 6.8, 'success', 700),
         box(116, 26, 96, 72, 'tint-success', 'success'),
         txt(fitTxt, '2,3-BPG והמוגלובין עוברי', 164, 41, 86, 7.6, 'success', 700),
-        txt(fitTxt, '1 BPG בכיס החיובי בין β ב-T', 164, 55, 86, 6.9, 'label', 600),
+        txt(fitTxt, '1 BPG בכיס החיובי ב-T', 164, 55, 86, 6.9, 'label', 600),
         txt(fitTxt, 'גובה הים 5 mM → גובה 8 mM', 164, 69, 86, 6.9, 'accent', 700),
-        txt(fitTxt, 'HbF (α₂γ₂): זיקה נמוכה ל-BPG!', 164, 84, 86, 6.8, 'warning', 700),
+        txt(fitTxt, 'HbF (α₂γ₂): זיקה נמוכה BPG', 164, 84, 86, 6.8, 'warning', 700),
         box(12, 26, 96, 72, 'tint-warning', 'warning'),
         txt(fitTxt, 'הרעלת CO ו-HbS חרמשי', 60, 41, 86, 7.7, 'warning', 700),
         txt(fitTxt, 'CO (פי 250): נועל במצב R!', 60, 55, 86, 7.0, 'danger', 700),
         txt(fitTxt, 'HbS: החלפת Glu6 → Val6 ב-β', 60, 69, 86, 6.9, 'label', 700),
-        txt(fitTxt, 'טלאי הידרופובי מציף סיבי deoxyHbS', 60, 84, 86, 6.6, 'label2', 600),
+        txt(fitTxt, 'טלאי הידרופובי ← סיבי HbS', 60, 84, 86, 6.6, 'label2', 600),
         box(12, 108, 306, 58, 'surface', 'sep'),
-        txt(fitTxt, 'מדוע 50% COHb קטלני ואנמיה של 50% נסבלת? כי CO נועל את שאר תת-היחידות בטטרמר במצב R ומונע פריקת O₂!', 165, 124, 294, 7.2, 'danger', 700),
-        txt(fitTxt, 'Carbonic anhydrase מזרז CO₂ + H₂O ⇌ H⁺ + HCO₃⁻; המוגלובין נושא ~40% מה-H⁺ ו-15%–20% מה-CO₂', 165, 140, 294, 7.2, 'accent', 600),
-        txt(fitTxt, 'נשאים הטרוזיגוטים של אנמיה חרמשית (Sickle cell trait) עמידים למלריה; רק deoxyHbS מתפלמר לסיבים!', 165, 155, 294, 7.1, 'label2', 500),
+        txt(fitTxt, '50% COHb קטלני כי CO נועל את תת-היחידות השכנות במצב R ומונע פריקת O₂ ברקמות', 165, 124, 294, 7.2, 'danger', 700),
+        txt(fitTxt, 'Carbonic anhydrase: CO₂+H₂O ⇌ H⁺+HCO₃⁻; המוגלובין נושא ~40% מ-H⁺ ו-15–20% CO₂', 165, 140, 294, 7.2, 'accent', 600),
+        txt(fitTxt, 'נשאים הטרוזיגוטים של HbS עמידים למלריה; רק deoxyHbS מתפלמר לסיבים בלתי-מסיסים', 165, 155, 294, 7.1, 'label2', 500),
       ].join(''));
     },
 
@@ -3165,17 +3181,17 @@ window.WAVE_DIAGRAM_RENDERERS = {
       return svgWrap(fitTxt, 'אימונוגלובולינים (IgG Mr 150,000, Fab/Fc, IgA–IgM), ELISA ו-Western Blot', [
         box(170, 26, 148, 70, 'tint-accent', 'accent'),
         txt(fitTxt, 'מבנה IgG וחיתוך בפפאין', 244, 40, 138, 7.8, 'accent', 700),
-        txt(fitTxt, '2 שרשראות כבדות (H) + 2 קלות (L), Mr 150,000', 244, 54, 138, 7.0, 'label', 600),
-        txt(fitTxt, 'חיתוך ב-Papain: 2 מקטעי Fab (VH+VL) + מקטע Fc', 244, 68, 138, 6.9, 'success', 700),
+        txt(fitTxt, '2 שרשראות כבדות (H) + 2 קלות (L), 150 kDa', 244, 54, 138, 7.0, 'label', 600),
+        txt(fitTxt, 'Papain: 2 מקטעי Fab (VH+VL) + מקטע Fc', 244, 68, 138, 6.9, 'success', 700),
         txt(fitTxt, 'קישור אפיטופ ב-Induced fit (Kd ≈ 10⁻¹⁰ M)', 244, 83, 138, 7.0, 'warning', 700),
         box(12, 26, 148, 70, 'tint-success', 'success'),
         txt(fitTxt, '5 מחלקות נוגדנים ושיטות אימונולוגיות', 86, 40, 138, 7.6, 'success', 700),
-        txt(fitTxt, 'IgM (פנטמר ראשוני, שרשרת J) · IgG (שניוני, מקרופאגים)', 86, 54, 138, 6.7, 'label', 600),
-        txt(fitTxt, 'IgA (רוק/חלב) · IgE (אלרגיה, היסטמין מתאי פיטום) · IgD', 86, 68, 138, 6.7, 'accent', 700),
-        txt(fitTxt, 'מונוקלונלי (אפיטופ בודד) · ELISA · Western blot', 86, 83, 138, 6.9, 'label2', 600),
+        txt(fitTxt, 'IgM (פנטמר, J) · IgG (שניוני, מקרופאג)', 86, 54, 138, 6.7, 'label', 600),
+        txt(fitTxt, 'IgA (רירית) · IgE (היסטמין/אלרגיה) · IgD', 86, 68, 138, 6.7, 'accent', 700),
+        txt(fitTxt, 'מונוקלונלי (אפיטופ) · ELISA · Western', 86, 83, 138, 6.9, 'label2', 600),
         box(12, 106, 306, 60, 'surface', 'sep'),
-        txt(fitTxt, 'הפטנים (Haptens, מולקולות קטנות Mr מתחת ל-5,000) מעוררים יצירת נוגדנים רק כשהם מצומדים קוולנטית לחלבון נשא', 165, 122, 294, 7.2, 'label', 700),
-        txt(fitTxt, 'ב-Western Blot: הפרדה ב-SDS-PAGE ← העברה לניטרוצלולוז ← חסימה ← נוגדן ראשוני ← נוגדן שניוני מצומד לאנזים', 165, 138, 294, 7.1, 'accent', 600),
+        txt(fitTxt, 'הפטנים (Haptens, מתחת ל-5,000 Da) מעוררים נוגדנים רק כשהם מצומדים לחלבון נשא', 165, 122, 294, 7.2, 'label', 700),
+        txt(fitTxt, 'Western Blot: SDS-PAGE ← העברה לממברנה ← חסימה ← נוגדן ראשוני ← שניוני מצומד', 165, 138, 294, 7.1, 'accent', 600),
         txt(fitTxt, 'קולטני Fc על מקרופאגים מזהים את בסיס ה-Fc של IgG העוטף פתוגנים ומזרזים פגוציטוזה', 165, 154, 294, 7.1, 'label2', 500),
       ].join(''));
     },
@@ -3184,17 +3200,17 @@ window.WAVE_DIAGRAM_RENDERERS = {
       return svgWrap(fitTxt, 'מיוזין ואקטין, ארגון הסרקומר (I/A/Z/M), מחזור ה-ATPase ובקרת Ca²⁺', [
         box(170, 26, 148, 70, 'tint-accent', 'accent'),
         txt(fitTxt, 'מיוזין, אקטין ומבנה הסרקומר', 244, 40, 138, 7.7, 'accent', 700),
-        txt(fitTxt, 'מיוזין (Mr 520,000, 2H+4L): סיב עבה דו-קוטבי (פס A, קו M)', 244, 54, 138, 6.7, 'label', 600),
-        txt(fitTxt, 'G-actin (42,000) → F-actin: סיב דק (פס I, מעוגן לדיסק Z)', 244, 68, 138, 6.7, 'success', 700),
-        txt(fitTxt, 'בכיווץ: פסי I מתקצרים ודיסקי Z מתקרבים (אורך פס A קבוע!)', 244, 83, 138, 6.7, 'warning', 700),
+        txt(fitTxt, 'מיוזין (520 kDa, 2H+4L): סיב עבה (פס A)', 244, 54, 138, 6.7, 'label', 600),
+        txt(fitTxt, 'G-actin (42 kDa) → F-actin: סיב דק (I)', 244, 68, 138, 6.7, 'success', 700),
+        txt(fitTxt, 'בכיווץ: פס I מתקצר, Z מתקרבים (A קבוע)', 244, 83, 138, 6.7, 'warning', 700),
         box(12, 26, 148, 70, 'tint-warning', 'warning'),
         txt(fitTxt, 'מחזור 4 השלבים ובקרת Troponin/Ca²⁺', 86, 40, 138, 7.5, 'warning', 700),
-        txt(fitTxt, '1 קישור ATP ← ניתוק מאקטין! (בלי ATP = Rigor mortis)', 86, 54, 138, 6.8, 'danger', 700),
-        txt(fitTxt, '2 הידרוליזה ל-ADP+Pi ← דריכת הראש  |  3 שחרור Pi ← קישור חזק', 86, 68, 138, 6.6, 'accent', 700),
-        txt(fitTxt, '4 Power stroke (3–4 pN, 5–10 nm) ושחרור ADP', 86, 83, 138, 6.9, 'success', 700),
+        txt(fitTxt, '1 קישור ATP ← ניתוק (בלי ATP = Rigor)', 86, 54, 138, 6.8, 'danger', 700),
+        txt(fitTxt, '2 הידרוליזת ATP ← דריכה · 3 שחרור Pi', 86, 68, 138, 6.6, 'accent', 700),
+        txt(fitTxt, '4 Power stroke (3–4 pN, 5–10 nm) + ADP', 86, 83, 138, 6.9, 'success', 700),
         box(12, 106, 306, 60, 'surface', 'sep'),
-        txt(fitTxt, 'בקרת הכיווץ: Tropomyosin ו-Troponin (כל 38.5 nm) חוסמים במנוחה את אתרי קישור המיוזין על F-actin', 165, 122, 294, 7.3, 'label', 700),
-        txt(fitTxt, 'שלוש תת-יחידות הטרופונין: TnC קושר Ca²⁺ (מהרשתית הסרקופלזמית), TnI מעכב קישור, ו-TnT קושר טרופומיוזין', 165, 138, 294, 7.1, 'accent', 600),
+        txt(fitTxt, 'בקרת כיווץ: Tropomyosin ו-Troponin (כל 38.5 nm) חוסמים אתרי מיוזין על F-actin', 165, 122, 294, 7.3, 'label', 700),
+        txt(fitTxt, 'תת-יחידות Troponin: TnC קושר Ca²⁺, TnI מעכב, TnT קושר Tropomyosin', 165, 138, 294, 7.1, 'accent', 600),
         txt(fitTxt, 'באזור החפיפה בסרקומר כל סיב עבה של מיוזין מוקף במערך משושה של 6 סיבים דקים של אקטין', 165, 154, 294, 7.1, 'label2', 500),
       ].join(''));
     },
@@ -3204,18 +3220,18 @@ window.WAVE_DIAGRAM_RENDERERS = {
       return svgWrap(fitTxt, 'הולואנזים, קופקטורים מתכתיים, קו-אנזימים ויטמיניים ו-7 מחלקות E.C.', [
         box(170, 26, 148, 70, 'tint-accent', 'accent'),
         txt(fitTxt, 'עוצמה קטליטית (10¹⁷) וקופקטורים', 244, 40, 138, 7.7, 'accent', 700),
-        txt(fitTxt, 'OMP decarboxylase: האצה 10¹⁷ (t₁/₂ = 78 מיליון שנה!)', 244, 54, 138, 6.8, 'warning', 700),
-        txt(fitTxt, 'Apoenzyme + Cofactor/Prosthetic group = Holoenzyme', 244, 68, 138, 6.8, 'success', 700),
-        txt(fitTxt, 'מתכות: Zn²⁺ (קרבוניק אנהידראז), Ni²⁺ (אוראז), Mg²⁺, Fe', 244, 83, 138, 6.8, 'label', 600),
+        txt(fitTxt, 'OMP decarboxylase: האצה 10¹⁷ (78M שנה!)', 244, 54, 138, 6.8, 'warning', 700),
+        txt(fitTxt, 'Apoenzyme + Cofactor = Holoenzyme', 244, 68, 138, 6.8, 'success', 700),
+        txt(fitTxt, 'מתכות: Zn²⁺ (CA), Ni²⁺ (Urease), Mg²⁺', 244, 83, 138, 6.8, 'label', 600),
         box(12, 26, 148, 70, 'tint-success', 'success'),
         txt(fitTxt, 'קו-אנזימים ו-7 מחלקות האנזימים (E.C.)', 86, 40, 138, 7.5, 'success', 700),
-        txt(fitTxt, 'TPP(B1) · FAD(B2) · NAD(B3,:H⁻) · CoA(B5) · PLP(B6)', 86, 54, 138, 6.8, 'accent', 700),
-        txt(fitTxt, '1 Oxidoreductases · 2 Transferases (Hexokinase 2.7.1.1)', 86, 68, 138, 6.7, 'label', 600),
-        txt(fitTxt, '3 Hydrolases · 4 Lyases · 5 Isomerases · 6 Ligases · 7 Translocases', 86, 83, 138, 6.5, 'label2', 600),
+        txt(fitTxt, 'TPP(B1), FAD(B2), NAD(B3), CoA(B5), PLP', 86, 54, 138, 6.8, 'accent', 700),
+        txt(fitTxt, '1 Oxidoreductases · 2 Transferases', 86, 68, 138, 6.7, 'label', 600),
+        txt(fitTxt, '3 Hydrolases · 4 Lyases · 5-7 Iso/Lig/Tr', 86, 83, 138, 6.5, 'label2', 600),
         box(12, 106, 306, 60, 'surface', 'sep'),
-        txt(fitTxt, 'ציוני דרך: בוכנר (1897, תסיסה חסרת-תאים) · קיהנה (המונח אנזים) · סמנר (1926, גיבוש אוראז כחלבון)', 165, 122, 294, 7.3, 'label', 700),
-        txt(fitTxt, 'Biocytin (B7, מעביר CO₂) · Tetrahydrofolate (B9, קבוצות חד-פחמניות) · Coenzyme B12 (מעביר אלקיל/H)', 165, 138, 294, 7.2, 'accent', 600),
-        txt(fitTxt, 'למעט ריבוזימים (RNA קטליטי), כל האנזימים הם חלבונים השומרים על שלמות הקונפורמציה הנטיבית שלהם', 165, 154, 294, 7.1, 'label2', 500),
+        txt(fitTxt, 'ציוני דרך: Buchner (1897, תסיסה) · Kühne (אנזים) · Sumner (1926, Urease כחלבון)', 165, 122, 294, 7.3, 'label', 700),
+        txt(fitTxt, 'Biocytin (B7, CO₂) · THF (B9, קבוצות חד-פחמניות) · Coenzyme B12 (אלקיל/H)', 165, 138, 294, 7.2, 'accent', 600),
+        txt(fitTxt, 'פרט לריבוזימים (RNA קטליטי), כל האנזימים הם חלבונים התלויים בקונפורמציה הנטיבית', 165, 154, 294, 7.1, 'label2', 500),
       ].join(''));
     },
 
@@ -3223,18 +3239,18 @@ window.WAVE_DIAGRAM_RENDERERS = {
       return svgWrap(fitTxt, 'מצב המעבר (ΔG‡), אנרגיית קישור (ΔGB: 5.7 kJ/mol = פי 10) ו-Stickase', [
         box(170, 26, 148, 70, 'tint-accent', 'accent'),
         txt(fitTxt, 'שיווי משקל (ΔG\x27°) מול קצב (ΔG‡)', 244, 40, 138, 7.7, 'accent', 700),
-        txt(fitTxt, 'ΔG\x27° = −RT ln K\x27eq (אנזים אינו משנה שיווי משקל!)', 244, 54, 138, 6.9, 'danger', 700),
+        txt(fitTxt, 'ΔG\x27° = −RT ln K\x27eq (לא משנה Keq!)', 244, 54, 138, 6.9, 'danger', 700),
         txt(fitTxt, 'משוואת איירינג: k = (kT/h) e^(−ΔG‡ / RT)', 244, 68, 138, 7.1, 'label', 600),
         txt(fitTxt, 'הורדת ΔG‡ ב-5.7 kJ/mol ← האצת קצב פי 10!', 244, 83, 138, 7.1, 'success', 700),
         box(12, 26, 148, 70, 'tint-warning', 'warning'),
         txt(fitTxt, 'השלמה למצב המעבר ואנרגיית קישור ΔGB', 86, 40, 138, 7.5, 'warning', 700),
-        txt(fitTxt, 'Stickase (משלים לסובסטרט): מייצב ES ומגדיל ΔG‡!', 86, 54, 138, 6.8, 'danger', 700),
-        txt(fitTxt, 'אנזים אמיתי משלים למצב המעבר (ΔGB = 60–100 kJ/mol)', 86, 68, 138, 6.8, 'accent', 700),
-        txt(fitTxt, 'TIM: מעל 80% מההאצה מפוספט C-3 · אנטרופיה עד 10⁸ M', 86, 83, 138, 6.8, 'success', 700),
+        txt(fitTxt, 'Stickase (משלים לסובסטרט) מגדיל ΔG‡!', 86, 54, 138, 6.8, 'danger', 700),
+        txt(fitTxt, 'אנזים משלים למצב המעבר (ΔGB 60–100)', 86, 68, 138, 6.8, 'accent', 700),
+        txt(fitTxt, 'TIM: מעל 80% מפוספט C-3 · אנטרופיה 10⁸ M', 86, 83, 138, 6.8, 'success', 700),
         box(12, 106, 306, 60, 'surface', 'sep'),
-        txt(fitTxt, '4 מחסומים שעליהם מתגברת אנרגיית הקישור: הפחתת אנטרופיה (10⁵–10⁸ M), דה-סולבטציה, עיוות והתאמה מושרית', 165, 122, 294, 7.2, 'label', 700),
-        txt(fitTxt, '3 מנגנוני קטליזה כימית: חומצה-בסיס כללית (Glu,Asp,Lys,Arg,Cys,His,Ser,Tyr), קוולנטית ויוני מתכת (~⅓)', 165, 138, 294, 7.1, 'accent', 600),
-        txt(fitTxt, 'תוצרי ביניים (ES, EP) שוכנים בעמקים בדיאגרמת הקואורדינטה, ואילו מצבי המעבר (‡) בפסגות המחסומים', 165, 154, 294, 7.1, 'label2', 500),
+        txt(fitTxt, '4 תרומות ΔGB: הפחתת אנטרופיה (10⁵–10⁸ M), דה-סולבטציה, עיוות והתאמה מושרית', 165, 122, 294, 7.2, 'label', 700),
+        txt(fitTxt, '3 מנגנונים כימיים: חומצה-בסיס כללית, קטליזה קוולנטית וקטליזה ע״י מתכות (~⅓)', 165, 138, 294, 7.1, 'accent', 600),
+        txt(fitTxt, 'תוצרי ביניים (ES, EP) שוכנים בעמקים בדיאגרמה, ומצבי המעבר (‡) בפסגות המחסומים', 165, 154, 294, 7.1, 'label2', 500),
       ].join(''));
     },
 
@@ -3242,18 +3258,18 @@ window.WAVE_DIAGRAM_RENDERERS = {
       return svgWrap(fitTxt, 'קינטיקת מיכאליס-מנטן, ליינוויבר-ברק, kcat/Km ושלושת סוגי העיכוב', [
         box(170, 26, 148, 70, 'tint-accent', 'accent'),
         txt(fitTxt, 'מיכאליס-מנטן, kcat ושלמות קטליטית', 244, 40, 138, 7.6, 'accent', 700),
-        txt(fitTxt, 'V₀ = Vmax[S] / (Km + [S])  |  Km = (k₋₁ + k₂)/k₁', 244, 54, 138, 6.9, 'label', 600),
-        txt(fitTxt, 'Lineweaver-Burk: 1/V₀ = (Km/Vmax)(1/[S]) + 1/Vmax', 244, 68, 138, 6.8, 'success', 700),
-        txt(fitTxt, 'kcat = Vmax/[Et] · גבול דיפוזיה kcat/Km = 10⁸–10⁹ M⁻¹s⁻¹', 244, 83, 138, 6.7, 'warning', 700),
+        txt(fitTxt, 'V₀ = Vmax[S]/(Km+[S]) · Km=(k₋₁+k₂)/k₁', 244, 54, 138, 6.9, 'label', 600),
+        txt(fitTxt, '1/V₀ = (Km/Vmax)(1/[S]) + 1/Vmax', 244, 68, 138, 6.8, 'success', 700),
+        txt(fitTxt, 'kcat = Vmax/[Et] · kcat/Km ≤ 10⁸–10⁹', 244, 83, 138, 6.7, 'warning', 700),
         box(12, 26, 148, 70, 'tint-success', 'success'),
-        txt(fitTxt, 'עיכוב הפיך (Table 6-9) ומעכב התאבדות DFMO', 86, 40, 138, 7.4, 'success', 700),
-        txt(fitTxt, 'תחרותי (E בלבד): Vmax קבוע, Km → αKm (אתנול/מתנול)', 86, 54, 138, 6.8, 'accent', 700),
-        txt(fitTxt, 'אל-תחרותי (ES בלבד): Vmax/α\x27 ו-Km/α\x27 (קווים מקבילים!)', 86, 68, 138, 6.7, 'danger', 700),
-        txt(fitTxt, 'מעורב: Vmax/α\x27 ו-αKm/α\x27 · DFMO על ornithine decarboxylase', 86, 83, 138, 6.6, 'label', 600),
+ txt(fitTxt, 'עיכוב הפיך ומעכב התאבדות DFMO', 86, 40, 138, 7.4, 'success', 700),
+        txt(fitTxt, 'תחרותי (E): Vmax קבוע, Km → αKm', 86, 54, 138, 6.8, 'accent', 700),
+        txt(fitTxt, 'אל-תחרותי (ES): Vmax/α′, Km/α′ (מקביל)', 86, 68, 138, 6.7, 'danger', 700),
+        txt(fitTxt, 'מעורב: Vmax/α′, αKm/α′ · DFMO (התאבדות)', 86, 83, 138, 6.6, 'label', 600),
         box(12, 106, 306, 60, 'surface', 'sep'),
-        txt(fitTxt, 'תגובות דו-סובסטרטיות (Cleland): תצמיד משולש נותן קווים נחתכים, ואילו מנגנון Ping-Pong נותן קווים מקבילים!', 165, 122, 294, 7.2, 'label', 700),
-        txt(fitTxt, 'בטרום-מצב עמיד (Stopped-flow): הופעת Burst phase (כמו ב-RNase P) מוכיחה ששחרור התוצר הוא המגביל-קצב', 165, 138, 294, 7.2, 'accent', 600),
-        txt(fitTxt, 'DIFP מזרחן בלתי-הפיכה את Ser195; אנלוגים של מצב המעבר נקשרים חזק פי 10²–10⁸ מהסובסטרט במצב היסוד', 165, 154, 294, 7.1, 'label2', 500),
+        txt(fitTxt, 'דו-סובסטרטיות (Cleland): תצמיד משולש ← קווים נחתכים · Ping-Pong ← קווים מקבילים', 165, 122, 294, 7.2, 'label', 700),
+        txt(fitTxt, 'בטרום-מצב עמיד (Stopped-flow): Burst phase מוכיח ששחרור התוצר הוא השלב המגביל-קצב', 165, 138, 294, 7.2, 'accent', 600),
+        txt(fitTxt, 'DIFP מבצע זרחון בלתי-הפיך של Ser195; אנלוגים של מצב המעבר נקשרים פי 10²–10⁸', 165, 154, 294, 7.1, 'label2', 500),
       ].join(''));
     },
 
@@ -3261,18 +3277,18 @@ window.WAVE_DIAGRAM_RENDERERS = {
       return svgWrap(fitTxt, 'מנגנוני כימוטריפסין (Ser195–His57–Asp102), HIV Protease, אנולאז ופניצילין', [
         box(170, 26, 148, 70, 'tint-accent', 'accent'),
         txt(fitTxt, 'כימוטריפסין (Mr 25,191, אופטימום pH 8.0)', 244, 40, 138, 7.5, 'accent', 700),
-        txt(fitTxt, 'שלשה קטליטית: Ser195–His57–Asp102 (pKa His57 מעל 12!)', 244, 54, 138, 6.7, 'label', 600),
-        txt(fitTxt, 'חור האוקסיאניון: קשרי מימן מ-NH של Gly193 ו-Ser195', 244, 68, 138, 6.8, 'success', 700),
-        txt(fitTxt, 'מעל pH 8.5: שבירת גשר המלח Ile16–Asp194 סוגרת הכיס!', 244, 83, 138, 6.7, 'danger', 700),
+        txt(fitTxt, 'שלשה: Ser195–His57–Asp102 (pKa מעל  12)', 244, 54, 138, 6.7, 'label', 600),
+        txt(fitTxt, 'חור אוקסיאניון: NH של Gly193 ו-Ser195', 244, 68, 138, 6.8, 'success', 700),
+        txt(fitTxt, 'מעל pH 8.5: נשבר גשר Ile16–Asp194', 244, 83, 138, 6.7, 'danger', 700),
         box(12, 26, 148, 70, 'tint-warning', 'warning'),
         txt(fitTxt, 'HIV Protease, הקסוקינאז, אנולאז ופניצילין', 86, 40, 138, 7.5, 'warning', 700),
-        txt(fitTxt, 'HIV Aspartyl Protease: 2 שיירי Asp מפעילים מים (בלי אציל-אנזים)', 86, 54, 138, 6.6, 'accent', 700),
-        txt(fitTxt, 'הקסוקינאז: Xylose מטעה לסגירת אונות והידרוליזת ATP!', 86, 68, 138, 6.8, 'label', 600),
-        txt(fitTxt, 'אנולאז: 2 Mg²⁺ + Lys345 + Glu211 · אוגמנטין: Clavulanic acid', 86, 83, 138, 6.6, 'success', 700),
+        txt(fitTxt, 'HIV Protease: 2 Asp (ללא אציל-אנזים)', 86, 54, 138, 6.6, 'accent', 700),
+        txt(fitTxt, 'Hexokinase: Xylose מעורר הידרוליזת ATP', 86, 68, 138, 6.8, 'label', 600),
+        txt(fitTxt, 'Enolase: 2Mg²⁺ · Clavulanate (β-lactamase)', 86, 83, 138, 6.6, 'success', 700),
         box(12, 106, 306, 60, 'surface', 'sep'),
-        txt(fitTxt, 'ניסוי Hartley & Kilby (1954): Burst phase של p-nitrophenol מוכיח אצילציה מהירה ודה-אצילציה איטית', 165, 122, 294, 7.3, 'label', 700),
-        txt(fitTxt, 'פניצילין מחקה את D-Ala–D-Ala ומבצע אצילציה בלתי-הפיכה של שייר Ser ב-Glycopeptide transpeptidase', 165, 138, 294, 7.2, 'accent', 600),
-        txt(fitTxt, 'חומצה קלוולנית (Clavulanic acid באוגמנטין) היא מעכב התאבדות המשבית קוולנטית את האנזים β-lactamase', 165, 154, 294, 7.1, 'label2', 500),
+        txt(fitTxt, 'Hartley & Kilby (1954): Burst של p-nitrophenol מוכיח אצילציה מהירה ודה-אצילציה איטית', 165, 122, 294, 7.3, 'label', 700),
+        txt(fitTxt, 'פניצילין מחקה D-Ala–D-Ala ומבצע אצילציה בלתי-הפיכה של Ser בטרנספפטידאז החיידקי', 165, 138, 294, 7.2, 'accent', 600),
+        txt(fitTxt, 'חומצה קלוולנית (Clavulanate) היא מעכב התאבדות המשבית קוולנטית את β-lactamase', 165, 154, 294, 7.1, 'label2', 500),
       ].join(''));
     },
 
@@ -3280,18 +3296,18 @@ window.WAVE_DIAGRAM_RENDERERS = {
       return svgWrap(fitTxt, 'אלוסטריה ב-ATCase, זרחון היררכי (GSK3) ומפל קרישת הדם המלא', [
         box(170, 26, 148, 70, 'tint-accent', 'accent'),
         txt(fitTxt, 'ATCase (6C + 6R) וזרחון הפיך/היררכי', 244, 40, 138, 7.6, 'accent', 700),
-        txt(fitTxt, 'עקומה סיגמואידית (K₀.₅): ATP מאקטב · CTP מעכב משוב!', 244, 54, 138, 6.8, 'label', 600),
-        txt(fitTxt, 'גליקוגן פוספורילאז: זרחון Ser14 מפעיל (b → a; PP1 מסיר)', 244, 68, 138, 6.7, 'success', 700),
-        txt(fitTxt, 'גליקוגן סינתאז: זרחון משבית! Casein kinase II מקדים ל-GSK3', 244, 83, 138, 6.6, 'warning', 700),
+        txt(fitTxt, 'עקומה סיגמואידית (K₀.₅): ATP+ · CTP−', 244, 54, 138, 6.8, 'label', 600),
+        txt(fitTxt, 'Phosphorylase: זרחון Ser14 מפעיל (b→a)', 244, 68, 138, 6.7, 'success', 700),
+        txt(fitTxt, 'Glycogen synthase: זרחון (CKII+GSK3) משבית', 244, 83, 138, 6.6, 'warning', 700),
         box(12, 26, 148, 70, 'tint-success', 'success'),
         txt(fitTxt, 'מפל קרישת הדם, וורפרין והפרין', 86, 40, 138, 7.7, 'success', 700),
-        txt(fitTxt, 'חיצוני (TF–VIIa) + פנימי (XIIa→XIa→IXa+VIIIa) → Xa + Va', 86, 54, 138, 6.6, 'accent', 700),
-        txt(fitTxt, 'תרומבין חותך A/B מפיברינוגן (Aα₂Bβ₂γ₂) · XIIIa מצلب Lys–Gln', 86, 68, 138, 6.6, 'label', 600),
-        txt(fitTxt, 'בלימה: Thrombomodulin + Protein C/S (Va,VIIIa) ו-ATIII', 86, 83, 138, 6.7, 'danger', 700),
+        txt(fitTxt, 'חיצוני (VIIa)+פנימי (XII→XI→IX+VIII) → Xa', 86, 54, 138, 6.6, 'accent', 700),
+        txt(fitTxt, 'Thrombin חותך פיברינוגן · XIIIa Lys–Gln', 86, 68, 138, 6.6, 'label', 600),
+        txt(fitTxt, 'בלימה: Protein C/S (Va,VIIIa) + ATIII', 86, 83, 138, 6.7, 'danger', 700),
         box(12, 106, 306, 60, 'surface', 'sep'),
-        txt(fitTxt, 'וורפרין מעכב קרבוקסילציה תלוית-ויטמין K של Glu ל-Gla (קישור Ca²⁺ ב-VII, IX, X, Prothrombin, Protein C/S)', 165, 122, 294, 7.1, 'label', 700),
-        txt(fitTxt, 'הפרין מפעיל את Antithrombin III (ATIII) · אספירין מעכב COX · חסר ב-α₁-antiproteinase גורם לאמפיזמה', 165, 138, 294, 7.2, 'accent', 600),
-        txt(fitTxt, 'המופיליה A (80% מהמקרים) נגרמת מחסר בפקטור VIII, והמופיליה B (בתאחיזה ל-X, המלכה ויקטוריה) מחסר בפקטור IX', 165, 154, 294, 7.0, 'label2', 500),
+        txt(fitTxt, 'וורפרין מעכב גמא-קרבוקסילציה תלוית ויטמין K בפקטורי II, VII, IX, X ו-Protein C/S', 165, 122, 294, 7.1, 'label', 700),
+        txt(fitTxt, 'הפרין מפעיל ATIII · אספירין מעכב COX · חסר ב-α₁-antitrypsin גורם לאמפיזמה', 165, 138, 294, 7.2, 'accent', 600),
+        txt(fitTxt, 'המופיליה A (80%) נובעת מחסר בפקטור VIII, והמופיליה B (X-linked) מחסר בפקטור IX', 165, 154, 294, 7.0, 'label2', 500),
       ].join(''));
     },
 
@@ -3300,18 +3316,18 @@ window.WAVE_DIAGRAM_RENDERERS = {
       return svgWrap(fitTxt, 'אלדוזות וקטוזות, אפימרים (C-2/C-4), מוטרוטציה, HbA1c ודו-סוכרים', [
         box(170, 26, 148, 70, 'tint-accent', 'accent'),
         txt(fitTxt, 'אפימרים, סגירת טבעת ומוטרוטציה', 244, 40, 138, 7.7, 'accent', 700),
-        txt(fitTxt, 'Dihydroxyacetone: ללא פחמן כיראלי! · אלדוהקסוזות: 2⁴ = 16', 244, 54, 138, 6.7, 'label', 600),
-        txt(fitTxt, 'אפימרים ל-D-glucose: D-mannose ב-C-2 · D-galactose ב-C-4', 244, 68, 138, 6.7, 'success', 700),
-        txt(fitTxt, 'מוטרוטציה בשיווי משקל: ~⅓ α-D-glucose ו-~⅔ β-D-glucose', 244, 83, 138, 6.8, 'warning', 700),
+        txt(fitTxt, 'DHA ללא כיראליות! · אלדוהקסוזות: 2⁴=16', 244, 54, 138, 6.7, 'label', 600),
+        txt(fitTxt, 'אפימרי D-Glc: D-Man (C-2) · D-Gal (C-4)', 244, 68, 138, 6.7, 'success', 700),
+        txt(fitTxt, 'מוטרוטציה: ~⅓ α-D-Glc ו-~⅔ β-D-Glc', 244, 83, 138, 6.8, 'warning', 700),
         box(12, 26, 148, 70, 'tint-success', 'success'),
         txt(fitTxt, 'HbA1c ודו-סוכרים מחזרים מול לא-מחזרים', 86, 40, 138, 7.5, 'success', 700),
-        txt(fitTxt, 'חומצה אלדונית (C-1 Gluconic) · אורונית (C-6 Glucuronic)', 86, 54, 138, 6.7, 'label', 600),
-        txt(fitTxt, 'HbA1c (גליקציה לא-אנזימטית): ~5% תקין ← עד 13% בסוכרת!', 86, 68, 138, 6.7, 'danger', 700),
-        txt(fitTxt, 'מחזרים: Maltose, Lactose · לא-מחזרים: Sucrose, Trehalose', 86, 83, 138, 6.7, 'accent', 700),
+        txt(fitTxt, 'אלדונית (C-1 Gluconic) · אורונית (C-6)', 86, 54, 138, 6.7, 'label', 600),
+        txt(fitTxt, 'HbA1c (גליקציה): ~5% תקין ← 13% בסוכרת', 86, 68, 138, 6.7, 'danger', 700),
+        txt(fitTxt, 'מחזרים: Maltose,Lactose · לא: Sucrose', 86, 83, 138, 6.7, 'accent', 700),
         box(12, 106, 306, 60, 'surface', 'sep'),
-        txt(fitTxt, 'במלטוז Glc(α1→4)Glc ובלקטוז Gal(β1→4)Glc נותר פחמן אנומרי C-1 חופשי המחזר יוני Cu²⁺ ל-Cu⁺', 165, 122, 294, 7.3, 'label', 700),
-        txt(fitTxt, 'בסוכרוז Glc(α1↔2β)Fru ובטרהלוז Glc(α1↔1α)Glc שני הפחמנים האנומריים נעולים יחד בקשר הגליקוזידי!', 165, 138, 294, 7.3, 'accent', 600),
-        txt(fitTxt, 'Neu5Ac (N-acetylneuraminic acid) היא חומצה סיאלית בת 9 פחמנים המסמנת קצוות גליקופרוטאינים וגנגליוזידים', 165, 154, 294, 7.0, 'label2', 500),
+        txt(fitTxt, 'במלטוז Glc(α1→4)Glc ולקטוז Gal(β1→4)Glc נותר C-1 אנומרי חופשי המחזר Cu²⁺', 165, 122, 294, 7.3, 'label', 700),
+        txt(fitTxt, 'בסוכרוז Glc(α1↔2β)Fru וטרהלוז Glc(α1↔1α)Glc שני הפחמנים האנומריים נעולים בקשר', 165, 138, 294, 7.3, 'accent', 600),
+        txt(fitTxt, 'Neu5Ac היא חומצה סיאלית בת 9 פחמנים בקצות גליקופרוטאינים וגנגליוזידים', 165, 154, 294, 7.0, 'label2', 500),
       ].join(''));
     },
 
@@ -3320,17 +3336,17 @@ window.WAVE_DIAGRAM_RENDERERS = {
         box(170, 26, 148, 70, 'tint-accent', 'accent'),
         txt(fitTxt, 'עמילן וגליקוגן (אגירת אנרגיה בלי תבנית)', 244, 40, 138, 7.5, 'accent', 700),
         txt(fitTxt, 'עמילופקטין: הסתעפות (α1→6) כל 24–30 שיירים', 244, 54, 138, 7.0, 'label', 600),
-        txt(fitTxt, 'גליקוגן: הסתעפות כל 8–12 שיירים ← n+1 קצוות לא-מחזרים!', 244, 68, 138, 6.8, 'success', 700),
-        txt(fitTxt, '0.01 µM גליקוגן אוגר 0.4 M גלוקוז (מונע התפוצצות אוסמוטית!)', 244, 83, 138, 6.7, 'warning', 700),
+        txt(fitTxt, 'גליקוגן: הסתעפות כל 8–12 ← n+1 קצוות', 244, 68, 138, 6.8, 'success', 700),
+        txt(fitTxt, '0.01 µM גליקוגן = 0.4 M גלוקוז (אוסמוטי)', 244, 83, 138, 6.7, 'warning', 700),
         box(12, 26, 148, 70, 'tint-warning', 'warning'),
         txt(fitTxt, 'תאית (180°), כיטין, פפטידוגליקן ו-GAGs', 86, 40, 138, 7.5, 'warning', 700),
-        txt(fitTxt, 'עמילוז (α1→4): סיבוב 60° (סליל בן 6 שיירים לסיבוב)', 86, 54, 138, 6.9, 'accent', 700),
-        txt(fitTxt, 'תאית (β1→4)Glc וכיטין (β1→4)GlcNAc: סיבוב 180° (ישר!)', 86, 68, 138, 6.7, 'label', 600),
-        txt(fitTxt, 'Hyaluronan (לא מסולפט!) · Keratan sulfate (גלקטוז!) · Heparin', 86, 83, 138, 6.6, 'success', 700),
+        txt(fitTxt, 'עמילוז (α1→4): סיבוב 60° (6 שיירים/סיבוב)', 86, 54, 138, 6.9, 'accent', 700),
+        txt(fitTxt, 'תאית (β1→4) וכיטין: סיבוב 180° (שרשרת)', 86, 68, 138, 6.7, 'label', 600),
+        txt(fitTxt, 'Hyaluronan (ללא סולפט) · Keratan · Heparin', 86, 83, 138, 6.6, 'success', 700),
         box(12, 106, 306, 60, 'surface', 'sep'),
-        txt(fitTxt, 'האנזים Lysozyme הורג חיידקים על ידי הידרוליזת הקשר הגליקוזידי (β1→4) בין GlcNAc ל-Mur2Ac בפפטידוגליקן', 165, 122, 294, 7.2, 'label', 700),
-        txt(fitTxt, 'Hyaluronan (עד 50,000 דו-סוכרים) הוא ה-GAG היחיד שאינו מסולפט ואינו קשור קוולנטית לחלבון ליבה', 165, 138, 294, 7.2, 'accent', 600),
-        txt(fitTxt, 'Keratan sulfate הוא ה-GAG היחיד שחסר חומצה אורונית (מכיל Gal), ולהפרין צפיפות המטען השלילי הגבוהה בטבע', 165, 154, 294, 7.0, 'label2', 500),
+        txt(fitTxt, 'Lysozyme הורג חיידקים בהידרוליזת קשר (β1→4) בין GlcNAc ל-Mur2Ac בפפטידוגליקן', 165, 122, 294, 7.2, 'label', 700),
+        txt(fitTxt, 'Hyaluronan (~50,000 דו-סוכרים) הוא ה-GAG היחיד שאינו מסולפט וללא חלבון ליבה', 165, 138, 294, 7.2, 'accent', 600),
+        txt(fitTxt, 'Keratan sulfate חסר חומצה אורונית (מכיל Gal); להפרין צפיפות המטען השלילי בשיא', 165, 154, 294, 7.0, 'label2', 500),
       ].join(''));
     },
 
@@ -3338,18 +3354,18 @@ window.WAVE_DIAGRAM_RENDERERS = {
       return svgWrap(fitTxt, 'גליקוקוניוגטים: פרוטאוגליקנים (Syndecans/Glypicans), גליקופרוטאינים ו-LPS', [
         box(170, 26, 148, 70, 'tint-accent', 'accent'),
         txt(fitTxt, 'פרוטאוגליקנים ומתחמי NS בהפרין', 244, 40, 138, 7.7, 'accent', 700),
-        txt(fitTxt, 'גשר טטרסכרידי ל-Ser: GlcA–Gal–Gal–Xyl (–Ser–Gly–X–Gly–)', 244, 54, 138, 6.6, 'label', 600),
-        txt(fitTxt, 'Syndecans (טרנס-ממברנלי) מול Glypicans (עוגן ליפידי GPI)', 244, 68, 138, 6.7, 'success', 700),
-        txt(fitTxt, 'מתחם NS מגביר פי 2,000 קישור Antithrombin לתרומבין ו-Xa!', 244, 83, 138, 6.7, 'warning', 700),
+        txt(fitTxt, 'גשר ל-Ser: GlcA-Gal-Gal-Xyl (Ser-Gly-X)', 244, 54, 138, 6.6, 'label', 600),
+        txt(fitTxt, 'Syndecans (טרנס-ממברנלי) · Glypicans (GPI)', 244, 68, 138, 6.7, 'success', 700),
+        txt(fitTxt, 'מתחם NS מגביר פי 2,000 ATIII לתרומבין/Xa', 244, 83, 138, 6.7, 'warning', 700),
         box(12, 26, 148, 70, 'tint-success', 'success'),
         txt(fitTxt, 'גליקופרוטאינים (O/N-linked) ו-LPS חיידקי', 86, 40, 138, 7.5, 'success', 700),
-        txt(fitTxt, 'O-linked: ל-OH של Ser או Thr (GalNAc, נפוץ במוצינים)', 86, 54, 138, 6.8, 'label', 600),
-        txt(fitTxt, 'N-linked: לאמיד של Asn (GlcNAc) ברצף –Asn–X–Ser/Thr–', 86, 68, 138, 6.8, 'accent', 700),
-        txt(fitTxt, 'LPS בגראם-שליליים: Lipid A (6 חומצות שומן) = Endotoxin!', 86, 83, 138, 6.7, 'danger', 700),
+        txt(fitTxt, 'O-linked: OH של Ser/Thr (GalNAc, מוצינים)', 86, 54, 138, 6.8, 'label', 600),
+        txt(fitTxt, 'N-linked: Asn (GlcNAc) ברצף Asn–X–Ser/Thr', 86, 68, 138, 6.8, 'accent', 700),
+        txt(fitTxt, 'LPS: Lipid A (6 חומצות שומן) = Endotoxin', 86, 83, 138, 6.7, 'danger', 700),
         box(12, 106, 306, 60, 'surface', 'sep'),
-        txt(fitTxt, 'בסחוס ~100 מונומרי Aggrecan נקשרים למולקולת Hyaluronan אחת ליצירת אגרגט ענק (Mr מעל 2 × 10⁸)', 165, 122, 294, 7.3, 'label', 700),
-        txt(fitTxt, 'במשתית החוץ-תאית (ECM) החלבון Fibronectin מקשר בין הפרוטאוגליקנים לאינטגרינים דרך הרצף השמור RGD (Arg–Gly–Asp)', 165, 138, 294, 7.1, 'accent', 600),
-        txt(fitTxt, 'פגמים גנטיים בפירוק ליזוזומלי של GAGs גורמים למוקופוליסכרידוזות (כגון תסמונת Hurler ותסמונת Scheie)', 165, 154, 294, 7.1, 'label2', 500),
+        txt(fitTxt, 'בסחוס ~100 מונומרי Aggrecan נקשרים ל-Hyaluronan לאגרגט ענק (Mr מעל 2×10⁸)', 165, 122, 294, 7.3, 'label', 700),
+        txt(fitTxt, 'ב-ECM החלבון Fibronectin מקשר פרוטאוגליקנים לאינטגרינים דרך רצף RGD (Arg-Gly-Asp)', 165, 138, 294, 7.1, 'accent', 600),
+        txt(fitTxt, 'פגמים בפירוק ליזוזומלי של GAGs גורמים למוקופוליסכרידוזות (תסמונות Hurler/Scheie)', 165, 154, 294, 7.1, 'label2', 500),
       ].join(''));
     },
 
@@ -3357,18 +3373,18 @@ window.WAVE_DIAGRAM_RENDERERS = {
       return svgWrap(fitTxt, 'קוד הסוכר ולקטינים: Asialoglycoprotein, סלקטינים, M6P ונגיף השפעת', [
         box(170, 26, 148, 70, 'tint-accent', 'accent'),
         txt(fitTxt, 'קולטני כבד, סלקטינים ומיקוד ליזוזומלי', 244, 40, 138, 7.6, 'accent', 700),
-        txt(fitTxt, 'הסרת Neu5Ac מ-Ceruloplasmin חושפת Gal לקולטן הכבד', 244, 54, 138, 6.8, 'label', 600),
-        txt(fitTxt, 'P/E-Selectin באנדותל קושרים Sialyl Lewis x לגלגול לויקוציט', 244, 68, 138, 6.7, 'success', 700),
-        txt(fitTxt, 'Mannose 6-phosphate (M6P, יון Mn²⁺): מיקוד אנזימים לליזוזום', 244, 83, 138, 6.7, 'warning', 700),
+        txt(fitTxt, 'הסרת Neu5Ac חושפת Gal לקולטן הכבד', 244, 54, 138, 6.8, 'label', 600),
+        txt(fitTxt, 'P/E-Selectin קושר Sialyl Lewis x ללויקוציט', 244, 68, 138, 6.7, 'success', 700),
+        txt(fitTxt, 'M6P (תלוי Mn²⁺): מיקוד אנזימים לליזוזום', 244, 83, 138, 6.7, 'warning', 700),
         box(12, 26, 148, 70, 'tint-warning', 'warning'),
         txt(fitTxt, 'נגיף השפעת והתרופות Tamiflu ו-Relenza', 86, 40, 138, 7.5, 'warning', 700),
-        txt(fitTxt, 'Hemagglutinin (HA): לקטין נגיפי הקושר Neu5Ac לחדירה לתא', 86, 54, 138, 6.7, 'label', 600),
-        txt(fitTxt, 'Neuraminidase (Sialidase): חותך Neu5Ac לשחרור הנגיפים!', 86, 68, 138, 6.8, 'danger', 700),
-        txt(fitTxt, 'Oseltamivir ו-Zanamivir: אנלוגים המעכבים תחרותית Neuraminidase', 86, 83, 138, 6.6, 'accent', 700),
+        txt(fitTxt, 'HA (נגיף שפעת) קושר Neu5Ac לחדירה לתא', 86, 54, 138, 6.7, 'label', 600),
+        txt(fitTxt, 'Neuraminidase חותך Neu5Ac לשחרור נגיפים', 86, 68, 138, 6.8, 'danger', 700),
+        txt(fitTxt, 'Oseltamivir/Zanamivir: מעכבי Neuraminidase', 86, 83, 138, 6.6, 'accent', 700),
         box(12, 106, 306, 60, 'surface', 'sep'),
-        txt(fitTxt, 'צפיפות המידע של קוד הסוכר: מ-20 מונוסכרידים נוצרים מיליארדים רבים של הקסה-סכרידים שונים (מול 6.4×10⁷ פפטידים)', 165, 122, 294, 7.1, 'label', 700),
-        txt(fitTxt, 'בגיוס לדלקת: גלגול הלויקוציט על P/E-Selectin מאפשר לאינטגרינים לעצור את התא בחוזקה ליציאה מהנים', 165, 138, 294, 7.2, 'accent', 600),
-        txt(fitTxt, 'קישור לקטין-פחמימה מוגבר דרמטית על ידי רב-ערכיות (Multivalency) ואינטראקציה הידרופובית עם שיירי Trp', 165, 154, 294, 7.1, 'label2', 500),
+        txt(fitTxt, 'קוד הסוכר: 20 מונוסכרידים יוצרים מיליארדי הקסה-סכרידים (מול 6.4×10⁷ פפטידים)', 165, 122, 294, 7.1, 'label', 700),
+        txt(fitTxt, 'בדלקת: גלגול הלויקוציט על P/E-Selectin מאפשר לאינטגרינים לעצור אותו ליציאה מהנים', 165, 138, 294, 7.2, 'accent', 600),
+        txt(fitTxt, 'קישור לקטין-סוכר מוגבר ע״י רב-ערכיות (Multivalency) ואינטראקציה הידרופובית עם Trp', 165, 154, 294, 7.1, 'label2', 500),
       ].join(''));
     },
 
@@ -3376,18 +3392,1063 @@ window.WAVE_DIAGRAM_RENDERERS = {
       return svgWrap(fitTxt, 'ניתוח מבנה גליקנים: PNGase F, מתילציה ממצה (CH₃I), אקסוגליקוזידאזות ו-MS', [
         box(170, 26, 148, 70, 'tint-accent', 'accent'),
         txt(fitTxt, 'שחרור גליקנים ומתילציה ממצה (CH₃I)', 244, 40, 138, 7.6, 'accent', 700),
-        txt(fitTxt, 'שחרור: N-linked ב-PNGase F · O-linked ב-Hydrazine', 244, 54, 138, 6.9, 'label', 600),
-        txt(fitTxt, 'מתילציה ממצה ב-CH₃I: כל OH חופשי הופך ל-OCH₃ עמיד לחומצה', 244, 68, 138, 6.7, 'success', 700),
-        txt(fitTxt, 'אחרי הידרוליזה חומצית: OH חופשי מסמן עמדת קשר/הסתעפות!', 244, 83, 138, 6.7, 'warning', 700),
+        txt(fitTxt, 'שחרור: N-linked PNGase F · O Hydrazine', 244, 54, 138, 6.9, 'label', 600),
+        txt(fitTxt, 'מתילציה ב-CH₃I: OH חופשי ← OCH₃ עמיד', 244, 68, 138, 6.7, 'success', 700),
+        txt(fitTxt, 'אחרי הידרוליזה: OH חופשי מסמן עמדת קשר', 244, 83, 138, 6.7, 'warning', 700),
         box(12, 26, 148, 70, 'tint-success', 'success'),
         txt(fitTxt, 'פענוח תוצרי מתילציה ואקסוגליקוזידאזות', 86, 40, 138, 7.5, 'success', 700),
-        txt(fitTxt, 'קצה לא-מחזר: 2,3,4,6-tetra-O-methyl-D-glucose', 86, 54, 138, 6.9, 'label', 600),
-        txt(fitTxt, 'שייר פנימי בקשר (1→4): 2,3,6-tri-O-methyl-D-glucose', 86, 68, 138, 6.8, 'accent', 700),
-        txt(fitTxt, 'נקודת הסתעפות (1→4, 1→6): 2,3-di-O-methyl-D-glucose!', 86, 83, 138, 6.8, 'danger', 700),
+        txt(fitTxt, 'קצה לא-מחזר: 2,3,4,6-tetra-O-methyl-Glc', 86, 54, 138, 6.9, 'label', 600),
+        txt(fitTxt, 'פנימי (1→4): 2,3,6-tri-O-methyl-D-Glc', 86, 68, 138, 6.8, 'accent', 700),
+        txt(fitTxt, 'הסתעפות (1→4,6): 2,3-di-O-methyl-D-Glc', 86, 83, 138, 6.8, 'danger', 700),
         box(12, 106, 306, 60, 'surface', 'sep'),
-        txt(fitTxt, 'כרומטוגרפיית זיקה עם לקטינים מקובעים מפרידה אוליגוסכרידים הנבדלים אפילו בקשר אנומרי יחיד', 165, 122, 294, 7.3, 'label', 700),
-        txt(fitTxt, 'אקסוגליקוזידאזות בעלות ספציפיות אנומרית ידועה קובעות את הרצף ואת התצורה האנומרית (α מול β) מהקצה הלא-מחזר', 165, 138, 294, 7.1, 'accent', 600),
-        txt(fitTxt, 'שילוב ספקטרומטריית מסות (MALDI-MS, ESI-MS/MS) ו-NMR דו-ממדי משלים את הפענוח המבני המלא של הגליקן', 165, 154, 294, 7.1, 'label2', 500),
+        txt(fitTxt, 'כרומטוגרפיית לקטינים מפרידה אוליגוסכרידים הנבדלים אפילו בקשר אנומרי יחיד', 165, 122, 294, 7.3, 'label', 700),
+        txt(fitTxt, 'אקסוגליקוזידאזות ספציפיות קובעות את הרצף והאנומריות (α/β) מהקצה הלא-מחזר', 165, 138, 294, 7.1, 'accent', 600),
+        txt(fitTxt, 'שילוב ספקטרומטריית מסות (MALDI/ESI-MS) ו-NMR 2D משלים את פענוח מבנה הגליקן', 165, 154, 294, 7.1, 'label2', 500),
+      ].join(''));
+    },
+    // === WAVE 4B BIOCHEMISTRY METABOLISM (55 SVGs) ===
+    biochem_ch12_unit1_principles_receptors(fitTxt) {
+      return svgWrap(fitTxt, 'עקרונות העברת אותות ו-4 משפחות קולטנים', [
+        box(170, 26, 148, 70, 'tint-accent', 'accent'),
+        txt(fitTxt, 'עקרונות האות התאי', 244, 40, 138, 7.6, 'accent', 700),
+        txt(fitTxt, 'ספציפיות גבוהה: Kd ≤ 10⁻⁷ M', 244, 54, 138, 6.8, 'label', 600),
+        txt(fitTxt, 'הגברה במפל (Amplification)', 244, 68, 138, 6.8, 'success', 700),
+        txt(fitTxt, 'מודולריות, אינטגרציה והסתגלות', 244, 83, 138, 6.8, 'warning', 700),
+        box(12, 26, 148, 70, 'tint-success', 'success'),
+        txt(fitTxt, '4 משפחות קולטנים עיקריות', 86, 40, 138, 7.6, 'success', 700),
+        txt(fitTxt, 'GPCRs (7 חצי-ממברנה, חלבון G)', 86, 54, 138, 6.8, 'label', 600),
+        txt(fitTxt, 'קולטנים-אנזימים (RTKs, Tyr kinase)', 86, 68, 138, 6.8, 'accent', 700),
+        txt(fitTxt, 'תעלות יונים · קולטנים גרעיניים', 86, 83, 138, 6.8, 'danger', 700),
+        box(12, 106, 306, 60, 'surface', 'sep'),
+        txt(fitTxt, 'אות חוץ-תאי נקשר לקולטן ← מפל שליחים שניוניים מגביר אות פי אלפים', 165, 122, 294, 7.1, 'label', 700),
+        txt(fitTxt, 'דה-סנסיטיזציה והסתגלות מונעות גירוי יתר כשהליגנד נשאר גבוה', 165, 138, 294, 7.1, 'accent', 600),
+        txt(fitTxt, 'חלבוני פיגום (Scaffolds) מרכזים קינאזות לאות מהיר וספציפי', 165, 154, 294, 7.1, 'label2', 500),
+      ].join(''));
+    },
+
+    biochem_ch12_unit2_gpcr_camp_desensitization(fitTxt) {
+      return svgWrap(fitTxt, 'GPCR β-אדרנרגי: Gs ← cAMP ← PKA והסתגלות', [
+        box(170, 26, 148, 70, 'tint-accent', 'accent'),
+        txt(fitTxt, 'מסלול הפעלת cAMP ו-PKA', 244, 40, 138, 7.6, 'accent', 700),
+        txt(fitTxt, 'אפינפרין ← β-AR ← Gsα-GTP', 244, 54, 138, 6.8, 'label', 600),
+        txt(fitTxt, 'Adenylyl cyclase ← ↑cAMP', 244, 68, 138, 6.8, 'success', 700),
+        txt(fitTxt, 'cAMP מפרק R₂C₂ ← שחרור PKA', 244, 83, 138, 6.8, 'warning', 700),
+        box(12, 26, 148, 70, 'tint-success', 'success'),
+        txt(fitTxt, 'בקרה והסתגלות (Desensitization)', 86, 40, 138, 7.6, 'success', 700),
+        txt(fitTxt, 'GTPase פנימי ב-Gsα מכבה אות', 86, 54, 138, 6.8, 'label', 600),
+        txt(fitTxt, 'PDE מפרק cAMP ← 5′-AMP', 86, 68, 138, 6.8, 'accent', 700),
+        txt(fitTxt, 'GRK2 מזרחן ← β-Arrestin מפנים', 86, 83, 138, 6.8, 'danger', 700),
+        box(12, 106, 306, 60, 'surface', 'sep'),
+        txt(fitTxt, 'מוטיב הזרחון של PKA הוא xR[RK]x[ST]B בחלבון המטרה', 165, 122, 294, 7.1, 'label', 700),
+        txt(fitTxt, 'חלבוני פיגום AKAPs מקרבים PKA, אדניליל ציקלאז ו-PDE לאתר פעולה', 165, 138, 294, 7.1, 'accent', 600),
+        txt(fitTxt, 'Gi מעכב Adenylyl cyclase ומוריד cAMP (תגובה הופכית ל-Gs)', 165, 154, 294, 7.1, 'label2', 500),
+      ].join(''));
+    },
+
+    biochem_ch12_unit3_cgmp_ras_plc_calcium(fitTxt) {
+      return svgWrap(fitTxt, 'מסלולי cGMP, מתג Ras וענף PLC ← Ca²⁺', [
+        box(170, 26, 148, 70, 'tint-accent', 'accent'),
+        txt(fitTxt, 'cGMP/PKG ומתגי GTPase', 244, 40, 138, 7.6, 'accent', 700),
+        txt(fitTxt, 'ANF / NO ← Guanylyl cyclase', 244, 54, 138, 6.8, 'label', 600),
+        txt(fitTxt, '↑cGMP ← PKG · Sildenafil חוסם PDE5', 244, 68, 138, 6.8, 'success', 700),
+        txt(fitTxt, 'כולרה נועלת Gsα-GTP ← ↑cAMP', 244, 83, 138, 6.8, 'warning', 700),
+        box(12, 26, 148, 70, 'tint-success', 'success'),
+        txt(fitTxt, 'ענף Gq ← PLCβ ← Ca²⁺', 86, 40, 138, 7.6, 'success', 700),
+        txt(fitTxt, 'PLCβ מבקע PIP₂ ← IP₃ + DAG', 86, 54, 138, 6.8, 'label', 600),
+        txt(fitTxt, 'IP₃ פותח תעלת Ca²⁺ ב-ER', 86, 68, 138, 6.8, 'accent', 700),
+        txt(fitTxt, 'DAG + Ca²⁺ מפעילים PKC', 86, 83, 138, 6.8, 'danger', 700),
+        box(12, 106, 306, 60, 'surface', 'sep'),
+        txt(fitTxt, 'מתגי G קטנים (Ras): פעילים ב-GTP, כבויים ב-GDP (GEF מפעיל, GAP מכבה)', 165, 122, 294, 7.1, 'label', 700),
+        txt(fitTxt, 'טוקסין הכולרה עושה ADP-ריבוזילציה ל-Gsα ונועלת אותה במצב פעיל', 165, 138, 294, 7.1, 'accent', 600),
+        txt(fitTxt, 'Sildenafil מעכב PDE5, שומר cGMP גבוה ומרחיב כלי דם', 165, 154, 294, 7.1, 'label2', 500),
+      ].join(''));
+    },
+
+    biochem_ch12_unit4_insr_mapk_cascade(fitTxt) {
+      return svgWrap(fitTxt, 'קולטן אינסולין (RTK) ומפל MAPK', [
+        box(170, 26, 148, 70, 'tint-accent', 'accent'),
+        txt(fitTxt, 'שפעול INSR ו-IRS1', 244, 40, 138, 7.6, 'accent', 700),
+        txt(fitTxt, 'טטרמר (αβ)₂ עם Tyr kinase פנימי', 244, 54, 138, 6.8, 'label', 600),
+        txt(fitTxt, 'זרחון צולב בלולאת Tyr1158/62/63', 244, 68, 138, 6.8, 'success', 700),
+        txt(fitTxt, 'מזיז לולאה ~30 Å ופותח אתר פעיל', 244, 83, 138, 6.8, 'warning', 700),
+        box(12, 26, 148, 70, 'tint-success', 'success'),
+        txt(fitTxt, 'גיוס Ras ומפל MAPK', 86, 40, 138, 7.6, 'success', 700),
+        txt(fitTxt, 'IRS1 → Grb2 (SH2/SH3) → Sos', 86, 54, 138, 6.8, 'label', 600),
+        txt(fitTxt, 'Sos (GEF) ← Ras-GTP פעיל', 86, 68, 138, 6.8, 'accent', 700),
+        txt(fitTxt, 'Raf-1 → MEK → ERK (גרעין)', 86, 83, 138, 6.8, 'danger', 700),
+        box(12, 106, 306, 60, 'surface', 'sep'),
+        txt(fitTxt, 'תחום SH2 קושר pTyr ותחום SH3 קושר רצפים עשירים בפרולין', 165, 122, 294, 7.1, 'label', 700),
+        txt(fitTxt, 'מפל MAPK תלת-שלבי מגביר אות עד לגירוי חלוקה וביטוי גנים בגרעין', 165, 138, 294, 7.1, 'accent', 600),
+        txt(fitTxt, 'מוטציות שמקבעות Ras-GTP שכיחות בממאירויות רבות', 165, 154, 294, 7.1, 'label2', 500),
+      ].join(''));
+    },
+
+    biochem_ch12_unit5_pi3k_pkb_pten_crosstalk(fitTxt) {
+      return svgWrap(fitTxt, 'ציר PI3K ← PIP₃ ← PKB (Akt), GLUT4 ו-PTEN', [
+        box(170, 26, 148, 70, 'tint-accent', 'accent'),
+        txt(fitTxt, 'מסלול מטבולי של אינסולין', 244, 40, 138, 7.6, 'accent', 700),
+        txt(fitTxt, 'IRS1 ← PI3K (PIP₂ → PIP₃)', 244, 54, 138, 6.8, 'label', 600),
+        txt(fitTxt, 'PIP₃ מגייס PDK1 ו-PKB (Akt)', 244, 68, 138, 6.8, 'success', 700),
+        txt(fitTxt, 'PKB מעלה GLUT4 ומשבית GSK3', 244, 83, 138, 6.8, 'warning', 700),
+        box(12, 26, 148, 70, 'tint-success', 'success'),
+        txt(fitTxt, 'כיבוי PTEN והצלבת מסלולים', 86, 40, 138, 7.6, 'success', 700),
+        txt(fitTxt, 'PTEN הופך PIP₃ חזרה ל-PIP₂', 86, 54, 138, 6.8, 'label', 600),
+        txt(fitTxt, 'חסר PTEN ← גידול יתר (סרטן)', 86, 68, 138, 6.8, 'accent', 700),
+        txt(fitTxt, 'אינסולין בולם β₂-AR (pTyr)', 86, 83, 138, 6.8, 'danger', 700),
+        box(12, 106, 306, 60, 'surface', 'sep'),
+        txt(fitTxt, 'השבתת GSK3 ע״י PKB מסירה עיכוב מ-Glycogen synthase ← אגירת גליקוגן', 165, 122, 294, 7.1, 'label', 700),
+        txt(fitTxt, 'PKB מניע שלפוחיות GLUT4 לממברנה לקליטת גלוקוז בשריר ובשומן', 165, 138, 294, 7.1, 'accent', 600),
+        txt(fitTxt, 'הצלבת אינסולין ו-β₂-AR מאזנת בין אגירה לגיוס אנרגיה בתא', 165, 154, 294, 7.1, 'label2', 500),
+      ].join(''));
+    },
+
+    biochem_ch13_unit1_gibbs_bioenergetics(fitTxt) {
+      return svgWrap(fitTxt, 'ביואנרגטיקה: ΔG′°, ΔG ומצב שיווי משקל', [
+        box(170, 26, 148, 70, 'tint-accent', 'accent'),
+        txt(fitTxt, 'תנאים סטנדרטיים ביוכימיים', 244, 40, 138, 7.6, 'accent', 700),
+        txt(fitTxt, 'pH 7.0 · [H₂O] = 55.5 M · Mg²⁺ 1 mM', 244, 54, 138, 6.8, 'label', 600),
+        txt(fitTxt, 'ΔG′° = −RT ln K′eq', 244, 68, 138, 6.8, 'success', 700),
+        txt(fitTxt, 'שינוי ×10 ב-K′eq ≈ 5.7 kJ/mol', 244, 83, 138, 6.8, 'warning', 700),
+        box(12, 26, 148, 70, 'tint-success', 'success'),
+        txt(fitTxt, 'ΔG בפועל בתא (מצב חי)', 86, 40, 138, 7.6, 'success', 700),
+        txt(fitTxt, 'ΔG = ΔG′° + RT ln Q', 86, 54, 138, 6.8, 'label', 600),
+        txt(fitTxt, 'Q = [תוצרים]/[מגיבים] בפועל', 86, 68, 138, 6.8, 'accent', 700),
+        txt(fitTxt, 'ΔG שלילי = אקסרגוני וספונטני', 86, 83, 138, 6.8, 'danger', 700),
+        box(12, 106, 306, 60, 'surface', 'sep'),
+        txt(fitTxt, 'תגובה עם ΔG′° חיובי יכולה להתרחש בתא כשהתוצרים נמשכים וה-Q נמוך', 165, 122, 294, 7.1, 'label', 700),
+        txt(fitTxt, 'ΔG = ΔH − TΔS קובע ספונטניות; אנזים מוריד רק מחסום שפעול', 165, 138, 294, 7.1, 'accent', 600),
+        txt(fitTxt, 'צימוד תגובות מחבר ΔG: סכום חיובי + שלילי יותר = שלילי נטו', 165, 154, 294, 7.1, 'label2', 500),
+      ].join(''));
+    },
+
+    biochem_ch13_unit2_chemical_logic_naming(fitTxt) {
+      return svgWrap(fitTxt, 'היגיון כימי במטבוליזם: 5 סוגי תגובות', [
+        box(170, 26, 148, 70, 'tint-accent', 'accent'),
+        txt(fitTxt, 'יצירה/פירוק קשרי C—C ושינויים', 244, 40, 138, 7.6, 'accent', 700),
+        txt(fitTxt, 'אלדול, קלייזן ודה-קרבוקסילציה', 244, 54, 138, 6.8, 'label', 600),
+        txt(fitTxt, 'קבוצות קרבוניל מושכות אלקטרונים', 244, 68, 138, 6.8, 'success', 700),
+        txt(fitTxt, 'איזומריזציה דרך Enediol ביניים', 244, 83, 138, 6.8, 'warning', 700),
+        box(12, 26, 148, 70, 'tint-success', 'success'),
+        txt(fitTxt, 'העברות קבוצה וחמצון-חיזור', 86, 40, 138, 7.6, 'success', 700),
+        txt(fitTxt, 'SN2 בהעברת פוספוריל (Mg²⁺)', 86, 54, 138, 6.8, 'label', 600),
+        txt(fitTxt, 'רדיקלים חופשיים (B₁₂, SAM)', 86, 68, 138, 6.8, 'accent', 700),
+        txt(fitTxt, 'חמצון-חיזור מעביר אלקטרונים/H⁻', 86, 83, 138, 6.8, 'danger', 700),
+        box(12, 106, 306, 60, 'surface', 'sep'),
+        txt(fitTxt, 'בלועי אלקטרונים (קרבוניל, TPP, PLP) מייצבים קרבניון בתגובות C—C', 165, 122, 294, 7.1, 'label', 700),
+        txt(fitTxt, 'Mg²⁺ ממסך מטען שלילי של ATP ומזרז התקפה נוקלאופילית על פוספט', 165, 138, 294, 7.1, 'accent', 600),
+        txt(fitTxt, 'קינאזות מעבירות פוספט מ-ATP; פוספורילאזות מ-Pi; פוספטאזות מסירות במים', 165, 154, 294, 7.1, 'label2', 500),
+      ].join(''));
+    },
+
+    biochem_ch13_unit3_atp_spectrum_adenylylation(fitTxt) {
+      return svgWrap(fitTxt, 'סולם תורמי פוספט (~P) ואדנילילציה', [
+        box(170, 26, 148, 70, 'tint-accent', 'accent'),
+        txt(fitTxt, 'אנרגיית הידרוליזה (kJ/mol)', 244, 40, 138, 7.6, 'accent', 700),
+        txt(fitTxt, 'PEP: −61.9 · 1,3-BPG: −49.3', 244, 54, 138, 6.8, 'label', 600),
+        txt(fitTxt, 'Phosphocreatine (PCr): −43.0', 244, 68, 138, 6.8, 'success', 700),
+        txt(fitTxt, 'ATP→ADP+Pi: −30.5 · G6P: −13.8', 244, 83, 138, 6.8, 'warning', 700),
+        box(12, 26, 148, 70, 'tint-success', 'success'),
+        txt(fitTxt, 'למה ATP אנרגטי ואיך הוא עובד?', 86, 40, 138, 7.6, 'success', 700),
+        txt(fitTxt, 'דחיית מטענים + ייצוב רזוננס', 86, 54, 138, 6.8, 'label', 600),
+        txt(fitTxt, 'ΔGp בפועל בתא: −52 עד −58', 86, 68, 138, 6.8, 'accent', 700),
+        txt(fitTxt, 'ATP→AMP+PPi (−45.6) + PPiase', 86, 83, 138, 6.8, 'danger', 700),
+        box(12, 106, 306, 60, 'surface', 'sep'),
+        txt(fitTxt, 'פירוק PPi ע״י Pyrophosphatase (−19) הופך ביוסינתזות לבלתי-הפיכות', 165, 122, 294, 7.1, 'label', 700),
+        txt(fitTxt, 'PEP ו-1,3-BPG גבוהים מ-ATP ולכן טוענים ADP ל-ATP בגליקוליזה', 165, 138, 294, 7.1, 'accent', 600),
+        txt(fitTxt, 'ATP נמצא במרכז הסולם: מתקבל ממפרקים גבוהים ומוסר למגיבים נמוכים', 165, 154, 294, 7.1, 'label2', 500),
+      ].join(''));
+    },
+
+    biochem_ch13_unit4_redox_nad_fad(fitTxt) {
+      return svgWrap(fitTxt, 'חמצון-חיזור: E′°, NAD⁺/NADH ו-FAD/FADH₂', [
+        box(170, 26, 148, 70, 'tint-accent', 'accent'),
+        txt(fitTxt, 'פוטנציאל חיזור וקשר לאנרגיה', 244, 40, 138, 7.6, 'accent', 700),
+        txt(fitTxt, 'ΔG′° = −nFΔE′° (F = 96.5)', 244, 54, 138, 6.8, 'label', 600),
+        txt(fitTxt, 'E′° חיובי = נטייה למשוך e⁻', 244, 68, 138, 6.8, 'success', 700),
+        txt(fitTxt, '2H⁺/H₂: −0.414 V · O₂: +0.816 V', 244, 83, 138, 6.8, 'warning', 700),
+        box(12, 26, 148, 70, 'tint-success', 'success'),
+        txt(fitTxt, 'שני נשאי אלקטרונים עיקריים', 86, 40, 138, 7.6, 'success', 700),
+        txt(fitTxt, 'NAD⁺/NADH: הידריד (:H⁻), מסיס', 86, 54, 138, 6.8, 'label', 600),
+        txt(fitTxt, 'שיא בליעה של NADH ב-340 nm', 86, 68, 138, 6.8, 'accent', 700),
+        txt(fitTxt, 'FAD/FADH₂: קשור חזק, 1e⁻ או 2e⁻', 86, 83, 138, 6.8, 'danger', 700),
+        box(12, 106, 306, 60, 'surface', 'sep'),
+        txt(fitTxt, 'אלקטרונים זורמים ספונטנית מפוטנציאל נמוך (NADH) לגבוה (O₂)', 165, 122, 294, 7.1, 'label', 700),
+        txt(fitTxt, 'NADPH משמש בעיקר לבנייה (אנבוליזם); NADH משמש להפקת ATP', 165, 138, 294, 7.1, 'accent', 600),
+        txt(fitTxt, 'סמיקינון מאפשר ל-FAD/FMN לעבור הן תגובות של 1e⁻ והן של 2e⁻', 165, 154, 294, 7.1, 'label2', 500),
+      ].join(''));
+    },
+
+    biochem_ch13_unit5_metabolic_control_ampk(fitTxt) {
+      return svgWrap(fitTxt, 'בקרה מטבולית: מרחק משיווי משקל ו-AMPK', [
+        box(170, 26, 148, 70, 'tint-accent', 'accent'),
+        txt(fitTxt, 'צעדים מווסתים (רחוקים מ-Keq)', 244, 40, 138, 7.6, 'accent', 700),
+        txt(fitTxt, 'HK, PFK-1 ו-PK רחוקים משיווי משקל', 244, 54, 138, 6.8, 'label', 600),
+        txt(fitTxt, 'ΔG שלילי גדול = שער בקרה חד-כיווני', 244, 68, 138, 6.8, 'success', 700),
+        txt(fitTxt, 'קואופרטיביות: nH=4 רגיש פי 27!', 244, 83, 138, 6.8, 'warning', 700),
+        box(12, 26, 148, 70, 'tint-success', 'success'),
+        txt(fitTxt, 'חיישן האנרגיה AMPK ואדנילט קינאז', 86, 40, 138, 7.6, 'success', 700),
+        txt(fitTxt, '2 ADP ⇌ ATP + AMP (שומר יחס)', 86, 54, 138, 6.8, 'label', 600),
+        txt(fitTxt, '↓ATP מקפיץ [AMP] בעשרות אחוזים', 86, 68, 138, 6.8, 'accent', 700),
+        txt(fitTxt, '↑AMP מפעיל AMPK ← שריפה!', 86, 83, 138, 6.8, 'danger', 700),
+        box(12, 106, 306, 60, 'surface', 'sep'),
+        txt(fitTxt, 'כשהתא מאבד ATP, AMP עולה דרמטית ומשמש אזעקה רגישה יותר מ-ADP', 165, 122, 294, 7.1, 'label', 700),
+        txt(fitTxt, 'AMPK מדליק מסלולי הפקת אנרגיה (גליקוליזה, β-חמצון) ומכבה בנייה', 165, 138, 294, 7.1, 'accent', 600),
+        txt(fitTxt, 'תגובות קרובות לשיווי משקל מתהפכות אוטומטית לפי ריכוז סובסטרט/תוצר', 165, 154, 294, 7.1, 'label2', 500),
+      ].join(''));
+    },
+
+    biochem_ch14_unit1_glycolysis_phases(fitTxt) {
+      return svgWrap(fitTxt, 'גליקוליזה: שלב ההכנה (1–5) ושלב התשלום (6–10)', [
+        box(170, 26, 148, 70, 'tint-accent', 'accent'),
+        txt(fitTxt, 'שלב ההכנה (השקעת 2 ATP)', 244, 40, 138, 7.6, 'accent', 700),
+        txt(fitTxt, 'HK (Mg²⁺): Glc ← G6P (לכידה)', 244, 54, 138, 6.8, 'label', 600),
+        txt(fitTxt, 'PFK-1: F6P ← F1,6BP (המחויב!)', 244, 68, 138, 6.8, 'success', 700),
+        txt(fitTxt, 'Aldolase ← DHAP + GAP (TPI)', 244, 83, 138, 6.8, 'warning', 700),
+        box(12, 26, 148, 70, 'tint-success', 'success'),
+        txt(fitTxt, 'שלב התשלום (רווח נטו: 2 ATP)', 86, 40, 138, 7.6, 'success', 700),
+        txt(fitTxt, 'GAPDH: GAP ← 1,3-BPG + NADH', 86, 54, 138, 6.8, 'label', 600),
+        txt(fitTxt, 'PGK + PK: ייצור 4 ATP נגדי', 86, 68, 138, 6.8, 'accent', 700),
+        txt(fitTxt, 'נטו: 2 פירובט + 2 ATP + 2 NADH', 86, 83, 138, 6.8, 'danger', 700),
+        box(12, 106, 306, 60, 'surface', 'sep'),
+        txt(fitTxt, 'זרחון ברמת הסובסטרט מתרחש ב-PGK (מ-1,3-BPG) וב-PK (מ-PEP)', 165, 122, 294, 7.1, 'label', 700),
+        txt(fitTxt, 'ל-TPI יעילות קטליטית מושלמת: הופך DHAP ל-GAP לשמירת כל הפחמנים', 165, 138, 294, 7.1, 'accent', 600),
+        txt(fitTxt, 'חימצון פלואוריד מעכב Enolase; ארסנאט מפרק צימוד ATP ב-GAPDH', 165, 154, 294, 7.1, 'label2', 500),
+      ].join(''));
+    },
+
+    biochem_ch14_unit2_fermentations_warburg(fitTxt) {
+      return svgWrap(fitTxt, 'גורלות פירובט: תסיסה, פסטר וורבורג', [
+        box(170, 26, 148, 70, 'tint-accent', 'accent'),
+        txt(fitTxt, 'מיחזור NADH ← NAD⁺ ללא חמצן', 244, 40, 138, 7.6, 'accent', 700),
+        txt(fitTxt, 'שריר/RBC: LDH (פירובט ← לקטט)', 244, 54, 138, 6.8, 'label', 600),
+        txt(fitTxt, 'שמרים: PDC (TPP) ← אתנול', 244, 68, 138, 6.8, 'success', 700),
+        txt(fitTxt, 'מטרת התסיסה: לחדש NAD⁺ ל-GAPDH', 244, 83, 138, 6.8, 'warning', 700),
+        box(12, 26, 148, 70, 'tint-success', 'success'),
+        txt(fitTxt, 'פסטר (שמרים) מול וורבורג (סרטן)', 86, 40, 138, 7.6, 'success', 700),
+        txt(fitTxt, 'פסטר: O₂ ← חמצון ← פי 15 פחות סוכר', 86, 54, 138, 6.8, 'label', 600),
+        txt(fitTxt, 'ורבורג: גליקוליזה גם עם O₂!', 86, 68, 138, 6.8, 'accent', 700),
+        txt(fitTxt, 'בסיס לסריקת [¹⁸F]-FDG PET', 86, 83, 138, 6.8, 'danger', 700),
+        box(12, 106, 306, 60, 'surface', 'sep'),
+        txt(fitTxt, 'בלי מיחזור NAD⁺ דרך תסיסה או מיטוכונדריה, GAPDH נתקע והגליקוליזה נעצרת', 165, 122, 294, 7.1, 'label', 700),
+        txt(fitTxt, 'TPP ב-Pyruvate decarboxylase משמש בלוע אלקטרונים לדה-קרבוקסילציה', 165, 138, 294, 7.1, 'accent', 600),
+        txt(fitTxt, 'תאי סרטן צורכים גלוקוז בקצב גבוה גם בנוכחות O₂ (אפקט וורבורג)', 165, 154, 294, 7.1, 'label2', 500),
+      ].join(''));
+    },
+
+    biochem_ch14_unit3_gluconeogenesis_bypasses(fitTxt) {
+      return svgWrap(fitTxt, 'גלוקונאוגנזה: 3 מעקפים ועלות אנרגטית', [
+        box(170, 26, 148, 70, 'tint-accent', 'accent'),
+        txt(fitTxt, '3 מעקפי צעדים בלתי-הפיכים', 244, 40, 138, 7.6, 'accent', 700),
+        txt(fitTxt, '1. פירובט ← OAA (PC) ← PEP (PEPCK)', 244, 54, 138, 6.8, 'label', 600),
+        txt(fitTxt, '2. F1,6BP ← F6P (FBPase-1)', 244, 68, 138, 6.8, 'success', 700),
+        txt(fitTxt, '3. G6P ← Glc (G6Pase ב-ER כבד)', 244, 83, 138, 6.8, 'warning', 700),
+        box(12, 26, 148, 70, 'tint-success', 'success'),
+        txt(fitTxt, 'עלות אנרגטית וסובסטרטים', 86, 40, 138, 7.6, 'success', 700),
+        txt(fitTxt, 'עלות: 4 ATP + 2 GTP + 2 NADH', 86, 54, 138, 6.8, 'label', 600),
+        txt(fitTxt, 'פירובט קרבוקסילאז דורש Biotin', 86, 68, 138, 6.8, 'accent', 700),
+        txt(fitTxt, 'Acetyl-CoA מפעיל PC (צום)', 86, 83, 138, 6.8, 'danger', 700),
+        box(12, 106, 306, 60, 'surface', 'sep'),
+        txt(fitTxt, 'חומצות שומן זוגיות אינן נותנות גלוקוז נטו כי Acetyl-CoA מאבד 2 CO₂ בקרבס', 165, 122, 294, 7.1, 'label', 700),
+        txt(fitTxt, 'גליצרול (דרך DHAP), לקטט וחומצות אמינו גלוקוגניות מזינים גלוקונאוגנזה', 165, 138, 294, 7.1, 'accent', 600),
+        txt(fitTxt, 'חסר G6Pase בשריר ← השריר אינו מסוגל לשחרר גלוקוז חופשי לדם', 165, 154, 294, 7.1, 'label2', 500),
+      ].join(''));
+    },
+
+    biochem_ch14_unit4_coordinate_regulation_f26bp(fitTxt) {
+      return svgWrap(fitTxt, 'בקרה מתואמת: מפסק F2,6BP ואינסולין/גלוקגון', [
+        box(170, 26, 148, 70, 'tint-accent', 'accent'),
+        txt(fitTxt, 'ויסות הדדי PFK-1 מול FBPase-1', 244, 40, 138, 7.6, 'accent', 700),
+        txt(fitTxt, 'PFK-1 פעיל: ↑AMP, ↑F2,6BP', 244, 54, 138, 6.8, 'label', 600),
+        txt(fitTxt, 'מעכבים PFK-1: ↑ATP, ↑Citrate', 244, 68, 138, 6.8, 'success', 700),
+        txt(fitTxt, 'FBPase-1 מעוכב ע״י AMP ו-F2,6BP', 244, 83, 138, 6.8, 'warning', 700),
+        box(12, 26, 148, 70, 'tint-success', 'success'),
+        txt(fitTxt, 'שליטה הורמונלית בכבד (PFK-2)', 86, 40, 138, 7.6, 'success', 700),
+        txt(fitTxt, 'אינסולין ← ↓cAMP ← ↑F2,6BP', 86, 54, 138, 6.8, 'label', 600),
+        txt(fitTxt, 'גלוקגון ← PKA ← ↓F2,6BP', 86, 68, 138, 6.8, 'accent', 700),
+        txt(fitTxt, 'מונע מחזור סרק (Futile cycle)', 86, 83, 138, 6.8, 'danger', 700),
+        box(12, 106, 306, 60, 'surface', 'sep'),
+        txt(fitTxt, 'אנזים דו-תפקודי PFK-2/FBPase-2 הופך בין יצירת F2,6BP לפירוקו בזרחון', 165, 122, 294, 7.1, 'label', 700),
+        txt(fitTxt, 'גלוקגון מזרחן ומכבה גם PK בכבד כדי למנוע בזבוז PEP בחזרה לפירובט', 165, 138, 294, 7.1, 'accent', 600),
+        txt(fitTxt, 'ריכוז גבוה של Citrate מאותת שפע אנרגטי ומאט PFK-1', 165, 154, 294, 7.1, 'label2', 500),
+      ].join(''));
+    },
+
+    biochem_ch14_unit5_ppp_g6pd_nonoxidative(fitTxt) {
+      return svgWrap(fitTxt, 'מסלול הפנטוז פוספט (PPP), G6PD ו-NADPH', [
+        box(170, 26, 148, 70, 'tint-accent', 'accent'),
+        txt(fitTxt, 'שלב חמצוני (בלתי-הפיך)', 244, 40, 138, 7.6, 'accent', 700),
+        txt(fitTxt, 'G6P → Ribulose 5-P + CO₂', 244, 54, 138, 6.8, 'label', 600),
+        txt(fitTxt, 'מפיק 2 NADPH להגנה וסינתזה', 244, 68, 138, 6.8, 'success', 700),
+        txt(fitTxt, 'G6PD הוא שלב הבקרה הראשי', 244, 83, 138, 6.8, 'warning', 700),
+        box(12, 26, 148, 70, 'tint-success', 'success'),
+        txt(fitTxt, 'שלב לא-חמצוני והגנה חמצונית', 86, 40, 138, 7.6, 'success', 700),
+        txt(fitTxt, 'Transketolase (TPP) ו-Transaldolase', 86, 54, 138, 6.8, 'label', 600),
+        txt(fitTxt, 'ממירים 5C ל-F6P (6C) ו-GAP (3C)', 86, 68, 138, 6.8, 'accent', 700),
+        txt(fitTxt, 'NADPH ממחזר גלוטתיון (GSH)', 86, 83, 138, 6.8, 'danger', 700),
+        box(12, 106, 306, 60, 'surface', 'sep'),
+        txt(fitTxt, 'חסר G6PD (פול, תרופות מחמצנות) מוריד GSH ← חמצון ממברנה והמוליזה', 165, 122, 294, 7.1, 'label', 700),
+        txt(fitTxt, 'NADPH חיוני גם לסינתזת חומצות שומן וכולסטרול (ולא רק להגנה מ-ROS)', 165, 138, 294, 7.1, 'accent', 600),
+        txt(fitTxt, 'השלב הלא-חמצוני הפיך ומייצר Ribose 5-P לבניית DNA/RNA בעת חלוקה', 165, 154, 294, 7.1, 'label2', 500),
+      ].join(''));
+    },
+
+    biochem_ch15_unit1_glycogen_granules(fitTxt) {
+      return svgWrap(fitTxt, 'גרגירי גליקוגן: מבנה מסועף ומטרות אחסון', [
+        box(170, 26, 148, 70, 'tint-accent', 'accent'),
+        txt(fitTxt, 'גליקוגן בכבד מול שריר', 244, 40, 138, 7.6, 'accent', 700),
+        txt(fitTxt, 'שריר: ~1–2% (מאגר גדול סה״כ)', 244, 54, 138, 6.8, 'label', 600),
+        txt(fitTxt, 'כבד: עד ~10% (שמירת גלוקוז דם)', 244, 68, 138, 6.8, 'success', 700),
+        txt(fitTxt, 'גליקוגן בכבד מספיק ~12–24 שעות', 244, 83, 138, 6.8, 'warning', 700),
+        box(12, 26, 148, 70, 'tint-success', 'success'),
+        txt(fitTxt, 'למה לבנות גרגיר מסועף?', 86, 40, 138, 7.6, 'success', 700),
+        txt(fitTxt, 'קשרי (α1→4) והסתעפות (α1→6)', 86, 54, 138, 6.8, 'label', 600),
+        txt(fitTxt, 'עשרות קצוות לא-מחזרים במקביל!', 86, 68, 138, 6.8, 'accent', 700),
+        txt(fitTxt, 'מנטרל לחץ אוסמוטי (0.01 µM)', 86, 83, 138, 6.8, 'danger', 700),
+        box(12, 106, 306, 60, 'surface', 'sep'),
+        txt(fitTxt, 'גרגירי הגליקוגן מכילים גם את האנזימים המייצרים והמפרקים את עצמם', 165, 122, 294, 7.1, 'label', 700),
+        txt(fitTxt, 'ספציפיות קצה לא-מחזר מאפשרת פירוק ובנייה מהירים בו-זמנית בהמון קצוות', 165, 138, 294, 7.1, 'accent', 600),
+        txt(fitTxt, 'השריר צורך את הגליקוגן לעצמו; הכבד מייצא גלוקוז למוח ולשאר הגוף', 165, 154, 294, 7.1, 'label2', 500),
+      ].join(''));
+    },
+
+    biochem_ch15_unit2_glycogenolysis_gsds(fitTxt) {
+      return svgWrap(fitTxt, 'פירוק גליקוגן: פוספורילאז ואנזים מסיר-הסתעפות', [
+        box(170, 26, 148, 70, 'tint-accent', 'accent'),
+        txt(fitTxt, 'גליקוגן פוספורילאז (PLP)', 244, 40, 138, 7.6, 'accent', 700),
+        txt(fitTxt, 'פירוק פוספורוליטי (לא הידרוליטי!)', 244, 54, 138, 6.8, 'label', 600),
+        txt(fitTxt, 'מוסיף Pi ← משחרר G1P (חוסך ATP)', 244, 68, 138, 6.8, 'success', 700),
+        txt(fitTxt, 'נעצר 4 שיירים לפני הסתעפות', 244, 83, 138, 6.8, 'warning', 700),
+        box(12, 26, 148, 70, 'tint-success', 'success'),
+        txt(fitTxt, 'הסרת הסתעפות ו-PGM', 86, 40, 138, 7.6, 'success', 700),
+        txt(fitTxt, 'Transferase מעביר 3 שיירים', 86, 54, 138, 6.8, 'label', 600),
+        txt(fitTxt, 'Glucosidase מבקע (α1→6) ← Glc', 86, 68, 138, 6.8, 'accent', 700),
+        txt(fitTxt, 'PGM ממיר G1P ⇌ G6P', 86, 83, 138, 6.8, 'danger', 700),
+        box(12, 106, 306, 60, 'surface', 'sep'),
+        txt(fitTxt, 'פוספורוליזה חוסכת 1 ATP לכל גלוקוז כי התוצר כבר מזורחן (G1P)', 165, 122, 294, 7.1, 'label', 700),
+        txt(fitTxt, 'כבד: G6P מפורק ע״י G6Pase לדם; שריר: G6P נכנס מיד לגליקוליזה', 165, 138, 294, 7.1, 'accent', 600),
+        txt(fitTxt, 'מוטציה ב-G6Pase גורמת למחלת von Gierke (היפוגליקמיה קשה בצום)', 165, 154, 294, 7.1, 'label2', 500),
+      ].join(''));
+    },
+
+    biochem_ch15_unit3_glycogen_synthesis_glycogenin(fitTxt) {
+      return svgWrap(fitTxt, 'סינתזת גליקוגן: UDP-גלוקוז, גליקוגנין ומסעף', [
+        box(170, 26, 148, 70, 'tint-accent', 'accent'),
+        txt(fitTxt, 'הפעלת גלוקוז וגליקוגנין', 244, 40, 138, 7.6, 'accent', 700),
+        txt(fitTxt, 'G1P + UTP ← UDP-Glc + PPi', 244, 54, 138, 6.8, 'label', 600),
+        txt(fitTxt, 'PPiase מפרק PPi (בלתי-הפיך!)', 244, 68, 138, 6.8, 'success', 700),
+        txt(fitTxt, 'Glycogenin בונה פריימר (~8 Glc)', 244, 83, 138, 6.8, 'warning', 700),
+        box(12, 26, 148, 70, 'tint-success', 'success'),
+        txt(fitTxt, 'הארכה והסתעפות', 86, 40, 138, 7.6, 'success', 700),
+        txt(fitTxt, 'Glycogen synthase: קשר (α1→4)', 86, 54, 138, 6.8, 'label', 600),
+        txt(fitTxt, 'דורש פריימר ≥4 שיירים קודמים', 86, 68, 138, 6.8, 'accent', 700),
+        txt(fitTxt, 'Branching enzyme יוצר (α1→6)', 86, 83, 138, 6.8, 'danger', 700),
+        box(12, 106, 306, 60, 'surface', 'sep'),
+        txt(fitTxt, 'אנזים Glycogenin הוא גם התבנית וגם הקטליזטור (מעביר Glc ל-Tyr שלו)', 165, 122, 294, 7.1, 'label', 700),
+        txt(fitTxt, 'עלות אנרגטית: הוספת גלוקוז ופירוקו צורכים ~1 ATP (UTP) נטו למחזור', 165, 138, 294, 7.1, 'accent', 600),
+        txt(fitTxt, 'אנזים מסעף מעביר ~6–7 שיירים מקצה ארוך ויוצר ענף (α1→6) חדש', 165, 154, 294, 7.1, 'label2', 500),
+      ].join(''));
+    },
+
+    biochem_ch15_unit4_phosphorylase_control(fitTxt) {
+      return svgWrap(fitTxt, 'בקרת גליקוגן פוספורילאז: a/b ואלוסטריה', [
+        box(170, 26, 148, 70, 'tint-accent', 'accent'),
+        txt(fitTxt, 'זרחון קוולנטי (b ← a פעיל)', 244, 40, 138, 7.6, 'accent', 700),
+        txt(fitTxt, 'אדרנלין/גלוקגון ← cAMP ← PKA', 244, 54, 138, 6.8, 'label', 600),
+        txt(fitTxt, 'PKA ← Phosphorylase kinase', 244, 68, 138, 6.8, 'success', 700),
+        txt(fitTxt, 'מזרחן Ser14 ← Phosphorylase a', 244, 83, 138, 6.8, 'warning', 700),
+        box(12, 26, 148, 70, 'tint-success', 'success'),
+        txt(fitTxt, 'בקרה אלוסטרית בכבד מול שריר', 86, 40, 138, 7.6, 'success', 700),
+        txt(fitTxt, 'שריר: Ca²⁺ ו-AMP מדליקים פירוק', 86, 54, 138, 6.8, 'label', 600),
+        txt(fitTxt, 'כבד: ↑גלוקוז מכבה Phosphorylase a', 86, 68, 138, 6.8, 'accent', 700),
+        txt(fitTxt, 'ATP ו-G6P מעכבים b בשריר', 86, 83, 138, 6.8, 'danger', 700),
+        box(12, 106, 306, 60, 'surface', 'sep'),
+        txt(fitTxt, 'בכבד גלוקוז משמש חיישן שפע ישיר המפיל את הפוספורילאז למצב T', 165, 122, 294, 7.1, 'label', 700),
+        txt(fitTxt, 'בשריר גל Ca²⁺ בכיווץ מפעיל חלקית Phosphorylase kinase גם בלי הורמון', 165, 138, 294, 7.1, 'accent', 600),
+        txt(fitTxt, 'מפל הזרחון מגביר אות קטן של הורמון לעשרות אלפי מולקולות G1P', 165, 154, 294, 7.1, 'label2', 500),
+      ].join(''));
+    },
+
+    biochem_ch15_unit5_synthase_pp1_coordination(fitTxt) {
+      return svgWrap(fitTxt, 'בקרת גליקוגן סינתאז, GSK3 ומתג PP1', [
+        box(170, 26, 148, 70, 'tint-accent', 'accent'),
+        txt(fitTxt, 'זרחון משבית סינתאז (הפוך!)', 244, 40, 138, 7.6, 'accent', 700),
+        txt(fitTxt, 'סינתאז a (ללא Pi) = פעיל', 244, 54, 138, 6.8, 'label', 600),
+        txt(fitTxt, 'CKII מקדים זרחון ← GSK3 משבית', 244, 68, 138, 6.8, 'success', 700),
+        txt(fitTxt, 'אינסולין ← PKB משבית GSK3', 244, 83, 138, 6.8, 'warning', 700),
+        box(12, 26, 148, 70, 'tint-success', 'success'),
+        txt(fitTxt, 'PP1 — המאפס המרכזי (GM)', 86, 40, 138, 7.6, 'success', 700),
+        txt(fitTxt, 'מוריד Pi מ-PK, פוספורילאז וסינתאז', 86, 54, 138, 6.8, 'label', 600),
+        txt(fitTxt, 'מעגן לגליקוגן דרך תת-יחידת GM', 86, 68, 138, 6.8, 'accent', 700),
+        txt(fitTxt, 'עוצר פירוק ומדליק בנייה יחד!', 86, 83, 138, 6.8, 'danger', 700),
+        box(12, 106, 306, 60, 'surface', 'sep'),
+        txt(fitTxt, 'זרחון עושה פעולה הפוכה: מפעיל פוספורילאז אך משבית סינתאז!', 165, 122, 294, 7.1, 'label', 700),
+        txt(fitTxt, 'אינסולין פועל בשתי זרועות: מכבה GSK3 ומדליק את הפוספטאז PP1', 165, 138, 294, 7.1, 'accent', 600),
+        txt(fitTxt, 'שיתוף PP1 מונע פירוק ובנייה סימולטנית של גליקוגן (מניעת סרק)', 165, 154, 294, 7.1, 'label2', 500),
+      ].join(''));
+    },
+
+    biochem_ch16_unit1_pdh_complex(fitTxt) {
+      return svgWrap(fitTxt, 'קומפלקס פירובט דהידרוגנאז (PDH) — 3 אנזימים, 5 קו-פקטורים', [
+        box(170, 26, 148, 70, 'tint-accent', 'accent'),
+        txt(fitTxt, 'מבנה E1, E2, E3 ותוצרים', 244, 40, 138, 7.6, 'accent', 700),
+        txt(fitTxt, 'פירובט + CoA + NAD⁺ ← Acetyl-CoA', 244, 54, 138, 6.8, 'label', 600),
+        txt(fitTxt, 'פולט CO₂ ויוצר NADH (בלתי-הפיך!)', 244, 68, 138, 6.8, 'success', 700),
+        txt(fitTxt, 'E1(TPP), E2(Lipoate), E3(FAD)', 244, 83, 138, 6.8, 'warning', 700),
+        box(12, 26, 148, 70, 'tint-success', 'success'),
+        txt(fitTxt, '5 קו-פקטורים ובקרה', 86, 40, 138, 7.6, 'success', 700),
+        txt(fitTxt, 'ויטמינים: B1, B2, B3, B5, Lipoate', 86, 54, 138, 6.8, 'label', 600),
+        txt(fitTxt, 'מופעל: ↑ADP, ↑Pyruvate, Ca²⁺', 86, 68, 138, 6.8, 'accent', 700),
+        txt(fitTxt, 'מעוכב: ↑ATP, ↑NADH, ↑Acetyl-CoA', 86, 83, 138, 6.8, 'danger', 700),
+        box(12, 106, 306, 60, 'surface', 'sep'),
+        txt(fitTxt, 'חוסר ב-B1 (TPP) ב-PDH פוגע במוח וגורם לברי-ברי ו-Wernicke-Korsakoff', 165, 122, 294, 7.1, 'label', 700),
+        txt(fitTxt, 'PDK מזרחן ומכבה PDH בשפע אנרגיה; PDP מסיר פוספט (אינסולין/Ca²⁺)', 165, 138, 294, 7.1, 'accent', 600),
+        txt(fitTxt, 'ארסניט קושר קבוצות —SH של Lipoate ב-E2 ומשתק את PDH', 165, 154, 294, 7.1, 'label2', 500),
+      ].join(''));
+    },
+
+    biochem_ch16_unit2_krebs_steps_1_4(fitTxt) {
+      return svgWrap(fitTxt, 'מעגל קרבס שלבים 1–4: ציטרט עד α-Ketoglutarate', [
+        box(170, 26, 148, 70, 'tint-accent', 'accent'),
+        txt(fitTxt, 'צעדים 1–2: פתיחה ואיזומריזציה', 244, 40, 138, 7.6, 'accent', 700),
+        txt(fitTxt, '1. Citrate synthase: OAA + AcCoA', 244, 54, 138, 6.8, 'label', 600),
+        txt(fitTxt, 'יוצר Citrate (6C), בלתי-הפיך', 244, 68, 138, 6.8, 'success', 700),
+        txt(fitTxt, '2. Aconitase (Fe–S) ← Isocitrate', 244, 83, 138, 6.8, 'warning', 700),
+        box(12, 26, 148, 70, 'tint-success', 'success'),
+        txt(fitTxt, 'צעדים 3–4: 2 דה-קרבוקסילציות', 86, 40, 138, 7.6, 'success', 700),
+        txt(fitTxt, '3. IDH: פולט CO₂ + NADH (←α-KG)', 86, 54, 138, 6.8, 'label', 600),
+        txt(fitTxt, '4. α-KGDH: פולט CO₂ + NADH', 86, 68, 138, 6.8, 'accent', 700),
+        txt(fitTxt, 'דמוי PDH (5 קו-פקטורים, ←Suc-CoA)', 86, 83, 138, 6.8, 'danger', 700),
+        box(12, 106, 306, 60, 'surface', 'sep'),
+        txt(fitTxt, 'Fluoroacetate הופך ל-Fluorocitrate וחוסם Aconitase בצעד 2', 165, 122, 294, 7.1, 'label', 700),
+        txt(fitTxt, 'Isocitrate dehydrogenase הוא צעד קובע-קצב מרכזי הנבלם ב-ATP/NADH', 165, 138, 294, 7.1, 'accent', 600),
+        txt(fitTxt, 'שני פחמני CO₂ שנפלטים בסיבוב ראשון אינם מה-Acetyl-CoA שנכנס', 165, 154, 294, 7.1, 'label2', 500),
+      ].join(''));
+    },
+
+    biochem_ch16_unit3_steps_5_8_anaplerosis(fitTxt) {
+      return svgWrap(fitTxt, 'מעגל קרבס שלבים 5–8, תפוקה ואנאפלרוזיס', [
+        box(170, 26, 148, 70, 'tint-accent', 'accent'),
+        txt(fitTxt, 'שלבים 5–8 וסגירת המעגל', 244, 40, 138, 7.6, 'accent', 700),
+        txt(fitTxt, '5. Suc-CoA synthetase ← GTP/ATP', 244, 54, 138, 6.8, 'label', 600),
+        txt(fitTxt, '6. SDH (ממברנה!) ← FADH₂', 244, 68, 138, 6.8, 'success', 700),
+        txt(fitTxt, '7. Fumarase ← 8. MDH ← NADH + OAA', 244, 83, 138, 6.8, 'warning', 700),
+        box(12, 26, 148, 70, 'tint-success', 'success'),
+        txt(fitTxt, 'תפוקת סיבוב ואנאפלרוזיס', 86, 40, 138, 7.6, 'success', 700),
+        txt(fitTxt, 'נטו ל-AcCoA: 3 NADH, 1 FADH₂', 86, 54, 138, 6.8, 'label', 600),
+        txt(fitTxt, '1 GTP/ATP + 2 CO₂ (~10 ATP!)', 86, 68, 138, 6.8, 'accent', 700),
+        txt(fitTxt, 'מילוי OAA: Pyruvate carboxylase', 86, 83, 138, 6.8, 'danger', 700),
+        box(12, 106, 306, 60, 'surface', 'sep'),
+        txt(fitTxt, 'Succinate dehydrogenase (SDH) הוא גם קומפלקס II בשרשרת הנשימה', 165, 122, 294, 7.1, 'label', 700),
+        txt(fitTxt, 'כשהמעגל תורם מתווכים לבנייה, תגובות אנאפלרוטיות ממלאות OAA', 165, 138, 294, 7.1, 'accent', 600),
+        txt(fitTxt, 'פולימר Oxaloacetate: ב-ΔG′° חיובי (+29.7), מנוקז מיד ב-Citrate synthase', 165, 154, 294, 7.1, 'label2', 500),
+      ].join(''));
+    },
+
+    biochem_ch16_unit4_regulation_oncometabolites_metabolon(fitTxt) {
+      return svgWrap(fitTxt, 'בקרת קרבס, אונקומטבוליטים ומטבולון', [
+        box(170, 26, 148, 70, 'tint-accent', 'accent'),
+        txt(fitTxt, '3 שסתומי בקרה עיקריים', 244, 40, 138, 7.6, 'accent', 700),
+        txt(fitTxt, 'Citrate synthase, IDH ו-α-KGDH', 244, 54, 138, 6.8, 'label', 600),
+        txt(fitTxt, 'מופעלים: Ca²⁺ (שריר!), ↑ADP, NAD⁺', 244, 68, 138, 6.8, 'success', 700),
+        txt(fitTxt, 'מעוכבים: ↑ATP, ↑NADH, Suc-CoA', 244, 83, 138, 6.8, 'warning', 700),
+        box(12, 26, 148, 70, 'tint-success', 'success'),
+        txt(fitTxt, 'מטבולון ואונקומטבוליטים', 86, 40, 138, 7.6, 'success', 700),
+        txt(fitTxt, 'מטבולון מעביר תוצרים ישירות', 86, 54, 138, 6.8, 'label', 600),
+        txt(fitTxt, 'מוטציית IDH יוצרת 2-HG (אונקו)', 86, 68, 138, 6.8, 'accent', 700),
+        txt(fitTxt, 'פגמי SDH/FH ← HIF-1α וגידולים', 86, 83, 138, 6.8, 'danger', 700),
+        box(12, 106, 306, 60, 'surface', 'sep'),
+        txt(fitTxt, '2-HG, פומראט וסוקצינאט מעכבים אנזימי α-KG-dependent (אפיגנטיקה ו-HIF-1α)', 165, 122, 294, 7.1, 'label', 700),
+        txt(fitTxt, 'Ca²⁺ בכיווץ שריר מפעיל PDH, IDH ו-α-KGDH לסנכרון אספקת ATP', 165, 138, 294, 7.1, 'accent', 600),
+        txt(fitTxt, 'מעגל הגליאוקסילט קיים בצמחים/חיידקים בלבד (מאפשר שומן ← סוכר)', 165, 154, 294, 7.1, 'label2', 500),
+      ].join(''));
+    },
+
+    biochem_ch16_unit5_carbon_tracing_blocks(fitTxt) {
+      return svgWrap(fitTxt, 'מעקב פחמנים מסומנים וחסימות במעגל קרבס', [
+        box(170, 26, 148, 70, 'tint-accent', 'accent'),
+        txt(fitTxt, 'מעקב [¹⁴C] מ-Acetyl-CoA', 244, 40, 138, 7.6, 'accent', 700),
+        txt(fitTxt, 'קרבוניל [1-¹⁴C]: ב-C-1/C-4 של Suc', 244, 54, 138, 6.8, 'label', 600),
+        txt(fitTxt, 'נשאר 100% בסיבוב 1, יורד ב-2!', 244, 68, 138, 6.8, 'success', 700),
+        txt(fitTxt, 'מתיל [2-¹⁴C]: נשמר ב-C-2/C-3', 244, 83, 138, 6.8, 'warning', 700),
+        box(12, 26, 148, 70, 'tint-success', 'success'),
+        txt(fitTxt, 'השפעת חסימת אנזים (ניסוי)', 86, 40, 138, 7.6, 'success', 700),
+        txt(fitTxt, 'חסימה ← מגיבים עולים, תוצר יורד', 86, 54, 138, 6.8, 'label', 600),
+        txt(fitTxt, 'למשל Malonate חוסם תחרותית SDH', 86, 68, 138, 6.8, 'accent', 700),
+        txt(fitTxt, '↑Succinate ו-↓Fumarate/Malate', 86, 83, 138, 6.8, 'danger', 700),
+        box(12, 106, 306, 60, 'surface', 'sep'),
+        txt(fitTxt, 'סוקצינאט ופומראט סימטריים ולכן מערבבים סימון [¹⁴C] שווה-בשווה', 165, 122, 294, 7.1, 'label', 700),
+        txt(fitTxt, 'בתקלה ב-MDH עולים Malate ו-Fumarate; בהוספת OAA התנועה חוזרת חלקית', 165, 138, 294, 7.1, 'accent', 600),
+        txt(fitTxt, 'מבחנים אוהבים חסימה סלקטיבית + זיהוי איזה מתווך מצטבר', 165, 154, 294, 7.1, 'label2', 500),
+      ].join(''));
+    },
+
+    biochem_ch17_unit1_digestion_carnitine_shuttle(fitTxt) {
+      return svgWrap(fitTxt, 'עיכול שומנים, הפעלה ושאטל הקרניטין', [
+        box(170, 26, 148, 70, 'tint-accent', 'accent'),
+        txt(fitTxt, 'מסע שומנים ואקטיבציית FA', 244, 40, 138, 7.6, 'accent', 700),
+        txt(fitTxt, 'מלחי מרה ← מיצלות ← Lipase', 244, 54, 138, 6.8, 'label', 600),
+        txt(fitTxt, 'כילומיקרון (apoB-48) ← לימפה', 244, 68, 138, 6.8, 'success', 700),
+        txt(fitTxt, 'FA + CoA + ATP ← Acyl-CoA + PPi', 244, 83, 138, 6.8, 'warning', 700),
+        box(12, 26, 148, 70, 'tint-success', 'success'),
+        txt(fitTxt, 'שאטל הקרניטין למיטוכונדריה', 86, 40, 138, 7.6, 'success', 700),
+        txt(fitTxt, 'CPT-I (חוץ): Acyl-CoA ← Carnitine', 86, 54, 138, 6.8, 'label', 600),
+        txt(fitTxt, 'CACT מעביר פנימה תמורת קרניטין', 86, 68, 138, 6.8, 'accent', 700),
+        txt(fitTxt, 'CPT-II (פנים): מחזיר Acyl-CoA', 86, 83, 138, 6.8, 'danger', 700),
+        box(12, 106, 306, 60, 'surface', 'sep'),
+        txt(fitTxt, 'פירוק PPi ע״י Pyrophosphatase צורך למעשה 2 קשרי ~P להפעלת FA', 165, 122, 294, 7.1, 'label', 700),
+        txt(fitTxt, 'Malonyl-CoA מעכב את CPT-I ומונע שריפת שומן בזמן סינתזת שומן!', 165, 138, 294, 7.1, 'accent', 600),
+        txt(fitTxt, 'חומצות שומן קצרות (≤12C) נכנסות למטריקס בלי צורך בקרניטין', 165, 154, 294, 7.1, 'label2', 500),
+      ].join(''));
+    },
+
+    biochem_ch17_unit2_beta_oxidation_unsaturated(fitTxt) {
+      return svgWrap(fitTxt, 'β-חמצון: 4 צעדים, רוויות ובלתי-רוויות', [
+        box(170, 26, 148, 70, 'tint-accent', 'accent'),
+        txt(fitTxt, '4 צעדים חוזרים (לפלמיטט 16C)', 244, 40, 138, 7.6, 'accent', 700),
+        txt(fitTxt, '1. Acyl-CoA DH ← FADH₂ (קשר trans)', 244, 54, 138, 6.8, 'label', 600),
+        txt(fitTxt, '2. Hydratase ← 3. DH (NADH)', 244, 68, 138, 6.8, 'success', 700),
+        txt(fitTxt, '4. Thiolase ← AcCoA + FA−2C', 244, 83, 138, 6.8, 'warning', 700),
+        box(12, 26, 148, 70, 'tint-success', 'success'),
+        txt(fitTxt, 'בלתי-רוויות ותפוקת פלמיטט', 86, 40, 138, 7.6, 'success', 700),
+        txt(fitTxt, '7 סבבים: 8 AcCoA, 7 FADH₂, 7 NADH', 86, 54, 138, 6.8, 'label', 600),
+        txt(fitTxt, 'נטו מפלמיטט: ~106 ATP!', 86, 68, 138, 6.8, 'accent', 700),
+        txt(fitTxt, 'Isomerase (cis→trans) + Reductase', 86, 83, 138, 6.8, 'danger', 700),
+        box(12, 106, 306, 60, 'surface', 'sep'),
+        txt(fitTxt, 'ב-FA חד-בלתי רוויה (Oleate) דרוש Isomerase (הורדה של 1 FADH₂)', 165, 122, 294, 7.1, 'label', 700),
+        txt(fitTxt, 'ב-FA רב-בלתי רוויה (Linoleate) דרושים Isomerase + NADPH Reductase', 165, 138, 294, 7.1, 'accent', 600),
+        txt(fitTxt, 'חומצות שומן אוגרות אנרגיה פי ~2 יותר מפחמימות (מחוזרות ונטולות מים)', 165, 154, 294, 7.1, 'label2', 500),
+      ].join(''));
+    },
+
+    biochem_ch17_unit3_odd_regulation_peroxisomes(fitTxt) {
+      return svgWrap(fitTxt, 'FA אי-זוגיות, בקרה ופרוקסיזומים', [
+        box(170, 26, 148, 70, 'tint-accent', 'accent'),
+        txt(fitTxt, 'שרשראות אי-זוגיות (Propionyl-CoA)', 244, 40, 138, 7.6, 'accent', 700),
+        txt(fitTxt, 'סבב אחרון נותן Propionyl-CoA (3C)', 244, 54, 138, 6.8, 'label', 600),
+        txt(fitTxt, 'Carboxylase (Biotin) ← D-MM-CoA', 244, 68, 138, 6.8, 'success', 700),
+        txt(fitTxt, 'Mutase (B₁₂!) ← Succinyl-CoA', 244, 83, 138, 6.8, 'warning', 700),
+        box(12, 26, 148, 70, 'tint-success', 'success'),
+        txt(fitTxt, 'פרוקסיזומים ו-MCAD', 86, 40, 138, 7.6, 'success', 700),
+        txt(fitTxt, 'VLCFA (מעל 22C) מתקצרות בפרוקסיזום', 86, 54, 138, 6.8, 'label', 600),
+        txt(fitTxt, 'צעד 1 מעביר e⁻ ל-O₂ (H₂O₂, קטלאז)', 86, 68, 138, 6.8, 'accent', 700),
+        txt(fitTxt, 'חסר MCAD: היפוגליקמיה ללא קטונים', 86, 83, 138, 6.8, 'danger', 700),
+        box(12, 106, 306, 60, 'surface', 'sep'),
+        txt(fitTxt, 'Propionyl-CoA היא המקור היחיד מפירוק FA שמספק גלוקוז נטו (קרבס)', 165, 122, 294, 7.1, 'label', 700),
+        txt(fitTxt, 'חוסר B₁₂ ← הצטברות Methylmalonyl-CoA (אנמיה ומחלה נוירולוגית)', 165, 138, 294, 7.1, 'accent', 600),
+        txt(fitTxt, 'בפרוקסיזומים אין ATP ישיר מצעד 1 — האנרגיה יוצאת כחום', 165, 154, 294, 7.1, 'label2', 500),
+      ].join(''));
+    },
+
+    biochem_ch17_unit4_ketogenesis_utilization(fitTxt) {
+      return svgWrap(fitTxt, 'גופי קטו: סינתזה בכבד וניצול ברקמות', [
+        box(170, 26, 148, 70, 'tint-accent', 'accent'),
+        txt(fitTxt, 'קטוגנזה בכבד (מיטוכונדריה)', 244, 40, 138, 7.6, 'accent', 700),
+        txt(fitTxt, '2 AcCoA ← AcAcCoA ← HMG-CoA', 244, 54, 138, 6.8, 'label', 600),
+        txt(fitTxt, 'HMG-CoA lyase ← Acetoacetate', 244, 68, 138, 6.8, 'success', 700),
+        txt(fitTxt, 'DH ← β-HB · פליטה: Acetone', 244, 83, 138, 6.8, 'warning', 700),
+        box(12, 26, 148, 70, 'tint-success', 'success'),
+        txt(fitTxt, 'ניצול ברקמות (מוח, לב, שריר)', 86, 40, 138, 7.6, 'success', 700),
+        txt(fitTxt, 'SCOT (Thiophorase) מפעיל AcAc', 86, 54, 138, 6.8, 'label', 600),
+        txt(fitTxt, 'לכבד אין SCOT ← לא צורך קטונים!', 86, 68, 138, 6.8, 'accent', 700),
+        txt(fitTxt, 'AcAc ← 2 Acetyl-CoA ← קרבס', 86, 83, 138, 6.8, 'danger', 700),
+        box(12, 106, 306, 60, 'surface', 'sep'),
+        txt(fitTxt, 'קטונים מסיסים במים ועוברים בקלות את מחסום דם-מוח (BBB) בצום', 165, 122, 294, 7.1, 'label', 700),
+        txt(fitTxt, 'סכנה בסוכרת לא מאוזנת: קטואצידוזיס (↓pH דם וריח אצטון)', 165, 138, 294, 7.1, 'accent', 600),
+        txt(fitTxt, 'הצטברות Acetyl-CoA כש-OAA נלקח לגלוקונאוגנזה מניעה קטוגנזה', 165, 154, 294, 7.1, 'label2', 500),
+      ].join(''));
+    },
+
+    biochem_ch17_unit5_physiological_integrations(fitTxt) {
+      return svgWrap(fitTxt, 'שילוב פיזיולוגי: שובע, צום וסוכרת', [
+        box(170, 26, 148, 70, 'tint-accent', 'accent'),
+        txt(fitTxt, 'מצב שובע (↑אינסולין)', 244, 40, 138, 7.6, 'accent', 700),
+        txt(fitTxt, '↑Malonyl-CoA ← חוסם CPT-I', 244, 54, 138, 6.8, 'label', 600),
+        txt(fitTxt, 'מעודד סינתזת FA ואגירת TAG', 244, 68, 138, 6.8, 'success', 700),
+        txt(fitTxt, 'שריפת גלוקוז כדלק עיקרי', 244, 83, 138, 6.8, 'warning', 700),
+        box(12, 26, 148, 70, 'tint-success', 'success'),
+        txt(fitTxt, 'צום ממושך וסוכרת', 86, 40, 138, 7.6, 'success', 700),
+        txt(fitTxt, '↑גלוקגון ← ↓Malonyl-CoA ← CPT-I+', 86, 54, 138, 6.8, 'label', 600),
+        txt(fitTxt, 'OAA הולך לגלוקוז ← גופי קטו ↑', 86, 68, 138, 6.8, 'accent', 700),
+        txt(fitTxt, 'המוח עובר ל~60% β-HB ברעב', 86, 83, 138, 6.8, 'danger', 700),
+        box(12, 106, 306, 60, 'surface', 'sep'),
+        txt(fitTxt, 'הבקר ההדדי Malonyl-CoA מבטיח שלא מייצרים ושורפים שומן בו-זמנית', 165, 122, 294, 7.1, 'label', 700),
+        txt(fitTxt, 'רעב מתמשך מפחית צורך בפירוק שריר בזכות מעבר המוח לגופי קטו', 165, 138, 294, 7.1, 'accent', 600),
+        txt(fitTxt, 'בחסר אינסולין מוחלט מתפתחות היפרגליקמיה וקטואצידוזיס במקביל', 165, 154, 294, 7.1, 'label2', 500),
+      ].join(''));
+    },
+
+    biochem_ch18_unit1_digestion_plp_gdh(fitTxt) {
+      return svgWrap(fitTxt, 'פירוק חלבונים, PLP טרנסאמינאזות ו-GDH', [
+        box(170, 26, 148, 70, 'tint-accent', 'accent'),
+        txt(fitTxt, 'עיכול ואוביקוויטין-פרוטאזום', 244, 40, 138, 7.6, 'accent', 700),
+        txt(fitTxt, 'Pepsin (קיבה), Trypsin/Chymotrypsin', 244, 54, 138, 6.8, 'label', 600),
+        txt(fitTxt, 'פנימי: Ubiquitin ← Proteasome (ATP)', 244, 68, 138, 6.8, 'success', 700),
+        txt(fitTxt, 'אוביקוויטין: קוולנטי ל-Lys (E1-E3)', 244, 83, 138, 6.8, 'warning', 700),
+        box(12, 26, 148, 70, 'tint-success', 'success'),
+        txt(fitTxt, 'הסרת קבוצות אמינו (PLP ו-GDH)', 86, 40, 138, 7.6, 'success', 700),
+        txt(fitTxt, 'Aminotransferase (PLP): ← Glu', 86, 54, 138, 6.8, 'label', 600),
+        txt(fitTxt, 'שיף בסיס עם Lys ב-PLP (B6)', 86, 68, 138, 6.8, 'accent', 700),
+        txt(fitTxt, 'GDH: Glu ← α-KG + NH₄⁺ + NAD(P)H', 86, 83, 138, 6.8, 'danger', 700),
+        box(12, 106, 306, 60, 'surface', 'sep'),
+        txt(fitTxt, 'אין מאגרי חלבון ייעודיים בגוף — עודפי אמינו מתפרקים מיד לאנרגיה/אוריאה', 165, 122, 294, 7.1, 'label', 700),
+        txt(fitTxt, 'GDH הוא האנזים היחיד המשתמש גם ב-NAD⁺ וגם ב-NADP⁺ (↑ADP מפעיל)', 165, 138, 294, 7.1, 'accent', 600),
+        txt(fitTxt, 'כ-75% משחרור החנקן עובר דרך טרנסאמינציה ל-Glutamate ואז GDH בכבד', 165, 154, 294, 7.1, 'label2', 500),
+      ].join(''));
+    },
+
+    biochem_ch18_unit2_transport_nh3_toxicity(fitTxt) {
+      return svgWrap(fitTxt, 'הובלת אמוניה בטוחה ורעילות NH₃ במוח', [
+        box(170, 26, 148, 70, 'tint-accent', 'accent'),
+        txt(fitTxt, '2 שאטלים בטוחים בדם', 244, 40, 138, 7.6, 'accent', 700),
+        txt(fitTxt, 'רקמות: Glutamine synthetase (+ATP)', 244, 54, 138, 6.8, 'label', 600),
+        txt(fitTxt, 'Gln מעביר 2 חנקנים לכבד', 244, 68, 138, 6.8, 'success', 700),
+        txt(fitTxt, 'שריר: מחזור Glc–Ala (ALT)', 244, 83, 138, 6.8, 'warning', 700),
+        box(12, 26, 148, 70, 'tint-success', 'success'),
+        txt(fitTxt, 'למה עודף NH₃ רעיל למוח?', 86, 40, 138, 7.6, 'success', 700),
+        txt(fitTxt, 'גורר α-KG ← Glu ← Gln', 86, 54, 138, 6.8, 'label', 600),
+        txt(fitTxt, 'מרוקן מעגל קרבס ← ↓ATP בנוירון', 86, 68, 138, 6.8, 'accent', 700),
+        txt(fitTxt, 'ירידת OAA ובצקת מוחית (pH)', 86, 83, 138, 6.8, 'danger', 700),
+        box(12, 106, 306, 60, 'surface', 'sep'),
+        txt(fitTxt, 'NH₃ חופשית חוצה ממברנות והורגת נוירונים בריכוז גבוה (רעילות כבד)', 165, 122, 294, 7.1, 'label', 700),
+        txt(fitTxt, 'במחזור גלוקוז-אלנין השריר מייצא חנקן לכבד ומקבל חזרה גלוקוז', 165, 138, 294, 7.1, 'accent', 600),
+        txt(fitTxt, 'Glutaminase בכבד משחרר NH₄⁺ ישירות ליד מחזור האוריאה במיטוכונדריה', 165, 154, 294, 7.1, 'label2', 500),
+      ].join(''));
+    },
+
+    biochem_ch18_unit3_urea_cycle_krebs_bicycle(fitTxt) {
+      return svgWrap(fitTxt, 'מחזור האוריאה ואופני קרבס (Asp–Arg)', [
+        box(170, 26, 148, 70, 'tint-accent', 'accent'),
+        txt(fitTxt, 'מיטוכונדריה וציטוזול הכבד', 244, 40, 138, 7.6, 'accent', 700),
+        txt(fitTxt, 'CPS-I (מיטו): +N-acetylglutamate', 244, 54, 138, 6.8, 'label', 600),
+        txt(fitTxt, 'Ornithine ← Citrulline (יוצא)', 244, 68, 138, 6.8, 'success', 700),
+        txt(fitTxt, 'AS ← Argininosuccinate ← Arg', 244, 83, 138, 6.8, 'warning', 700),
+        box(12, 26, 148, 70, 'tint-success', 'success'),
+        txt(fitTxt, 'עלות, תוצרים ו-Krebs bicycle', 86, 40, 138, 7.6, 'success', 700),
+        txt(fitTxt, 'מקורות חנקן: NH₄⁺ + Aspartate', 86, 54, 138, 6.8, 'label', 600),
+        txt(fitTxt, 'עלות: 3 ATP (4 קשרי ~P!)', 86, 68, 138, 6.8, 'accent', 700),
+        txt(fitTxt, 'Fumarate מחבר אוריאה לקרבס', 86, 83, 138, 6.8, 'danger', 700),
+        box(12, 106, 306, 60, 'surface', 'sep'),
+        txt(fitTxt, 'Arginase מבקע Arginine ← Urea + Ornithine (חוזר למיטוכונדריה)', 165, 122, 294, 7.1, 'label', 700),
+        txt(fitTxt, 'חסר ב-OTC/CPS-I גורם להיפראמונמיה מסכנת חיים ביילודים', 165, 138, 294, 7.1, 'accent', 600),
+        txt(fitTxt, 'מחזור האוריאה ומעגל קרבס מחוברים דרך Fumarate ↔ Aspartate', 165, 154, 294, 7.1, 'label2', 500),
+      ].join(''));
+    },
+
+    biochem_ch18_unit4_ketogenic_1c_folate_trap(fitTxt) {
+      return svgWrap(fitTxt, 'אמינו גלוקו/קטוגניות, 1C ומלכודת הפולאט', [
+        box(170, 26, 148, 70, 'tint-accent', 'accent'),
+        txt(fitTxt, 'גלוקוגניות מול קטוגניות', 244, 40, 138, 7.6, 'accent', 700),
+        txt(fitTxt, 'קטוגניות בלבד: Leu ו-Lys!', 244, 54, 138, 6.8, 'label', 600),
+        txt(fitTxt, 'משולבות: Ile, Phe, Trp, Tyr, Thr', 244, 68, 138, 6.8, 'success', 700),
+        txt(fitTxt, 'יתר 13 החומצות: גלוקוגניות בלבד', 244, 83, 138, 6.8, 'warning', 700),
+        box(12, 26, 148, 70, 'tint-success', 'success'),
+        txt(fitTxt, 'מעביר 1C: THF, SAM ומלכודת', 86, 40, 138, 7.6, 'success', 700),
+        txt(fitTxt, 'THF (B₉): מעביר קבוצות 1C', 86, 54, 138, 6.8, 'label', 600),
+        txt(fitTxt, 'SAM: תורם המתיל המרכזי בתא', 86, 68, 138, 6.8, 'accent', 700),
+        txt(fitTxt, 'חסר B₁₂ ← נלכד כ-N⁵-Me-THF!', 86, 83, 138, 6.8, 'danger', 700),
+        box(12, 106, 306, 60, 'surface', 'sep'),
+        txt(fitTxt, 'מטבע המתיל SAM הופך ל-SAH ול-Homocysteine (↑ = סיכון לבבי)', 165, 122, 294, 7.1, 'label', 700),
+        txt(fitTxt, 'רק Methionine synthase (תלוי B₁₂) משחרר THF מ-N⁵-methyl-THF', 165, 138, 294, 7.1, 'accent', 600),
+        txt(fitTxt, 'מתן פולאט ללא B₁₂ מתקן אנמיה אך אינו עוצר נזק נוירולוגי!', 165, 154, 294, 7.1, 'label2', 500),
+      ].join(''));
+    },
+
+    biochem_ch18_unit5_phe_tyr_bcaa_disorders(fitTxt) {
+      return svgWrap(fitTxt, 'פגמים מטבוליים: PKU, אלקפטונוריה ו-MSUD', [
+        box(170, 26, 148, 70, 'tint-accent', 'accent'),
+        txt(fitTxt, 'ציר Phe ← Tyr וליקוי אנזים', 244, 40, 138, 7.6, 'accent', 700),
+        txt(fitTxt, 'PKU: חסר PAH (או BH₄) ← ↑Phe', 244, 54, 138, 6.8, 'label', 600),
+        txt(fitTxt, 'גורם פיגור; טיפול: דיאטה דלת Phe', 244, 68, 138, 6.8, 'success', 700),
+        txt(fitTxt, 'Alkaptonuria: Homogentisate Ox', 244, 83, 138, 6.8, 'warning', 700),
+        box(12, 26, 148, 70, 'tint-success', 'success'),
+        txt(fitTxt, 'חומצות מסועפות (BCAA) ו-MSUD', 86, 40, 138, 7.6, 'success', 700),
+        txt(fitTxt, 'Leu, Ile, Val ב-BCKDH (TPP)', 86, 54, 138, 6.8, 'label', 600),
+        txt(fitTxt, 'MSUD: חסר BCKDH ← ריח מייפל', 86, 68, 138, 6.8, 'accent', 700),
+        txt(fitTxt, 'Albinism: פגיעה ב-Tyrosinase', 86, 83, 138, 6.8, 'danger', 700),
+        box(12, 106, 306, 60, 'surface', 'sep'),
+        txt(fitTxt, 'המוח ניזון מטירוזין לקטכולאמינים (Dopamine, NE, Epi) ולמלנין', 165, 122, 294, 7.1, 'label', 700),
+        txt(fitTxt, 'ב-Alkaptonuria שתן משחיר באוויר ונוצרת דלקת מפרקים (שקיעת פיגמנט)', 165, 138, 294, 7.1, 'accent', 600),
+        txt(fitTxt, 'בדיקת סקר יילודים מאתרת PKU ו-MSUD לפני הופעת נזק מוחי', 165, 154, 294, 7.1, 'label2', 500),
+      ].join(''));
+    },
+
+    biochem_ch19_unit1_mitochondria_carriers_complexes(fitTxt) {
+      return svgWrap(fitTxt, 'שרשרת הנשימה: קומפלקסים I–IV ונשאים', [
+        box(170, 26, 148, 70, 'tint-accent', 'accent'),
+        txt(fitTxt, 'זרימת e⁻ ושאיבת H⁺ (מטריקס←IMS)', 244, 40, 138, 7.6, 'accent', 700),
+        txt(fitTxt, 'I (NADH→Q): 4 H⁺ · II (SDH): 0 H⁺', 244, 54, 138, 6.8, 'label', 600),
+        txt(fitTxt, 'III (QH₂→Cyt c, Q-cycle): 4 H⁺', 244, 68, 138, 6.8, 'success', 700),
+        txt(fitTxt, 'IV (Cyt c→O₂): 2 H⁺ (Cu, Heme)', 244, 83, 138, 6.8, 'warning', 700),
+        box(12, 26, 148, 70, 'tint-success', 'success'),
+        txt(fitTxt, 'נשאים ניידים ומעכבים', 86, 40, 138, 7.6, 'success', 700),
+        txt(fitTxt, 'Q (מסיס שומן) · Cyt c (מסיס מים)', 86, 54, 138, 6.8, 'label', 600),
+        txt(fitTxt, 'Rotenone/Amytal: I · Antimycin: III', 86, 68, 138, 6.8, 'accent', 700),
+        txt(fitTxt, 'CN⁻, CO, N₃⁻: חוסמים קומפלקס IV', 86, 83, 138, 6.8, 'danger', 700),
+        box(12, 106, 306, 60, 'surface', 'sep'),
+        txt(fitTxt, 'סה״כ ל-NADH אחד: 10 H⁺ נשאבים; ל-FADH₂ (מדלג על I): 6 H⁺ בלבד', 165, 122, 294, 7.1, 'label', 700),
+        txt(fitTxt, 'מחזור Q בקומפלקס III מתרגם נשא 2e⁻ (QH₂) לנשא 1e⁻ (Cyt c)', 165, 138, 294, 7.1, 'accent', 600),
+        txt(fitTxt, 'קומפלקס IV מחזר O₂ ל-2 H₂O בבטחה בלי לשחרר רדיקלים חופשיים', 165, 154, 294, 7.1, 'label2', 500),
+      ].join(''));
+    },
+
+    biochem_ch19_unit2_pmf_ros_mitchell_uncouplers(fitTxt) {
+      return svgWrap(fitTxt, 'תיאוריית מיטשל (PMF), מפרי צימוד ו-ROS', [
+        box(170, 26, 148, 70, 'tint-accent', 'accent'),
+        txt(fitTxt, 'הכוח האלקטרוכימי (PMF)', 244, 40, 138, 7.6, 'accent', 700),
+        txt(fitTxt, 'שני רכיבים: ΔpH + Δψ (פנים שלילי)', 244, 54, 138, 6.8, 'label', 600),
+        txt(fitTxt, '220–240 kJ למול NADH', 244, 68, 138, 6.8, 'success', 700),
+        txt(fitTxt, 'מניע ATP synthase ושינוע יונים', 244, 83, 138, 6.8, 'warning', 700),
+        box(12, 26, 148, 70, 'tint-success', 'success'),
+        txt(fitTxt, 'מפסיקי צימוד (Uncouplers) ו-ROS', 86, 40, 138, 7.6, 'success', 700),
+        txt(fitTxt, 'DNP, UCP1: מחוררים ל-H⁺ ← חום!', 86, 54, 138, 6.8, 'label', 600),
+        txt(fitTxt, '↑צריכת O₂ אך ↓ATP (איבוד צימוד)', 86, 68, 138, 6.8, 'accent', 700),
+        txt(fitTxt, 'O₂•⁻ מנטרלים: SOD ו-GPx (GSH)', 86, 83, 138, 6.8, 'danger', 700),
+        box(12, 106, 306, 60, 'surface', 'sep'),
+        txt(fitTxt, 'חוסם שרשרת (CN⁻) מפסיק גם O₂ וגם ATP; DNP מעלה O₂ ומוריד ATP!', 165, 122, 294, 7.1, 'label', 700),
+        txt(fitTxt, 'אוליגומיצין חוסם Fo: עוצר ATP וגם O₂ — אך DNP פורץ ועוקף אותו', 165, 138, 294, 7.1, 'accent', 600),
+        txt(fitTxt, 'קפצת נשימה ב-I ו-III יוצרת סופראוקסיד (ROS) המזיק ל-DNA ולממברנות', 165, 154, 294, 7.1, 'label2', 500),
+      ].join(''));
+    },
+
+    biochem_ch19_unit3_atp_synthase_rotary_shuttles(fitTxt) {
+      return svgWrap(fitTxt, 'ATP סינתאז סיבובי, שאטלים ותפוקת ATP', [
+        box(170, 26, 148, 70, 'tint-accent', 'accent'),
+        txt(fitTxt, 'מנוע FoF₁ (קטליזת קישור)', 244, 40, 138, 7.6, 'accent', 700),
+        txt(fitTxt, 'Fo מסתובב עם כניסת H⁺ (c-ring)', 244, 54, 138, 6.8, 'label', 600),
+        txt(fitTxt, 'גבעול γ א-סימטרי מסובב β', 244, 68, 138, 6.8, 'success', 700),
+        txt(fitTxt, 'O (פתוח) ← L (קישור) ← T (יצירה)', 244, 83, 138, 6.8, 'warning', 700),
+        box(12, 26, 148, 70, 'tint-success', 'success'),
+        txt(fitTxt, 'שאטלי NADH ציטוזול ותפוקה', 86, 40, 138, 7.6, 'success', 700),
+        txt(fitTxt, 'Malate–Asp (לב/כבד): NADH (~2.5)', 86, 54, 138, 6.8, 'label', 600),
+        txt(fitTxt, 'G3P (שריר/מוח): FADH₂ (~1.5)', 86, 68, 138, 6.8, 'accent', 700),
+        txt(fitTxt, 'גלוקוז שלם: 30 או 32 ATP נטו!', 86, 83, 138, 6.8, 'danger', 700),
+        box(12, 106, 306, 60, 'surface', 'sep'),
+        txt(fitTxt, 'אנרגיית H⁺ דרושה בעיקר לשחרור ATP המוכן מהמצב T (ולא ליצירתו!)', 165, 122, 294, 7.1, 'label', 700),
+        txt(fitTxt, 'ANT מחליף ATP⁴⁻ (החוצה) ב-ADP³⁻ (פנימה) — מנוצל ~1 H⁺ ל-Pi+ANT', 165, 138, 294, 7.1, 'accent', 600),
+        txt(fitTxt, 'סה״כ ~4 H⁺ לייצור וייצוא מולקולת ATP אחת (2.5 ל-NADH, 1.5 ל-FADH₂)', 165, 154, 294, 7.1, 'label2', 500),
+      ].join(''));
+    },
+
+    biochem_ch19_unit4_regulation_if1_hif1_ucp1_apoptosis(fitTxt) {
+      return svgWrap(fitTxt, 'בקרת OXPHOS: IF₁, HIF-1α, UCP1 ואפופטוזיס', [
+        box(170, 26, 148, 70, 'tint-accent', 'accent'),
+        txt(fitTxt, 'ויסות זרחון חמצני (ATP/ADP)', 244, 40, 138, 7.6, 'accent', 700),
+        txt(fitTxt, 'בקרת נושאים: ↑ADP מאיץ נשימה', 244, 54, 138, 6.8, 'label', 600),
+        txt(fitTxt, 'IF₁ חוסם הידרוליזת ATP בהיפוקסיה', 244, 68, 138, 6.8, 'success', 700),
+        txt(fitTxt, 'UCP1 (שומן חום): ייצור חום ב-NE', 244, 83, 138, 6.8, 'warning', 700),
+        box(12, 26, 148, 70, 'tint-success', 'success'),
+        txt(fitTxt, 'היפוקסיה (HIF-1α) ואפופטוזיס', 86, 40, 138, 7.6, 'success', 700),
+        txt(fitTxt, 'היפוקסיה מייצבת HIF-1α בגרעין', 86, 54, 138, 6.8, 'label', 600),
+        txt(fitTxt, 'מגביר גליקוליזה ומוריד OXPHOS', 86, 68, 138, 6.8, 'accent', 700),
+        txt(fitTxt, 'שחרור Cyt c ← Apaf-1 ← Caspase-9', 86, 83, 138, 6.8, 'danger', 700),
+        box(12, 106, 306, 60, 'surface', 'sep'),
+        txt(fitTxt, 'ללא O₂, IF₁ מונע מ-ATP synthase לעבוד הפוך ולבזבז ATP של התא', 165, 122, 294, 7.1, 'label', 700),
+        txt(fitTxt, 'בתקלה חריפה נפתחת תעלת PTP ויוצא Cyt c המדליק אפופטוזיס', 165, 138, 294, 7.1, 'accent', 600),
+        txt(fitTxt, 'UCP1 משחרר חום ביילודים וביונקי-תרדמת ע״י החזרת H⁺ ללא ATP', 165, 154, 294, 7.1, 'label2', 500),
+      ].join(''));
+    },
+
+    biochem_ch19_unit5_mtdna_heteroplasmy_diabetes(fitTxt) {
+      return svgWrap(fitTxt, 'גנטיקה מיטוכונדריאלית (mtDNA), הטרופלזמיה ומחלות', [
+        box(170, 26, 148, 70, 'tint-accent', 'accent'),
+        txt(fitTxt, 'מאפייני mtDNA ותורשה אימהית', 244, 40, 138, 7.6, 'accent', 700),
+        txt(fitTxt, 'DNA מעגלי כפול (~16.6 kb)', 244, 54, 138, 6.8, 'label', 600),
+        txt(fitTxt, 'מקודד 13 תת-יחידות + rRNA/tRNA', 244, 68, 138, 6.8, 'success', 700),
+        txt(fitTxt, 'עובר אך ורק מהאם (ביצית בלבד)', 244, 83, 138, 6.8, 'warning', 700),
+        box(12, 26, 148, 70, 'tint-success', 'success'),
+        txt(fitTxt, 'הטרופלזמיה וסוכרת/מחלות', 86, 40, 138, 7.6, 'success', 700),
+        txt(fitTxt, 'תערובת mtDNA תקין ומוטנטי בתא', 86, 54, 138, 6.8, 'label', 600),
+        txt(fitTxt, 'עובר סף קריטי ← פגיעה בשריר/מוח', 86, 68, 138, 6.8, 'accent', 700),
+        txt(fitTxt, 'LHON, MERRF, MELAS וסוכרת', 86, 83, 138, 6.8, 'danger', 700),
+        box(12, 106, 306, 60, 'surface', 'sep'),
+        txt(fitTxt, 'שיעור מוטציה גבוה יותר ב-mtDNA עקב קרבה ל-ROS והיעדר היסטונים', 165, 122, 294, 7.1, 'label', 700),
+        txt(fitTxt, 'איברים עתירי אנרגיה (מוח, לב, רשתית, שריר, תאי β) נפגעים ראשונים', 165, 138, 294, 7.1, 'accent', 600),
+        txt(fitTxt, 'אותה מוטציה עשויה להתבטא בחומרה שונה בין אחים בגלל הטרופלזמיה', 165, 154, 294, 7.1, 'label2', 500),
+      ].join(''));
+    },
+
+    biochem_ch21_unit1_fas_citrate_shuttle_acc(fitTxt) {
+      return svgWrap(fitTxt, 'סינתזת FA: שאטל ציטרט, ACC ו-FAS', [
+        box(170, 26, 148, 70, 'tint-accent', 'accent'),
+        txt(fitTxt, 'שאטל ציטרט וצעד קובע-קצב ACC', 244, 40, 138, 7.6, 'accent', 700),
+        txt(fitTxt, 'AcCoA יוצא כ-Citrate (מיטו→ציטו)', 244, 54, 138, 6.8, 'label', 600),
+        txt(fitTxt, 'Citrate lyase ← OAA + Acetyl-CoA', 244, 68, 138, 6.8, 'success', 700),
+        txt(fitTxt, 'ACC (Biotin!): ← Malonyl-CoA', 244, 83, 138, 6.8, 'warning', 700),
+        box(12, 26, 148, 70, 'tint-success', 'success'),
+        txt(fitTxt, 'סינתאז חומצות שומן (FAS)', 86, 40, 138, 7.6, 'success', 700),
+        txt(fitTxt, '2xACP ← Palmitate (16C, 7 סבבים)', 86, 54, 138, 6.8, 'label', 600),
+        txt(fitTxt, 'צורך: 8 AcCoA, 7 ATP, 14 NADPH', 86, 68, 138, 6.8, 'accent', 700),
+        txt(fitTxt, 'מחזור: עיבוי, חיזור, דהידרציה, חיזור', 86, 83, 138, 6.8, 'danger', 700),
+        box(12, 106, 306, 60, 'surface', 'sep'),
+        txt(fitTxt, 'אינסולין ו-Citrate מפעילים ACC; גלוקגון/אדרנלין (PKA/AMPK) מכבים', 165, 122, 294, 7.1, 'label', 700),
+        txt(fitTxt, 'מקורות NADPH: מסלול הפנטוז פוספט (PPP) + Malic enzyme', 165, 138, 294, 7.1, 'accent', 600),
+        txt(fitTxt, 'FAS הוא קומפלקס רב-תת-יחידתי בעל 7 אתרים קטליטיים בשרשרת אחת', 165, 154, 294, 7.1, 'label2', 500),
+      ].join(''));
+    },
+
+    biochem_ch21_unit2_desaturases_cox_eicosanoids(fitTxt) {
+      return svgWrap(fitTxt, 'דסטוראזות, חומצות חיוניות ואיקוזנואידים', [
+        box(170, 26, 148, 70, 'tint-accent', 'accent'),
+        txt(fitTxt, 'הארכה ודסטורציה (ER)', 244, 40, 138, 7.6, 'accent', 700),
+        txt(fitTxt, 'יונקים חסרים Δ¹² ו-Δ¹⁵ דסטוראז', 244, 54, 138, 6.8, 'label', 600),
+        txt(fitTxt, 'Linoleate (ω-6), α-Linolenate (ω-3)', 244, 68, 138, 6.8, 'success', 700),
+        txt(fitTxt, 'חיוניות לבניית Arachidonate/EPA', 244, 83, 138, 6.8, 'warning', 700),
+        box(12, 26, 148, 70, 'tint-success', 'success'),
+        txt(fitTxt, 'COX-1/2 (אספירין) ו-LOX', 86, 40, 138, 7.6, 'success', 700),
+        txt(fitTxt, 'COX ← Prostaglandins + TXA₂', 86, 54, 138, 6.8, 'label', 600),
+        txt(fitTxt, 'אספירין מאצטל קוולנטית Ser ב-COX', 86, 68, 138, 6.8, 'accent', 700),
+        txt(fitTxt, 'LOX ← Leukotrienes · SPMs מסיימים', 86, 83, 138, 6.8, 'danger', 700),
+        box(12, 106, 306, 60, 'surface', 'sep'),
+        txt(fitTxt, 'PLA₂ משחרר Arachidonate מפוספוליפידים בממברנה בתחילת הדלקת', 165, 122, 294, 7.1, 'label', 700),
+        txt(fitTxt, 'עיכוב סלקטיבי של COX-2 בלבד פוגע באיזון ומגביר סיכון לבבי', 165, 138, 294, 7.1, 'accent', 600),
+        txt(fitTxt, 'Catabasis: ליפוקסינים ורזולבינים מסיימים דלקת בצורה אקטיבית', 165, 154, 294, 7.1, 'label2', 500),
+      ].join(''));
+    },
+
+    biochem_ch21_unit3_tag_cycle_glyceroneogenesis(fitTxt) {
+      return svgWrap(fitTxt, 'סינתזת TAG, מחזור TAG וגליצרונאוגנזה', [
+        box(170, 26, 148, 70, 'tint-accent', 'accent'),
+        txt(fitTxt, 'שלב משותף וסינתזת TAG', 244, 40, 138, 7.6, 'accent', 700),
+        txt(fitTxt, 'G3P (DHAP) + 2 Acyl-CoA ← PA', 244, 54, 138, 6.8, 'label', 600),
+        txt(fitTxt, 'Lipin הופך PA ← 1,2-DAG ← TAG', 244, 68, 138, 6.8, 'success', 700),
+        txt(fitTxt, 'שומן חסר Glycerol kinase!', 244, 83, 138, 6.8, 'warning', 700),
+        box(12, 26, 148, 70, 'tint-success', 'success'),
+        txt(fitTxt, 'מחזור TAG (75%) ו-TZDs', 86, 40, 138, 7.6, 'success', 700),
+        txt(fitTxt, 'בצום ~75% מה-FA ממוחזרים ל-TAG!', 86, 54, 138, 6.8, 'label', 600),
+        txt(fitTxt, 'גליצרונאוגנזה: פירובט→PEPCK→DHAP', 86, 68, 138, 6.8, 'accent', 700),
+        txt(fitTxt, 'TZDs (PPARγ) מעלים PEPCK בשומן', 86, 83, 138, 6.8, 'danger', 700),
+        box(12, 106, 306, 60, 'surface', 'sep'),
+        txt(fitTxt, 'קורטיזול מעלה PEPCK בכבד אך מדכא בשומן ← ↑FFAs ותנגודת אינסולין', 165, 122, 294, 7.1, 'label', 700),
+        txt(fitTxt, 'תרופות TZDs מעלות PEPCK בשומן, כולאות FFAs ב-TAG ומשפרות רגישות', 165, 138, 294, 7.1, 'accent', 600),
+        txt(fitTxt, 'כ-15 kg TAG בגוף מספיקים ל-~12 שבועות צום (מול ~12 שעות גליקוגן)', 165, 154, 294, 7.1, 'label2', 500),
+      ].join(''));
+    },
+
+    biochem_ch21_unit4_phospholipids_kennedy_lands_sphingo(fitTxt) {
+      return svgWrap(fitTxt, 'בניית פוספוליפידים: Kennedy, Lands וספינגו', [
+        box(170, 26, 148, 70, 'tint-accent', 'accent'),
+        txt(fitTxt, '2 אסטרטגיות ראש (ER ומיטו)', 244, 40, 138, 7.6, 'accent', 700),
+        txt(fitTxt, '1: CDP-DAG ← Cardiolipin ו-PI', 244, 54, 138, 6.8, 'label', 600),
+        txt(fitTxt, '2: CDP-Choline/Eth ← PC ו-PE', 244, 68, 138, 6.8, 'success', 700),
+        txt(fitTxt, 'החלפת ראש (PSS1/2) ← PS', 244, 83, 138, 6.8, 'warning', 700),
+        box(12, 26, 148, 70, 'tint-success', 'success'),
+        txt(fitTxt, 'שיפוץ Lands וספינגוליפידים', 86, 40, 138, 7.6, 'success', 700),
+        txt(fitTxt, 'PLA₂ מסיר C-2 ← LPCAT מכניס PUFA', 86, 54, 138, 6.8, 'label', 600),
+        txt(fitTxt, 'ספינגוזין מ-Palmitoyl-CoA + Ser', 86, 68, 138, 6.8, 'accent', 700),
+        txt(fitTxt, 'הוספת ראש ← Ceramide / Ganglio', 86, 83, 138, 6.8, 'danger', 700),
+        box(12, 106, 306, 60, 'surface', 'sep'),
+        txt(fitTxt, 'PC ו-PE ביונקים נוצרים במסלול Kennedy דרך CDP-Choline/Ethanolamine', 165, 122, 294, 7.1, 'label', 700),
+        txt(fitTxt, 'שיפוץ Lands מחליף חומצות שומן בפוספוליפידים אחרי יצירתם', 165, 138, 294, 7.1, 'accent', 600),
+        txt(fitTxt, 'Cardiolipin חיוני בממברנה המיטוכונדריאלית הפנימית (אסטרטגיה 1)', 165, 154, 294, 7.1, 'label2', 500),
+      ].join(''));
+    },
+
+    biochem_ch21_unit5_cholesterol_lipoproteins_srebp_statins(fitTxt) {
+      return svgWrap(fitTxt, 'כולסטרול, ליפופרוטאינים, SREBP וסטטינים', [
+        box(170, 26, 148, 70, 'tint-accent', 'accent'),
+        txt(fitTxt, 'סינתזת כולסטרול (18 ATP)', 244, 40, 138, 7.6, 'accent', 700),
+        txt(fitTxt, '3 AcCoA ← HMG-CoA reductase', 244, 54, 138, 6.8, 'label', 600),
+        txt(fitTxt, 'סטטינים מעכבים תחרותית HMG-CoA-R', 244, 68, 138, 6.8, 'success', 700),
+        txt(fitTxt, '6 IPP (18 ATP) ← Squalene ← Chol', 244, 83, 138, 6.8, 'warning', 700),
+        box(12, 26, 148, 70, 'tint-success', 'success'),
+        txt(fitTxt, 'ליפופרוטאינים ומחלות (FH/NPC)', 86, 40, 138, 7.6, 'success', 700),
+        txt(fitTxt, 'LDL (apoB-100) נקלט ברצפטור', 86, 54, 138, 6.8, 'label', 600),
+        txt(fitTxt, 'FH: פגם LDL-R · Tangier: ABCA1', 86, 68, 138, 6.8, 'accent', 700),
+        txt(fitTxt, 'NPC: כליאת כולסטרול בליזוזום', 86, 83, 138, 6.8, 'danger', 700),
+        box(12, 106, 306, 60, 'surface', 'sep'),
+        txt(fitTxt, 'SREBP נדלק בחסר סטרול (↑HMG-CoA-R, ↑LDL-R); LXR נדלק בעודף אוקסיסטרול', 165, 122, 294, 7.1, 'label', 700),
+        txt(fitTxt, 'HDL מעביר כולסטרול חזרה לכבד (קליטה סלקטיבית ב-SR-BI ללא אנדוציטוזה)', 165, 138, 294, 7.1, 'accent', 600),
+        txt(fitTxt, 'FXR חש עודף מלחי מרה ומאזן פירוק מול LXR; P-450 בונה סטרואידים', 165, 154, 294, 7.1, 'label2', 500),
+      ].join(''));
+    },
+
+    biochem_ch22_unit1_nitrogen_entry_principles(fitTxt) {
+      return svgWrap(fitTxt, 'עקרונות ביוסינתזת חומצות אמינו וכניסת חנקן', [
+        box(170, 26, 148, 70, 'tint-accent', 'accent'),
+        txt(fitTxt, 'כללי יסוד אנבוליים', 244, 40, 138, 7.6, 'accent', 700),
+        txt(fitTxt, 'אין מאגר אגירה (בניגוד לגליקוגן)', 244, 54, 138, 6.8, 'label', 600),
+        txt(fitTxt, 'אנדרגוני: דורש ATP ו-NADPH', 244, 68, 138, 6.8, 'success', 700),
+        txt(fitTxt, 'יוצרים בקצב מבוקר לפי צורך', 244, 83, 138, 6.8, 'warning', 700),
+        box(12, 26, 148, 70, 'tint-success', 'success'),
+        txt(fitTxt, 'שער החנקן: Glu ו-Gln', 86, 40, 138, 7.6, 'success', 700),
+        txt(fitTxt, 'Glutamate ו-Glutamine מרכזות N', 86, 54, 138, 6.8, 'label', 600),
+        txt(fitTxt, 'מחוברות ל-α-KG במעגל קרבס', 86, 68, 138, 6.8, 'accent', 700),
+        txt(fitTxt, 'חלק מאנזימים דורשים Mo, Se, V', 86, 83, 138, 6.8, 'danger', 700),
+        box(12, 106, 306, 60, 'surface', 'sep'),
+        txt(fitTxt, 'אמינו-אסידס משמשות אבני בניין לחלבונים, הורמונים ונוקלאוטידים', 165, 122, 294, 7.1, 'label', 700),
+        txt(fitTxt, 'מאגר חומצות אמינו חופשיות זעיר ולכן הבקרה חייבת להיות מהירה', 165, 138, 294, 7.1, 'accent', 600),
+        txt(fitTxt, 'יונקים מסנתזים רק 11 חומצות פשוטות וחייבים לקבל 9 חיוניות מהמזון', 165, 154, 294, 7.1, 'label2', 500),
+      ].join(''));
+    },
+
+    biochem_ch22_unit2_families_akg_pyr_3pg(fitTxt) {
+      return svgWrap(fitTxt, 'משפחות ביוסינתטיות א׳: α-KG, Pyruvate, 3-PG', [
+        box(170, 26, 148, 70, 'tint-accent', 'accent'),
+        txt(fitTxt, 'משפחת α-KG ומשפחת Pyruvate', 244, 40, 138, 7.6, 'accent', 700),
+        txt(fitTxt, 'α-KG: Glu, Gln, Pro, Arg', 244, 54, 138, 6.8, 'label', 600),
+        txt(fitTxt, 'Pyruvate: Ala, Val, Leu, Ile', 244, 68, 138, 6.8, 'success', 700),
+        txt(fitTxt, 'מתווכי קרבס וגליקוליזה', 244, 83, 138, 6.8, 'warning', 700),
+        box(12, 26, 148, 70, 'tint-success', 'success'),
+        txt(fitTxt, 'משפחת 3-Phosphoglycerate', 86, 40, 138, 7.6, 'success', 700),
+        txt(fitTxt, '3-PG: Ser, Gly, Cys', 86, 54, 138, 6.8, 'label', 600),
+        txt(fitTxt, 'שילוב קבוצות מתיל/גופרית', 86, 68, 138, 6.8, 'accent', 700),
+        txt(fitTxt, 'מסלולים קצרים יחסית בתא', 86, 83, 138, 6.8, 'danger', 700),
+        box(12, 106, 306, 60, 'surface', 'sep'),
+        txt(fitTxt, 'שלדי הפחמן של כל 20 חומצות האמינו מגיעים מ-3 רשתות: גליקוליזה, קרבס, PPP', 165, 122, 294, 7.1, 'label', 700),
+        txt(fitTxt, 'Gly מיוצרת בעיקר מ-Ser תוך העברת פחמן אחד אל THF', 165, 138, 294, 7.1, 'accent', 600),
+        txt(fitTxt, 'Cys נבנית אצל יונקים משלד Ser בתוספת גופרית שמקורה ב-Methionine', 165, 154, 294, 7.1, 'label2', 500),
+      ].join(''));
+    },
+
+    biochem_ch22_unit3_families_oaa_aro_r5p_essential(fitTxt) {
+      return svgWrap(fitTxt, 'משפחות ביוסינתטיות ב׳: OAA, ארומטיות ו-R5P', [
+        box(170, 26, 148, 70, 'tint-accent', 'accent'),
+        txt(fitTxt, 'OAA ו-Ribose 5-P (PPP)', 244, 40, 138, 7.6, 'accent', 700),
+        txt(fitTxt, 'OAA: Asp, Asn, Met, Thr, Lys, Ile', 244, 54, 138, 6.8, 'label', 600),
+        txt(fitTxt, 'Ribose 5-P: Histidine בלבד!', 244, 68, 138, 6.8, 'success', 700),
+        txt(fitTxt, 'Ile מופיעה גם ב-OAA וגם ב-Pyr', 244, 83, 138, 6.8, 'warning', 700),
+        box(12, 26, 148, 70, 'tint-success', 'success'),
+        txt(fitTxt, 'ארומטיות וחיוניות ביונקים', 86, 40, 138, 7.6, 'success', 700),
+        txt(fitTxt, 'PEP + E4P: Phe, Trp, Tyr', 86, 54, 138, 6.8, 'label', 600),
+        txt(fitTxt, 'אצל יונקים: Phe ← Tyr (חיונית!)', 86, 68, 138, 6.8, 'accent', 700),
+        txt(fitTxt, 'חסכון אבולוציוני במסלול ארוך', 86, 83, 138, 6.8, 'danger', 700),
+        box(12, 106, 306, 60, 'surface', 'sep'),
+        txt(fitTxt, 'חומצות חיוניות דורשות לרוב מסלולים ארוכים ויקרים שיונקים איבדו', 165, 122, 294, 7.1, 'label', 700),
+        txt(fitTxt, 'שתי משפחות (ארומטיות ו-Histidine) נשענות ישירות על מתווכי ה-PPP', 165, 138, 294, 7.1, 'accent', 600),
+        txt(fitTxt, 'יונקים שומרים את המסלולים הקצרים (1–3 צעדים) ל-Glu/Asp/Ala/Ser', 165, 154, 294, 7.1, 'label2', 500),
+      ].join(''));
+    },
+
+    biochem_ch22_unit4_prpp_feedback_multiplicity(fitTxt) {
+      return svgWrap(fitTxt, 'מתווך PRPP, היזון חוזר וריבוי איזוזימים', [
+        box(170, 26, 148, 70, 'tint-accent', 'accent'),
+        txt(fitTxt, 'PRPP והיזון חוזר קלאסי', 244, 40, 138, 7.6, 'accent', 700),
+        txt(fitTxt, 'Ribose 5-P + ATP ← PRPP', 244, 54, 138, 6.8, 'label', 600),
+        txt(fitTxt, 'חיוני ל-His, Trp ונוקלאוטידים', 244, 68, 138, 6.8, 'success', 700),
+        txt(fitTxt, 'Thr → Ile: Ile בולמת צעד 1', 244, 83, 138, 6.8, 'warning', 700),
+        box(12, 26, 148, 70, 'tint-success', 'success'),
+        txt(fitTxt, 'פתרון פיצול: ריבוי איזוזימים', 86, 40, 138, 7.6, 'success', 700),
+        txt(fitTxt, '3 איזוזימי Aspartokinase (A1-3)', 86, 54, 138, 6.8, 'label', 600),
+        txt(fitTxt, 'מונע מעודף Lys להרעיב Met/Thr', 86, 68, 138, 6.8, 'accent', 700),
+        txt(fitTxt, 'חלקם נשלטים בדיכוי גנטי!', 86, 83, 138, 6.8, 'danger', 700),
+        box(12, 106, 306, 60, 'surface', 'sep'),
+        txt(fitTxt, 'לולאת משוב של Threonine dehydratase ע״י Ile היא מופת לבקרה אלוסטרית', 165, 122, 294, 7.1, 'label', 700),
+        txt(fitTxt, 'ריבוי איזוזימים בצומת Asp מאפשר לכבות רק ענף אחד בלי לפגוע באחרים', 165, 138, 294, 7.1, 'accent', 600),
+        txt(fitTxt, 'איזוזימים ללא בקרה אלוסטרית (A2, B1, C2) מווסתים בכמות האנזים', 165, 154, 294, 7.1, 'label2', 500),
+      ].join(''));
+    },
+
+    biochem_ch22_unit5_concerted_sequential_dahp(fitTxt) {
+      return svgWrap(fitTxt, 'בקרה מלוכדת, סדרתית ואיזוזימי DAHP', [
+        box(170, 26, 148, 70, 'tint-accent', 'accent'),
+        txt(fitTxt, 'עיכוב מלוכד וסדרתי', 244, 40, 138, 7.6, 'accent', 700),
+        txt(fitTxt, 'Concerted: Lys+Ile חזק מסכומם!', 244, 54, 138, 6.8, 'label', 600),
+        txt(fitTxt, 'GS: 6 מוצרים מעכבים בהצטברות', 244, 68, 138, 6.8, 'success', 700),
+        txt(fitTxt, 'Sequential: ביניים בולם אחורה', 244, 83, 138, 6.8, 'warning', 700),
+        box(12, 26, 148, 70, 'tint-success', 'success'),
+        txt(fitTxt, 'DAHP synthase בארומטיות', 86, 40, 138, 7.6, 'success', 700),
+        txt(fitTxt, '3 איזוזימים בצעד הפותח (DAHP)', 86, 54, 138, 6.8, 'label', 600),
+        txt(fitTxt, 'נבלמים בנפרד ב-Phe, Tyr ו-Trp', 86, 68, 138, 6.8, 'accent', 700),
+        txt(fitTxt, 'איזון ייצור 3 הארומטיות יחד', 86, 83, 138, 6.8, 'danger', 700),
+        box(12, 106, 306, 60, 'surface', 'sep'),
+        txt(fitTxt, 'בעיכוב מלוכד, כל מוצר בנפרד מדכא חלקית; כולם יחד מכבים את האנזים', 165, 122, 294, 7.1, 'label', 700),
+        txt(fitTxt, 'בעיכוב סדרתי, Ile עוצרת אחרי הפיצול ← צוברת Thr ← סוגרת 3 צעדים אחורה', 165, 138, 294, 7.1, 'accent', 600),
+        txt(fitTxt, 'השילוב של שלוש השיטות שומר על אספקה מדויקת ללא הצטברות בזבזנית', 165, 154, 294, 7.1, 'label2', 500),
+      ].join(''));
+    },
+
+    biochem_ch23_unit1_liver_hub_glucose_aa_lipids(fitTxt) {
+      return svgWrap(fitTxt, 'הכבד כצומת הוויסות: GLUT2, Glucokinase ו-G6P', [
+        box(170, 26, 148, 70, 'tint-accent', 'accent'),
+        txt(fitTxt, 'קליטת גלוקוז (Portal vein)', 244, 40, 138, 7.6, 'accent', 700),
+        txt(fitTxt, 'GLUT2: איזון פסיבי מהיר דו-כיווני', 244, 54, 138, 6.8, 'label', 600),
+        txt(fitTxt, 'Glucokinase: Km גבוה (10 mM)!', 244, 68, 138, 6.8, 'success', 700),
+        txt(fitTxt, 'לא מעוכבת ב-G6P ← חיישן שפע', 244, 83, 138, 6.8, 'warning', 700),
+        box(12, 26, 148, 70, 'tint-success', 'success'),
+        txt(fitTxt, '5 יעדי G6P בכבד', 86, 40, 138, 7.6, 'success', 700),
+        txt(fitTxt, '1. דם (G6Pase) · 2. גליקוגן', 86, 54, 138, 6.8, 'label', 600),
+        txt(fitTxt, '3. גליקוליזה ← Acetyl-CoA/FA', 86, 68, 138, 6.8, 'accent', 700),
+        txt(fitTxt, '4. PPP (NADPH) · דלק עצמי: FFAs', 86, 83, 138, 6.8, 'danger', 700),
+        box(12, 106, 306, 60, 'surface', 'sep'),
+        txt(fitTxt, 'כשרמת הסוכר יורדת ל-4–5 mM, פעילות Glucokinase צונחת לחיסכון למוח', 165, 122, 294, 7.1, 'label', 700),
+        txt(fitTxt, 'תחלופת חלבונים בכבד מהירה פי 5–10 משריר שלד (מאגר גמיש בצום)', 165, 138, 294, 7.1, 'accent', 600),
+        txt(fitTxt, 'הכבד עצמו צורך בעיקר חומצות שומן (FFAs) ושומר גלוקוז למוח ול-RBC', 165, 154, 294, 7.1, 'label2', 500),
+      ].join(''));
+    },
+
+    biochem_ch23_unit2_adipose_wat_bat_muscle_creatine(fitTxt) {
+      return svgWrap(fitTxt, 'רקמות שומן (WAT/BAT), שריר ומערכת הקריאטין', [
+        box(170, 26, 148, 70, 'tint-accent', 'accent'),
+        txt(fitTxt, 'שומן לבן (WAT) מול חום (BAT)', 244, 40, 138, 7.6, 'accent', 700),
+        txt(fitTxt, 'WAT: אגירת TAG וייצוא FFAs בצום', 244, 54, 138, 6.8, 'label', 600),
+        txt(fitTxt, 'BAT/Beige: UCP1 ← חום (קור/Irisin)', 244, 68, 138, 6.8, 'success', 700),
+        txt(fitTxt, 'נצפה בסריקת [¹⁸F]-FDG PET בקור', 244, 83, 138, 6.8, 'warning', 700),
+        box(12, 26, 148, 70, 'tint-success', 'success'),
+        txt(fitTxt, 'שריר, לב ומערכת הקריאטין', 86, 40, 138, 7.6, 'success', 700),
+        txt(fitTxt, 'mCK: מייצר PCr (×3–5 מ-ATP)', 86, 54, 138, 6.8, 'label', 600),
+        txt(fitTxt, 'cCK טוען ATP בשעת ספרינט', 86, 68, 138, 6.8, 'accent', 700),
+        txt(fitTxt, 'CK-MB: אוטם לב · Creatinine: GFR', 86, 83, 138, 6.8, 'danger', 700),
+        box(12, 106, 306, 60, 'surface', 'sep'),
+        txt(fitTxt, 'לב הוא אירובי תמידית (~50% מיטוכונדריה) ושורף FFAs וגופי קטו', 165, 122, 294, 7.1, 'label', 700),
+        txt(fitTxt, 'בשריר ספרינט: לקטט יוצא לכבד וחוזר כגלוקוז (מחזור קורי)', 165, 138, 294, 7.1, 'accent', 600),
+        txt(fitTxt, 'Creatinine נוצר ספונטנית מקריאטין ומפונה בכליה כמדד ל-GFR', 165, 154, 294, 7.1, 'label2', 500),
+      ].join(''));
+    },
+
+    biochem_ch23_unit3_brain_blood_islets_katp_insulin(fitTxt) {
+      return svgWrap(fitTxt, 'המוח, גלוקוז הדם ושער K_ATP בתאי β', [
+        box(170, 26, 148, 70, 'tint-accent', 'accent'),
+        txt(fitTxt, 'המוח והדם (צרכני גלוקוז)', 244, 40, 138, 7.6, 'accent', 700),
+        txt(fitTxt, 'מוח: 2% משקל, 20% מצריכת O₂!', 244, 54, 138, 6.8, 'label', 600),
+        txt(fitTxt, 'דלק: גלוקוז (~60% β-HB ברעב)', 244, 68, 138, 6.8, 'success', 700),
+        txt(fitTxt, 'RBC: ללא מיטו ← גליקוליזה בלבד', 244, 83, 138, 6.8, 'warning', 700),
+        box(12, 26, 148, 70, 'tint-success', 'success'),
+        txt(fitTxt, 'תאי β: חיישן K_ATP ואינסולין', 86, 40, 138, 7.6, 'success', 700),
+        txt(fitTxt, '↑גלוקוז ← GLUT2 ← ↑ATP סוגר K_ATP', 86, 54, 138, 6.8, 'label', 600),
+        txt(fitTxt, 'דה-פולריזציה ← Ca²⁺ ← אינסולין!', 86, 68, 138, 6.8, 'accent', 700),
+        txt(fitTxt, 'Sulfonylurea סוגר דרך SUR1', 86, 83, 138, 6.8, 'danger', 700),
+        box(12, 106, 306, 60, 'surface', 'sep'),
+        txt(fitTxt, 'גלוקוז דם מלא 60–90 mg/100 mL; בפלזמה גבוה ב-×1.14 מהדם המלא', 165, 122, 294, 7.1, 'label', 700),
+        txt(fitTxt, 'מוטציה התוקעת K_ATP סגור ← עודף אינסולין והיפוגליקמיה (ולהפך סוכרת)', 165, 138, 294, 7.1, 'accent', 600),
+        txt(fitTxt, 'רוב אנרגיית המוח (~90% OXPHOS) מושקעת במשאבת Na⁺/K⁺ ATPase', 165, 154, 294, 7.1, 'label2', 500),
+      ].join(''));
+    },
+
+    biochem_ch23_unit4_glucagon_fasting_starvation(fitTxt) {
+      return svgWrap(fitTxt, 'גלוקגון ומעבר לדלק שומני בצום ובהרעבה', [
+        box(170, 26, 148, 70, 'tint-accent', 'accent'),
+        txt(fitTxt, '6 מטרות גלוקגון (cAMP/PKA)', 244, 40, 138, 7.6, 'accent', 700),
+        txt(fitTxt, 'GP ↑, GS ↓ (ייצוא גליקוגן)', 244, 54, 138, 6.8, 'label', 600),
+        txt(fitTxt, 'F2,6BP ↓ ← FBPase-1 ↑, PK ↓', 244, 68, 138, 6.8, 'success', 700),
+        txt(fitTxt, 'PEPCK ↑, HSL ↑, ACC ↓ (קטונים)', 244, 83, 138, 6.8, 'warning', 700),
+        box(12, 26, 148, 70, 'tint-success', 'success'),
+        txt(fitTxt, 'מאגרי אנרגיה (70 kg) וצום', 86, 40, 138, 7.6, 'success', 700),
+        txt(fitTxt, '15 kg TAG: מספיק ל-~3 חודשים!', 86, 54, 138, 6.8, 'label', 600),
+        txt(fitTxt, 'גליקוגן כבד: מתרוקן תוך ~12 שעות', 86, 68, 138, 6.8, 'accent', 700),
+        txt(fitTxt, 'ימים 2–4: זינוק β-HB (חיסכון שריר)', 86, 83, 138, 6.8, 'danger', 700),
+        box(12, 106, 306, 60, 'surface', 'sep'),
+        txt(fitTxt, 'ברעב ממושך המוח מחליף ~60% מאנרגייתו לגופי קטו וכך חוסך פירוק שריר', 165, 122, 294, 7.1, 'label', 700),
+        txt(fitTxt, 'בריחת OAA לגלוקונאוגנזה מסיטה Acetyl-CoA לייצור אצטואצטט ו-β-HB', 165, 138, 294, 7.1, 'accent', 600),
+        txt(fitTxt, 'אינסולין וגלוקגון הופכים את מפסק F2,6BP ואת ACC בכבד', 165, 154, 294, 7.1, 'label2', 500),
+      ].join(''));
+    },
+
+    biochem_ch23_unit5_epinephrine_cortisol_integration(fitTxt) {
+      return svgWrap(fitTxt, 'אדרנלין (מהיר) מול קורטיזול (איטי) ותזמור', [
+        box(170, 26, 148, 70, 'tint-accent', 'accent'),
+        txt(fitTxt, 'אדרנלין: הילחם או ברח (מהיר)', 244, 40, 138, 7.6, 'accent', 700),
+        txt(fitTxt, 'כבד (cAMP): ↓F2,6BP ← יצוא גלוקוז', 244, 54, 138, 6.8, 'label', 600),
+        txt(fitTxt, 'שריר (cAMP): ↑F2,6BP ← גליקוליזה!', 244, 68, 138, 6.8, 'success', 700),
+        txt(fitTxt, 'שומן: ↑HSL ← שחרור מהיר FFAs', 244, 83, 138, 6.8, 'warning', 700),
+        box(12, 26, 148, 70, 'tint-success', 'success'),
+        txt(fitTxt, 'קורטיזול: דחק מתמשך (תעתיקי)', 86, 40, 138, 7.6, 'success', 700),
+        txt(fitTxt, 'משנה שעתוק גנים (שעות/ימים)', 86, 54, 138, 6.8, 'label', 600),
+        txt(fitTxt, 'מגביר PEPCK בכבד ופירוק שריר', 86, 68, 138, 6.8, 'accent', 700),
+        txt(fitTxt, 'עודף: Cushing · חסר: Addison', 86, 83, 138, 6.8, 'danger', 700),
+        box(12, 106, 306, 60, 'surface', 'sep'),
+        txt(fitTxt, 'הבדל איקוני למבחן: אדרנלין מוריד F2,6BP בכבד אך מעלה אותו בשריר!', 165, 122, 294, 7.1, 'label', 700),
+        txt(fitTxt, 'אדרנלין פועל תוך שניות בזרחון; קורטיזול פועל לאט דרך ביטוי אנזימים', 165, 138, 294, 7.1, 'accent', 600),
+        txt(fitTxt, 'באימון חד השריר צורך גלוקוז עצמו; הכבד והשומן מזינים את השריר והמוח', 165, 154, 294, 7.1, 'label2', 500),
       ].join(''));
     },
   });

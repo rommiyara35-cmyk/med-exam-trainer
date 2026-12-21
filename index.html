@@ -482,6 +482,48 @@
     .or-model-filter{min-height:auto;height:40px;padding:6px 12px;font-size:13.5px;margin-bottom:8px;resize:none}
     .or-models-hint{font-size:12px;color:var(--label3);margin-top:4px;display:flex;align-items:center;justify-content:space-between;gap:8px}
 
+    /* Airy Micro-Card Lesson Layout */
+    .lc-stack{display:flex;flex-direction:column;gap:10px;text-align:right}
+    .lc-hook{background:var(--tint-accent);border-right:3.5px solid var(--accent);border-radius:12px;padding:11px 14px;font-size:15.5px;line-height:1.58;color:var(--label);font-weight:600}
+    .lc-para{font-size:15.5px;line-height:1.65;color:var(--label);padding:2px 0}
+    .lc-bullets{display:flex;flex-direction:column;gap:7px}
+    .lc-bullet{display:flex;align-items:flex-start;gap:9px;background:var(--surface2);border:1px solid var(--sep);border-radius:11px;padding:9px 12px;font-size:14.8px;line-height:1.58;color:var(--label)}
+    .lc-bullet-dot{width:7px;height:7px;border-radius:99px;background:var(--accent);flex-shrink:0;margin-top:9px}
+    .lc-tip{background:var(--tint-warning);border-right:3.5px solid var(--warning);border-radius:12px;padding:10px 13px;font-size:14.3px;line-height:1.55;color:var(--label)}
+    .lc-ask-chip{display:inline-flex;align-items:center;gap:6px;margin-top:12px;padding:8px 14px;border-radius:99px;border:1px solid var(--accent);background:var(--tint-accent);color:var(--accent);font-family:inherit;font-size:13px;font-weight:700;cursor:pointer;transition:transform .12s,opacity .12s}
+    .lc-ask-chip:active{transform:scale(.97);opacity:.85}
+    .al-read-dots{display:flex;align-items:center;justify-content:center;gap:7px;margin-bottom:10px;flex-wrap:wrap}
+    .al-read-dot{width:10px;height:10px;border-radius:99px;border:none;background:var(--sep);cursor:pointer;padding:0;transition:all .18s}
+    .al-read-dot.done{background:color-mix(in srgb,var(--accent) 45%,transparent)}
+    .al-read-dot.active{width:24px;background:var(--accent)}
+
+    /* Always-On In-Lesson AI Mentor FAB & Slide-Up Drawer */
+    .lesson-ai-fab{position:fixed;bottom:86px;left:16px;z-index:9000;display:none;align-items:center;gap:6px;padding:10px 15px;border-radius:99px;border:1.5px solid var(--accent);background:var(--surface);color:var(--accent);box-shadow:var(--shadow-lg);font-family:inherit;font-size:13.5px;font-weight:800;cursor:pointer;transition:transform .15s}
+    .lesson-ai-fab.visible{display:inline-flex}
+    .lesson-ai-fab:active{transform:scale(.95)}
+    .lad-overlay{position:fixed;inset:0;background:rgba(0,0,0,0.52);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);z-index:99980;display:none;align-items:flex-end;justify-content:center;padding:0}
+    .lad-overlay.open{display:flex;animation:fadeIn .18s ease}
+    .lad-sheet{background:var(--surface);border-top-left-radius:22px;border-top-right-radius:22px;width:100%;max-width:520px;max-height:82vh;display:flex;flex-direction:column;border:1px solid var(--sep);box-shadow:0 -10px 30px rgba(0,0,0,.22);direction:rtl;overflow:hidden}
+    .lad-hdr{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:14px 16px 12px;border-bottom:1px solid var(--sep);flex-shrink:0}
+    .lad-hdr-title{font-size:15.5px;font-weight:800;color:var(--label);line-height:1.25}
+    .lad-hdr-sub{font-size:11.5px;color:var(--label3);margin-top:2px;max-width:260px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+    .lad-hdr-actions{display:flex;align-items:center;gap:6px;flex-shrink:0}
+    .lad-model-pill{border:1px solid var(--sep);background:var(--surface2);color:var(--accent);border-radius:99px;padding:4px 9px;font-size:11px;font-weight:700;cursor:pointer;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+    .lad-msgs{flex:1;overflow-y:auto;padding:14px 16px;display:flex;flex-direction:column;gap:10px;min-height:180px}
+    .lad-bubble{max-width:88%;padding:10px 13px;border-radius:14px;font-size:14.2px;line-height:1.58;word-wrap:break-word}
+    .lad-bubble.user{align-self:flex-start;background:var(--accent);color:#fff;border-bottom-right-radius:4px}
+    .lad-bubble.ai{align-self:flex-end;background:var(--surface2);color:var(--label);border:1px solid var(--sep);border-bottom-left-radius:4px}
+    .lad-bubble.err{align-self:flex-end;background:var(--tint-danger, rgba(255,59,48,0.1));color:var(--danger,#ff3b30);border:1px solid var(--danger,#ff3b30)}
+    .lad-empty{text-align:center;color:var(--label2);font-size:14px;line-height:1.55;padding:16px 8px}
+    .lad-chips{display:flex;gap:6px;padding:8px 14px 10px;overflow-x:auto;flex-shrink:0;-webkit-overflow-scrolling:touch}
+    .lad-chip{flex-shrink:0;border:1px solid var(--sep);background:var(--surface2);color:var(--label);border-radius:99px;padding:7px 12px;font-family:inherit;font-size:12.5px;font-weight:700;cursor:pointer;white-space:nowrap}
+    .lad-chip:active{background:var(--tint-accent);border-color:var(--accent);color:var(--accent)}
+    .lad-composer{display:flex;align-items:center;gap:8px;padding:10px 14px calc(12px + env(safe-area-inset-bottom));border-top:1px solid var(--sep);background:var(--surface);flex-shrink:0}
+    .lad-input{flex:1;height:42px;border-radius:99px;border:1.5px solid var(--sep);background:var(--surface2);color:var(--label);padding:0 15px;font-family:inherit;font-size:14px;outline:none}
+    .lad-input:focus{border-color:var(--accent)}
+    .lad-send{height:42px;padding:0 16px;border-radius:99px;border:none;background:var(--accent);color:#fff;font-family:inherit;font-size:14px;font-weight:800;cursor:pointer;flex-shrink:0}
+    .lad-send:disabled{opacity:.5;cursor:not-allowed}
+
     /* Compact Home CTAs when 3 buttons are shown */
     .home-actions{padding:12px 16px;gap:10px}
     .cta{min-height:66px;padding:12px 16px}
@@ -557,6 +599,7 @@
     .sbs-title{font-size:21px;font-weight:800;color:var(--label);line-height:1.3;margin-bottom:12px}
     .sbs-diagram-box{background:var(--surface2);border:1px solid var(--sep);border-radius:14px;padding:10px 8px 6px;margin-bottom:14px;text-align:center;overflow:hidden}
     .sbs-diagram-box svg{width:100%;max-width:330px;height:auto;display:block;margin:0 auto;font-family:'Heebo',-apple-system,BlinkMacSystemFont,sans-serif}
+    svg tspan[direction="ltr"][unicode-bidi="isolate"]{direction:ltr;unicode-bidi:isolate}
     .sbs-diagram-cap{font-size:12px;color:var(--label3);margin-top:4px;font-weight:600}
     .sbs-sents{display:flex;flex-direction:column;gap:10px}
     .sbs-sent{display:flex;align-items:flex-start;gap:10px;background:var(--surface2);border-radius:12px;padding:11px 13px;font-size:16px;line-height:1.58;color:var(--label);border-right:3px solid var(--accent)}
@@ -809,6 +852,33 @@
     </div>
   </div>
 
+  <!-- ALWAYS-ON IN-LESSON AI MENTOR FAB & DRAWER -->
+  <button type="button" id="lesson-ai-fab" class="lesson-ai-fab" onclick="openLessonAiDrawer()" aria-label="התייעץ עם מנטור AI">
+    <span>🤖</span><span>שאל AI</span>
+  </button>
+
+  <div id="lesson-ai-drawer" class="lad-overlay" onclick="if(event.target===this) closeLessonAiDrawer()">
+    <div class="lad-sheet" role="dialog" aria-label="מנטור AI לשיעור">
+      <div class="lad-hdr">
+        <div style="min-width:0;flex:1">
+          <div class="lad-hdr-title">🤖 מנטור AI חכם</div>
+          <div class="lad-hdr-sub" id="lad-context-sub">מותאם אוטומטית למה שאתה לומד עכשיו</div>
+        </div>
+        <div class="lad-hdr-actions">
+          <button type="button" class="lad-model-pill" id="lad-model-pill" onclick="openAiSettingsModal()" title="שנה מודל או מפתח OpenRouter">openrouter</button>
+          <button type="button" class="close-btn" style="width:32px;height:32px;font-size:14px" onclick="clearCurrentLessonAiChat()" aria-label="נקה שיחה" title="נקה שיחה">🗑️</button>
+          <button type="button" class="close-btn" style="width:32px;height:32px;font-size:15px" onclick="closeLessonAiDrawer()" aria-label="סגור">✕</button>
+        </div>
+      </div>
+      <div class="lad-msgs" id="lad-msgs"></div>
+      <div class="lad-chips" id="lad-chips"></div>
+      <div class="lad-composer">
+        <input type="text" id="lad-input" class="lad-input" placeholder="מה לא היה ברור? שאל חופשי..." onkeydown="if(event.key==='Enter') sendLessonAiMessage()" />
+        <button type="button" id="lad-send-btn" class="lad-send" onclick="sendLessonAiMessage()">שלח</button>
+      </div>
+    </div>
+  </div>
+
   <!-- TOAST -->
   <div class="toast" id="toast"></div>
 </div>
@@ -919,6 +989,8 @@ function formatRTL(str, accentBold = false) {
     bdiPlaceholders.push(`<bdi dir="ltr"${autoNowrap ? ' style="white-space:nowrap"' : ''}>${rendered}</bdi>`);
     return String.fromCharCode(0xE100 + idx);
   };
+  // 0. Strip inline backticks and isolate pure-LTR code/formula spans cleanly
+  s = s.replace(/`([^`\n]+)`/g, (_, inner) => /[\u0590-\u05FF]/.test(inner) ? inner : saveBdi(inner, inner.length <= 28));
   // 1. Render and wrap LaTeX math ($...$ or $$...$$) in <bdi dir="ltr"> (keep short inline math unbroken across lines)
   s = s.replace(/\$\$[^$]+\$\$|\$[^$]+\$/g, m => saveBdi(renderLatexInline(m), m.length <= 65 && !m.startsWith('$$')));
   // 1a. Keep key math/scientific tokens atomic: 0.61 λ/(n sin θ), 1–exp(–t/τX), √N, ∝ NA⁴, prime tokens (5′→3′, 3′–OH, 2′–O–Me, 5′), numbered chemicals (5-methyl-C→T)
@@ -928,22 +1000,36 @@ function formatRTL(str, accentBold = false) {
   s = s.replace(/∝\s*[A-Za-zα-ωΑ-ΩΔ0-9¹²³⁰-⁹⁻⁺/()]+/g, m => saveBdi(m));
   s = s.replace(/\d+['′’](?:(?:\s*[→↔⇌]\s*\d+['′’])|(?:[\-–][A-Za-zα-ωΑ-ΩΔ0-9]+)+)?/g, m => saveBdi(m));
   s = s.replace(/\d+(?:,\d+)*[\-–][A-Za-zα-ωΑ-ΩΔ][A-Za-z0-9α-ωΑ-ΩΔ¹²³⁰-⁹₀-₉⁺⁻′'’\-–→↔]*(?:→[A-Za-z0-9]+)?/g, m => saveBdi(m));
-  // 2. Wrap parenthesized pure-LTR expressions (supporting 1 level of balanced inner parens, skipping PI(4,5)P2 and n(0.096))
-  s = s.replace(/(?:^|(?<=[\s,:;→←↔\-–]))\((?:[^()\u0590-\u05FF\uE000-\uE0FF]|\([^()\u0590-\u05FF\uE000-\uE0FF]*\))*\)/g, m => {
-    const inner = m.slice(1, -1);
-    return /[A-Za-z0-9α-ωΑ-ΩΔ\u00C5¹²³⁰-⁹₀-₉ᵢ\u00BC-\u00BE\uE100-\uE4FF±+\-−/%]/.test(inner) ? saveBdi(m) : m;
+  // 2. Wrap parenthesized pure-LTR expressions (supporting 1 level of balanced inner parens, trailing multipliers like (CH₂O)ₙ/(CH₂O)n, skipping PI(4,5)P2 and n(0.096))
+  s = s.replace(/(?:^|(?<=[\s,:;→←↔\-–]))\((?:[^()\u0590-\u05FF\uE000-\uE0FF]|\([^()\u0590-\u05FF\uE000-\uE0FF]*\))*\)(?:[A-Za-z0-9¹²³⁰-⁹₀-₉ᵢ\u2090-\u209C⁺⁻]+)?/g, m => {
+    const closeIdx = m.lastIndexOf(')');
+    const inner = closeIdx > 0 ? m.slice(1, closeIdx) : m.slice(1, -1);
+    return /[A-Za-z0-9α-ωΑ-ΩΔϵ\u00C5¹²³⁰-⁹₀-₉ᵢ\u2090-\u209C\u00BC-\u00BE\uE100-\uE4FF±+\-−/%≈=‡—]/.test(inner) ? saveBdi(m) : m;
   });
-  // 1b. Wrap standalone chemical/lipid formulas with parenthesized indices (e.g., PI(4,5)P₂, Cc(D)) and bracketed ratios ([ATP]/[ADP][Pᵢ])
-  s = s.replace(/(?:^|(?<=[\s(\[\/\-–,]))[A-Za-z][A-Za-z0-9]*\([0-9,+−\-A-Za-z]{1,6}\)[A-Za-z0-9¹²³₀-₉⁰-⁹ᵢ⁺⁻]*/g, m => saveBdi(m));
-  s = s.replace(/\[[A-Za-zα-ωΑ-ΩΔ][A-Za-z0-9α-ωΑ-ΩΔ¹²³₀-₉⁰-⁹ᵢ⁺⁻]*\](?:\/?\[[A-Za-zα-ωΑ-ΩΔ][A-Za-z0-9α-ωΑ-ΩΔ¹²³₀-₉⁰-⁹ᵢ⁺⁻]*\])*/g, m => saveBdi(m));
-  // 1c. Wrap compact inline equations/assignments with numbers/ranges or parenthesized factors (e.g., ΔG₀ = -n(0.096)ΔE'₀)
-  s = s.replace(/[A-Za-zα-ωΑ-ΩΔ][A-Za-z0-9α-ωΑ-ΩΔ¹²³₀-₉⁰-⁹ᵢ⁺⁻′'’]*\s*[=≈]\s*(?:[+\-−]?\d+(?:\.\d+)?(?:\.\.[+\-−]?\d+(?:\.\d+)?)?(?:\s*(?:kJ\/mole?|kcal\/mole?|mV|kV|V|mM|µM|μM|nM|pM|kDa|Da|nm|µm|μm|mm|cm|mL|dL|L|mg|g|kg|mmol|µmol|s|ms|Hz|%|°C|°|rpm))?|[+\-−]?[A-Za-zα-ωΑ-ΩΔ][A-Za-z0-9α-ωΑ-ΩΔ¹²³⁰-⁹₀-₉ᵢ⁺⁻′'’]*(?:\([0-9.]+\)[A-Za-z0-9α-ωΑ-ΩΔ¹²³⁰-⁹₀-₉ᵢ⁺⁻′'’]*)?)/g, m => saveBdi(m));
-  // 3. Wrap signed numbers or ranges (with or without trailing unit) when preceded by start/space/paren/bracket/eq/comma/arrow
-  s = s.replace(/(^|[\s(\[=→←:,])([+\-−±]\d+(?:\.\d+)?(?:\.\.[+\-−]?\d+(?:\.\d+)?)?(?:\s*(?:mV|kV|V|mM|µM|μM|nM|pM|kDa|Da|nm|µm|μm|mm|cm|m|Å|mL|dL|L|mg|g|kg|kcal|kJ|mol|mmol|µmol|μmol|s|ms|Hz|%|°C|°)(?:\/[A-Za-z0-9]+)?)?)/g,
+  // 1b. Wrap standalone chemical/lipid/glycan formulas with parenthesized indices (e.g., PI(4,5)P₂, Cc(D), Glc(α1→4)Glc) and bracketed ratios ([ATP]/[ADP][Pᵢ], [S]₀.₅)
+  s = s.replace(/(?:^|(?<=[\s(\[\/\-–,]))[A-Za-z][A-Za-z0-9]*\([0-9,+−\-→↔α-ωΑ-ΩΔϵA-Za-z]{1,10}\)[A-Za-z0-9¹²³₀-₉⁰-⁹ᵢ\u2090-\u209C⁺⁻]*/g, m => saveBdi(m));
+  s = s.replace(/\[[A-Za-zα-ωΑ-ΩΔϵ][A-Za-z0-9α-ωΑ-ΩΔϵ¹²³⁰-⁹₀-₉ᵢ\u2090-\u209C⁺⁻.]*\](?:[¹²³⁰-⁹₀-₉ᵢ\u2090-\u209C⁺⁻]+(?:\.[¹²³⁰-⁹₀-₉ᵢ0-9]+)?)?(?:\/?\[[A-Za-zα-ωΑ-ΩΔϵ][A-Za-z0-9α-ωΑ-ΩΔϵ¹²³⁰-⁹₀-₉ᵢ\u2090-\u209C⁺⁻.]*\](?:[¹²³⁰-⁹₀-₉ᵢ\u2090-\u209C⁺⁻]+(?:\.[¹²³⁰-⁹₀-₉ᵢ0-9]+)?)?)*/g, m => saveBdi(m));
+  // 1d. Keep multi-term pure-LTR equations (= / ≈ with parens, ½ fractions, ratios, multiplication/division, or chained =) atomic
+  s = s.replace(/(?:^|(?<=[\s,;\[→←\u0590-\u05FF]|\s\())(?:(?:\d+\/)?[A-Za-z0-9α-ωΑ-ΩΔϵ\u00C5¹²³⁰-⁹₀-₉ᵢ\u2090-\u209C⁺⁻′'’‡°%\u00BC-\u00BE.\-\/\uE100-\uE4FF]+(?::\d+(?:\.\d+)?)*|\([^()\u0590-\u05FF\uE000-\uE0FF]*\))(?:[ \t]+(?:\d+\/)?[A-Za-z0-9α-ωΑ-ΩΔϵ\u00C5¹²³⁰-⁹₀-₉ᵢ\u2090-\u209C⁺⁻′'’‡°%\u00BC-\u00BE.\-\/\uE100-\uE4FF]+(?::\d+(?:\.\d+)?)*)*(?:[ \t]*[=≈][ \t]*(?:[+\-−~≈]?(?:\([^()\u0590-\u05FF\uE000-\uE0FF]*\)|\[[^\[\]\u0590-\u05FF\uE000-\uE0FF]*\]|[A-Za-z0-9α-ωΑ-ΩΔϵ\u00C5¹²³⁰-⁹₀-₉ᵢ\u2090-\u209C⁺⁻′'’‡°%\u00BC-\u00BE.+\-−\/×·=≈\uE100-\uE4FF]+(?::\d+(?:\.\d+)?)*)+)(?:[ \t]*(?:[+\-−\/×·=≈]|[ \t]+)(?!\s*[\u0590-\u05FF])(?:\([^()\u0590-\u05FF\uE000-\uE0FF]*\)|\[[^\[\]\u0590-\u05FF\uE000-\uE0FF]*\]|[A-Za-z0-9α-ωΑ-ΩΔϵ\u00C5¹²³⁰-⁹₀-₉ᵢ\u2090-\u209C⁺⁻′'’‡°%\u00BC-\u00BE.+\-−\/×·=≈\uE100-\uE4FF]+(?::\d+(?:\.\d+)?)*)+)*)+/g, m => {
+    const core = m.replace(/[\s.,:;→←]+$/, '');
+    if (!core || /^[\uE100-\uE4FF]+\s*[=≈]\s*[\uE100-\uE4FF]+$/.test(core)) return m;
+    const eqCount = (core.match(/[=≈]/g) || []).length;
+    const eqIdx = core.search(/[=≈]/);
+    const lhs = eqIdx >= 0 ? core.slice(0, eqIdx) : '';
+    const rhs = eqIdx >= 0 ? core.slice(eqIdx + 1) : '';
+    if (eqCount >= 2 || /[()\[\]½⅓¼¾×\/:\uE100-\uE4FF]/.test(rhs) || /\//.test(lhs)) {
+      return saveBdi(core) + m.slice(core.length);
+    }
+    return m;
+  });
+  // 1c. Wrap compact inline equations/assignments with numbers/ranges or parenthesized factors (e.g., ΔG₀ = -n(0.096)ΔE'₀, P₅₀ = 0.26 kPa)
+  s = s.replace(/[A-Za-zα-ωΑ-ΩΔϵ][A-Za-z0-9α-ωΑ-ΩΔϵ¹²³⁰-⁹₀-₉ᵢ\u2090-\u209C⁺⁻′'’‡]*\s*[=≈]\s*(?:[~≈≤≥]?[+\-−]?\d+(?:\.\d+)?(?:\.\.[+\-−]?\d+(?:\.\d+)?)?(?::\d+(?:\.\d+)?)?(?:\s*(?:kJ\/mole?|kcal\/mole?|mV|kV|V|mM|µM|μM|nM|pM|kDa|Da|nm|µm|μm|mm|cm|mL|dL|L|mg|g|kg|mmol|µmol|kPa|torr|M²|M|Å|s|ms|Hz|%|°C|°|rpm))?|[+\-−]?[A-Za-zα-ωΑ-ΩΔϵ][A-Za-z0-9α-ωΑ-ΩΔϵ¹²³⁰-⁹₀-₉ᵢ\u2090-\u209C⁺⁻′'’‡]*(?:\([0-9.]+\)[A-Za-z0-9α-ωΑ-ΩΔϵ¹²³⁰-⁹₀-₉ᵢ⁺⁻′'’]*)?)/g, m => saveBdi(m));
+  // 3. Wrap signed numbers or ranges (with or without ~≈≤≥ prefix or trailing unit) when preceded by start/space/paren/bracket/eq/comma/arrow
+  s = s.replace(/(^|[\s(\[=→←:,])([~≈≤≥]?[+\-−±]\d+(?:\.\d+)?(?:\.\.[+\-−]?\d+(?:\.\d+)?)?(?:\s*(?:mV|kV|V|mM|µM|μM|nM|pM|kDa|Da|nm|µm|μm|mm|cm|m|Å|mL|dL|L|mg|g|kg|kcal|kJ|mol|mmol|µmol|μmol|kPa|torr|M²|M|s|ms|Hz|%|°C|°)(?:\/[A-Za-z0-9]+)?)?)/g,
     (m, pre, token) => pre + saveBdi(token));
   s = s.replace(/(^|[\s(\[,])(−[A-Z][A-Za-z0-9²³⁺⁻]*)/g, (m, pre, token) => pre + saveBdi(token));
-  // 4. Wrap English/Latin/scientific/numeric-unit phrases (never bridging across '←', keeping →/↔/⇌/=/+ etc. between LTR tokens)
-  s = s.replace(/(?:[~≤≥]?\d+(?:[.,]\d+)?×?(?:\s*\/\s*|[ \t]*)(?=[A-Za-zα-ωΑ-ΩΔ\u00C5]))?[A-Za-zα-ωΑ-ΩΔ\u00C5\uE100-\uE4FF][A-Za-z0-9α-ωΑ-ΩΔ\u00C5¹²³⁰-⁹₀-₉ᵢ⁺⁻\u00BC-\u00BE•°′'’\-\–\/.,+:;=~×↑↓%&≫≪\uE100-\uE4FF]*(?:(?:[ \t]*,[ \t]*(?=[A-Za-z0-9α-ωΑ-ΩΔ\u00C5+\-\uE100-\uE4FF])|[ \t]*(?:[↔→⇌⊣=≈+·\/×&≫≪][ \t]*(?=[A-Za-z0-9α-ωΑ-ΩΔ\u00C5+\-\uE100-\uE4FF])|[ \t]+(?=[A-Za-z0-9α-ωΑ-ΩΔ\u00C5+\-\uE100-\uE4FF])))[A-Za-z0-9α-ωΑ-ΩΔ\u00C5¹²³⁰-⁹₀-₉ᵢ⁺⁻\u00BC-\u00BE•°′'’\-\–\/.,+:;=~×↑↓%&≫≪\uE100-\uE4FF]+)*|[~≤≥±]?\d+(?:[.,]\d+)?(?:\/\d+)*(?:[¹²³⁰-⁹⁻⁺]+)?(?:\.\.\d+(?:[.,]\d+)?)?(?:–\d+(?:[.,]\d+)?)?(?:\s*[×])?(?:\s*(?:mV|kV|V|mM|µM|μM|nM|pM|kDa|Da|nm|µm|μm|mm|cm|Å|mL|µL|μL|dL|L|ng|µg|μg|mg|g|kg|kcal|kJ|mol|mmol|µmol|μmol|bp|kb|Mb|Gb|nt|aa|zL|fs|ns|µs|μs|ms|s|min|h|Hz|%|°C|°|atm|טור|mmHg|e⁻\/nm²|e⁻|H⁺)(?:\/[A-Za-z0-9]+)?)?/g,
+  // 4. Wrap English/Latin/scientific/numeric-unit phrases (never bridging across '←', keeping →/↔/⇌/=/+/−/C—N etc. between LTR tokens)
+  s = s.replace(/(?:[~≤≥]?\d+(?:[.,]\d+)?×?(?:\s*\/\s*|[ \t]*)(?=[A-Za-zα-ωΑ-ΩΔϵ\u00C5]))?[A-Za-zα-ωΑ-ΩΔϵ\u00C5\uE100-\uE4FF][A-Za-z0-9α-ωΑ-ΩΔϵ\u00C5¹²³⁰-⁹₀-₉ᵢ\u2090-\u209C⁺⁻\u00BC-\u00BE•°′'’‡\-\–\/.,+:;=~×↑↓%&≫≪\uE100-\uE4FF]*(?:(?:—(?=[A-Za-z0-9α-ωΑ-ΩΔϵ\u00C5])|[ \t]*,[ \t]*(?=[A-Za-z0-9α-ωΑ-ΩΔϵ\u00C5+\-−\uE100-\uE4FF])|[ \t]*(?:[↔→⇌⊣=≈+−·\/×&≫≪][ \t]*(?=[A-Za-z0-9α-ωΑ-ΩΔϵ\u00C5+\-−\uE100-\uE4FF])|[ \t]+(?=[A-Za-z0-9α-ωΑ-ΩΔϵ\u00C5+\-−\uE100-\uE4FF])))[A-Za-z0-9α-ωΑ-ΩΔϵ\u00C5¹²³⁰-⁹₀-₉ᵢ\u2090-\u209C⁺⁻\u00BC-\u00BE•°′'’‡\-\–\/.,+:;=~×↑↓%&≫≪\uE100-\uE4FF]+)*|[~≤≥±]?\d+(?:[.,]\d+)?(?::\d+(?:[.,]\d+)?)*(?:\/\d+)*(?:[¹²³⁰-⁹⁻⁺]+)?(?:\.\.\d+(?:[.,]\d+)?)?(?:–\d+(?:[.,]\d+)?)?(?:\s*[×])?(?:\s*(?:mV|kV|V|mM|µM|μM|nM|pM|kDa|Da|nm|µm|μm|mm|cm|Å|mL|µL|μL|dL|L|ng|µg|μg|mg|g|kg|kcal|kJ|mol|mmol|µmol|μmol|kPa|torr|M²|M|bp|kb|Mb|Gb|nt|aa|zL|fs|ns|µs|μs|ms|s|min|h|Hz|%|°C|°|atm|טור|mmHg|e⁻\/nm²|e⁻|H⁺)(?:\/[A-Za-z0-9]+)?)?/g,
     m => {
       const trailMatch = m.match(/((?:\s*[↔→←⇌⊣]|(?<!•)[\-–]|[.,:;])+|(?<!\+|\))\s+\+)$/);
       const emit = c => /^[\uE100-\uE4FF]$/.test(c) ? c : saveBdi(c);
@@ -966,6 +1052,43 @@ function formatRTL(str, accentBold = false) {
       : `<strong>${innerFormatted}</strong>`;
   });
   return s;
+}
+
+function formatCaption(str) {
+  return formatRTL(str).replace(/\b((?:PDF\s+pp\.|Figs?\.|Tables?|Ch\.)\s*[A-Za-z0-9.\-–]+)/g, '<span style="white-space:nowrap">$1</span>');
+}
+
+function formatLessonCardContent(str) {
+  if (!str) return '';
+  const rawLines = String(str).split(/\r?\n/);
+  const blocks = [];
+  let bullets = [];
+  const flushBullets = () => {
+    if (!bullets.length) return;
+    blocks.push(`<div class="lc-bullets">${bullets.map(b => `<div class="lc-bullet"><span class="lc-bullet-dot"></span><div style="flex:1">${formatRTL(b, true)}</div></div>`).join('')}</div>`);
+    bullets = [];
+  };
+  for (const raw of rawLines) {
+    const line = raw.trim();
+    if (!line) {
+      flushBullets();
+      continue;
+    }
+    if (/^(?:[•●▪]\s+|[-–]\s+|\*\s+)/.test(line)) {
+      bullets.push(line.replace(/^(?:[•●▪]\s+|[-–]\s+|\*\s+)/, ''));
+      continue;
+    }
+    flushBullets();
+    if (line.startsWith('🎯')) {
+      blocks.push(`<div class="lc-hook">${formatRTL(line, true)}</div>`);
+    } else if (line.startsWith('⚡')) {
+      blocks.push(`<div class="lc-tip">${formatRTL(line, true)}</div>`);
+    } else {
+      blocks.push(`<div class="lc-para">${formatRTL(line, true)}</div>`);
+    }
+  }
+  flushBullets();
+  return `<div class="lc-stack">${blocks.join('')}</div>`;
 }
 
 // ============================================================
@@ -1598,7 +1721,15 @@ const ACTIVE_LEARN_AUDIT = {
     'lesson_biochemistry-ch-05',
     'lesson_biochemistry-ch-06',
     'lesson_biochemistry-ch-07',
+    'lesson_biochemistry-ch-12',
+    'lesson_biochemistry-ch-13',
+    'lesson_biochemistry-ch-14',
+    'lesson_biochemistry-ch-15',
     'lesson_biochemistry-ch-16',
+    'lesson_biochemistry-ch-17',
+    'lesson_biochemistry-ch-18',
+    'lesson_biochemistry-ch-19',
+    'lesson_biochemistry-ch-21',
     'lesson_biochemistry-ch-22',
     'lesson_biochemistry-ch-23',
     'lesson_molecular-biology-ch-01',
@@ -1625,16 +1756,7 @@ const ACTIVE_LEARN_AUDIT = {
     'lesson_physiology-ch-12'
   ],
   missingLessonChapterIds: [],
-  telegraphicKeyPointLessonIds: [
-    'lesson_biochemistry-ch-12',
-    'lesson_biochemistry-ch-13',
-    'lesson_biochemistry-ch-14',
-    'lesson_biochemistry-ch-15',
-    'lesson_biochemistry-ch-17',
-    'lesson_biochemistry-ch-18',
-    'lesson_biochemistry-ch-19',
-    'lesson_biochemistry-ch-21'
-  ]
+  telegraphicKeyPointLessonIds: []
 };
 
 // Explicit mapping of questions strictly taught by pilot lessons
@@ -1968,9 +2090,14 @@ function startActiveLesson(chId) {
   const savedMarks = { ...(al.checklists[lesson.id] || {}) };
   const quizItems = getActiveLessonQuestions(lesson);
 
+  SBS_STATE = null;
+  window.CURRENT_QUIZ_Q = null;
+  window.CURRENT_QUIZ_ANSWERED = false;
   ACTIVE_SESSION = {
     lesson,
     step: 1, // 1: Read, 2: Explain + Reference & Checklist, 3: 3-5 Questions + Re-teach/Retry, 4: Queue Summary
+    readCardIdx: 0,
+    readViewAll: false,
     ownWords: savedExp,
     revealedRef: false,
     marks: savedMarks, // key `${cardIdx}_${kpIdx}` -> 'got' | 'missed'
@@ -2001,6 +2128,24 @@ function renderActiveStepsHeader(activeStep) {
   `;
 }
 
+function toggleActiveReadMode() {
+  if (!ACTIVE_SESSION) return;
+  haptic();
+  ACTIVE_SESSION.readViewAll = !ACTIVE_SESSION.readViewAll;
+  renderActiveLessonStep();
+}
+
+function goActiveReadCard(idx) {
+  if (!ACTIVE_SESSION) return;
+  const conceptCards = getConceptCards(ACTIVE_SESSION.lesson);
+  ACTIVE_SESSION.readCardIdx = Math.max(0, Math.min(conceptCards.length - 1, idx));
+  ACTIVE_SESSION.readViewAll = false;
+  haptic();
+  renderActiveLessonStep();
+  const body = document.getElementById('al-step-body');
+  if (body) body.scrollTop = 0;
+}
+
 function renderActiveLessonStep() {
   if (!ACTIVE_SESSION || !ACTIVE_SESSION.lesson) return;
   const { lesson, step } = ACTIVE_SESSION;
@@ -2009,44 +2154,70 @@ function renderActiveLessonStep() {
   const conceptTitlesSample = conceptCards.map(c => c.title).join(' · ');
 
   if (step === 1) {
-    // STEP 1: Read the lesson
+    // STEP 1: Bite-sized card-by-card reading (default) or full overview toggle
+    const totalCards = conceptCards.length;
+    const cIdxCur = Math.max(0, Math.min(totalCards - 1, ACTIVE_SESSION.readCardIdx || 0));
+    ACTIVE_SESSION.readCardIdx = cIdxCur;
+    const viewAll = !!ACTIVE_SESSION.readViewAll;
+    const renderCardHtml = (card, cIdx) => `
+      <div class="concept-card" id="al-read-card-${cIdx}">
+        <div class="area-chip">מושג ${cIdx + 1} מתוך ${totalCards}</div>
+        <h2>${formatRTL(card.title)}</h2>
+        ${card.diagramId && typeof getStepByStepDiagramSVG === 'function' ? `
+          <div class="sbs-diagram-box" id="al-svg-wrap-${cIdx}">
+            ${getStepByStepDiagramSVG(card.diagramId)}
+            ${card.diagramCaption ? `<div class="sbs-diagram-cap">${formatCaption(card.diagramCaption)}</div>` : ''}
+          </div>
+        ` : ''}
+        <div class="concept-body">${formatLessonCardContent(card.content)}</div>
+        ${card.keyPoints?.length ? `
+          <div class="key-points">
+            ${card.keyPoints.map(kp => `<div class="kp"><span>${formatRTL(kp)}</span></div>`).join('')}
+          </div>
+        ` : ''}
+        <button type="button" class="lc-ask-chip" onclick="openLessonAiDrawer(${cIdx})">🤖 לא הבנת? שאל את ה-AI על מושג זה</button>
+      </div>
+    `;
+    const dotsNav = !viewAll && totalCards > 1 ? `
+      <div class="al-read-dots" role="navigation" aria-label="מעבר בין מושגים">
+        ${conceptCards.map((_, i) => `<button type="button" class="al-read-dot ${i === cIdxCur ? 'active' : i < cIdxCur ? 'done' : ''}" aria-label="מושג ${i + 1}" onclick="goActiveReadCard(${i})"></button>`).join('')}
+      </div>
+    ` : '';
+    const isLastCard = cIdxCur >= totalCards - 1;
     openOverlay(`
       <div class="ov-hdr">
         <button class="close-btn" onclick="closeOverlay()" aria-label="סגור">✕</button>
-        <div class="prog-track"><div class="prog-fill" style="width:${pct}%"></div></div>
-        <div class="xp-badge">שלב 1/4</div>
+        <div class="prog-track"><div class="prog-fill" style="width:${viewAll ? pct : Math.round(((cIdxCur + 1) / Math.max(1, totalCards)) * 100)}%"></div></div>
+        <div class="xp-badge">${viewAll ? 'שלב 1/4' : `${cIdxCur + 1}/${totalCards}`}</div>
       </div>
       ${renderActiveStepsHeader(1)}
       <div class="ov-body" id="al-step-body">
         <div class="al-step-hdr">
           <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap">
             <div class="al-step-kicker">${getAreaTitle(lesson.areaId)} · למידה פעילה</div>
-            <button type="button" class="al-clear-btn" onclick="startChapterLesson('${lesson.chapterId}')">📖 מעבר לשיעור רגיל</button>
+            <div style="display:flex;gap:6px;flex-wrap:wrap">
+              <button type="button" class="al-clear-btn" id="al-read-mode-toggle" onclick="toggleActiveReadMode()">${viewAll ? '🃏 כרטיס-כרטיס' : '📜 הצג הכול'}</button>
+              <button type="button" class="al-clear-btn" onclick="startChapterLesson('${lesson.chapterId}')">✨ שלב-אחר-שלב</button>
+            </div>
           </div>
           <div class="al-step-title">${formatRTL(lesson.title)}</div>
-          <div class="al-step-desc">שלב 1: קרא בעיון את פסקאות המקור ונקודות המפתח של השיעור. בשלב הבא תסביר את החומר במילים שלך.</div>
+          <div class="al-step-desc">${viewAll ? 'קרא את המושגים בקצב שלך — אפשר לשאול את ה-AI בכל שלב.' : 'מושג אחד בכל פעם — קצר, ברור וקל לקליטה. אפשר להתייעץ עם ה-AI בכל כרטיס.'}</div>
         </div>
-        ${conceptCards.map((card, cIdx) => `
-          <div class="concept-card" id="al-read-card-${cIdx}">
-            <div class="area-chip">מושג ${cIdx + 1} מתוך ${conceptCards.length}</div>
-            <h2>${formatRTL(card.title)}</h2>
-            ${card.diagramId && typeof getStepByStepDiagramSVG === 'function' ? `
-              <div class="sbs-diagram-box" id="al-svg-wrap-${cIdx}">
-                ${getStepByStepDiagramSVG(card.diagramId)}
-                ${card.diagramCaption ? `<div class="sbs-diagram-cap">${formatRTL(card.diagramCaption)}</div>` : ''}
-              </div>
-            ` : ''}
-            <div class="concept-body">${formatRTL(card.content, true)}</div>
-            ${card.keyPoints?.length ? `
-              <div class="key-points">
-                ${card.keyPoints.map(kp => `<div class="kp"><span>${formatRTL(kp)}</span></div>`).join('')}
-              </div>
-            ` : ''}
-          </div>
-        `).join('')}
+        ${dotsNav}
+        ${viewAll ? conceptCards.map((card, cIdx) => renderCardHtml(card, cIdx)).join('') : renderCardHtml(conceptCards[cIdxCur], cIdxCur)}
       </div>
       <div class="ov-footer">
-        <button class="btn btn-accent" id="al-to-step2-btn" onclick="goActiveStep(2)">המשך להסבר במילים שלך ←</button>
+        ${(!viewAll && totalCards > 1) ? `
+          <div class="sbs-nav-row">
+            ${cIdxCur > 0 ? `<button type="button" class="btn btn-ghost" style="flex:0.4" onclick="goActiveReadCard(${cIdxCur - 1})">→ הקודם</button>` : ''}
+            ${isLastCard
+              ? `<button class="btn btn-accent" style="flex:1" id="al-to-step2-btn" onclick="goActiveStep(2)">המשך להסבר במילים שלך ←</button>`
+              : `<button class="btn btn-accent" style="flex:1" id="al-next-card-btn" onclick="goActiveReadCard(${cIdxCur + 1})">הבנתי, למושג הבא ←</button>`
+            }
+          </div>
+        ` : `
+          <button class="btn btn-accent" id="al-to-step2-btn" onclick="goActiveStep(2)">המשך להסבר במילים שלך ←</button>
+        `}
       </div>
     `);
     return;
@@ -2148,11 +2319,11 @@ function renderActiveLessonStep() {
               <div class="concept-body" id="al-user-summary-preview">${ACTIVE_SESSION.ownWords.trim() ? formatRTL(ACTIVE_SESSION.ownWords) : '<span style="color:var(--label3)">(לא הוזן טקסט — מומלץ לכתוב הסבר קצר בתיבה למעלה)</span>'}</div>
             </div>
             <div class="al-ref-box">
-              <span class="al-box-tag">📖 הסבר המקור מהשיעור (ללא שינוי)</span>
+              <span class="al-box-tag">📖 עיקרי השיעור להשוואה</span>
               ${conceptCards.map(c => `
                 <div class="al-ref-concept">
                   <h3>${formatRTL(c.title)}</h3>
-                  <p>${formatRTL(c.content, true)}</p>
+                  <div>${formatLessonCardContent(c.content)}</div>
                 </div>
               `).join('')}
             </div>
@@ -2455,34 +2626,34 @@ function getLessonSourceMetadata(lesson) {
   };
 }
 
-const TEACH_BACK_FEEDBACK_PROMPT = `אתה מנטור רפואי מדויק הבודק הסבר שנכתב על ידי סטודנט לרפואה במסגרת תרגיל "הסבר במילים שלך" (Teach-back).
+const TEACH_BACK_FEEDBACK_PROMPT = `אתה מנטור רפואי חם, בהיר ומדויק הבודק הסבר שנכתב על ידי סטודנט לרפואה במסגרת תרגיל "הסבר במילים שלך" (Teach-back).
 
-כללי יסוד חמורים ומחייבים (Grounding Rules):
-1. הבדיקה והמשוב שלך מבוססים אך ורק ובלעדית על תוכן השיעור, הסבר המקור, נקודות המפתח ומטא-דאטת המקור שנמסרו לך להלן.
-2. חל איסור מוחלט להשתמש בידע כללי מהזיכרון או להמציא עובדות שאינן מצוינות מפורשות בחומר השיעור. אם נקודה מסוימת שהסטודנט העלה אינה מופיעה בחומר השיעור, עליך לציין במפורש: "לא ניתן לאימות מתוך חומר השיעור".
-3. מראי מקום ועמודים: ציין מספרי עמודים אך ורק אם הם מופיעים במפורש במטא-דאטת המקור של השיעור שנמסרה לך (בשדה "מטא-דאטת עמודים"). אל תמציא מספרי עמודים לעולם. אם לא נמסר מספר עמוד במטא-דאטה, ציין את שם ספר הלימוד והפרק בלבד ללא מספר עמוד.
-4. השפה: עברית מדעית מדויקת. מונחים מדעיים ושמות אנזימים/חלבונים יש להשאיר באנגלית/אותיות לטיניות לצד התרגום המקובל.
+כללי יסוד מחייבים:
+1. התבסס אך ורק על תוכן השיעור ונקודות המפתח שנמסרו לך להלן. אל תמציא עובדות שאינן מופיעות בשיעור.
+2. כתוב בקצרה, בצורה ידידותית, מעודדת וקלה לקליטה — בלי חפירות מיותרות.
+3. אל תציין מספרי איורים, טבלאות, תיבות או עמודי ספר (התלמיד לומד מהאפליקציה להבנה לקראת המבחן).
+4. השפה: עברית טבעית ומדויקת; מונחים מדעיים באנגלית לצד ההסבר העברי.
 
-עליך להחזיר JSON תקין בלבד (ללא markdown code blocks, ללא טקסט מקדים וללא טקסט מסיים) במבנה הבא:
+עליך להחזיר JSON תקין בלבד (ללא markdown code blocks, ללא טקסט מקדים או מסיים):
 {
   "strengths": [
-    "מה הסטודנט הסביר נכון ומדויק מתוך חומר השיעור (ספציפי וממוקד)"
+    "משפט קצר וברור על מה שהסטודנט הסביר מצוין"
   ],
   "gaps": [
     {
-      "point": "נקודת מפתח שהוחמצה או הוסברה באופן חלקי",
-      "correctWording": "הניסוח המדויק מתוך חומר השיעור",
-      "sourceRef": "מראה מקום מבוסס מטא-דאטה בלבד (ללא המצאת עמודים)"
+      "point": "רעיון מרכזי שהוחמץ או הוסבר חלקית",
+      "correctWording": "הסבר קצר וברור מתוך השיעור",
+      "sourceRef": "שם המושג בשיעור בלבד (ללא מספרי עמודים או איורים)"
     }
   ],
   "errors": [
     {
-      "wrong": "מה שהסטודנט כתב ואינו נכון / אינו מדויק ביחס לשיעור",
-      "correction": "התיקון המדויק מתוך חומר השיעור"
+      "wrong": "מה שהסטודנט כתב ואינו מדויק",
+      "correction": "תיקון קצר וברור מתוך השיעור"
     }
   ],
   "conclusions": [
-    "1 עד 3 נקודות ספציפיות וממוקדות לחיזוק בהמשך השיעור ובחזרה המרווחת"
+    "1 עד 3 טיפים קצרים ופרקטיים לחיזוק לקראת המבחן"
   ],
   "tagging": [
     {
@@ -2494,13 +2665,241 @@ const TEACH_BACK_FEEDBACK_PROMPT = `אתה מנטור רפואי מדויק הב
   ]
 }`;
 
-const TEACH_BACK_FOLLOWUP_PROMPT = `אתה מנטור רפואי בשיעור. עליך לענות על שאלת ההבהרה הבודדת של הסטודנט בקצרה ובתמציתיות (עד 3-4 משפטים).
+const TEACH_BACK_FOLLOWUP_PROMPT = `אתה מנטור רפואי ידידותי וחד. ענה על שאלת ההבהרה הבודדת של הסטודנט בקצרה, בפשטות ובעברית ברורה (עד 3 משפטים או נקודות קצרות).
 
-כללי יסוד חמורים:
-1. התבסס אך ורק על חומר השיעור והסבר המקור המצורף.
-2. אל תמציא עובדות שאינן מצוינות בחומר השיעור. אם התשובה אינה בחומר, ציין: "שאלה זו חורגת מחומר השיעור שנלמד".
-3. אל תמציא מספרי עמודים.
-4. ענה בעברית מדעית מדויקת, מונחים בלועזית/אנגלית.`;
+כללים:
+1. התבסס אך ורק על חומר השיעור המצורף; אל תמציא עובדות. אם השאלה חורגת מהשיעור, ציין זאת במפורש.
+2. אל תציין מספרי עמודים, איורים או טבלאות מהספר.
+3. מונחים מדעיים באנגלית לצד העברית.`;
+
+// ============================================================
+// ALWAYS-ON IN-LESSON AI MENTOR DRAWER (OpenRouter)
+// ============================================================
+const LESSON_AI_TUTOR_PROMPT = `אתה מנטור רפואי סבלני, קליל וחד שמלווה סטודנט תוך כדי שיעור ותרגול למבחן המיון לרפואה.
+
+כללי זהב:
+1. התבסס אך ורק על חומר השיעור/השאלה שנמסרו לך כאן. אל תמציא עובדות מדעיות שלא מופיעות בהקשר; אם משהו חורג מחומר השיעור, אמור זאת בכנות.
+2. הסבר בפשטות ובצורה נעימה וקלה לקליטה: משפט פתיחה ברור, נקודות קצרות, ודוגמה/אנלוגיה יומיומית כשזה עוזר להבין.
+3. אל תציין מספרי עמודים, איורים, טבלאות או קופסאות מספרי לימוד — התמקד אך ורק בהבנה של העיקרון.
+4. שמור על תשובות תמציתיות (עד 6–8 שורות או נקודות קצרות) כדי שיהיה כיף לקרוא בטלפון.
+5. עברית טבעית וברורה; השאר שמות אנזימים/חלבונים/מונחים מדעיים באנגלית.`;
+
+const LESSON_AI_CHATS = {};
+let LESSON_AI_LOADING = false;
+let LESSON_AI_ACTIVE_CTX = null;
+
+function getCurrentAiTutorContext(explicitCardIdx) {
+  if (ACTIVE_SESSION && ACTIVE_SESSION.lesson) {
+    const lesson = ACTIVE_SESSION.lesson;
+    const cards = getConceptCards(lesson);
+    const step = ACTIVE_SESSION.step;
+    if (step === 3 && ACTIVE_SESSION.quizQueue?.[ACTIVE_SESSION.quizIdx]) {
+      const qItem = ACTIVE_SESSION.quizQueue[ACTIVE_SESSION.quizIdx];
+      const q = qItem.q;
+      const letters = ['א', 'ב', 'ג', 'ד'];
+      const opts = (q.options || []).map((o, i) => `${letters[i]}. ${o}`).join('\n');
+      const card = cards[qItem.cardIdx] || cards[0];
+      const revealInfo = ACTIVE_SESSION.quizAnswered
+        ? `\nתשובה נכונה: ${letters[q.correctIndex] || q.correctIndex}\nהסבר: ${q.explanation || ''}`
+        : '\n(התלמיד עדיין לא ענה — אל תגלה ישירות את האות הנכונה אלא אם ביקש במפורש "למה התשובה נכונה?". כוון אותו בהסבר פשוט!)';
+      return {
+        scopeKey: `al_q_${lesson.id}_${q.id || ACTIVE_SESSION.quizIdx}`,
+        badgeTitle: `שאלה · ${lesson.title}`,
+        isQuiz: true,
+        contextText: `שיעור: ${lesson.title}\nשאלה:\n${q.question}\n${opts}${revealInfo}\n\nמושג קשור (${card?.title || ''}):\n${card?.content || ''}`
+      };
+    }
+    const cIdx = typeof explicitCardIdx === 'number'
+      ? Math.max(0, Math.min(cards.length - 1, explicitCardIdx))
+      : Math.max(0, Math.min(cards.length - 1, ACTIVE_SESSION.readCardIdx || 0));
+    const card = cards[cIdx] || cards[0];
+    const otherTitles = cards.filter((_, i) => i !== cIdx).map(c => c.title).join(' | ');
+    return {
+      scopeKey: `al_${lesson.id}_${cIdx}`,
+      badgeTitle: card?.title || lesson.title,
+      isQuiz: false,
+      contextText: `שיעור: ${lesson.title}\nמושג נוכחי (${cIdx + 1}/${cards.length}): ${card?.title || ''}\n${card?.content || ''}\nנקודות מפתח:\n${(card?.keyPoints || []).map(k => `- ${k}`).join('\n')}\n\nמושגים נוספים בשיעור: ${otherTitles}`
+    };
+  }
+  if (SBS_STATE && SBS_STATE.pilot && SBS_STATE.lesson) {
+    const step = SBS_STATE.pilot.steps[SBS_STATE.idx];
+    if (step?.type === 'mini_quiz') {
+      const letters = ['א', 'ב', 'ג', 'ד'];
+      const opts = (step.options || []).map((o, i) => `${letters[i]}. ${o}`).join('\n');
+      const qSt = SBS_STATE.quizState?.[SBS_STATE.idx];
+      const revealInfo = (qSt?.answeredCorrect || qSt?.wrongAttempt)
+        ? `\nתשובה נכונה: ${letters[step.correctIndex] || step.correctIndex}\nהסבר: ${step.correctExplanation || ''}\nהוראה מתקנת: ${step.simpleReteach || ''}`
+        : '\n(התלמיד עדיין לא ענה — עזור לו להבין את העיקרון בלי לגלות ישר אם לא ביקש!)';
+      return {
+        scopeKey: `sbs_q_${SBS_STATE.lesson.id}_${SBS_STATE.idx}`,
+        badgeTitle: `שאלת ביניים · ${SBS_STATE.lesson.title}`,
+        isQuiz: true,
+        contextText: `שיעור: ${SBS_STATE.lesson.title}\nשאלת ביניים:\n${step.question}\n${opts}${revealInfo}`
+      };
+    }
+    return {
+      scopeKey: `sbs_${SBS_STATE.lesson.id}_${SBS_STATE.idx}`,
+      badgeTitle: step?.title || SBS_STATE.lesson.title,
+      isQuiz: false,
+      contextText: `שיעור: ${SBS_STATE.lesson.title}\nשלב נוכחי: ${step?.title || ''}\n${(step?.sentences || []).join('\n')}`
+    };
+  }
+  if (window.CURRENT_QUIZ_Q) {
+    const q = window.CURRENT_QUIZ_Q;
+    const letters = ['א', 'ב', 'ג', 'ד'];
+    const opts = (q.options || []).map((o, i) => `${letters[i]}. ${o}`).join('\n');
+    const revealInfo = window.CURRENT_QUIZ_ANSWERED
+      ? `\nתשובה נכונה: ${letters[q.correctIndex] || q.correctIndex}\nהסבר: ${q.explanation || ''}`
+      : '\n(התלמיד עדיין לא ענה — תן רמז והסבר קונספטואלי בלי לחשוף את האות הנכונה!)';
+    return {
+      scopeKey: `quiz_${q.id}`,
+      badgeTitle: `שאלה בתרגול`,
+      isQuiz: true,
+      contextText: `נושא: ${getAreaTitle(q.areaId)}\nשאלה:\n${q.question}\n${opts}${revealInfo}`
+    };
+  }
+  return null;
+}
+
+function updateLessonAiFabVisibility() {
+  const fab = document.getElementById('lesson-ai-fab');
+  if (!fab) return;
+  const ov = document.getElementById('overlay');
+  const overlayOpen = ov && ov.style.display !== 'none' && ov.style.display !== '';
+  const hasCtx = !!getCurrentAiTutorContext();
+  fab.classList.toggle('visible', !!(overlayOpen && hasCtx));
+}
+
+function openLessonAiDrawer(explicitCardIdx) {
+  const ctx = getCurrentAiTutorContext(explicitCardIdx);
+  if (!ctx) {
+    showToast('היכנס לשיעור או לשאלה כדי להתייעץ עם ה-AI');
+    return;
+  }
+  haptic();
+  LESSON_AI_ACTIVE_CTX = ctx;
+  const drawer = document.getElementById('lesson-ai-drawer');
+  if (!drawer) return;
+  drawer.classList.add('open');
+  renderLessonAiDrawer();
+  const inp = document.getElementById('lad-input');
+  if (inp && getOpenRouterConfig().apiKey) {
+    setTimeout(() => inp.focus(), 120);
+  }
+}
+
+function closeLessonAiDrawer() {
+  const drawer = document.getElementById('lesson-ai-drawer');
+  if (drawer) drawer.classList.remove('open');
+}
+
+function clearCurrentLessonAiChat() {
+  if (!LESSON_AI_ACTIVE_CTX) return;
+  haptic();
+  delete LESSON_AI_CHATS[LESSON_AI_ACTIVE_CTX.scopeKey];
+  renderLessonAiDrawer();
+}
+
+function renderLessonAiDrawer() {
+  const ctx = LESSON_AI_ACTIVE_CTX || getCurrentAiTutorContext();
+  if (!ctx) return;
+  const cfg = getOpenRouterConfig();
+  const subEl = document.getElementById('lad-context-sub');
+  const pillEl = document.getElementById('lad-model-pill');
+  const msgsEl = document.getElementById('lad-msgs');
+  const chipsEl = document.getElementById('lad-chips');
+  const inpEl = document.getElementById('lad-input');
+  const sendBtn = document.getElementById('lad-send-btn');
+
+  if (subEl) subEl.textContent = ctx.badgeTitle;
+  if (pillEl) {
+    const shortM = (cfg.model || OPENROUTER_DEFAULT_MODEL).split('/').pop().replace(/:free$/, ' (free)');
+    pillEl.textContent = cfg.apiKey ? shortM : 'הגדר מפתח';
+  }
+
+  const history = LESSON_AI_CHATS[ctx.scopeKey] || [];
+  if (msgsEl) {
+    if (!cfg.apiKey) {
+      msgsEl.innerHTML = `
+        <div class="lad-empty">
+          <div style="font-size:28px;margin-bottom:6px">🔑</div>
+          <div style="font-weight:800;color:var(--label);margin-bottom:4px">חבר מפתח OpenRouter כדי לשוחח עם ה-AI</div>
+          <div style="font-size:13px;color:var(--label3);margin-bottom:12px">יש גם נתב חינמי (<code>openrouter/free</code>) — הגדרה של דקה אחת.</div>
+          <button type="button" class="btn btn-accent" style="min-height:40px;padding:8px 18px;font-size:13.5px" onclick="openAiSettingsModal()">⚙️ הגדר מפתח OpenRouter</button>
+        </div>
+      `;
+    } else if (!history.length && !LESSON_AI_LOADING) {
+      msgsEl.innerHTML = `
+        <div class="lad-empty">
+          <div style="font-size:26px;margin-bottom:6px">👋</div>
+          <div style="font-weight:700;color:var(--label);margin-bottom:4px">לא הבנת משהו? אני כאן!</div>
+          <div style="font-size:13px;color:var(--label3)">בחר כפתור מהיר למטה או שאל כל שאלה על <strong>${escapeHtml(ctx.badgeTitle)}</strong> — אסביר בפשטות ורק מתוך חומר השיעור.</div>
+        </div>
+      `;
+    } else {
+      msgsEl.innerHTML = history.map(m => {
+        if (m.role === 'user') return `<div class="lad-bubble user">${escapeHtml(m.content)}</div>`;
+        if (m.role === 'error') return `<div class="lad-bubble err">${escapeHtml(m.content)}</div>`;
+        return `<div class="lad-bubble ai">${formatRTL(m.content, true).replace(/\n+/g, '<br>')}</div>`;
+      }).join('') + (LESSON_AI_LOADING ? `<div class="lad-bubble ai" style="opacity:.7">🤔 חושב על הסבר פשוט...</div>` : '');
+      msgsEl.scrollTop = msgsEl.scrollHeight;
+    }
+  }
+
+  const starters = ctx.isQuiz
+    ? ['💡 למה התשובה נכונה?', '❌ למה המסיחים שגויים?', '🎯 איזה עיקרון בודקים כאן?', '🧩 הסבר פשוט על הנושא']
+    : ['💡 תסביר בפשטות + דוגמה', '🎯 מה הכי חשוב למבחן?', '🧩 איך לזכור את זה?', '❓ בחן אותי בשאלה קצרה'];
+  if (chipsEl) {
+    chipsEl.innerHTML = starters.map(s => `<button type="button" class="lad-chip" onclick="sendLessonAiMessage(${JSON.stringify(s).replace(/"/g, '&quot;')})">${escapeHtml(s)}</button>`).join('');
+    chipsEl.style.display = cfg.apiKey ? 'flex' : 'none';
+  }
+  if (inpEl) inpEl.disabled = !cfg.apiKey || LESSON_AI_LOADING;
+  if (sendBtn) sendBtn.disabled = !cfg.apiKey || LESSON_AI_LOADING;
+}
+
+async function sendLessonAiMessage(presetText) {
+  const ctx = LESSON_AI_ACTIVE_CTX || getCurrentAiTutorContext();
+  if (!ctx || LESSON_AI_LOADING) return;
+  const cfg = getOpenRouterConfig();
+  if (!cfg.apiKey) {
+    openAiSettingsModal();
+    return;
+  }
+  const inp = document.getElementById('lad-input');
+  const q = (typeof presetText === 'string' ? presetText : (inp?.value || '')).trim();
+  if (!q) return;
+  if (typeof presetText !== 'string' && inp) inp.value = '';
+
+  if (!LESSON_AI_CHATS[ctx.scopeKey]) LESSON_AI_CHATS[ctx.scopeKey] = [];
+  const history = LESSON_AI_CHATS[ctx.scopeKey];
+  history.push({ role: 'user', content: q });
+  if (history.length > 10) history.splice(0, history.length - 10);
+
+  LESSON_AI_LOADING = true;
+  renderLessonAiDrawer();
+
+  const chatMessages = [
+    { role: 'system', content: `${LESSON_AI_TUTOR_PROMPT}\n\n--- ההקשר המדויק לשיחה ---\n${ctx.contextText}` },
+    ...history.filter(m => m.role === 'user' || m.role === 'assistant').map(m => ({ role: m.role, content: m.content }))
+  ];
+
+  try {
+    const res = await callOpenRouterChat({
+      messages: chatMessages,
+      model: cfg.model,
+      apiKey: cfg.apiKey,
+      maxTokens: 1200,
+      timeoutMs: 30000,
+      expectJson: false
+    });
+    history.push({ role: 'assistant', content: res.text });
+  } catch (err) {
+    history.push({ role: 'error', content: `שגיאה: ${err.message || 'שגיאת רשת'}` });
+  } finally {
+    LESSON_AI_LOADING = false;
+    renderLessonAiDrawer();
+  }
+}
 
 async function callOpenRouterTeachBackFeedback({ lesson, userText, conceptCards, model, apiKey }) {
   const meta = getLessonSourceMetadata(lesson);
@@ -2962,6 +3361,10 @@ function closeAiSettingsModal() {
   if (ACTIVE_SESSION && ACTIVE_SESSION.step === 2) {
     renderActiveLessonStep();
   }
+  const lad = document.getElementById('lesson-ai-drawer');
+  if (lad && lad.classList.contains('open') && typeof renderLessonAiDrawer === 'function') {
+    renderLessonAiDrawer();
+  }
 }
 
 function saveAiSettingsFromModal() {
@@ -3185,7 +3588,7 @@ function selectActiveQuizAnswer(chosenIdx) {
           <div class="al-reteach-tag">💡 לימוד מחדש מתוך השיעור (לפני ניסיון חוזר)</div>
           <div class="al-reteach-title">${formatRTL(matchedCard.title)}</div>
           ${q.simpleReteach ? `<div style="font-weight:700;color:var(--label);margin-bottom:8px;line-height:1.55">${formatRTL(q.simpleReteach)}</div>` : ''}
-          <div class="al-reteach-body">${formatRTL(matchedCard.content, true)}</div>
+          <div class="al-reteach-body">${formatLessonCardContent(matchedCard.content)}</div>
           ${kpText ? `
             <div class="key-points" style="margin-top:8px">
               <div class="kp"><span>${formatRTL(kpText)}</span></div>
@@ -11380,9 +11783,16 @@ function getStepByStepDiagramSVG(diagramId) {
   const fitTxt = (str, maxW, baseFs) => {
     const s = String(str || '').replace(/<[^>]+>/g, '');
     const isHeb = /[\u0590-\u05FF]/.test(s);
-    const estW = s.length * baseFs * (isHeb ? 0.56 : 0.62);
+    let wUnits = 0;
+    for (const ch of s) {
+      if (ch === ' ') wUnits += 0.30;
+      else if (/[\u0590-\u05FF]/.test(ch)) wUnits += 0.63;
+      else if (/[A-Za-z0-9]/.test(ch)) wUnits += 0.70;
+      else wUnits += 0.58;
+    }
+    const estW = wUnits * baseFs;
     if (estW <= maxW) return `font-size="${baseFs}"`;
-    const scaled = Math.max(isHeb ? 5.0 : 6.6, +(baseFs * (maxW / estW)).toFixed(1));
+    const scaled = Math.max(isHeb ? 4.4 : 6.0, +(baseFs * (maxW / estW)).toFixed(1));
     // Never emit textLength/lengthAdjust on Hebrew/mixed RTL <text>: Chromium reverses <tspan> clause order when textLength is set
     return isHeb ? `font-size="${scaled}"` : `font-size="${scaled}" textLength="${maxW}" lengthAdjust="spacingAndGlyphs"`;
   };
@@ -11395,7 +11805,7 @@ function getStepByStepDiagramSVG(diagramId) {
     return `
       <svg viewBox="0 0 330 175" role="img" aria-label="מידור התא האאוקריוטי ו-4 הצירים התפקודיים">
         <rect x="6" y="6" width="318" height="163" rx="12" fill="var(--surface)" stroke="var(--sep)" stroke-width="1"/>
-        <text x="165" y="21" text-anchor="middle" ${fitTxt('מידור התא האאוקריוטי — 4 צירים תפקודיים (Table 1.1)', 296, 10.0)} font-weight="800" fill="var(--label2)">מידור התא האאוקריוטי — 4 צירים תפקודיים (Table 1.1)</text>
+ <text x="165" y="21" text-anchor="middle" ${fitTxt('מידור התא האאוקריוטי — 4 צירים תפקודיים', 296, 10.0)} font-weight="800" fill="var(--label2)">מידור התא האאוקריוטי — 4 צירים תפקודיים</text>
 
         <rect x="170" y="29" width="144" height="63" rx="8" fill="var(--surface2)" stroke="var(--accent)" stroke-width="1.3"/>
         <text x="242" y="44" text-anchor="middle" ${fitTxt('1. ייצור וניתוב חלבונים', 132, 9.5)} font-weight="800" fill="var(--accent)">1. ייצור וניתוב חלבונים</text>
@@ -11431,7 +11841,7 @@ function getStepByStepDiagramSVG(diagramId) {
         <text x="165" y="21" text-anchor="middle" ${fitTxt('ממברנת הפלזמה (5 nm) — אסימטריית עלים, Kink וחלבונים', 296, 10.0)} font-weight="800" fill="var(--label2)">ממברנת הפלזמה (5 nm) — אסימטריית עלים, Kink וחלבונים</text>
 
         <rect x="169" y="29" width="145" height="132" rx="9" fill="var(--surface2)" stroke="var(--accent)" stroke-width="1.3"/>
-        <text x="241" y="44" text-anchor="middle" ${fitTxt('אסימטריית ליפידים (Table 1.2)', 132, 9.2)} font-weight="800" fill="var(--accent)">אסימטריית ליפידים (Table 1.2)</text>
+ <text x="241" y="44" text-anchor="middle" ${fitTxt('אסימטריית ליפידים', 132, 9.2)} font-weight="800" fill="var(--accent)">אסימטריית ליפידים</text>
         <rect x="176" y="51" width="131" height="32" rx="6" fill="var(--tint-accent)"/>
         <text x="241" y="64" text-anchor="middle" ${fitTxt('עלה חיצוני (Outer Leaflet)', 122, 8.2)} font-weight="800" fill="var(--accent)">עלה חיצוני (Outer Leaflet)</text>
         <text x="241" y="77" text-anchor="middle" ${fitTxt('PC · Sphingomyelin · Glycolipids', 122, 7.8)} font-weight="700" fill="var(--label)" direction="ltr">PC · Sphingomyelin · Glycolipids</text>
@@ -11465,7 +11875,7 @@ function getStepByStepDiagramSVG(diagramId) {
     return `
       <svg viewBox="0 0 330 175" role="img" aria-label="4 מחלקות הובלה ממברנליות, משאבת נתרן-אשלגן ו-CFTR">
         <rect x="6" y="6" width="318" height="163" rx="12" fill="var(--surface)" stroke="var(--sep)" stroke-width="1"/>
-        <text x="165" y="21" text-anchor="middle" ${fitTxt('קצבי הובלה (Table 1.3), Na⁺,K⁺-ATPase ובקרה אפיתליאלית', 296, 9.8)} font-weight="800" fill="var(--label2)">קצבי הובלה (Table 1.3), Na⁺,K⁺-ATPase ובקרה אפיתליאלית</text>
+ <text x="165" y="21" text-anchor="middle" ${fitTxt('קצבי הובלה, Na⁺,K⁺-ATPase ובקרה אפיתליאלית', 296, 9.8)} font-weight="800" fill="var(--label2)">קצבי הובלה, Na⁺,K⁺-ATPase ובקרה אפיתליאלית</text>
 
         <rect x="220" y="28" width="94" height="36" rx="7" fill="var(--tint-success)" stroke="var(--success)"/>
         <text x="267" y="42" text-anchor="middle" ${fitTxt('Pores / AQPs', 84, 8.4)} font-weight="800" fill="var(--success)">Pores / AQPs</text>
@@ -11501,7 +11911,7 @@ function getStepByStepDiagramSVG(diagramId) {
     return `
       <svg viewBox="0 0 330 175" role="img" aria-label="אנדוציטוזה מתווכת-קולטן של LDL ואקסוציטוזה מבוקרת וחריגי הסידן">
         <rect x="6" y="6" width="318" height="163" rx="12" fill="var(--surface)" stroke="var(--sep)" stroke-width="1"/>
-        <text x="165" y="21" text-anchor="middle" ${fitTxt('הובלה בשלפוחיות: מסלול LDL (Fig. 1.5) וחריגי Ca²⁺ באקסוציטוזה', 296, 9.8)} font-weight="800" fill="var(--label2)">הובלה בשלפוחיות: מסלול LDL (Fig. 1.5) וחריגי Ca²⁺ באקסוציטוזה</text>
+ <text x="165" y="21" text-anchor="middle" ${fitTxt('הובלה בשלפוחיות: מסלול LDL וחריגי Ca²⁺ באקסוציטוזה', 296, 9.8)} font-weight="800" fill="var(--label2)">הובלה בשלפוחיות: מסלול LDL וחריגי Ca²⁺ באקסוציטוזה</text>
 
         <rect x="169" y="29" width="145" height="132" rx="9" fill="var(--surface2)" stroke="var(--accent)" stroke-width="1.3"/>
         <text x="241" y="45" text-anchor="middle" ${fitTxt('אנדוציטוזה מתווכת-קולטן (LDL)', 132, 9.0)} font-weight="800" fill="var(--accent)">אנדוציטוזה מתווכת-קולטן (LDL)</text>
@@ -11535,7 +11945,7 @@ function getStepByStepDiagramSVG(diagramId) {
     return `
       <svg viewBox="0 0 330 175" role="img" aria-label="חוק פיק, משוואת נרנסט והשוואת SGLT-2 מול SGLT-1">
         <rect x="6" y="6" width="318" height="163" rx="12" fill="var(--surface)" stroke="var(--sep)" stroke-width="1"/>
-        <text x="165" y="21" text-anchor="middle" ${fitTxt('דיפוזיה (Fick), מפל אלקטרוכימי (Fig. 1.6B) ו-SGLT-1/2', 296, 9.8)} font-weight="800" fill="var(--label2)">דיפוזיה (Fick), מפל אלקטרוכימי (Fig. 1.6B) ו-SGLT-1/2</text>
+ <text x="165" y="21" text-anchor="middle" ${fitTxt('דיפוזיה (Fick), מפל אלקטרוכימי ו-SGLT-1/2', 296, 9.8)} font-weight="800" fill="var(--label2)">דיפוזיה (Fick), מפל אלקטרוכימי ו-SGLT-1/2</text>
 
         <rect x="16" y="27" width="298" height="27" rx="7" fill="var(--tint-accent)"/>
         <text x="165" y="44" text-anchor="middle" ${fitTxt('חוק פיק: J = −DA(ΔC/ΔX) · גיוס נימים במאמץ מקצר ΔX מ-40 µm ל-≤20 µm', 284, 8.2)} font-weight="800" fill="var(--accent)">חוק פיק: J = −DA(ΔC/ΔX) · גיוס נימים במאמץ מקצר ΔX מ-40 µm ל-≤20 µm</text>
@@ -11826,6 +12236,9 @@ let SBS_STATE = null;
 function startStepByStepLesson(lesson, mission) {
   const pilot = STEP_BY_STEP_PILOTS[lesson?.id];
   if (!pilot) return;
+  ACTIVE_SESSION = null;
+  window.CURRENT_QUIZ_Q = null;
+  window.CURRENT_QUIZ_ANSWERED = false;
   SBS_STATE = {
     lesson,
     mission: mission || { id: 'lesson_' + lesson.chapterId, title: lesson.title, xp: 30 },
@@ -11942,7 +12355,7 @@ function renderStepByStepOverlay() {
           <div class="concept-card" id="sbs-orig-card-${cIdx}">
             <div class="area-chip">כרטיס מקור ${cIdx + 1} מתוך ${rawConceptCards.length}</div>
             <h2>${formatRTL(card.title)}</h2>
-            <div class="concept-body">${formatRTL(card.content, true)}</div>
+            <div class="concept-body">${formatLessonCardContent(card.content)}</div>
             ${card.keyPoints?.length ? `
               <div class="key-points">
                 ${card.keyPoints.map(kp => `<div class="kp"><span>${formatRTL(kp)}</span></div>`).join('')}
@@ -11997,7 +12410,7 @@ function renderStepByStepOverlay() {
           <div class="sbs-title">${formatRTL(step.title)}</div>
           <div class="sbs-diagram-box" id="sbs-svg-wrap-${step.conceptNum}">
             ${getStepByStepDiagramSVG(step.diagramId)}
-            <div class="sbs-diagram-cap">${formatRTL(step.diagramCaption)}</div>
+            <div class="sbs-diagram-cap">${formatCaption(step.diagramCaption)}</div>
           </div>
           <div class="sbs-sents">
             ${step.sentences.map((sent, sIdx) => `
@@ -12007,6 +12420,7 @@ function renderStepByStepOverlay() {
               </div>
             `).join('')}
           </div>
+          <button type="button" class="lc-ask-chip" onclick="openLessonAiDrawer()">🤖 לא הבנת? שאל את ה-AI על שלב זה</button>
         </div>
       </div>
       <div class="ov-footer">
@@ -12330,6 +12744,10 @@ function startQuizSession(qs, mission) {
 }
 
 function renderQuestionSlide(q, mode) {
+  ACTIVE_SESSION = null;
+  SBS_STATE = null;
+  window.CURRENT_QUIZ_Q = q;
+  window.CURRENT_QUIZ_ANSWERED = false;
   const total = mode === 'lesson' ? FUQ.length : SESSION_QS.length;
   const idx = mode === 'lesson' ? FUQ_IDX : SESSION_IDX;
   const pct = total > 0 ? Math.round((idx / total) * 100) : 0;
@@ -12370,6 +12788,7 @@ function selectAnswer(chosen, correct, qId, subId, mode) {
   if (document.querySelector('.opt.locked')) return;
   haptic();
   const isCorrect = (chosen === correct);
+  window.CURRENT_QUIZ_ANSWERED = true;
   let state = getState();
   state.totalAnswered++;
   if (isCorrect) state.totalCorrect++;
@@ -12514,11 +12933,17 @@ function openOverlay(html) {
   el.style.display = 'flex';
   el.className = 'overlay';
   el.innerHTML = html;
+  if (typeof updateLessonAiFabVisibility === 'function') updateLessonAiFabVisibility();
 }
 function closeOverlay() {
   document.getElementById('overlay').style.display = 'none';
   CUR_LESSON = null; FUQ = []; SESSION_QS = [];
   ACTIVE_SESSION = null; ACTIVE_REVIEW_PASS = null;
+  SBS_STATE = null;
+  window.CURRENT_QUIZ_Q = null;
+  window.CURRENT_QUIZ_ANSWERED = false;
+  if (typeof closeLessonAiDrawer === 'function') closeLessonAiDrawer();
+  if (typeof updateLessonAiFabVisibility === 'function') updateLessonAiFabVisibility();
   renderHome();
   renderExplore();
   renderProgress();

@@ -2,7 +2,7 @@
 // SERVICE WORKER — Med-Exam Trainer PWA
 // =====================================================================
 
-const CACHE_NAME = 'medexam-v45';
+const CACHE_NAME = 'medexam-v46';
 const STATIC_ASSETS = [
   '/',
   '/index.html',
